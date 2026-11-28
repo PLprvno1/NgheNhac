@@ -1,0 +1,16 @@
+<resources>
+    <color name="ds_canvas">#0F1016</color>
+    <color name="ds_panel">#191B24</color>
+    <color name="ds_raised">#242633</color>
+    <color name="ds_primary">#BD9EFF</color>
+    <color name="ds_on_primary">#231243</color>
+    <color name="ds_primary_container">#37275A</color>
+    <color name="ds_on_primary_container">#E9DCFF</color>
+    <color name="ds_ink">#F8FAFC</color>
+    <color name="ds_muted">#B5B1BF</color>
+    <color name="ds_accent">#F472B6</color>
+    <color name="ds_error">#FFB4AB</color>
+    <color name="ds_success">#72D994</color>
+    <color name="ds_logo_base">#281947</color>
+    <color name="ds_logo_mark">#E9DFFF</color>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="search">Tìm kiếm</string>
+    <string name="retry">Thử lại</string>
+    <string name="public_samples">Thử video YouTube công khai</string>
+    <string name="import_audio">Chọn tệp âm thanh</string>
+    <string name="empty_query">Nhập từ khóa trước khi tìm kiếm.</string>
+    <string name="missing_key">YouTube Data API chưa có key. Chọn Fixture để kiểm tra tìm kiếm hoặc thử video YouTube công khai.</string>
+    <string name="search_ready">Tìm video nhạc YouTube có thể nhúng.</string>
+    <string name="fixture_ready">Dữ liệu giả lập. Ví dụ từ khóa Lo-fi hoặc Acoustic.</string>
+    <string name="searching">Đang tìm kiếm…</string>
+    <string name="no_results">Không tìm thấy kết quả phù hợp.</string>
+    <string name="result_count">%1$d kết quả · %2$s</string>
+    <string name="youtube_http_error">YouTube Data API trả HTTP %1$d (%2$s).</string>
+    <string name="youtube_invalid_key">API key YouTube không hợp lệ. Kiểm tra cấu hình của bản debug.</string>
+    <string name="youtube_android_restriction">Google từ chối ứng dụng Android. Kiểm tra package và SHA-1 của chứng thư ký APK trong giới hạn của key.</string>
+    <string name="youtube_api_disabled">YouTube Data API v3 chưa được bật cho project của key.</string>
+    <string name="youtube_api_restriction">API key hiện không được phép gọi YouTube Data API v3.</string>
+    <string name="youtube_quota">Project đã hết quota YouTube. Thử lại sau khi quota được đặt lại.</string>
+    <string name="youtube_rate_limit">YouTube đang giới hạn tần suất. Vui lòng chờ rồi tìm lại.</string>
+    <string name="youtube_offline">Thiết bị không có kết nối mạng. Kết nối lại rồi nhấn Thử lại.</string>
+    <string name="youtube_timeout">YouTube phản hồi quá thời gian chờ. Vui lòng thử lại.</string>
+    <string name="partial_metadata">%1$s · Thiếu một phần thông tin video</string>
+    <string name="load_more">Tải thêm kết quả</string>
+    <string name="signing_error">Không đọc được chữ ký của ứng dụng.</string>
+    <string name="search_network_error">Không thể kết nối đến YouTube. Kiểm tra kết nối rồi thử lại.</string>
+    <string name="invalid_data">Dữ liệu phản hồi không hợp lệ.</string>
+    <string name="unknown_duration">Chưa có thời lượng</string>
+    <string name="youtube_region_block">YouTube giới hạn video tại Việt Nam</string>
+    <string name="youtube_embed_disabled">Chủ video đã tắt tính năng nhúng</string>
+    <string name="youtube_embed_candidate">Cho phép nhúng · Trình phát sẽ kiểm tra quyền phát</string>
+    <string name="youtube_embed_unknown">Chưa xác nhận quyền nhúng · Thử mở trình phát</string>
+    <string name="fixture_row">%1$s\n%2$s\nFixture · Dữ liệu giả lập, không có media</string>
+    <string name="open_youtube">Mở trên YouTube</string>
+    <string name="no_external_app">Thiết bị chưa có ứng dụng mở liên kết.</string>
+    <string name="play">Phát</string>
+    <string name="pause">Tạm dừng</string>
+    <string name="audio_error">Không thể mở hoặc phát tệp âm thanh. Hãy kiểm tra định dạng và quyền đọc.</string>
+    <string name="player_loading">Đang tải trình phát YouTube…</string>
+    <string name="player_ready">Dùng các nút trên trình phát YouTube để phát hoặc tạm dừng.</string>
+    <string name="player_playing">YouTube · Đang phát</string>
+    <string name="player_paused">YouTube · Đã tạm dừng</string>
+    <string name="player_ended">YouTube · Đã phát xong</string>
+    <string name="player_error">Trình phát YouTube báo lỗi %1$s. Thử lại hoặc mở trên YouTube.</string>
+    <string name="player_embed_disabled">Chủ video đã tắt tính năng nhúng. Bạn có thể mở trang video trên YouTube.</string>
+    <string name="player_unavailable">Video không còn công khai hoặc trình phát hiện không phát được. Bạn có thể mở trang video trên YouTube.</string>
+    <string name="player_timeout">Trình phát YouTube phản hồi quá thời gian chờ (TIMEOUT). Kiểm tra mạng rồi thử lại.</string>
+    <string name="player_identity_error">YouTube chưa xác nhận được trình phát (153). Thử lại hoặc mở trên YouTube.</string>
+    <string name="player_size_error">Cần vùng hiển thị lớn hơn để mở trình phát YouTube.</string>
+    <string name="youtube_privacy">Điều khoản và quyền riêng tư</string>
+    <string name="accept_youtube">Đồng ý</string>
+    <string name="revoke_youtube">Tắt YouTube</string>
+    <string name="youtube_privacy_text"><![CDATA[NgheNhac sử dụng YouTube API Services và chịu sự điều chỉnh của <a href="https://www.youtube.com/t/terms">Điều khoản YouTube</a>.<br><br>Khi bật YouTube, Trang chủ có thể tải một nhóm video nổi bật. Khi tìm kiếm hoặc mở kênh hay playlist, app gửi từ khóa hoặc mã nội dung cùng ID và chữ ký ứng dụng trực tiếp cho Google. Khi mở video, IFrame gửi mã video, thông tin thiết bị, mạng và trạng thái trình phát cho YouTube. YouTube có thể dùng cookie, bộ nhớ web và phân phát quảng cáo. Xem <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a> và <a href="https://security.google.com/settings/security/permissions">cài đặt quyền tài khoản Google</a>.<br><br>Tối đa 20 từ khóa tìm kiếm được lưu trên thiết bị. Bạn có thể xóa từng từ hoặc xóa toàn bộ trong Tìm kiếm. App lưu lựa chọn đồng ý trên thiết bị. Nút Tắt YouTube xóa dữ liệu YouTube trong phiên, cookie và dữ liệu WebView. Tệp nhạc cục bộ được xử lý trên thiết bị.]]></string>
+</resources>

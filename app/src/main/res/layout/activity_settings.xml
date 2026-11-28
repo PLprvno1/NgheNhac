@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding" android:paddingBottom="@dimen/space_24">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:title="@string/settings"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/hero_panel" android:padding="@dimen/space_16">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" app:drawableStartCompat="@drawable/ic_brand_small" android:drawablePadding="@dimen/space_12" android:text="@string/app_name" android:textAppearance="@style/TextAppearance.NgheNhac.Section"/>
+            <TextView android:id="@+id/version" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" android:layout_marginTop="@dimen/space_16" tools:text="Phiên bản 1.0"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/settings_stack"/>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/appearance_title" android:layout_marginTop="@dimen/space_16"/>
+        <RadioGroup android:id="@+id/appearance" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_system" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/theme_system"/>
+            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/theme_light"/>
+            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_dark" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/theme_dark"/>
+        </RadioGroup>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/nav_library" android:layout_marginTop="@dimen/space_16"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/library" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/settings_library" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_folder"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/settings_sources" android:layout_marginTop="@dimen/space_16"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/privacy" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/youtube_privacy" style="@style/Widget.NgheNhac.Secondary"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/samples" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/public_samples" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_video"/>
+    </LinearLayout>
+</ScrollView>

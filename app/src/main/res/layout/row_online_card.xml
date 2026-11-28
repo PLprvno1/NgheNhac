@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:layout_marginEnd="@dimen/space_8"
+    android:layout_marginBottom="@dimen/space_8" android:background="@drawable/mini_panel"
+    android:foreground="?attr/selectableItemBackground" android:orientation="vertical"
+    android:padding="@dimen/space_12">
+    <ImageView android:id="@+id/online_artwork" android:layout_width="match_parent"
+        android:layout_height="@dimen/discovery_thumbnail_height" android:background="@drawable/artwork_mask"
+        android:scaleType="fitCenter" android:importantForAccessibility="no"/>
+    <TextView android:id="@+id/online_title" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:maxLines="2"
+        android:ellipsize="end" tools:text="Tên video hoặc kênh"/>
+    <TextView android:id="@+id/online_subtitle" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body"
+        android:maxLines="4" android:ellipsize="end" tools:text="YouTube"/>
+</LinearLayout>

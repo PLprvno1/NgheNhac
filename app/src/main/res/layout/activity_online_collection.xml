@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/collection_toolbar"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:navigationIcon="@drawable/ic_nav_back" app:navigationContentDescription="@string/navigate_back"
+        tools:title="@string/online_channel"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/hero_panel"
+        android:padding="@dimen/space_12">
+        <ImageView android:id="@+id/collection_artwork" android:layout_width="88dp" android:layout_height="72dp"
+            android:importantForAccessibility="no" android:scaleType="fitCenter" android:background="@drawable/artwork_mask"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:layout_marginStart="@dimen/space_12">
+            <TextView android:id="@+id/collection_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:ellipsize="end" android:maxLines="3"
+                tools:text="Tên kênh YouTube"/>
+            <TextView android:id="@+id/collection_subtitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:ellipsize="end" android:maxLines="2"/>
+        </LinearLayout>
+    </LinearLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.google.android.material.button.MaterialButton android:id="@+id/collection_external"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                style="@style/Widget.NgheNhac.Secondary" android:minHeight="@dimen/touch_target"
+                android:text="@string/online_open_external"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/collection_description"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Widget.NgheNhac.Secondary"
+                android:minHeight="@dimen/touch_target" android:text="@string/online_expand_description"
+                android:layout_marginStart="@dimen/space_8"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+    <include layout="@layout/youtube_attribution" android:id="@+id/collection_brand"/>
+    <TextView android:id="@+id/collection_section" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:layout_marginTop="@dimen/space_8"
+        tools:text="@string/online_uploads"/>
+    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/collection_progress"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" android:visibility="gone"/>
+    <TextView android:id="@+id/collection_status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:accessibilityLiveRegion="polite"
+        tools:text="@string/online_loading"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/collection_retry"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target"
+        android:text="@string/retry" android:visibility="gone" style="@style/Widget.NgheNhac.Secondary"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/collection_videos"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" tools:listitem="@layout/row_track"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/collection_more"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target"
+        android:text="@string/load_more" android:visibility="gone" style="@style/Widget.NgheNhac.Secondary"/>
+</LinearLayout>

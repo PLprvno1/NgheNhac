@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:layout_marginBottom="@dimen/space_8" android:background="@drawable/mini_panel"
+    android:padding="@dimen/space_8">
+    <LinearLayout android:id="@+id/details" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:background="?attr/selectableItemBackground"
+        android:minHeight="@dimen/touch_target">
+        <ImageView android:id="@+id/queue_artwork" android:layout_width="@dimen/mini_artwork"
+            android:layout_height="@dimen/mini_artwork" android:scaleType="centerCrop"
+            android:background="@drawable/artwork_mask" android:importantForAccessibility="no"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="@dimen/space_12" android:orientation="vertical">
+            <TextView android:id="@+id/queue_badge" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.NgheNhac.Caption" tools:text="1 · Sắp phát"/>
+            <TextView android:id="@+id/queue_item_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:maxLines="2" android:ellipsize="end"
+                tools:text="Tên bài hát"/>
+            <TextView android:id="@+id/queue_item_caption" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:maxLines="2" android:ellipsize="end"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/edit_actions" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="end">
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/queue_drag"
+            android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target"
+            android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/queue_drag"
+            app:srcCompat="@drawable/ic_queue_drag" app:tint="@color/ds_ink"/>
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/queue_options"
+            android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target"
+            android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/queue_options"
+            app:srcCompat="@drawable/ic_more" app:tint="@color/ds_ink"/>
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/queue_remove"
+            android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target"
+            android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/queue_remove"
+            app:srcCompat="@drawable/ic_queue_remove" app:tint="@color/ds_ink"/>
+    </LinearLayout>
+</LinearLayout>

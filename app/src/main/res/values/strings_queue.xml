@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="queue_title">Hàng đợi phát</string>
+    <string name="queue_empty">Hàng đợi trống. Chọn một bài trong Thư viện hoặc thêm bài từ menu của bài hát.</string>
+    <string name="queue_loading">Đang mở hàng đợi…</string>
+    <string name="queue_clear">Xóa các bài sắp phát</string>
+    <string name="queue_clear_question">Xóa các mục sau bài hiện tại trong lượt phát này?</string>
+    <string name="queue_cleared">Đã xóa các bài sắp phát.</string>
+    <string name="queue_remove">Xóa mục khỏi hàng đợi</string>
+    <string name="queue_drag">Giữ và kéo để đổi thứ tự</string>
+    <string name="queue_options">Tùy chọn mục hàng đợi</string>
+    <string name="queue_move_up">Di chuyển lên</string>
+    <string name="queue_move_down">Di chuyển xuống</string>
+    <string name="queue_original">Thứ tự gốc</string>
+    <string name="queue_shuffled">Thứ tự ngẫu nhiên</string>
+    <string name="queue_current">Bài hiện tại</string>
+    <string name="queue_upcoming">Sắp phát</string>
+    <string name="queue_previous">Trước bài hiện tại</string>
+    <string name="queue_position">%1$d · %2$s</string>
+    <string name="queue_track_caption">%1$s · %2$s</string>
+    <string name="queue_shuffle_on">Trộn bật</string>
+    <string name="queue_shuffle_off">Trộn tắt</string>
+    <string name="queue_repeat_off">Lặp tắt</string>
+    <string name="queue_repeat_all">Lặp tất cả</string>
+    <string name="queue_repeat_one">Lặp một</string>
+    <string name="queue_play_now">Phát ngay</string>
+    <string name="queue_play_next">Phát tiếp theo</string>
+    <string name="queue_add">Thêm vào hàng đợi</string>
+    <string name="queue_added">Đã thêm vào hàng đợi.</string>
+    <string name="queue_next_added">Đã xếp vào vị trí phát tiếp theo.</string>
+    <string name="queue_edit_error">Hàng đợi đã thay đổi hoặc thao tác chưa khả dụng. Hãy kiểm tra lại.</string>
+    <string name="queue_connection_error">Chưa kết nối được trình phát. Hãy thử lại.</string>
+    <string name="queue_restore_skipped">Đã bỏ qua mục không còn truy cập được khi khôi phục hàng đợi.</string>
+    <string name="queue_source_missing">Không thể mở tệp. Kiểm tra tệp hoặc quyền truy cập, hoặc chọn bài khác.</string>
+    <string name="queue_codec_error">Không thể giải mã tệp này. Bạn có thể chuyển sang bài khác.</string>
+    <string name="queue_buffering">Đang chuẩn bị bài hát…</string>
+    <plurals name="youtube_session_position"><item quantity="other">%1$d/%2$d video</item></plurals>
+    <string name="youtube_previous">Video trước</string>
+    <string name="youtube_next">Video tiếp theo</string>
+    <string name="cancel_action">Hủy</string>
+    <plurals name="queue_count"><item quantity="other">%d mục</item></plurals>
+</resources>

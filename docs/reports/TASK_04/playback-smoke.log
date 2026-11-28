@@ -1,0 +1,91 @@
+﻿11-27 20:39:46.253  1955  1955 I NativePlayback: playing=false
+11-27 20:39:55.833  6922  6922 I NativePlayback: snapshot restored items=3 skipped=0
+11-27 20:39:56.197  6922  6922 I NativePlayback: playing=true
+11-27 20:39:56.251  6922  6922 I NativePlayback: playing=false
+11-27 20:39:56.880  6922  6922 I NativePlayback: playing=true
+11-27 20:39:56.988  6922  6922 I NativePlayback: playing=false
+11-27 20:39:57.024  6922  6922 I NativePlayback: playing=true
+11-27 20:39:57.081  6922  6922 I NativePlayback: playing=false
+11-27 20:39:57.108  6922  6922 I NativePlayback: playing=true
+11-27 20:39:57.520  6922  6922 I NativePlayback: playing=false
+11-27 20:39:57.538  6922  6922 I NativePlayback: playing=true
+11-27 20:39:57.850  6922  6922 I NativePlayback: playing=false
+11-27 20:39:57.973  6922  6922 I NativePlayback: playing=true
+11-27 20:39:58.049  6922  6922 I NativePlayback: playing=false
+11-27 20:39:58.084  6922  6922 I NativePlayback: playing=true
+11-27 20:39:58.573  6922  6922 I NativePlayback: playing=false
+11-27 20:39:58.607  6922  6922 I NativePlayback: playing=true
+11-27 20:39:59.033  6922  6922 I NativePlayback: playing=false
+11-27 20:39:59.065  6922  6922 I NativePlayback: playing=true
+11-27 20:39:59.109  6922  6922 I NativePlayback: playing=false
+11-27 20:39:59.151  6922  6922 I NativePlayback: playing=true
+11-27 20:39:59.257  6922  6922 I NativePlayback: playing=false
+11-27 20:39:59.323  6922  6922 I NativePlayback: playing=true
+11-27 20:39:59.391  6922  6922 I NativePlayback: playing=false
+11-27 20:40:51.182  7721  7721 I NativePlayback: snapshot restored items=0 skipped=1
+11-27 20:41:04.567  7721  7721 I NativePlayback: playing=true
+11-27 20:41:08.102  7721  7721 I NativePlayback: playing=false
+11-27 20:41:21.721  7721  7721 I NativePlayback: playing=true
+11-27 20:41:24.986  7721  7721 I NativePlayback: playing=false
+11-27 20:41:46.418  7721  7721 I NativePlayback: playing=true
+11-27 20:41:50.741  7721  7721 I NativePlayback: playing=false
+11-27 20:43:36.707  7721  7721 I NativePlayback: playing=true
+11-27 20:43:40.069  7721 10593 I MusicPoc: YouTube videos.list: request #1
+11-27 20:43:41.586  7721 10593 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=1517
+11-27 20:43:41.587  7721 10593 I MusicPoc: YouTube featured parsed music results=8
+11-27 20:43:47.459  7721  7721 I NativePlayback: playing=false
+11-27 20:43:50.428  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: ready
+11-27 20:43:51.201  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: ready
+11-27 20:43:54.064  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: playing
+11-27 20:44:03.886  7721  7721 I MusicPoc: YouTube IFrame AoaWiWPfLKE: ready
+11-27 20:44:04.045  7721  7721 I MusicPoc: YouTube IFrame AoaWiWPfLKE: paused
+11-27 20:44:05.004  7721  7721 I MusicPoc: YouTube IFrame AoaWiWPfLKE: playing
+11-27 20:44:13.371  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: ready
+11-27 20:44:13.524  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: paused
+11-27 20:44:14.352  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: playing
+11-27 20:44:21.078  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: foreground left; unload
+11-27 20:44:21.849  7721 11434 I MusicPoc: YouTube featured parsed music results=8
+11-27 20:45:13.212  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: ready
+11-27 20:45:13.811  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: ready
+11-27 20:45:19.140  7721  7721 I MusicPoc: YouTube IFrame hGu7BVQy5G0: foreground left; unload
+11-27 20:45:30.515 12422 12422 I NativePlayback: snapshot restored items=7 skipped=0
+11-27 20:46:00.092 12422 12422 I NativePlayback: snapshot restored items=7 skipped=0
+11-27 20:46:13.285 13314 13314 I NativePlayback: snapshot restored items=7 skipped=0
+11-27 20:46:26.554 13314 13314 I NativePlayback: playing=true
+11-27 20:46:28.466 13314 13314 I NativePlayback: playing=false
+11-27 20:46:35.506 13314 13314 I NativePlayback: playing=true
+11-27 20:46:44.901 13314 13314 I NativePlayback: playing=false
+11-27 20:46:49.228 14143 14143 I NativePlayback: snapshot restored items=5 skipped=2
+11-27 20:48:17.613 15403 15403 I NativePlayback: snapshot restored items=1 skipped=0
+11-27 20:48:18.104 15403 15403 I NativePlayback: playing=true
+11-27 20:48:18.153 15403 15403 I NativePlayback: playing=false
+11-27 20:48:18.809 15403 15403 I NativePlayback: playing=true
+11-27 20:48:18.957 15403 15403 I NativePlayback: playing=false
+11-27 20:48:18.997 15403 15403 I NativePlayback: playing=true
+11-27 20:48:19.053 15403 15403 I NativePlayback: playing=false
+11-27 20:48:19.123 15403 15403 I NativePlayback: playing=true
+11-27 20:48:19.525 15403 15403 I NativePlayback: playing=false
+11-27 20:48:19.547 15403 15403 I NativePlayback: playing=true
+11-27 20:48:19.857 15403 15403 I NativePlayback: playing=false
+11-27 20:48:19.970 15403 15403 I NativePlayback: playing=true
+11-27 20:48:20.025 15403 15403 I NativePlayback: playing=false
+11-27 20:48:20.064 15403 15403 I NativePlayback: playing=true
+11-27 20:48:20.524 15403 15403 I NativePlayback: playing=false
+11-27 20:48:20.557 15403 15403 I NativePlayback: playing=true
+11-27 20:48:21.006 15403 15403 I NativePlayback: playing=false
+11-27 20:48:21.039 15403 15403 I NativePlayback: playing=true
+11-27 20:48:21.139 15403 15403 I NativePlayback: playing=false
+11-27 20:48:21.176 15403 15403 I NativePlayback: playing=true
+11-27 20:48:21.217 15403 15403 I NativePlayback: playing=false
+11-27 20:48:21.290 15403 15403 I NativePlayback: playing=true
+11-27 20:48:21.376 15403 15403 I NativePlayback: playing=false
+11-27 20:48:24.833 15659 15659 I NativePlayback: snapshot restored items=5 skipped=0
+11-27 20:49:24.235 15659 15659 I NativePlayback: playing=true
+11-27 20:49:37.251 15659 15659 I NativePlayback: playing=false
+11-27 20:50:05.893 15659 17298 I MusicPoc: YouTube videos.list: request #1
+11-27 20:50:07.517 15659 17298 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=1624
+11-27 20:50:07.518 15659 17298 I MusicPoc: YouTube featured parsed music results=8
+11-27 20:50:49.199 15659 15659 I MusicPoc: YouTube IFrame hGu7BVQy5G0: ready
+11-27 20:50:49.548 15659 15659 I MusicPoc: YouTube IFrame hGu7BVQy5G0: ready
+11-27 20:50:53.236 15659 15659 I MusicPoc: YouTube IFrame hGu7BVQy5G0: playing
+11-27 20:51:14.133 15659 15659 I MusicPoc: YouTube IFrame hGu7BVQy5G0: foreground left; unload

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="search_sources">
+        <item>YouTube</item>
+        <item>Nhạc cục bộ</item>
+        <item>Fixture · Dữ liệu mẫu</item>
+    </string-array>
+    <string-array name="youtube_samples">
+        <item>Nơi Này Có Anh — Sơn Tùng M-TP</item>
+        <item>Faded — Alan Walker</item>
+        <item>Video mẫu của tài liệu YouTube IFrame API</item>
+    </string-array>
+    <string name="video_details">Kênh YouTube · %1$s · %2$s\n%3$s</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_search">Tìm kiếm</string>
+    <string name="nav_library">Thư viện</string>
+    <string name="nav_favorites">Yêu thích</string>
+    <string name="discover">Khám phá âm nhạc</string>
+    <string name="recent_title">Nghe gần đây</string>
+    <string name="recent_empty">Các bài cục bộ bạn đã phát sẽ xuất hiện ở đây.</string>
+    <string name="device_music">Nhạc trên thiết bị</string>
+
+    <string name="library_empty">Chưa có bài hát. Cấp quyền đọc nhạc hoặc chọn tệp bạn muốn thêm.</string>
+    <string name="favorites_empty">Chưa có bài yêu thích. Nhấn giữ một bài trong Thư viện để thêm.</string>
+    <string name="grant_audio">Cho phép đọc nhạc trên thiết bị</string>
+    <string name="library_refresh">Làm mới thư viện</string>
+    <string name="library_unavailable">Không đọc được thư viện. Kiểm tra quyền truy cập rồi thử lại.</string>
+    <string name="library_imported">Đã thêm tệp vào thư viện.</string>
+    <string name="library_import_failed">Một số tệp không thể thêm. Kiểm tra quyền đọc và định dạng.</string>
+    <string name="favorite_added">Đã thêm vào Yêu thích.</string>
+    <string name="favorite_removed">Đã bỏ khỏi Yêu thích.</string>
+    <string name="favorite_add">Thêm vào Yêu thích</string>
+    <string name="favorite_remove">Bỏ khỏi Yêu thích</string>
+    <string name="track_info">Thông tin bài hát</string>
+    <string name="track_missing_title">Bài chưa có tên</string>
+    <string name="unknown_artist">Chưa có nghệ sĩ</string>
+    <string name="unknown_channel">Chưa có tên kênh</string>
+    <string name="unknown_album">Chưa có album</string>
+    <string name="local_row_info">%1$s · %2$s</string>
+    <string name="track_info_body">Nghệ sĩ · %1$s\nAlbum · %2$s\nThời lượng · %3$s</string>
+    <string name="settings">Cài đặt</string>
+
+    <string name="sort_title">Sắp xếp thư viện</string>
+    <string name="sort_name">Theo tên</string>
+    <string name="sort_artist">Theo nghệ sĩ</string>
+    <string name="sort_duration">Theo thời lượng</string>
+
+    <string name="audio_empty">Chưa chọn bài hát</string>
+    <string name="previous">Trước</string>
+    <string name="next">Tiếp</string>
+    <string name="audio_seek">Tua trong bài hát</string>
+    <string name="audio_time">%1$s / %2$s</string>
+    <string name="back">Quay lại</string>
+    <string name="unknown_time">—</string>
+</resources>

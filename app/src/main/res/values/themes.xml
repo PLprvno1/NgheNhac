@@ -1,0 +1,29 @@
+<resources>
+    <style name="Base.Theme.NgheNhac" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/ds_canvas</item>
+        <item name="colorPrimary">@color/ds_primary</item>
+        <item name="colorOnPrimary">@color/ds_on_primary</item>
+        <item name="colorSecondary">@color/ds_primary</item>
+        <item name="colorOnSecondary">@color/ds_on_primary</item>
+        <item name="colorPrimaryContainer">@color/ds_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/ds_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/ds_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/ds_on_primary_container</item>
+        <item name="colorSurface">@color/ds_panel</item>
+        <item name="colorSurfaceContainer">@color/ds_panel</item>
+        <item name="colorSurfaceContainerHigh">@color/ds_raised</item>
+        <item name="colorOnSurface">@color/ds_ink</item>
+        <item name="colorOnSurfaceVariant">@color/ds_muted</item>
+        <item name="colorError">@color/ds_error</item>
+        <item name="colorOutline">@color/ds_muted</item>
+        <item name="android:colorBackground">@color/ds_canvas</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="shapeAppearanceCornerSmall">@style/Shape.NgheNhac.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/Shape.NgheNhac.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/Shape.NgheNhac.Large</item>
+    </style>
+    <style name="Theme.NgheNhac" parent="Base.Theme.NgheNhac" />
+    <style name="Theme.NgheNhac.Launch" parent="Theme.NgheNhac">
+        <item name="android:windowBackground">@drawable/launch_window</item>
+    </style>
+</resources>

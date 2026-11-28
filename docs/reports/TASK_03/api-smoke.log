@@ -1,0 +1,73 @@
+﻿11-27 19:59:09.814  7995  8068 I MusicPoc: YouTube videos.list: request #1
+11-27 19:59:13.403  8148  8187 I MusicPoc: YouTube videos.list: request #1
+11-27 19:59:14.518  8148  8187 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=1116
+11-27 19:59:14.520  8148  8187 I MusicPoc: YouTube featured parsed music results=8
+11-27 19:59:32.651  8148  8148 I MusicPoc: YouTube IFrame hGu7BVQy5G0: ready
+11-27 19:59:35.910  8148  8148 I MusicPoc: YouTube IFrame hGu7BVQy5G0: foreground left; unload
+11-27 19:59:47.407  8148  8892 I MusicPoc: YouTube search.list: request #1
+11-27 19:59:47.932  8148  8892 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=524
+11-27 19:59:47.941  8148  8892 I MusicPoc: YouTube videos.list: request #2
+11-27 19:59:48.038  8148  8892 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=96
+11-27 19:59:48.039  8148  8892 I MusicPoc: YouTube search parsed results=10
+11-27 19:59:57.888  8148  9058 I MusicPoc: YouTube search.list: request #2
+11-27 19:59:58.338  8148  9058 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=450
+11-27 19:59:58.342  8148  9058 I MusicPoc: YouTube videos.list: request #3
+11-27 19:59:58.466  8148  9058 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=125
+11-27 19:59:58.467  8148  9058 I MusicPoc: YouTube search parsed results=10
+11-27 20:01:12.445  8148  8892 I MusicPoc: YouTube search.list: request #3
+11-27 20:01:12.784  8148  8892 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=339
+11-27 20:01:12.786  8148  8892 I MusicPoc: YouTube videos.list: request #4
+11-27 20:01:12.928  8148  8892 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=142
+11-27 20:01:12.928  8148  8892 I MusicPoc: YouTube search parsed results=10
+11-27 20:01:19.935  8148  8148 I MusicPoc: YouTube IFrame 60ItHLz5WEA: ready
+11-27 20:01:23.080  8148  8148 I MusicPoc: YouTube IFrame 60ItHLz5WEA: playing
+11-27 20:01:23.239  8148  8148 I MusicPoc: YouTube IFrame 60ItHLz5WEA: foreground left; unload
+11-27 20:01:47.146  8148  9058 I MusicPoc: YouTube search.list: request #4
+11-27 20:01:47.565  8148  9058 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=421
+11-27 20:01:47.567  8148  9058 I MusicPoc: YouTube videos.list: request #5
+11-27 20:01:47.770  8148  9058 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=203
+11-27 20:01:47.771  8148  9058 I MusicPoc: YouTube search parsed results=10
+11-27 20:02:14.099  8148  8892 I MusicPoc: YouTube search.list: request #5
+11-27 20:02:14.997  8148  8892 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=898
+11-27 20:02:19.311  8148 11463 I MusicPoc: YouTube channels.list: request #1
+11-27 20:02:19.557  8148 11463 I MusicPoc: YouTube channels.list: HTTP 200 OK elapsedMs=246
+11-27 20:02:19.558  8148 11463 I MusicPoc: YouTube playlistItems.list: request #1
+11-27 20:02:19.955  8148 11463 I MusicPoc: YouTube playlistItems.list: HTTP 404 playlistNotFound elapsedMs=397
+11-27 20:05:06.050  8148  9058 I MusicPoc: YouTube search.list: request #6
+11-27 20:05:06.516  8148  9058 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=466
+11-27 20:05:10.897  8148 13695 I MusicPoc: YouTube playlists.list: request #1
+11-27 20:05:11.301  8148 13695 I MusicPoc: YouTube playlists.list: HTTP 200 OK elapsedMs=404
+11-27 20:05:11.302  8148 13695 I MusicPoc: YouTube playlistItems.list: request #2
+11-27 20:05:11.824  8148 13695 I MusicPoc: YouTube playlistItems.list: HTTP 200 OK elapsedMs=522
+11-27 20:05:11.825  8148 13695 I MusicPoc: YouTube videos.list: request #6
+11-27 20:05:12.068  8148 13695 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=243
+11-27 20:05:22.604  8148 13695 I MusicPoc: YouTube playlistItems.list: request #3
+11-27 20:05:23.035  8148 13695 I MusicPoc: YouTube playlistItems.list: HTTP 200 OK elapsedMs=432
+11-27 20:05:23.036  8148 13695 I MusicPoc: YouTube videos.list: request #7
+11-27 20:05:23.265  8148 13695 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=229
+11-27 20:06:31.157 14475 14884 I MusicPoc: YouTube search.list: request #1
+11-27 20:06:32.858 14475 14884 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=1701
+11-27 20:06:38.025 14475 15028 I MusicPoc: YouTube channels.list: request #1
+11-27 20:06:38.197 14475 15028 I MusicPoc: YouTube channels.list: HTTP 200 OK elapsedMs=171
+11-27 20:06:38.198 14475 15028 I MusicPoc: YouTube playlistItems.list: request #1
+11-27 20:06:38.559 14475 15028 I MusicPoc: YouTube playlistItems.list: HTTP 404 playlistNotFound elapsedMs=360
+11-27 20:06:38.560 14475 15028 I MusicPoc: YouTube search.list: request #2
+11-27 20:06:38.857 14475 15028 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=297
+11-27 20:06:38.859 14475 15028 I MusicPoc: YouTube videos.list: request #1
+11-27 20:06:39.055 14475 15028 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=196
+11-27 20:06:58.201 14475 14475 I MusicPoc: YouTube IFrame CAsk96gOGiY: ready
+11-27 20:07:00.862 14475 14475 I MusicPoc: YouTube IFrame CAsk96gOGiY: foreground left; unload
+11-27 20:07:22.222 14475 15887 I MusicPoc: YouTube search.list: request #3
+11-27 20:07:22.562 14475 15887 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=340
+11-27 20:07:26.945 14475 15981 I MusicPoc: YouTube playlists.list: request #1
+11-27 20:07:27.217 14475 15981 I MusicPoc: YouTube playlists.list: HTTP 200 OK elapsedMs=272
+11-27 20:07:27.218 14475 15981 I MusicPoc: YouTube playlistItems.list: request #2
+11-27 20:07:27.525 14475 15981 I MusicPoc: YouTube playlistItems.list: HTTP 200 OK elapsedMs=307
+11-27 20:07:27.525 14475 15981 I MusicPoc: YouTube videos.list: request #2
+11-27 20:07:27.619 14475 15981 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=93
+11-27 20:09:43.543 16354 18379 I MusicPoc: YouTube videos.list: request #1
+11-27 20:09:45.307 16354 18379 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=1763
+11-27 20:09:45.308 16354 18379 I MusicPoc: YouTube featured parsed music results=8
+11-27 20:10:53.236 19170 19211 I MusicPoc: YouTube videos.list: request #1
+11-27 20:10:54.648 19170 19211 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=1412
+11-27 20:10:54.665 19170 19211 I MusicPoc: YouTube featured parsed music results=8

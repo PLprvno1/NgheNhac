@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_settings" android:title="@string/settings"
+        android:icon="@drawable/ic_settings" app:iconTint="@color/ds_ink" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_queue" android:title="@string/queue_title" app:showAsAction="never" />
+    <item android:id="@+id/action_refresh" android:title="@string/library_refresh" app:showAsAction="never" />
+    <item android:title="@string/sort_title" android:icon="@drawable/ic_sort" app:showAsAction="never">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:id="@+id/sort_by_title" android:checked="true" android:title="@string/sort_name" />
+                <item android:id="@+id/sort_by_artist" android:title="@string/sort_artist" />
+                <item android:id="@+id/sort_by_duration" android:title="@string/sort_duration" />
+            </group>
+        </menu>
+    </item>
+</menu>

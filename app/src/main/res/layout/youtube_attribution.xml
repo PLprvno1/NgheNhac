@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="126dp" android:layout_height="@dimen/touch_target"
+    android:contentDescription="@string/open_youtube" android:focusable="true" android:visibility="gone">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/youtube_logo" android:scaleType="fitCenter" android:padding="@dimen/space_8"
+        android:background="@android:color/white" android:importantForAccessibility="no"/>
+</FrameLayout>

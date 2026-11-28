@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.NgheNhac.Launch" parent="Theme.NgheNhac">
+        <item name="android:windowSplashScreenBackground">@color/ds_logo_base</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>

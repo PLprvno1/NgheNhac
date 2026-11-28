@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>loading</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; }
+    #player { display: block; width: 100%; height: 100%; border: 0; }
+  </style>
+</head>
+<body>
+  <iframe id="player" title="YouTube" allow="encrypted-media; fullscreen" disablepictureinpicture
+          src="https://www.youtube.com/embed/VIDEO_ID?enablejsapi=1&amp;playsinline=1&amp;origin=APP_ORIGIN"
+          allowfullscreen></iframe>
+  <script>
+    const videos = SESSION_IDS;
+    let selected = START_INDEX;
+    let youtubePlayer;
+    let ready = false;
+    let active = true;
+    let sequence = 0;
+    const readyTimeout = setTimeout(() => report('error:TIMEOUT'), 15000);
+
+    function report(state, readIndex = false) {
+      if (!active) return;
+      if (readIndex && videos.length > 1) {
+        const index = youtubePlayer.getPlaylistIndex();
+        if (Number.isInteger(index) && index >= 0 && index < videos.length) selected = index;
+      }
+      document.title = state + '#' + selected + '#' + (++sequence);
+    }
+
+    function selectVideo(index, play) {
+      if (!active || !ready || videos.length < 2 || index < 0 || index >= videos.length) return;
+      selected = index;
+      if (play) youtubePlayer.playVideoAt(index);
+      else youtubePlayer.cuePlaylist(videos, index, 0);
+      report('ready');
+    }
+
+    function stopForeground() {
+      active = false;
+      if (ready) youtubePlayer.pauseVideo();
+    }
+
+    function onYouTubeIframeAPIReady() {
+      if (!active) return;
+      youtubePlayer = new YT.Player('player', {
+        events: {
+          onReady: () => {
+            if (!active) return;
+            ready = true;
+            clearTimeout(readyTimeout);
+            if (videos.length > 1) youtubePlayer.cuePlaylist(videos, selected, 0);
+            report('ready');
+          },
+          onStateChange: event => {
+            if (event.data === YT.PlayerState.CUED) report('ready', true);
+            if (event.data === YT.PlayerState.PLAYING) report('playing', true);
+            if (event.data === YT.PlayerState.PAUSED) report('paused', true);
+            if (event.data === YT.PlayerState.ENDED) report('ended', true);
+          },
+          onAutoplayBlocked: () => report('ready', true),
+          onError: event => {
+            clearTimeout(readyTimeout);
+            report('error:' + event.data, ready);
+          }
+        }
+      });
+    }
+  </script>
+  <script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>

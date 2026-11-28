@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/video_session_controls" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/space_8" android:gravity="center_vertical" android:visibility="gone">
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/video_previous"
+        android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target"
+        android:contentDescription="@string/youtube_previous" android:background="?attr/selectableItemBackgroundBorderless"
+        app:srcCompat="@drawable/ic_previous" app:tint="@color/ds_ink"/>
+    <TextView android:id="@+id/video_session_position" android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="wrap_content" android:gravity="center" android:accessibilityLiveRegion="polite"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Body"/>
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/video_next"
+        android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target"
+        android:contentDescription="@string/youtube_next" android:background="?attr/selectableItemBackgroundBorderless"
+        app:srcCompat="@drawable/ic_next" app:tint="@color/ds_ink"/>
+</LinearLayout>

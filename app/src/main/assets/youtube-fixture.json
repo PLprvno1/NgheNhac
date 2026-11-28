@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "id": {"videoId": "fixture0001"},
+      "snippet": {"title": "Bản thử Lo-fi &amp; Piano", "channelTitle": "Kênh mẫu"}
+    },
+    {
+      "id": {"videoId": "fixture0002"},
+      "snippet": {"title": "Bản thử Acoustic", "channelTitle": "Kênh mẫu"}
+    }
+  ]
+}

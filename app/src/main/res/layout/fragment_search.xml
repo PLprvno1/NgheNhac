@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding">
+    <TextView android:id="@+id/search_heading" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Screen" android:text="@string/nav_search"
+        android:layout_marginBottom="@dimen/space_8"/>
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="@string/discovery_search_hint" app:startIconDrawable="@drawable/ic_nav_search"
+        app:endIconMode="clear_text" app:boxBackgroundColor="@color/ds_panel">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/query" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:importantForAutofill="no"
+            android:imeOptions="actionSearch" android:inputType="text" android:maxLines="1"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+        <com.google.android.material.chip.ChipGroup android:id="@+id/sources" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" app:singleLine="true" app:singleSelection="true"
+            app:selectionRequired="true" app:chipSpacingHorizontal="@dimen/space_8"/>
+    </HorizontalScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <com.google.android.material.button.MaterialButton android:id="@+id/search" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/search"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/filters" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/search_filters"
+            style="@style/Widget.NgheNhac.Secondary" android:layout_marginStart="@dimen/space_8" app:icon="@drawable/ic_sort"/>
+    </LinearLayout>
+    <TextView android:id="@+id/filter_summary" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Caption" android:visibility="gone"/>
+    <include layout="@layout/youtube_attribution" android:id="@+id/brand" />
+    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/loading"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:indeterminate="true" android:visibility="gone"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:accessibilityLiveRegion="polite"
+        android:paddingVertical="@dimen/space_8" tools:text="@string/search_ready"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/retry" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/retry"
+        style="@style/Widget.NgheNhac.Secondary" android:visibility="gone"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false"
+        android:paddingBottom="@dimen/space_8" tools:listitem="@layout/row_track"/>
+    <androidx.core.widget.NestedScrollView android:id="@+id/search_suggestions" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:id="@+id/history_heading" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/search_history"/>
+            <com.google.android.material.chip.ChipGroup android:id="@+id/history" android:layout_width="match_parent"
+                android:layout_height="wrap_content" app:chipSpacingHorizontal="@dimen/space_8"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/clear_history"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:minHeight="@dimen/touch_target" style="@style/Widget.NgheNhac.Secondary"
+                android:text="@string/search_clear_history"/>
+            <TextView android:id="@+id/suggestions_heading" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12" android:textAppearance="@style/TextAppearance.NgheNhac.Section"
+                android:text="@string/search_suggested_topics"/>
+            <com.google.android.material.chip.ChipGroup android:id="@+id/suggestions" android:layout_width="match_parent"
+                android:layout_height="wrap_content" app:chipSpacingHorizontal="@dimen/space_8"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.google.android.material.button.MaterialButton android:id="@+id/load_more" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/load_more"
+        style="@style/Widget.NgheNhac.Secondary" android:visibility="gone"/>
+</LinearLayout>

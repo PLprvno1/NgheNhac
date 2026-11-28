@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_welcome">Chào bạn</string>
+    <string name="home_discovery_title">Tìm nhạc cho hôm nay</string>
+    <string name="home_discovery_description">Khám phá theo thể loại, tâm trạng và hoạt động.</string>
+    <string name="home_open_topics">Xem chủ đề</string>
+    <string name="home_featured_title">Video nhạc nổi bật</string>
+    <string name="home_featured_consent">Bật YouTube để xem các video nhạc nổi bật tại Việt Nam.</string>
+    <string name="home_featured_enable">Bật nội dung YouTube</string>
+    <string name="home_featured_empty">YouTube chưa trả về video nhạc nổi bật cho Việt Nam. Bạn có thể tìm theo chủ đề bên dưới.</string>
+    <string name="home_topic_markets">Việt Nam và quốc tế</string>
+    <string name="home_topic_genres">Thể loại</string>
+    <string name="home_topic_moods">Tâm trạng và hoạt động</string>
+    <string name="home_import">Nhập nhạc</string>
+    <string name="topic_vpop">V-pop</string>
+    <string name="topic_usuk">US-UK</string>
+    <string name="topic_kpop">K-pop</string>
+    <string name="topic_edm">EDM</string>
+    <string name="topic_remix">Remix Việt Nam</string>
+    <string name="topic_lofi">Lo-fi</string>
+    <string name="topic_chill">Chill</string>
+    <string name="topic_acoustic">Acoustic</string>
+    <string name="topic_study">Học tập</string>
+    <string name="topic_relax">Thư giãn</string>
+    <string name="topic_workout">Tập luyện</string>
+    <string name="topic_sad">Nhạc buồn</string>
+    <string name="discovery_search_hint">Tên bài, nghệ sĩ hoặc playlist</string>
+    <string name="search_history">Tìm kiếm gần đây</string>
+    <string name="search_clear_history">Xóa lịch sử</string>
+    <string name="search_clear_history_question">Xóa tất cả từ khóa đã tìm trên thiết bị này?</string>
+    <string name="search_remove_term">Xóa từ khóa %1$s</string>
+    <string name="search_suggested_topics">Gợi ý khám phá</string>
+    <string name="search_filters">Bộ lọc</string>
+    <string name="search_filter_type">Loại kết quả YouTube</string>
+    <string name="search_filter_sort">Sắp xếp</string>
+    <string name="search_filter_length">Thời lượng video</string>
+    <string name="search_filter_apply">Áp dụng</string>
+    <string name="search_filter_summary">%1$s · %2$s · %3$s</string>
+    <string name="search_filter_collection_summary">%1$s · %2$s</string>
+    <string name="online_consent_required">Cần đồng ý sử dụng YouTube để tải nội dung này.</string>
+    <string name="online_collection_unavailable">Kênh hoặc playlist không còn công khai hoặc không truy cập được.</string>
+    <string name="online_video_unavailable">Video riêng tư, đã xóa hoặc không còn khả dụng</string>
+    <string name="online_channel">Kênh YouTube</string>
+    <string name="online_playlist">Playlist YouTube</string>
+    <string name="online_uploads">Video đã tải lên</string>
+    <string name="online_playlist_videos">Video trong playlist</string>
+    <string name="online_loading">Đang tải từ YouTube…</string>
+    <string name="online_no_videos">YouTube chưa trả về video công khai trong danh sách này.</string>
+    <plurals name="online_video_count"><item quantity="other">%d video · Playlist YouTube</item></plurals>
+    <string name="online_title_pair">%1$s · %2$s</string>
+    <string name="online_featured_caption">%1$s · %2$s\nYouTube · %3$s</string>
+    <string name="online_can_embed">Cho phép nhúng</string>
+    <string name="online_check_embed">Chưa xác nhận quyền nhúng</string>
+    <string name="online_open_external">Mở trên YouTube</string>
+    <string name="online_expand_description">Xem mô tả</string>
+    <string name="navigate_back">Quay lại</string>
+    <string-array name="youtube_content_types">
+        <item>Video nhạc</item><item>Kênh</item><item>Playlist</item>
+    </string-array>
+    <string-array name="youtube_search_orders">
+        <item>Liên quan</item><item>Mới nhất</item><item>Lượt xem</item>
+    </string-array>
+    <string-array name="youtube_video_lengths">
+        <item>Mọi thời lượng</item><item>Dưới 4 phút</item><item>4–20 phút</item><item>Trên 20 phút</item>
+    </string-array>
+    <string-array name="local_search_orders">
+        <item>Theo tên</item><item>Theo nghệ sĩ</item><item>Theo thời lượng</item>
+    </string-array>
+</resources>

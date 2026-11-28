@@ -1,0 +1,2 @@
+# Debug builds only. Copy to youtube.local.properties and set your restricted key.
+youtube.apiKey=
