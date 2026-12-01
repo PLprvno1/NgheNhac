@@ -1,0 +1,20 @@
+PASS real SoundCloud Widget Play/progress/Pause and existing verified mapping shows Downloaded; no Tavily request
+python : Traceback (most recent call last):
+At line:2 char:1
++ python -X utf8 C:\Users\holon\AppData\Local\NgheNhacBuild\task09a\pro ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09a\providers09a.py", line 18, in <module>
+    press(text='Video mẫu')
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09a\smoke_lib.py", line 20, in press
+    tap(*coords(by(resource,text,desc,timeout)))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09a\smoke_lib.py", line 18, in by
+    return until(lambda:node(resource,text,desc),timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09a\smoke_lib.py", line 9, in until
+    raise RuntimeError('Timeout; '+top())
+RuntimeError: Timeout; topResumedActivity=ActivityRecord{178602108 u0 
+com.example.nghenhac/.ui.settings.DeveloperToolsActivity t127}

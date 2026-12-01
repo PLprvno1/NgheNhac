@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/stream_poc_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/stream_poc_title"
+            android:textAppearance="?attr/textAppearanceHeadlineMedium" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/stream_poc_direct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/stream_poc_direct" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/stream_poc_loopback"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/stream_poc_loopback" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/stream_poc_resolver"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/stream_poc_resolver" />
+
+        <EditText
+            android:id="@+id/stream_poc_query"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/stream_poc_keyword"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:maxLength="100"
+            android:maxLines="1"
+            android:selectAllOnFocus="true"
+            android:text="@string/stream_poc_default_query" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/stream_poc_search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/stream_poc_search" />
+
+        <TextView
+            android:id="@+id/stream_poc_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:text="@string/stream_poc_prompt" />
+
+        <LinearLayout
+            android:id="@+id/stream_poc_results"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/stream_poc_home"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/stream_poc_home" />
+    </LinearLayout>
+</ScrollView>

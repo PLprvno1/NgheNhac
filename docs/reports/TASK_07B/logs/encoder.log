@@ -1,0 +1,9 @@
+Pixel_4 API 37 x86_64 | Android platform decode + LAME 4.0
+Instrumentation fixture wav -> MP3 72769 bytes, 3030 ms, 44100 Hz, 2 channels.
+Instrumentation fixture m4a -> MP3 73404 bytes, 3056 ms, 44100 Hz, 2 channels.
+Instrumentation fixture flac -> MP3 72779 bytes, 3030 ms, 44100 Hz, 2 channels.
+Instrumentation fixture ogg -> MP3 72777 bytes, 3030 ms, 44100 Hz, 2 channels.
+Empty and bad input rejected. In-encode cancellation detected at a decoded timestamp and source stayed intact.
+YouTube external Wikimedia Ogg -> real MP3; ffprobe: size 2783819, duration 115.983667 s, 44100 Hz, 2 channels, 192000 bit/s.
+SoundCloud external Free Music Archive original -> bit-for-bit copy, 3490627 bytes, SHA256 014f6ea67cb0eb9bc9b94256cb6ee0920c264c67fc95be6d1fbf7fc63d862697.
+

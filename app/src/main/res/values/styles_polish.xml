@@ -1,0 +1,18 @@
+<resources>
+    <style name="PolishSection" parent="">
+        <item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">@style/TextAppearance.NgheNhac.Section</item>
+        <item name="android:layout_marginTop">16dp</item><item name="android:layout_marginBottom">4dp</item>
+    </style>
+    <style name="PolishThemeChoice" parent="Widget.Material3.CompoundButton.RadioButton">
+        <item name="android:layout_width">0dp</item><item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item><item name="android:minHeight">48dp</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="PolishSetting" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item><item name="android:gravity">start|center_vertical</item>
+        <item name="android:textColor">@color/ds_ink</item><item name="android:paddingStart">8dp</item><item name="android:paddingEnd">8dp</item>
+        <item name="iconGravity">end</item><item name="icon">@drawable/ic_chevron</item>
+    </style>
+</resources>

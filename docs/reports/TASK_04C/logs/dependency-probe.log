@@ -1,0 +1,15 @@
+2026-11-28 ICT | Gradle 9.5.0 | AGP 9.3.3 | JDK 17 | compile SDK 37 | min SDK 24
+
+Artifact: com.github.TeamNewPipe:NewPipeExtractor:v0.27.1
+Upstream tag commit: 6ce85c1af05bbb854bae73f8936fd9f75bb8f9e1
+JitPack POM HTTP 200. Maven Central coordinate tested returned HTTP 404.
+Opt-in debug assemble and testDebugUnitTest: BUILD SUCCESSFUL.
+Offline synthetic StreamInfo model tests: 2 passed (AAC / Opus / video separation and inline manifest).
+FixtureAudioResolver tests: 2 passed.
+Existing unit tests: 3 passed.
+
+Normal debug build: PASS.
+Normal unit tests: 5 passed. lintDebug: 0 errors, 12 warnings.
+Normal APK dex scan: no NewPipe Extractor classes.
+Release Java compile and manifest merge: PASS. No release artifact created.
+Debug signing certificate: matches the SHA-1 supplied in the task.

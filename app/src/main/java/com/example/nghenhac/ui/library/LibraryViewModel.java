@@ -28,7 +28,14 @@ public final class LibraryViewModel extends AndroidViewModel {
     private final MutableLiveData<Integer> message = new MutableLiveData<>();
     private final LiveData<List<MusicTrack>> favorites, recent;
     private final LiveData<List<PlaylistEntity>> playlists;
-    private Sort sort = Sort.TITLE;
+    private volatile Sort sort = Sort.TITLE;
+    private final java.util.concurrent.atomic.AtomicBoolean refreshing=new java.util.concurrent.atomic.AtomicBoolean();
+    private final java.util.concurrent.atomic.AtomicBoolean refreshAgain=new java.util.concurrent.atomic.AtomicBoolean();
+    private volatile long loadedAt;
+    private final android.os.Handler main=new android.os.Handler(android.os.Looper.getMainLooper());
+    public void refreshIfStale(){
+        if(!refreshing.get() && (loadedAt==0 || android.os.SystemClock.elapsedRealtime()-loadedAt>8000))refresh();
+    }
 
     public LibraryViewModel(@NonNull Application application) {
         super(application);
@@ -46,8 +53,16 @@ public final class LibraryViewModel extends AndroidViewModel {
     public void clearMessage() { message.setValue(null); }
 
     public void refresh() {
-        Sort order = sort;
-        app.libraryWorker.execute(() -> publish(order));
+        if(!refreshing.compareAndSet(false,true)){refreshAgain.set(true);return;}
+        Sort order=sort;
+        app.libraryWorker.execute(()->{
+            try{publish(order);}
+            catch(RuntimeException failure){message.postValue(R.string.polish_library_error);}
+            finally{
+                refreshing.set(false);
+                if(refreshAgain.getAndSet(false) || order!=sort)main.post(this::refresh);
+            }
+        });
     }
 
     public void sortBy(Sort order) {
@@ -97,7 +112,8 @@ public final class LibraryViewModel extends AndroidViewModel {
                 comparator = title;
         }
         rows.sort(comparator.thenComparing(title));
-        tracks.postValue(Collections.unmodifiableList(rows));
+        loadedAt=android.os.SystemClock.elapsedRealtime();
+        if(order==sort)tracks.postValue(Collections.unmodifiableList(rows));
     }
 
     private static String sortable(String value) {

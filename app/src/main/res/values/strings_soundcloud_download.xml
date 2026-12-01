@@ -1,0 +1,8 @@
+<resources>
+    <string name="sc_download_resolving">Đang xác định nguồn</string>
+    <string name="sc_download_requires_auth">SoundCloud yêu cầu đăng nhập để tải file gốc. Ứng dụng chưa hỗ trợ phương thức xác thực này.</string>
+    <string name="sc_download_disabled">Người đăng chưa bật tải file gốc cho bài này.</string>
+    <string name="sc_download_limit">Bài này đã hết lượt tải được cho phép.</string>
+    <string name="sc_download_failed">Tải thất bại</string>
+    <string name="sc_download_source_unavailable">Nguồn tải SoundCloud không khả dụng. Có thể thử lại khi dịch vụ cho phép truy cập.</string>
+</resources>

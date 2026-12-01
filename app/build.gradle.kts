@@ -10,6 +10,18 @@ val youtubeKey = Properties().apply {
 }.getProperty("youtube.apiKey", "").trim()
 require(youtubeKey.matches(Regex("[A-Za-z0-9_-]*"))) { "Invalid YouTube API key format" }
 
+val tavilyKey = Properties().apply {
+    providers.fileContents(rootProject.layout.projectDirectory.file("tavily.local.properties"))
+        .asText.orNull?.reader()?.use { load(it) }
+}.getProperty("tavily.apiKey", "").trim()
+require(tavilyKey.matches(Regex("[A-Za-z0-9_-]*"))) { "Invalid Tavily API key format" }
+
+val demoDownloads = providers.gradleProperty("demoDownloads").orNull?.toBooleanStrict() ?: true
+// Keep both dependency graphs isolated from legacy incremental APK/D8 state.
+layout.buildDirectory.set(layout.projectDirectory.dir(
+    if (!demoDownloads && findProject(":pythonresolver") == null) "build-standard" else "build-demo"
+))
+
 android {
     namespace = "com.example.nghenhac"
     compileSdk {
@@ -20,6 +32,12 @@ android {
         applicationId = "com.example.nghenhac"
         minSdk = 24
         targetSdk = 37
+        buildConfigField("boolean", "PYTHON_RESOLVER_ENABLED", (findProject(":pythonresolver") != null).toString())
+        buildConfigField("boolean", "YOUTUBE_DIRECT_RESOLVER_ENABLED",
+            (findProject(":pythonresolver") != null && (providers.gradleProperty("youtubeDirectResolver").orNull?.toBooleanStrict() ?: demoDownloads)).toString())
+        buildConfigField("boolean", "SOUNDCLOUD_DIRECT_RESOLVER_ENABLED",
+            (findProject(":pythonresolver") != null && (providers.gradleProperty("soundcloudDirectResolver").orNull?.toBooleanStrict() ?: demoDownloads)).toString())
+        buildConfigField("boolean", "DEMO_DOWNLOAD_BUILD", demoDownloads.toString())
         versionCode = 1
         versionName = "1.0"
 
@@ -34,9 +52,15 @@ android {
     buildTypes {
         debug {
             buildConfigField("String", "YOUTUBE_API_KEY", "\"$youtubeKey\"")
+            buildConfigField("String", "TAVILY_API_KEY", "\"$tavilyKey\"")
         }
         release {
+            buildConfigField("boolean", "DEMO_DOWNLOAD_BUILD", "false")
+            buildConfigField("boolean", "SOUNDCLOUD_DIRECT_RESOLVER_ENABLED", "false")
+            buildConfigField("boolean", "YOUTUBE_DIRECT_RESOLVER_ENABLED", "false")
+            buildConfigField("boolean", "PYTHON_RESOLVER_ENABLED", "false")
             buildConfigField("String", "YOUTUBE_API_KEY", "\"\"")
+            buildConfigField("String", "TAVILY_API_KEY", "\"\"")
             optimization {
                 enable = false
             }
@@ -52,7 +76,16 @@ android {
     }
 }
 
+// Switching conditional Python classpaths must invalidate incremental dex input maps.
+val downloadDependencyProfile = if (findProject(":pythonresolver") != null) "python" else "standard"
+tasks.configureEach {
+    if (name.startsWith("dexBuilder") || name.startsWith("mergeProjectDex")) {
+        inputs.property("downloadDependencyProfile", downloadDependencyProfile)
+    }
+}
+
 dependencies {
+    findProject(":pythonresolver")?.let { debugImplementation(it) }
     implementation(libs.activity.ktx)
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)

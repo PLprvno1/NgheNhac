@@ -1,0 +1,20 @@
+{
+  "sourceKey": "YOUTUBE:vxZL0Fizx-E",
+  "state": "COMPLETED",
+  "mime": "audio/mpeg",
+  "bytes": 2783819,
+  "durationMs": 115984,
+  "bitrate": 192000,
+  "test_user": 10,
+  "rights": {
+    "sourceKey": "YOUTUBE:vxZL0Fizx-E",
+    "title": "Fugue No. 2 in C minor, BWV 847",
+    "creator": "Kimiko Ishizaka",
+    "license": "CC0 1.0",
+    "attribution": "Open Well-Tempered Clavier · Wikimedia Commons",
+    "licenseUrl": "[URL_REMOVED]",
+    "canonicalPage": "[URL_REMOVED]",
+    "recordingSource": "[URL_REMOVED]",
+    "recordingSha1": "b80b0ba0ea6fe440b900975790d9610df657526b"
+  }
+}

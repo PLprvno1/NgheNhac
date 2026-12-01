@@ -1,0 +1,20 @@
+PASS converted MP3 completed 2576306 bytes; original OGG SHA256 unchanged
+python : Traceback (most recent call last):
+At line:2 char:1
++ python -X utf8 "$env:LOCALAPPDATA\NgheNhacBuild\task09\offline_final0 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\offline_final09.py", line 12, in <module>
+    press('track_title','Prelude No. 2')
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\smoke_lib.py", line 20, in press
+    tap(*coords(by(resource,text,desc,timeout)))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\smoke_lib.py", line 18, in by
+    return until(lambda:node(resource,text,desc),timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\smoke_lib.py", line 9, in until
+    raise RuntimeError('Timeout; '+top())
+RuntimeError: Timeout; topResumedActivity=ActivityRecord{115822620 u0 
+com.example.nghenhac/.ui.player.AudioPlayerActivity t115}

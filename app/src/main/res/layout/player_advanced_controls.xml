@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center" android:visibility="gone">
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/skip_back" style="@style/Widget.NgheNhac.PlayerIcon"
+        android:contentDescription="@string/skip_back_ten" app:srcCompat="@drawable/ic_skip_back_10"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/playback_speed"
+        style="@style/Widget.NgheNhac.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/space_16"/>
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/skip_forward" style="@style/Widget.NgheNhac.PlayerIcon"
+        android:contentDescription="@string/skip_forward_ten" app:srcCompat="@drawable/ic_skip_forward_10"/>
+</LinearLayout>

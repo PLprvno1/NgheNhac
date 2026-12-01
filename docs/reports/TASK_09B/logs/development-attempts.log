@@ -1,0 +1,7 @@
+live-async-handoff.log: INSTRUMENTATION_RESULT: shortMsg=Process crashed.
+live-dialog-initial.log: java.lang.AssertionError: expected null, but was:<androidx.test.espresso.NoMatchingViewException: No views in hierarchy found matching: view.getId() is <2131296983/com.example.nghenhac:id/start_download>
+live-focus-initial.log: java.lang.AssertionError: Timeout: unmapped next item
+live-initial.log: java.lang.AssertionError: Timeout: unmapped next item
+live-player-initial.log: java.lang.AssertionError: Timeout: real YouTube playing
+live-ready-initial.log: java.lang.AssertionError: Timeout: confirmation after asynchronous identity check
+live-sheet-policy-initial.log: java.lang.AssertionError: Timeout: verified handoff creates job

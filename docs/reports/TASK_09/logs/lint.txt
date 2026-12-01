@@ -1,0 +1,66 @@
+F:\NgheNhac\app\src\main\res\layout-land\activity_main.xml:18: Warning: The id "land_split" in layout "activity_main" is missing from the following layout configurations: layout (present in layout-land) [InconsistentLayout]
+    <androidx.constraintlayout.widget.Guideline android:id="@+id/land_split" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" app:layout_constraintGuide_percent="0.58" />
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "InconsistentLayout":
+   This check ensures that a layout resource which is defined in multiple
+   resource folders, specifies the same set of widgets.
+
+   This finds cases where you have accidentally forgotten to add a widget to
+   all variations of the layout, which could result in a runtime crash for
+   some resource configurations when a findViewById() fails.
+
+   There are cases where this is intentional. For example, you may have a
+   dedicated large tablet layout which adds some extra widgets that are not
+   present in the phone version of the layout. As long as the code accessing
+   the layout resource is careful to handle this properly, it is valid. In
+   that case, you can suppress this lint check for the given extra or missing
+   views, or the whole layout
+
+F:\NgheNhac\gradle\libs.versions.toml:11: Warning: A newer version of androidx.fragment:fragment than 1.8.9 is available: 1.9.1 [GradleDependency]
+fragment = "1.8.9"
+           ~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+F:\NgheNhac\app\src\debug\java\com\example\nghenhac\playback\soundcloud\SoundCloudPlayerActivity.java:210: Warning: Using setJavaScriptEnabled can introduce XSS vulnerabilities into your application, review carefully [SetJavaScriptEnabled]
+        settings.setJavaScriptEnabled(true);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+F:\NgheNhac\app\src\main\java\com\example\nghenhac\playback\youtube\YouTubePlayerActivity.java:222: Warning: Using setJavaScriptEnabled can introduce XSS vulnerabilities into your application, review carefully [SetJavaScriptEnabled]
+        web.getSettings().setJavaScriptEnabled(true);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetJavaScriptEnabled":
+   Your code should not invoke setJavaScriptEnabled if you are not sure that
+   your app really requires JavaScript support.
+
+   [URL_REMOVED]
+   [URL_REMOVED]
+
+F:\NgheNhac\app\src\main\res\layout\youtube_attribution.xml:2: Warning: This <FrameLayout> can be replaced with a <merge> tag [MergeRootFrame]
+<FrameLayout xmlns:android="[URL_REMOVED]"
+^
+
+   Explanation for issues of type "MergeRootFrame":
+   If a <FrameLayout> is the root of a layout and does not provide background
+   or padding etc, it can often be replaced with a <merge> tag which is
+   slightly more efficient. Note that this depends on context, so make sure
+   you understand how the <merge> tag works before proceeding.
+
+   [URL_REMOVED]
+
+F:\NgheNhac\app\src\main\res\layout-land\activity_youtube_player.xml:9: Warning: Nested weights are bad for performance [NestedWeights]
+        <WebView android:id="@+id/video_player" android:layout_width="0dp" android:layout_weight="2"
+                                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NestedWeights":
+   Layout weights require a widget to be measured twice. When a LinearLayout
+   with non-zero weights is nested inside another LinearLayout with non-zero
+   weights, then the number of measurements increase exponentially.
+
+0 errors, 6 warnings

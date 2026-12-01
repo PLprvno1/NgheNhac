@@ -1,0 +1,8 @@
+TEST_PROFILE Room3 integrity=ok tasks=1 SourceKey=YOUTUBE:vxZL0Fizx-E bytes=2783819 durationMs=115984 state=COMPLETED
+MEDIASTORE Row: 0 relative_path=Music/NgheNhac/, _display_name=Fugue No. 2 in C minor, BWV 847 [3bb66582].mp3, _size=2783819, is_pending=0
+ATTRIBUTION verified canonicalVideoId=vxZL0Fizx-E license=CC0 recordingChecksum=true mediaLocatorStored=false
+OWNER Room3 integrity=ok ALL baseline rows byte-identical by hash across 11 tables
+OWNER Playback Snapshot exact SHA256 preserved
+SOURCE only expected Java changes: DownloadRepository.java,DownloadSourceResolver.java,YouTubePlayerActivity.java,DownloadUi.java,OnlineDownloadAction.java
+SOURCE Windows tool, Python resolver, LAME, native playback, Room, Home, Search, SoundCloud preserved
+INDEPENDENCE adb reverse: none

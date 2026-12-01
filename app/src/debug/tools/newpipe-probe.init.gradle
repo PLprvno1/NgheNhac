@@ -1,0 +1,20 @@
+// Opt-in compile and offline-model check. The normal APK does not depend on this probe.
+gradle.settingsEvaluated { settings ->
+    settings.dependencyResolutionManagement.repositories.maven {
+        url = uri('https://jitpack.io')
+        content {
+            includeModule('com.github.TeamNewPipe', 'NewPipeExtractor')
+            includeModule('com.github.TeamNewPipe', 'nanojson')
+        }
+    }
+}
+
+gradle.beforeProject { project ->
+    if (project.path == ':app') {
+        project.pluginManager.withPlugin('com.android.application') {
+            project.dependencies.add('debugImplementation', 'com.github.TeamNewPipe:NewPipeExtractor:v0.27.1')
+            project.extensions.getByName('android').sourceSets.getByName('testDebug').java
+                    .srcDir(project.file('src/debug/tools/newpipe-probe'))
+        }
+    }
+}

@@ -1,0 +1,10 @@
+2026-11-28 ICT | Java 17 | NewPipe Extractor v0.27.1
+Stable tag commit: 6ce85c1af05bbb854bae73f8936fd9f75bb8f9e1
+Test setup: local JVM, syntactically valid synthetic ID, Downloader throws a local IOException before transport.
+ID normalization and StreamExtractor creation: PASS (zero transport calls)
+StreamInfo acquisition requires Downloader: PASS
+Transport calls intercepted in memory: 1
+HTTP requests sent: 0
+Live audio descriptors acquired: 0
+Live NewPipe resolver: BLOCKED. No authorized source/access method identified.
+New emulator playback checks: 0.

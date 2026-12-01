@@ -1,0 +1,91 @@
+
+F:\NgheNhac>if "Windows_NT" == "Windows_NT" setlocal
+
+F:\NgheNhac>set DIRNAME=F:\NgheNhac\ 
+
+F:\NgheNhac>if "F:\NgheNhac\" == "" set DIRNAME=. 
+
+F:\NgheNhac>set APP_BASE_NAME=gradlew 
+
+F:\NgheNhac>set APP_HOME=F:\NgheNhac\ 
+
+F:\NgheNhac>for %i in ("F:\NgheNhac\") do set APP_HOME=%~fi 
+
+F:\NgheNhac>set APP_HOME=F:\NgheNhac\ 
+
+F:\NgheNhac>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+F:\NgheNhac>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+F:\NgheNhac>set JAVA_HOME=C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2 
+
+F:\NgheNhac>set JAVA_EXE=C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe 
+
+F:\NgheNhac>if exist "C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe" goto execute 
+
+F:\NgheNhac>set CLASSPATH= 
+
+F:\NgheNhac>"C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "F:\NgheNhac\\gradle\wrapper\gradle-wrapper.jar" -PpythonResolver=true -PresolverBuildPython=C:/Users/holon/AppData/Local/NgheNhacBuild/task09a/python313/tools/python.exe :pythonresolver:assembleDebug --console=plain 
+Calculating task graph as no cached configuration is available for tasks: :pythonresolver:assembleDebug
+> Task :pythonresolver:generateDebugAssets UP-TO-DATE
+> Task :pythonresolver:preBuild UP-TO-DATE
+> Task :pythonresolver:preDebugBuild UP-TO-DATE
+> Task :pythonresolver:extractDeepLinksForAarDebug
+> Task :pythonresolver:generateDebugResources
+> Task :pythonresolver:prepareDebugArtProfile
+> Task :pythonresolver:checkDebugAarMetadata
+> Task :pythonresolver:processDebugNavigationResources
+> Task :pythonresolver:prepareLintJarForPublish
+> Task :pythonresolver:javaPreCompileDebug
+> Task :pythonresolver:writeDebugAarMetadata
+> Task :pythonresolver:findDebugPythonCommand
+> Task :pythonresolver:packageDebugResources
+> Task :pythonresolver:processDebugManifest
+> Task :pythonresolver:parseDebugLocalResources
+> Task :pythonresolver:generateDebugRFile
+> Task :pythonresolver:generateDebugPythonJniLibs
+> Task :pythonresolver:mergeDebugJniLibFolders
+> Task :pythonresolver:mergeDebugNativeLibs
+
+> Task :pythonresolver:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libchaquopy_java.so, libcrypto_chaquopy.so, libcrypto_python.so, libpython3.13.so, libpython3.so, libsqlite3_chaquopy.so, libsqlite3_python.so, libssl_chaquopy.so, libssl_python.so. Run with --info option to learn more.
+
+> Task :pythonresolver:copyDebugJniLibsProjectAndLocalJars
+> Task :pythonresolver:generateDebugPythonMiscAssets
+> Task :pythonresolver:extractDebugPythonBuildPackages
+> Task :pythonresolver:mergeDebugPythonSources
+> Task :pythonresolver:generateDebugPythonSourceAssets
+
+> Task :pythonresolver:installDebugPythonRequirements
+Chaquopy: Installing for arm64-v8a
+Looking in indexes: [URL_REMOVED] [URL_REMOVED]
+Collecting yt-dlp==2026.11.23
+  Using cached yt_dlp-2026.11.23-py3-none-any.whl.metadata (183 kB)
+Using cached yt_dlp-2026.11.23-py3-none-any.whl (3.2 MB)
+Installing collected packages: yt-dlp
+Successfully installed yt-dlp-2026.11.23
+
+Chaquopy: Installing for x86_64
+
+> Task :pythonresolver:generateDebugPythonProxies
+> Task :pythonresolver:compileDebugKotlin NO-SOURCE
+> Task :pythonresolver:processDebugJavaRes NO-SOURCE
+> Task :pythonresolver:extractDebugAnnotations
+> Task :pythonresolver:mergeDebugJavaResource
+> Task :pythonresolver:generateDebugPythonRequirementsAssets
+> Task :pythonresolver:generateDebugPythonBuildAssets
+> Task :pythonresolver:mergeDebugAssets
+> Task :pythonresolver:compileDebugJavaWithJavac
+> Task :pythonresolver:mergeDebugGeneratedProguardFiles
+> Task :pythonresolver:mergeDebugConsumerProguardFiles
+> Task :pythonresolver:syncDebugLibJars
+> Task :pythonresolver:bundleDebugAar
+> Task :pythonresolver:assembleDebug
+
+BUILD SUCCESSFUL in 58s
+34 actionable tasks: 34 executed
+Configuration cache entry stored.
+
+F:\NgheNhac>if 0 EQU 0 goto mainEnd 
+
+F:\NgheNhac>if "Windows_NT" == "Windows_NT" endlocal

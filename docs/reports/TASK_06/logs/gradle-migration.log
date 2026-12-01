@@ -1,0 +1,7 @@
+TASK 06 / Android debug
+Gradle assembleDebug, testDebugUnitTest, lintDebug and assembleDebugAndroidTest (offline)
+BUILD SUCCESSFUL
+28 JVM tests passed. Lint 0 errors, 15 warnings.
+ADB app install with -r: migration of existing data to Room 2 succeeded
+Task06MigrationTest: OK (1 test)
+Task05CPlaybackTest#lyricsAtSpeedRepeatEndAndRotate with Task 06: OK (1 test)

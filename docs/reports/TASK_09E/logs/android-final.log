@@ -1,0 +1,38 @@
+--------- beginning of main
+11-30 20:08:08.387  3678  3691 I Task09E : MEMORY_SAMPLE profile=standard lazyBefore=true pssBeforeKb=76101 pssAfterKb=75485
+11-30 20:08:13.374  3678  3691 I Task09E : FALLBACK_NATIVE localMp3=true miniPlayer=true pythonAbsent=true
+11-30 20:08:20.353  3678  3691 I Task09E : LOCAL_FIRST profile=standard downloadedButton=true offline=true noIFrameIdentityRequired=true nativePlayerOpened=true
+11-30 20:15:31.513  4394  4410 I Task09E : MEMORY_SAMPLE profile=demo lazyBefore=true pssBeforeKb=76543 pssAfterKb=113121
+11-30 20:15:31.606  4394  4410 I Task09E : CANCEL_RACE lateSubmissionRejected=true noNetwork=true
+11-30 20:15:31.707  4394  4410 I Task09E : RECOVERY orphanRemoved=true interruptedResolverFailed=true missingFileReconciled=true isolatedRoom=true
+11-30 20:15:32.579  4394  4436 I Task09E : CONTENT_DEDUP reusedExistingFile=true newMediaStoreFile=false
+11-30 20:15:32.677  4394  4410 I Task09E : CONTENT_DEDUP_TEST differentInputs=true identicalBytes=true sharedMediaStoreFile=true libraryOneItem=true explicitDeleteRetiresAliases=true originalInputsPreserved=true
+11-30 20:15:32.677  4394  4410 I Task09E : METADATA originalMp3ByteIdentical=true title=true artist=true album=true embeddedArtworkAfterConversion=true controlledFixtureOnly=true
+11-30 20:15:33.184  4394  4410 I Task09E : OFFLINE_RECOVERY stableHttpsRestoredFromPrivateSidecar=true attempts=2 signedLocatorPersisted=false noNetworkRequest=true
+11-30 20:15:33.679  4394  4410 I Task09E : FAULT_TRANSFER timeoutAndEnospc=true partialFilesRemoved=true noPublishedOutput=true controlledTransport=true
+11-30 20:15:33.739  4394  4410 I Task09E : CONVERSION_FAILURE stagedFilesRemoved=true originalInputRetained=true noPublishedOutput=true
+11-30 20:15:34.233  4394  4410 I Task09E : DEADLINE lateResultSuppressed=true expiredQueuedTransportSkipped=true controlledTransport=true
+11-30 20:15:37.067  4394  4410 I Task09E : FINAL_SOURCE_SMOKE liveYouTubeDescriptor=true existingDownloadCountUnchanged=true noMapping=true
+11-30 20:15:44.263  4394  4410 I Task09E : LOCAL_FIRST profile=demo downloadedButton=true offline=true noIFrameIdentityRequired=true nativePlayerOpened=true
+
+--------- beginning of main
+11-30 20:08:08.387  3678  3691 I Task09E : MEMORY_SAMPLE profile=standard lazyBefore=true pssBeforeKb=76101 pssAfterKb=75485
+11-30 20:08:13.374  3678  3691 I Task09E : FALLBACK_NATIVE localMp3=true miniPlayer=true pythonAbsent=true
+11-30 20:08:20.353  3678  3691 I Task09E : LOCAL_FIRST profile=standard downloadedButton=true offline=true noIFrameIdentityRequired=true nativePlayerOpened=true
+
+--------- beginning of main
+11-30 20:08:08.387  3678  3691 I Task09E : MEMORY_SAMPLE profile=standard lazyBefore=true pssBeforeKb=76101 pssAfterKb=75485
+11-30 20:08:13.374  3678  3691 I Task09E : FALLBACK_NATIVE localMp3=true miniPlayer=true pythonAbsent=true
+11-30 20:08:20.353  3678  3691 I Task09E : LOCAL_FIRST profile=standard downloadedButton=true offline=true noIFrameIdentityRequired=true nativePlayerOpened=true
+11-30 20:15:31.513  4394  4410 I Task09E : MEMORY_SAMPLE profile=demo lazyBefore=true pssBeforeKb=76543 pssAfterKb=113121
+11-30 20:15:31.606  4394  4410 I Task09E : CANCEL_RACE lateSubmissionRejected=true noNetwork=true
+11-30 20:15:31.707  4394  4410 I Task09E : RECOVERY orphanRemoved=true interruptedResolverFailed=true missingFileReconciled=true isolatedRoom=true
+11-30 20:15:32.579  4394  4436 I Task09E : CONTENT_DEDUP reusedExistingFile=true newMediaStoreFile=false
+11-30 20:15:32.677  4394  4410 I Task09E : CONTENT_DEDUP_TEST differentInputs=true identicalBytes=true sharedMediaStoreFile=true libraryOneItem=true explicitDeleteRetiresAliases=true originalInputsPreserved=true
+11-30 20:15:32.677  4394  4410 I Task09E : METADATA originalMp3ByteIdentical=true title=true artist=true album=true embeddedArtworkAfterConversion=true controlledFixtureOnly=true
+11-30 20:15:33.184  4394  4410 I Task09E : OFFLINE_RECOVERY stableHttpsRestoredFromPrivateSidecar=true attempts=2 signedLocatorPersisted=false noNetworkRequest=true
+11-30 20:15:33.679  4394  4410 I Task09E : FAULT_TRANSFER timeoutAndEnospc=true partialFilesRemoved=true noPublishedOutput=true controlledTransport=true
+11-30 20:15:33.739  4394  4410 I Task09E : CONVERSION_FAILURE stagedFilesRemoved=true originalInputRetained=true noPublishedOutput=true
+11-30 20:15:34.233  4394  4410 I Task09E : DEADLINE lateResultSuppressed=true expiredQueuedTransportSkipped=true controlledTransport=true
+11-30 20:15:37.067  4394  4410 I Task09E : FINAL_SOURCE_SMOKE liveYouTubeDescriptor=true existingDownloadCountUnchanged=true noMapping=true
+11-30 20:15:44.263  4394  4410 I Task09E : LOCAL_FIRST profile=demo downloadedButton=true offline=true noIFrameIdentityRequired=true nativePlayerOpened=true

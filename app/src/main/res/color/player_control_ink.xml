@@ -1,0 +1,5 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:color="@color/ds_muted" android:alpha="0.52"/>
+    <item android:state_selected="true" android:color="@color/ds_accent"/>
+    <item android:color="@color/ds_ink"/>
+</selector>

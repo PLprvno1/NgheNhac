@@ -1,18 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Shape.NgheNhac.Small" parent=""><item name="cornerSize">@dimen/corner_small</item></style>
-    <style name="Shape.NgheNhac.Medium" parent=""><item name="cornerSize">@dimen/corner_medium</item></style>
-    <style name="Shape.NgheNhac.Large" parent=""><item name="cornerSize">@dimen/corner_large</item></style>
+    <style name="Shape.NgheNhac.Small" parent="">
+        <item name="cornerSize">@dimen/corner_small</item>
+    </style>
+    <style name="Shape.NgheNhac.Medium" parent="">
+        <item name="cornerSize">@dimen/corner_medium</item>
+    </style>
+    <style name="Shape.NgheNhac.Large" parent="">
+        <item name="cornerSize">@dimen/corner_large</item>
+    </style>
     <style name="TextAppearance.NgheNhac.Display" parent="TextAppearance.Material3.DisplaySmall">
-        <item name="android:textColor">@color/ds_ink</item><item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ds_ink</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:letterSpacing">-0.035</item>
     </style>
     <style name="TextAppearance.NgheNhac.Screen" parent="TextAppearance.Material3.HeadlineMedium">
-        <item name="android:textColor">@color/ds_ink</item><item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ds_ink</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">26sp</item>
     </style>
     <style name="TextAppearance.NgheNhac.Section" parent="TextAppearance.Material3.TitleLarge">
-        <item name="android:textColor">@color/ds_ink</item><item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ds_ink</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">22sp</item>
     </style>
     <style name="TextAppearance.NgheNhac.Track" parent="TextAppearance.Material3.TitleMedium">
         <item name="android:textColor">@color/ds_ink</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
     </style>
     <style name="TextAppearance.NgheNhac.Body" parent="TextAppearance.Material3.BodyMedium">
         <item name="android:textColor">@color/ds_muted</item>
@@ -22,5 +37,31 @@
     </style>
     <style name="Widget.NgheNhac.Secondary" parent="Widget.Material3.Button.TonalButton">
         <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="backgroundTint">@color/ds_raised</item>
+        <item name="android:textColor">@color/ds_ink</item>
+    </style>
+    <style name="Widget.NgheNhac.Search" parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="boxBackgroundColor">@color/ds_panel</item>
+        <item name="boxCornerRadiusTopStart">24dp</item>
+        <item name="boxCornerRadiusTopEnd">24dp</item>
+        <item name="boxCornerRadiusBottomStart">24dp</item>
+        <item name="boxCornerRadiusBottomEnd">24dp</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+    </style>
+    <style name="Widget.NgheNhac.PlayerIcon" parent="Widget.AppCompat.ImageButton">
+        <item name="android:layout_width">@dimen/touch_target</item>
+        <item name="android:layout_height">@dimen/touch_target</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="tint">@color/player_control_ink</item>
+    </style>
+    <style name="Widget.NgheNhac.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/ds_primary_container</item>
+    </style>
+    <style name="ThemeOverlay.NgheNhac.SpeedSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.NgheNhac.SpeedSheet</item>
+    </style>
+    <style name="Widget.NgheNhac.SpeedSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/ds_panel</item>
     </style>
 </resources>

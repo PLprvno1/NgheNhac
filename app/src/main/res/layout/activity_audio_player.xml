@@ -1,32 +1,28 @@
-<?xml version="1.0" ?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@drawable/player_backdrop">
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding" android:paddingBottom="@dimen/space_24">
-        <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:title="@string/now_playing"/>
-        <ImageView android:id="@+id/artwork" android:layout_width="match_parent" android:layout_height="@dimen/player_artwork" android:importantForAccessibility="no" android:scaleType="centerCrop" android:background="@drawable/artwork_mask" android:src="@drawable/artwork_placeholder"/>
-        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Screen" android:text="@string/audio_empty" android:layout_marginTop="@dimen/space_32" tools:text="A Native Sample"/>
-        <TextView android:id="@+id/artist" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" tools:text="Fixture Artist"/>
-        <SeekBar android:id="@+id/seek" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:layout_marginTop="@dimen/space_16" android:contentDescription="@string/audio_seek" android:progressTint="@color/ds_primary" android:thumbTint="@color/ds_primary"/>
-        <TextView android:id="@+id/time" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" android:gravity="center" tools:text="00:28 / 02:00"/>
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
-            <com.google.android.material.button.MaterialButton android:id="@+id/previous" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="@dimen/touch_target" android:text="@string/previous" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_previous" app:iconGravity="textStart"/>
-            <com.google.android.material.button.MaterialButton android:id="@+id/toggle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="@dimen/touch_target" android:text="@string/play" app:icon="@drawable/ic_play" app:iconGravity="textStart" android:layout_marginHorizontal="@dimen/space_8"/>
-            <com.google.android.material.button.MaterialButton android:id="@+id/next" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="@dimen/touch_target" android:text="@string/next" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_next" app:iconGravity="textStart"/>
+        <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" app:title="@string/now_playing" app:titleCentered="true" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_24">
+            <ImageView android:id="@+id/artwork" android:layout_width="0dp" android:layout_height="0dp" android:importantForAccessibility="no" android:scaleType="centerCrop" android:background="@drawable/player_frame" android:src="@drawable/artwork_placeholder" app:layout_constraintWidth_max="312dp" app:layout_constraintDimensionRatio="H,1:1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Screen" android:text="@string/audio_empty" android:layout_marginTop="@dimen/space_24" android:maxLines="3" android:ellipsize="end" />
+        <TextView android:id="@+id/artist" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:layout_marginTop="@dimen/space_4" android:maxLines="1" android:ellipsize="end" />
+        <SeekBar android:id="@+id/seek" android:layout_width="match_parent" android:layout_height="@dimen/touch_target" android:layout_marginTop="@dimen/space_8" android:contentDescription="@string/audio_seek" android:progressTint="@color/ds_primary" android:thumbTint="@color/ds_primary" />
+        <TextView android:id="@+id/time" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" android:gravity="center" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:layout_marginTop="@dimen/space_16">
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/shuffle" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/queue_shuffle_off" app:srcCompat="@drawable/ic_shuffle" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/previous" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/previous" app:srcCompat="@drawable/ic_previous" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/toggle" android:layout_width="68dp" android:layout_height="68dp" android:layout_marginHorizontal="@dimen/space_8" android:background="@drawable/player_disc" android:contentDescription="@string/play" android:scaleType="centerInside" app:srcCompat="@drawable/ic_play" app:tint="@color/ds_on_primary" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/next" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/next" app:srcCompat="@drawable/ic_next" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/repeat" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/queue_repeat_off" app:srcCompat="@drawable/ic_repeat" />
         </LinearLayout>
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/space_8">
-            <com.google.android.material.button.MaterialButton android:id="@+id/shuffle"
-                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
-                style="@style/Widget.NgheNhac.Secondary" android:minHeight="@dimen/touch_target"
-                android:text="@string/queue_shuffle_off" app:icon="@drawable/ic_shuffle"/>
-            <com.google.android.material.button.MaterialButton android:id="@+id/repeat"
-                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
-                style="@style/Widget.NgheNhac.Secondary" android:minHeight="@dimen/touch_target"
-                android:layout_marginStart="@dimen/space_8" android:text="@string/queue_repeat_off" app:icon="@drawable/ic_repeat"/>
+        <include android:id="@+id/advanced_controls" layout="@layout/player_advanced_controls" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginTop="@dimen/space_8">
+            <com.google.android.material.button.MaterialButton android:id="@+id/open_lyrics" style="@style/Widget.NgheNhac.Secondary" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/space_8" android:text="@string/lyrics_title" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/favorite" style="@style/Widget.NgheNhac.PlayerIcon" android:visibility="gone" android:contentDescription="@string/favorite_add" app:srcCompat="@drawable/ic_favorite_outline" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/open_queue" style="@style/Widget.NgheNhac.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/queue_title" app:icon="@drawable/ic_queue" />
         </LinearLayout>
-        <com.google.android.material.button.MaterialButton android:id="@+id/open_queue"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            style="@style/Widget.NgheNhac.Secondary" android:minHeight="@dimen/touch_target"
-            android:text="@string/queue_title" app:icon="@drawable/ic_queue" app:iconGravity="textStart"/>
-        <TextView android:id="@+id/error" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:textColor="@color/ds_error"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/sleep_status" style="@style/Widget.NgheNhac.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:visibility="gone" app:icon="@drawable/ic_sleep_moon" app:iconTint="@color/ds_primary" />
+        <TextView android:id="@+id/error" android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityLiveRegion="polite" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:textColor="@color/ds_error" />
     </LinearLayout>
 </ScrollView>

@@ -12,10 +12,14 @@
         <item name="colorSurface">@color/ds_panel</item>
         <item name="colorSurfaceContainer">@color/ds_panel</item>
         <item name="colorSurfaceContainerHigh">@color/ds_raised</item>
+        <item name="colorSurfaceContainerHighest">@color/ds_raised</item>
+        <item name="colorTertiary">@color/ds_primary</item>
+        <item name="colorOnTertiary">@color/ds_on_primary</item>
         <item name="colorOnSurface">@color/ds_ink</item>
         <item name="colorOnSurfaceVariant">@color/ds_muted</item>
         <item name="colorError">@color/ds_error</item>
         <item name="colorOutline">@color/ds_muted</item>
+        <item name="colorOutlineVariant">@color/ds_line</item>
         <item name="android:colorBackground">@color/ds_canvas</item>
         <item name="android:fontFamily">sans-serif</item>
         <item name="shapeAppearanceCornerSmall">@style/Shape.NgheNhac.Small</item>

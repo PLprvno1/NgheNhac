@@ -1,0 +1,18 @@
+Unit tests: 43; failures=0; errors=0
+com.example.nghenhac.data.download.DownloadSourceResolverTest: 2
+com.example.nghenhac.data.lyrics.LyricsParserTest: 5
+com.example.nghenhac.data.soundcloud.TavilySearchContractTest: 3
+com.example.nghenhac.ExampleUnitTest: 1
+com.example.nghenhac.playback.nativeaudio.EqualizerPresetsTest: 1
+com.example.nghenhac.playback.nativeaudio.FixtureAudioResolverTest: 2
+com.example.nghenhac.playback.nativeaudio.ListeningTrackerTest: 3
+com.example.nghenhac.playback.nativeaudio.PlaybackControlsTest: 2
+com.example.nghenhac.playback.nativeaudio.SleepTimerTest: 2
+com.example.nghenhac.playback.soundcloud.SoundCloudCatalogTest: 2
+com.example.nghenhac.playback.soundcloud.SoundCloudLinkTest: 5
+com.example.nghenhac.TrackKeyTest: 1
+com.example.nghenhac.ui.library.LibraryTextTest: 1
+com.example.nghenhac.ui.personal.RecommendationEngineTest: 7
+com.example.nghenhac.ui.player.ArtworkPaletteTest: 2
+com.example.nghenhac.ui.stats.ListeningStatisticsTest: 3
+com.example.nghenhac.YouTubeApiErrorTest: 1

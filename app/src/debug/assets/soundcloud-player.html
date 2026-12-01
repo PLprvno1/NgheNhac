@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://w.soundcloud.com; style-src 'unsafe-inline'; frame-src https://w.soundcloud.com; base-uri 'none'; form-action 'none'">
+  <style>
+    html, body, iframe { width: 100%; height: 100%; border: 0; margin: 0; display: block; }
+  </style>
+  <script src="https://w.soundcloud.com/player/api.js"></script>
+</head>
+<body>
+<iframe id="player" title="SoundCloud" allow="autoplay" scrolling="no"></iframe>
+<script>
+  let widget, ready = false, version = 0, sequence = 0, progressAt = -1000, loaded = false, playbackEvent = false;
+  const state = {title:"", artist:"", permalink:"", position:0, duration:0, published:0, index:0,
+                 total:0, paused:true, policy:"", verified:false};
+  let tracks = [];
+  const count = n => Number.isFinite(n) && n >= 0 ? Math.floor(n) : 0;
+  const text = value => typeof value === "string" ? value.slice(0, 120) : "";
+  function publish(event) {
+    document.title = "SC04F:" + JSON.stringify({event, sequence:++sequence, ...state});
+  }
+  function metadata(event = "STATE") {
+    const request = ++version;
+    const next = {};
+    let remaining = 3;
+    function accept(update) { return value => {
+      if (request !== version) return;
+      update(value);
+      if (--remaining === 0) {
+        Object.assign(state, next);
+        state.verified = true;
+        publish(event === "PLAY" && state.paused ? "STATE" : event);
+      }
+    }; }
+    widget.getDuration(accept(value => next.duration = count(value)));
+    widget.getCurrentSoundIndex(accept(value => next.index = count(value)));
+    widget.getCurrentSound(accept(sound => {
+      next.title = text(sound?.title);
+      next.artist = text(sound?.user?.username);
+      next.permalink = typeof sound?.permalink_url === "string" ? sound.permalink_url.slice(0, 1024) : "";
+      next.published = count(sound?.full_duration || sound?.duration);
+      next.policy = text(sound?.policy);
+    }));
+  }
+  function captureDownloadIdentity(request) {
+    if (!ready || !widget) return;
+    const current = version;
+    widget.getCurrentSound(sound => {
+      if (current !== version) return;
+      document.title = "SC04F:" + JSON.stringify({event:"DOWNLOAD_IDENTITY", request,
+        sequence:++sequence, permalink:typeof sound?.permalink_url === "string" ? sound.permalink_url.slice(0,1024) : ""});
+    });
+  }
+  function invalidateTrack() {
+    ++version;
+    state.verified = false;
+    state.permalink = "";
+    publish("TRACK_CHANGING");
+  }
+  function playlist() { return JSON.stringify(tracks); }
+  function start(address, index) {
+    if (widget) return;
+    if (!window.SC?.Widget) return publish("ERROR");
+    const url = new URL(address);
+    if (url.origin !== "https://w.soundcloud.com" || url.pathname !== "/player/") return publish("ERROR");
+    const options = {auto_play:false, visual:false, show_artwork:true, show_user:true, buying:false, download:false};
+    if (index > 0) options.start_track = index;
+    Object.entries(options).forEach(([key, value]) => url.searchParams.set(key, value));
+    const iframe = document.getElementById("player");
+    iframe.src = url.href;
+    widget = SC.Widget(iframe);
+    const events = SC.Widget.Events;
+    widget.bind(events.READY, () => {
+      ready = true;
+      publish("READY");
+      metadata();
+      widget.getSounds(sounds => {
+        if (!Array.isArray(sounds)) return;
+        state.total = sounds.length;
+        tracks = sounds.slice(0, 1000).map(sound => [
+          text(sound?.title).slice(0, 80), text(sound?.user?.username).slice(0, 56), text(sound?.policy)
+        ]);
+        publish("PLAYLIST");
+      });
+      widget.isPaused(paused => {
+        if (!playbackEvent && typeof paused === "boolean") state.paused = paused;
+        publish("STATE");
+      });
+    });
+    widget.bind(events.PLAY, event => {
+      playbackEvent = true;
+      state.paused = false;
+      state.position = count(event?.currentPosition);
+      invalidateTrack();
+      metadata("PLAY");
+    });
+    widget.bind(events.PAUSE, event => {
+      playbackEvent = true;
+      state.paused = true;
+      state.position = count(event?.currentPosition ?? state.position);
+      publish("PAUSE");
+      widget.getPosition(value => { if (state.paused) {
+        state.position = count(value);
+        publish("STATE");
+      } });
+    });
+    widget.bind(events.SEEK, event => {
+      state.position = count(event?.currentPosition);
+      publish("SEEK");
+    });
+    widget.bind(events.LOAD_PROGRESS, () => {
+      if (loaded) return;
+      loaded = true;
+      publish("LOAD_PROGRESS");
+    });
+    widget.bind(events.PLAY_PROGRESS, event => {
+      const now = performance.now();
+      if (now - progressAt < 650) return;
+      progressAt = now;
+      state.position = count(event?.currentPosition);
+      publish("PLAY_PROGRESS");
+    });
+    widget.bind(events.FINISH, () => {
+      state.paused = true;
+      publish("FINISH");
+    });
+    widget.bind(events.ERROR, () => publish("ERROR"));
+  }
+  function command(action, value) {
+    if (!ready) return;
+    if (action === "prev" || action === "next" || action === "skip") invalidateTrack();
+    switch (action) {
+      case "toggle": widget.toggle(); break;
+      case "pause": widget.pause(); break;
+      case "seek": widget.seekTo(value); break;
+      case "prev": widget.prev(); break;
+      case "next": widget.next(); break;
+      case "skip": widget.skip(value); break;
+    }
+    if (action === "prev" || action === "next" || action === "skip") {
+      const request = version;
+      setTimeout(() => { if (request === version) metadata(); }, 400);
+    }
+  }
+</script>
+</body>
+</html>

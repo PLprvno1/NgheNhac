@@ -1,86 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/home_scroll" android:layout_width="match_parent" android:layout_height="match_parent">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
-        android:paddingHorizontal="@dimen/screen_padding" android:paddingBottom="@dimen/space_16">
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/home_welcome"/>
-        <com.google.android.material.button.MaterialButton android:id="@+id/quick_search" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:text="@string/discovery_search_hint"
-            style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_nav_search"
-            android:gravity="start|center_vertical" android:minHeight="@dimen/touch_target"/>
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:orientation="vertical" android:background="@drawable/hero_panel" android:padding="@dimen/space_16"
-            android:layout_marginTop="@dimen/space_8">
-            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:textAppearance="@style/TextAppearance.NgheNhac.Screen" android:text="@string/home_discovery_title"/>
-            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/home_discovery_description"/>
-            <com.google.android.material.button.MaterialButton android:id="@+id/browse" android:layout_width="wrap_content"
-                android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/home_open_topics"/>
-        </LinearLayout>
-        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/space_8" android:scrollbars="none">
-            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:gravity="center_vertical">
-                <com.google.android.material.button.MaterialButton android:id="@+id/open_library"
-                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target"
-                    android:text="@string/nav_library" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_folder"/>
-                <com.google.android.material.button.MaterialButton android:id="@+id/open_favorites"
-                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target"
-                    android:text="@string/nav_favorites" style="@style/Widget.NgheNhac.Secondary"
-                    android:layout_marginStart="@dimen/space_8"/>
-                <com.google.android.material.button.MaterialButton android:id="@+id/home_import"
-                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target"
-                    android:text="@string/home_import" style="@style/Widget.NgheNhac.Secondary"
-                    android:layout_marginStart="@dimen/space_8"/>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/home_scroll" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding" android:paddingTop="@dimen/space_8" android:paddingBottom="@dimen/space_24">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Display" android:text="@string/home_welcome" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/quick_search" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/discovery_search_hint" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_nav_search" android:gravity="start|center_vertical" android:minHeight="@dimen/touch_target" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/home_filter" android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="true" app:selectionRequired="true">
+            <com.google.android.material.chip.Chip android:id="@+id/filter_all" style="@style/Widget.Material3.Chip.Filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_filter_all" android:checked="true" />
+            <com.google.android.material.chip.Chip android:id="@+id/filter_offline" style="@style/Widget.Material3.Chip.Filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_filter_offline" />
+        </com.google.android.material.chip.ChipGroup>
+        <LinearLayout android:id="@+id/quick_grid" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton android:id="@+id/quick_favorites" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="64dp" android:text="@string/nav_favorites" android:textSize="14sp" android:gravity="start|center_vertical" android:layout_marginEnd="4dp" android:layout_marginBottom="4dp" style="@style/Widget.NgheNhac.Secondary" app:cornerRadius="12dp" app:icon="@drawable/ic_nav_heart" app:iconTint="@color/personal_purple" app:iconSize="20dp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/quick_downloads" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="64dp" android:text="@string/offline_music" android:textSize="14sp" android:gravity="start|center_vertical" android:layout_marginEnd="4dp" android:layout_marginBottom="4dp" style="@style/Widget.NgheNhac.Secondary" app:cornerRadius="12dp" app:icon="@drawable/ic_file_download" app:iconTint="@color/personal_blue" app:iconSize="20dp" />
             </LinearLayout>
-        </HorizontalScrollView>
-
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/home_featured_title"
-            android:layout_marginTop="@dimen/space_16"/>
-        <include layout="@layout/youtube_attribution" android:id="@+id/featured_brand"/>
-        <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/featured_progress"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:indeterminate="true" android:visibility="gone"/>
-        <TextView android:id="@+id/featured_status" android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:accessibilityLiveRegion="polite"
-            android:paddingVertical="@dimen/space_8" tools:text="@string/online_loading"/>
-        <com.google.android.material.button.MaterialButton android:id="@+id/featured_action" android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" style="@style/Widget.NgheNhac.Secondary"/>
-        <androidx.recyclerview.widget.RecyclerView android:id="@+id/featured_videos" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:clipToPadding="false" android:layout_marginTop="@dimen/space_8"
-            android:orientation="horizontal" tools:listitem="@layout/row_online_card" tools:itemCount="2"/>
-
-        <LinearLayout android:id="@+id/topic_sections" android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:orientation="vertical" android:paddingTop="@dimen/space_16">
-            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/discover"/>
-            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:text="@string/home_topic_markets"
-                android:layout_marginTop="@dimen/space_8"/>
-            <com.google.android.material.chip.ChipGroup android:id="@+id/market_topics" android:layout_width="match_parent"
-                android:layout_height="wrap_content" app:chipSpacingHorizontal="@dimen/space_8"/>
-            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:text="@string/home_topic_genres"/>
-            <com.google.android.material.chip.ChipGroup android:id="@+id/genre_topics" android:layout_width="match_parent"
-                android:layout_height="wrap_content" app:chipSpacingHorizontal="@dimen/space_8"/>
-            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:text="@string/home_topic_moods"/>
-            <com.google.android.material.chip.ChipGroup android:id="@+id/mood_topics" android:layout_width="match_parent"
-                android:layout_height="wrap_content" app:chipSpacingHorizontal="@dimen/space_8"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton android:id="@+id/quick_recent" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="64dp" android:text="@string/recent_title" android:textSize="14sp" android:gravity="start|center_vertical" android:layout_marginEnd="4dp" android:layout_marginBottom="4dp" style="@style/Widget.NgheNhac.Secondary" app:cornerRadius="12dp" app:icon="@drawable/ic_history" app:iconTint="@color/personal_amber" app:iconSize="20dp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/daily_mix" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="64dp" android:text="@string/personal_daily_short" android:textSize="14sp" android:gravity="start|center_vertical" android:layout_marginEnd="4dp" android:layout_marginBottom="4dp" style="@style/Widget.NgheNhac.Secondary" app:cornerRadius="12dp" app:icon="@drawable/ic_play" app:iconTint="@color/personal_rose" app:iconSize="20dp" />
+            </LinearLayout>
         </LinearLayout>
-
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/recent_title"
-            android:layout_marginTop="@dimen/space_16"/>
-        <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/recent_empty"
-            android:paddingVertical="@dimen/space_12"/>
-        <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:nestedScrollingEnabled="false"
-            tools:listitem="@layout/row_track" tools:itemCount="2"/>
+        <LinearLayout android:id="@+id/continue_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space_12" android:layout_marginTop="@dimen/space_16" android:background="@drawable/hero_panel" android:visibility="gone">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/personal_continue" android:textAppearance="@style/TextAppearance.NgheNhac.Section" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <ImageView android:id="@+id/continue_artwork" android:layout_width="52dp" android:layout_height="52dp" android:background="@drawable/artwork_mask" android:scaleType="centerCrop" android:importantForAccessibility="no" />
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="@dimen/space_12">
+                    <TextView android:id="@+id/continue_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:maxLines="2" android:ellipsize="end" />
+                    <TextView android:id="@+id/continue_artist" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" android:maxLines="1" android:ellipsize="end" />
+                </LinearLayout>
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/continue_play" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/personal_continue" app:srcCompat="@drawable/ic_play" />
+            </LinearLayout>
+            <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/continue_progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:max="1000" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/personal_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="@dimen/space_16">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/personal_for_you" android:textAppearance="@style/TextAppearance.NgheNhac.Section" />
+            <TextView android:id="@+id/personal_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/smart_playlists" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/polish_smart_all" style="@style/Widget.NgheNhac.Secondary" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/home_scan" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/download_scan" android:visibility="gone" />
+        </LinearLayout>
+        <TextView android:id="@+id/recent_heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/recent_title" android:layout_marginTop="@dimen/space_24" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/recent_all" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_view_all" />
+        <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/recent_empty" android:paddingVertical="@dimen/space_12" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" tools:listitem="@layout/row_track" tools:itemCount="2" />
+        <LinearLayout android:id="@+id/home_playlists_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="@dimen/space_16" android:visibility="gone">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/personal_your_playlists" android:textAppearance="@style/TextAppearance.NgheNhac.Section" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/home_playlists" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/home_wrapped" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/personal_wrapped" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_brand_small" app:iconTint="@null" />
+        <LinearLayout android:id="@+id/online_spotlight" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/hero_panel" android:padding="@dimen/space_16" android:layout_marginTop="@dimen/space_8">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginEnd="@dimen/space_12">
+                <TextView android:id="@+id/spotlight_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/home_discovery_title" android:ellipsize="end" android:maxLines="2" />
+                <TextView android:id="@+id/spotlight_artist" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/home_discovery_description" android:ellipsize="end" android:maxLines="2" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/browse" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_4" android:text="@string/home_open_topics" />
+            </LinearLayout>
+            <ImageView android:id="@+id/spotlight_art" android:layout_width="100dp" android:layout_height="100dp" android:background="@drawable/artwork_mask" android:scaleType="centerCrop" android:src="@drawable/artwork_placeholder" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/online_heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_24" android:gravity="center_vertical">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/home_featured_title" />
+            <include layout="@layout/youtube_attribution" android:id="@+id/featured_brand" />
+        </LinearLayout>
+        <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/featured_progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" android:visibility="gone" />
+        <TextView android:id="@+id/featured_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:accessibilityLiveRegion="polite" android:paddingVertical="@dimen/space_8" tools:text="@string/online_loading" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/featured_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" style="@style/Widget.NgheNhac.Secondary" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/featured_videos" android:layout_width="match_parent" android:layout_height="wrap_content" android:clipToPadding="false" android:layout_marginTop="@dimen/space_8" android:orientation="horizontal" tools:listitem="@layout/row_online_card" tools:itemCount="2" />
+        <LinearLayout android:id="@+id/topic_sections" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="@dimen/space_16">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/discover" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:text="@string/home_topic_markets" android:layout_marginTop="@dimen/space_8" />
+            <com.google.android.material.chip.ChipGroup android:id="@+id/market_topics" android:layout_width="match_parent" android:layout_height="wrap_content" app:chipSpacingHorizontal="@dimen/space_8" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:text="@string/home_topic_genres" />
+            <com.google.android.material.chip.ChipGroup android:id="@+id/genre_topics" android:layout_width="match_parent" android:layout_height="wrap_content" app:chipSpacingHorizontal="@dimen/space_8" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:text="@string/home_topic_moods" />
+            <com.google.android.material.chip.ChipGroup android:id="@+id/mood_topics" android:layout_width="match_parent" android:layout_height="wrap_content" app:chipSpacingHorizontal="@dimen/space_8" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/open_soundcloud" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/sc_source" style="@style/Widget.NgheNhac.Secondary" android:layout_marginStart="0dp" />
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>

@@ -1,0 +1,15 @@
+{
+  "result": "PASS audit; SoundCloud end-to-end remains BLOCKED",
+  "reports": 7,
+  "screenshots": 7,
+  "secret_scan": "PASS local key exact-value matching and locator/key patterns",
+  "new_soundcloud_mp3": 0,
+  "old_download_rows_unchanged": 11,
+  "old_local_track_rows_unchanged": 23,
+  "unit": 58,
+  "instrumentation_final_assertions_passed": 7,
+  "unique_instrumentation_methods": 6,
+  "initial_harness_failure_preserved": true,
+  "signed_locator_in_reports": false,
+  "no_release_zip_commit_push": true
+}

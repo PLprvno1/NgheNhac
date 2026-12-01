@@ -1,0 +1,18 @@
+Protected baseline hashes: PASS
+app\src\debug\assets\soundcloud-player.html
+app\src\main\assets\youtube-player.html
+app\src\main\java\com\example\nghenhac\data\download\AudioConverter.java
+app\src\main\java\com\example\nghenhac\data\download\DownloadRepository.java
+app\src\main\java\com\example\nghenhac\data\download\TransferService.java
+app\src\main\java\com\example\nghenhac\playback\nativeaudio\AudioPlaybackService.java
+app\src\main\java\com\example\nghenhac\playback\nativeaudio\ListeningTracker.java
+app\src\main\java\com\example\nghenhac\playback\nativeaudio\NativePlayback.java
+app\src\main\java\com\example\nghenhac\playback\nativeaudio\PlaybackSnapshot.java
+app\src\main\java\com\example\nghenhac\ui\personal\RecommendationEngine.java
+app\src\main\java\com\example\nghenhac\ui\stats\ListeningStatistics.java
+app\src\main\jniLibs\arm64-v8a\libmp3lame.so
+app\src\main\jniLibs\arm64-v8a\libnghenhac_encoder.so
+app\src\main\jniLibs\x86_64\libmp3lame.so
+app\src\main\jniLibs\x86_64\libnghenhac_encoder.so
+Unit results: {"tests": 43, "failures": 0, "errors": 0, "skipped": 0}
+Single ExoPlayer.Builder remains in AudioPlaybackService.

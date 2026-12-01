@@ -1,0 +1,14 @@
+
+com.example.nghenhac.data.download.Task09ERuntimeTest:.
+com.example.nghenhac.data.download.Task09ERecoveryTest:...
+com.example.nghenhac.data.download.Task09EMetadataTest:.
+com.example.nghenhac.data.download.Task09EFailureTest:...
+com.example.nghenhac.data.download.resolver.Task09EDeadlineTest:..
+com.example.nghenhac.data.download.Task09EFinalSourceTest:.
+com.example.nghenhac.data.download.Task09ELocalFirstTest:.
+
+Time: 16.913
+
+OK (12 tests)
+
+

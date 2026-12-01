@@ -1,0 +1,12 @@
+<resources>
+    <string name="personal_for_you">Dành riêng cho bạn</string>
+    <string name="personal_daily">Daily Mix · Mở playlist</string>
+    <string name="personal_wrapped">NgheNhac Wrapped</string>
+    <string name="personal_config">Cá nhân hóa</string>
+    <string name="personal_filter_all">Tất cả</string>
+    <string name="personal_filter_offline">Offline</string>
+    <string name="personal_count">%1$s · %2$s</string>
+    <string name="personal_toggle">Bật đề xuất cá nhân</string>
+    <string name="personal_story_progress">%1$d / 6 · %2$s</string>
+    <string name="personal_story_empty">Chưa có dữ liệu · %1$s</string>
+</resources>

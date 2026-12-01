@@ -1,0 +1,8 @@
+Pixel_4 API 37 | AndroidJUnitRunner | 29/11/2026
+Task07AMediaTest: PASS (2), exact MP3, renamed WAV rejected, interrupted staging fixture recovered.
+Task07AMigrationTest: PASS (1), direct 2 -> 3 retained eight old tables.
+Task07AAudioToolsTest: PASS (1), genuine FFT peak 6 and five-band Equalizer; Sleep Timer used MP3 natural end.
+Task06MigrationTest: PASS (1), schema 1 -> 2 -> 3 validated using legacy rows and indexes.
+Task07StatsTest: PASS (1), Room listening aggregates and history deletion.
+OK (6 tests)
+

@@ -38,7 +38,8 @@ public final class LocalMusicProvider {
                 MediaStore.Audio.Media.DURATION, MediaStore.Audio.Media.DISPLAY_NAME,
                 Build.VERSION.SDK_INT >= 29 ? MediaStore.MediaColumns.VOLUME_NAME : MediaStore.Audio.Media._ID};
         List<MusicTrack> tracks = new ArrayList<>();
-        try (Cursor cursor = context.getContentResolver().query(audio, columns, null, null, null)) {
+        String visible = Build.VERSION.SDK_INT >= 29 ? MediaStore.Audio.Media.IS_PENDING + "=0" : null;
+        try (Cursor cursor = context.getContentResolver().query(audio, columns, visible, null, null)) {
             while (cursor != null && cursor.moveToNext()) {
                 Uri collection = Build.VERSION.SDK_INT >= 29 && cursor.getString(6) != null
                         ? MediaStore.Audio.Media.getContentUri(cursor.getString(6)) : audio;
@@ -55,6 +56,10 @@ public final class LocalMusicProvider {
 
     public MusicTrack importDocument(Uri uri) throws IOException {
         context.getContentResolver().takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        return readDocument(uri);
+    }
+
+    public MusicTrack readDocument(Uri uri) throws IOException {
         if (!isReadable(uri)) throw new IOException("Document unavailable");
 
         String name = null;
@@ -74,6 +79,36 @@ public final class LocalMusicProvider {
         } finally {
             closeRetriever(retriever);
         }
+    }
+
+    public int readTree(Uri tree, java.util.function.Consumer<MusicTrack> receiver) throws IOException {
+        context.getContentResolver().takePersistableUriPermission(tree, Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        var resolver = context.getContentResolver();
+        var pending = new java.util.ArrayDeque<String>();
+        var visited = new java.util.HashSet<String>();
+        pending.push(android.provider.DocumentsContract.getTreeDocumentId(tree));
+        int imported = 0;
+        while (!pending.isEmpty()) {
+            String id = pending.pop();
+            if (!visited.add(id)) continue;
+            var children = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(tree, id);
+            try (Cursor rows = resolver.query(children, new String[]{
+                    android.provider.DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+                    android.provider.DocumentsContract.Document.COLUMN_MIME_TYPE}, null, null, null)) {
+                while (rows != null && rows.moveToNext()) {
+                    String child = rows.getString(0), mime = rows.getString(1);
+                    if (android.provider.DocumentsContract.Document.MIME_TYPE_DIR.equals(mime)) pending.push(child);
+                    else if (mime != null && (mime.startsWith("audio/") || mime.equals("application/ogg"))) {
+                        Uri document = android.provider.DocumentsContract.buildDocumentUriUsingTree(tree, child);
+                        try {
+                            receiver.accept(readDocument(document));
+                            imported++;
+                        } catch (IOException | SecurityException ignored) {}
+                    }
+                }
+            }
+        }
+        return imported;
     }
 
     public boolean isReadable(Uri uri) {

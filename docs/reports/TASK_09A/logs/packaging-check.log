@@ -1,0 +1,2 @@
+normal-debug.apk: zipalign -c -P16 4 PASS
+resolver-debug.apk: zipalign -c -P16 4 PASS

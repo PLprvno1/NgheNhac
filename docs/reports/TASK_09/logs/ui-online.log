@@ -1,0 +1,9 @@
+PASS YouTube Search and visible official IFrame actual PLAYING event
+PASS SoundCloud Search and Widget PLAY_PROGRESS beyond 1 second
+PASS SoundCloud native Pause emits real Widget PAUSE; label returns to Play
+PARTIAL SoundCloud RuntimeError('Timeout; topResumedActivity=ActivityRecord{93961489 u0 com.example.nghenhac/.MainActivity t103}')
+Source search diagnostics --------- beginning of main
+11-29 21:51:28.601 16997 18135 I TavilySearch: GET /usage HTTP 200 free plan verified
+11-29 21:51:30.368 16997 18135 I TavilySearch: POST /search HTTP 200 credits=1 raw=20
+
+DONE online smoke

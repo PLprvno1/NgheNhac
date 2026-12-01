@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/main"
     android:layout_width="match_parent" android:layout_height="match_parent">
     <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
-        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_width="0dp" android:layout_height="52dp" android:background="@color/ds_canvas"
         app:title="@string/app_name" app:logo="@drawable/ic_brand_small" app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
     <androidx.fragment.app.FragmentContainerView android:id="@+id/content"
@@ -12,11 +12,11 @@
         app:layout_constraintTop_toBottomOf="@id/toolbar" app:layout_constraintBottom_toTopOf="@id/mini_player" />
     <LinearLayout android:id="@+id/mini_player" android:layout_width="0dp"
         android:layout_height="wrap_content" android:visibility="gone" android:orientation="vertical"
-        android:layout_marginHorizontal="@dimen/space_8" android:layout_marginBottom="@dimen/space_4"
+        android:layout_marginHorizontal="@dimen/space_12" android:layout_marginBottom="@dimen/space_4"
         android:background="@drawable/mini_panel" app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" app:layout_constraintBottom_toTopOf="@id/bottom_nav">
         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:gravity="center_vertical" android:padding="@dimen/space_8">
+            android:gravity="center_vertical" android:paddingHorizontal="@dimen/space_8" android:paddingVertical="@dimen/space_4">
             <ImageView android:id="@+id/mini_artwork" android:layout_width="@dimen/mini_artwork"
                 android:layout_height="@dimen/mini_artwork" android:importantForAccessibility="no"
                 android:background="@drawable/artwork_mask" android:scaleType="centerCrop"/>
@@ -31,7 +31,7 @@
             </LinearLayout>
             <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/mini_toggle" android:layout_width="@dimen/touch_target"
                 android:layout_height="@dimen/touch_target" android:background="?attr/selectableItemBackgroundBorderless"
-                android:contentDescription="@string/play" app:srcCompat="@drawable/ic_play" app:tint="@color/ds_ink" />
+                android:contentDescription="@string/play" app:srcCompat="@drawable/ic_play" app:tint="@color/ds_accent" />
             <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/mini_next" android:layout_width="@dimen/touch_target"
                 android:layout_height="@dimen/touch_target" android:background="?attr/selectableItemBackgroundBorderless"
                 android:contentDescription="@string/next" app:srcCompat="@drawable/ic_next" app:tint="@color/ds_ink" />
@@ -43,7 +43,9 @@
     </LinearLayout>
     <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/bottom_nav"
         android:layout_width="0dp" android:layout_height="wrap_content" app:labelVisibilityMode="labeled"
-        android:background="@color/ds_panel"
+        android:background="@color/ds_canvas" app:itemIconTint="@color/nav_ink"
+        app:itemTextColor="@color/nav_ink" app:itemActiveIndicatorStyle="@style/Widget.NgheNhac.NavIndicator"
+        app:itemPaddingTop="7dp" app:itemPaddingBottom="7dp"
         app:menu="@menu/bottom_nav" app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

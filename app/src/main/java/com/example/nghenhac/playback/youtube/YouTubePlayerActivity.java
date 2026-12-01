@@ -5,6 +5,7 @@ import com.example.nghenhac.R;
 import com.example.nghenhac.app.MusicApplication;
 import com.example.nghenhac.data.youtube.YouTubePrivacy;
 import com.example.nghenhac.data.youtube.YouTubeSearch;
+import com.example.nghenhac.databinding.RowVideoSessionBinding;
 import com.example.nghenhac.domain.model.MusicTrack;
 import com.example.nghenhac.ui.Ui;
 
@@ -13,6 +14,7 @@ import android.content.Intent;
 import android.graphics.Rect;
 import android.os.Bundle;
 import android.util.Log;
+import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.webkit.WebChromeClient;
@@ -23,10 +25,15 @@ import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.activity.OnBackPressedCallback;
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.view.ViewCompat;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 
 import java.io.IOException;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
 import java.util.UUID;
 import org.json.JSONArray;
@@ -43,6 +50,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
     private TextView status;
     private View playerRoot;
     private String videoId;
+    private com.example.nghenhac.ui.download.OnlineDownloadAction downloadAction;
     private String template;
     private String origin;
     private View fullscreenView;
@@ -53,6 +61,9 @@ public class YouTubePlayerActivity extends AppCompatActivity {
     private boolean playing;
     private VideoSession videoSession;
     private int selected;
+    private RecyclerView sessionList;
+    private SessionRows sessionRows;
+    private final HashSet<Integer> unavailable = new HashSet<>();
 
     private static final class VideoSession {
         final String token = UUID.randomUUID().toString();
@@ -105,6 +116,17 @@ public class YouTubePlayerActivity extends AppCompatActivity {
         toolbar.setNavigationIcon(R.drawable.ic_nav_back);
         toolbar.setNavigationContentDescription(R.string.back);
         toolbar.setNavigationOnClickListener(v -> finish());
+        if (videoSession != null) {
+            sessionList = findViewById(R.id.video_session_list);
+            sessionList.setLayoutManager(new LinearLayoutManager(this));
+            sessionRows = new SessionRows();
+            sessionList.setAdapter(sessionRows);
+            ViewCompat.setAccessibilityHeading(findViewById(R.id.video_session_heading), true);
+            findViewById(R.id.video_session_panel).setVisibility(View.VISIBLE);
+        }
+        downloadAction = new com.example.nghenhac.ui.download.OnlineDownloadAction(this, findViewById(R.id.online_actions),
+                () -> com.example.nghenhac.ui.library.SavedLinks.choose(this, "YOUTUBE", videoId),
+                () -> com.example.nghenhac.ui.download.DownloadUi.share(this, "https://www.youtube.com/watch?v=" + videoId));
         updateSelection(selected);
         findViewById(R.id.video_previous).setOnClickListener(v -> step(-1));
         findViewById(R.id.video_next).setOnClickListener(v -> step(1));
@@ -117,6 +139,21 @@ public class YouTubePlayerActivity extends AppCompatActivity {
             status.setText(getString(R.string.player_error, "HTML"));
         }
         configurePlayer();
+        downloadAction.verifyYouTubeIdentity((expected,done)->{
+            if(!resumed || !iframeReady){done.accept(false);return;}
+            // Official read-only IFrame API; never request a media/stream URL.
+            web.evaluateJavascript("(typeof youtubePlayer !== 'undefined' && youtubePlayer) ? youtubePlayer.getVideoUrl() : null",value->{
+                boolean matches=false;
+                try {
+                    String page=new org.json.JSONArray("["+value+"]").getString(0);
+                    Uri actual=Uri.parse(page);
+                    matches=("www.youtube.com".equals(actual.getHost()) || "youtube.com".equals(actual.getHost()))
+                        && expected.equals(actual.getQueryParameter("v"));
+                }catch(org.json.JSONException | IllegalArgumentException ignored){}
+                if(BuildConfig.DEBUG)Log.i("Task09B","IFRAME_ID_CHECK expected="+expected+" matches="+matches);
+                done.accept(matches);
+            });
+        });
         web.addOnLayoutChangeListener((view, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom) -> {
             if (resumed && fullscreenView == null) loadWhenVisible();
         });
@@ -124,10 +161,16 @@ public class YouTubePlayerActivity extends AppCompatActivity {
             unload();
             loadWhenVisible();
         });
-        findViewById(R.id.open_youtube).setOnClickListener(v ->
-                Ui.openExternal(this, Uri.parse("https://www.youtube.com/watch?v=" + videoId)));
-        findViewById(R.id.player_privacy).setOnClickListener(v ->
-                YouTubePrivacy.show(this, () -> {}, this::finish));
+        toolbar.getMenu().add(R.string.youtube_privacy).setOnMenuItemClickListener(item -> {
+            YouTubePrivacy.show(this, () -> {}, this::finish);
+            return true;
+        });
+        if (com.example.nghenhac.BuildConfig.DEBUG) {
+            toolbar.getMenu().add(R.string.open_youtube).setOnMenuItemClickListener(item -> {
+                Ui.openExternal(this, Uri.parse("https://www.youtube.com/watch?v=" + videoId));
+                return true;
+            });
+        }
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override public void handleOnBackPressed() {
                 if (fullscreenView == null) finish();
@@ -137,6 +180,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
     }
 
     private void updateSelection(int index) {
+        int previous = selected;
         selected = index;
         MusicTrack current = videoSession == null ? null : videoSession.tracks.get(selected);
         if (current != null) videoId = current.key.id;
@@ -148,21 +192,39 @@ public class YouTubePlayerActivity extends AppCompatActivity {
         channelView.setText(channel);
         titleView.setVisibility(title == null ? View.GONE : View.VISIBLE);
         channelView.setVisibility(channel == null ? View.GONE : View.VISIBLE);
-        findViewById(R.id.video_metadata).setVisibility(title == null && channel == null ? View.GONE : View.VISIBLE);
+        downloadAction.update("YOUTUBE:" + videoId);
         if (videoSession == null) return;
         findViewById(R.id.video_session_controls).setVisibility(View.VISIBLE);
         int count = videoSession.tracks.size();
         ((TextView) findViewById(R.id.video_session_position)).setText(getResources()
                 .getQuantityString(R.plurals.youtube_session_position, count, selected + 1, count));
-        findViewById(R.id.video_previous).setEnabled(selected > 0);
-        findViewById(R.id.video_next).setEnabled(selected < videoSession.tracks.size() - 1);
+        findViewById(R.id.video_previous).setEnabled(nextAvailable(-1) >= 0);
+        findViewById(R.id.video_next).setEnabled(nextAvailable(1) >= 0);
+        if (previous != selected) sessionRows.notifyItemChanged(previous);
+        sessionRows.notifyItemChanged(selected);
+        var layout = (LinearLayoutManager) sessionList.getLayoutManager();
+        if (selected < layout.findFirstVisibleItemPosition() || selected > layout.findLastVisibleItemPosition()) {
+            sessionList.scrollToPosition(selected);
+        }
     }
 
     private void step(int delta) {
-        if (videoSession == null || !visibleEnough()) return;
-        int target = selected + delta;
-        if (target < 0 || target >= videoSession.tracks.size()) return;
+        if (videoSession == null) return;
+        selectVideo(nextAvailable(delta));
+    }
+
+    private int nextAvailable(int delta) {
+        for (int i = selected + delta; i >= 0 && i < videoSession.tracks.size(); i += delta) {
+            if (!unavailable.contains(i)) return i;
+        }
+        return -1;
+    }
+
+    private void selectVideo(int target) {
+        if (target < 0 || target >= videoSession.tracks.size() || unavailable.contains(target)
+                || target == selected || !visibleEnough()) return;
         updateSelection(target);
+        status.setText(R.string.player_loading);
         if (iframeReady) {
             web.evaluateJavascript("selectVideo(" + selected + "," + playing + ")", null);
         } else {
@@ -231,6 +293,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
             status.setText(R.string.player_size_error);
         } else if (!loaded) {
             loaded = true;
+            findViewById(R.id.reload_player).setVisibility(View.GONE);
             status.setText(R.string.player_loading);
             JSONArray ids = new JSONArray();
             if (videoSession == null) ids.put(videoId);
@@ -261,6 +324,12 @@ public class YouTubePlayerActivity extends AppCompatActivity {
             }
         }
         playing = "playing".equals(state);
+        if (videoSession != null) {
+            if (("error:100".equals(state) || "error:101".equals(state) || "error:150".equals(state))
+                    && unavailable.add(selected)) updateSelection(selected);
+            if (playing && unavailable.remove(selected)) updateSelection(selected);
+        }
+        findViewById(R.id.reload_player).setVisibility(state.startsWith("error:") ? View.VISIBLE : View.GONE);
         switch (state) {
             case "ready":
                 iframeReady = true;
@@ -299,6 +368,45 @@ public class YouTubePlayerActivity extends AppCompatActivity {
         Log.i("MusicPoc", "YouTube IFrame " + videoId + ": " + state);
     }
 
+    private final class SessionRows extends RecyclerView.Adapter<SessionRow> {
+        @NonNull @Override public SessionRow onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+            return new SessionRow(RowVideoSessionBinding.inflate(LayoutInflater.from(parent.getContext()), parent, false));
+        }
+
+        @Override public void onBindViewHolder(@NonNull SessionRow holder, int position) {
+            var row = holder.row;
+            MusicTrack track = videoSession.tracks.get(position);
+            boolean current = selected == position;
+            boolean disabled = unavailable.contains(position);
+            row.videoRowTitle.setText(getString(R.string.youtube_session_row_index, position + 1,
+                    Ui.or(YouTubePlayerActivity.this, track.title, R.string.track_missing_title)));
+            row.videoRowTitle.setTextColor(getColor(current ? R.color.ds_primary : R.color.ds_ink));
+            row.videoRowChannel.setText(track.artistOrChannel);
+            row.videoRowChannel.setVisibility(track.artistOrChannel == null || track.artistOrChannel.isEmpty()
+                    ? View.GONE : View.VISIBLE);
+            row.videoRowState.setText(disabled ? R.string.youtube_session_unavailable : R.string.youtube_session_current);
+            row.videoRowState.setVisibility(disabled || current ? View.VISIBLE : View.GONE);
+            if (holder.track != track) {
+                holder.track = track;
+                Ui.cover(row.videoRowArtwork, track.artwork, null);
+            }
+            holder.itemView.setSelected(current);
+            holder.itemView.setEnabled(!disabled);
+            holder.itemView.setOnClickListener(disabled ? null : v -> {
+                int index = holder.getBindingAdapterPosition();
+                if (index != RecyclerView.NO_POSITION) selectVideo(index);
+            });
+        }
+
+        @Override public int getItemCount() { return videoSession.tracks.size(); }
+    }
+
+    private static final class SessionRow extends RecyclerView.ViewHolder {
+        final RowVideoSessionBinding row;
+        MusicTrack track;
+        SessionRow(RowVideoSessionBinding row) { super(row.getRoot()); this.row = row; }
+    }
+
     private void leaveFullscreen() {
         if (fullscreenView != null) {
             ((ViewGroup) fullscreenView.getParent()).removeView(fullscreenView);
@@ -314,7 +422,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
         super.onResume();
         resumed = true;
         if (web != null) {
-            MusicApplication.from(this).playback.enterVideo();
+            MusicApplication.from(this).playback.enterEmbeddedPlayback(this, this::unload);
             web.onResume();
             loadWhenVisible();
         }
@@ -327,7 +435,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
             leaveFullscreen();
             unload();
             web.onPause();
-            MusicApplication.from(this).playback.leaveVideo();
+            MusicApplication.from(this).playback.leaveEmbeddedPlayback(this);
         }
         super.onPause();
     }
@@ -335,7 +443,10 @@ public class YouTubePlayerActivity extends AppCompatActivity {
     @Override public void onWindowFocusChanged(boolean focused) {
         super.onWindowFocusChanged(focused);
         if (web == null || !resumed) return;
-        if (focused) loadWhenVisible();
+        if (focused) {
+            MusicApplication.from(this).playback.enterEmbeddedPlayback(this, this::unload);
+            loadWhenVisible();
+        }
         else if (fullscreenView == null) unload();
     }
 

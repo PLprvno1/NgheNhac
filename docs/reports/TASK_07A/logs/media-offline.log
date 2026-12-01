@@ -1,0 +1,16 @@
+Pixel_4 Android API 37 x86_64
+Public CC0 MP3 HTTPS transferred directly; adb reverse list empty.
+Music/NgheNhac/; audio/mpeg; bytes 4028703; duration Android ms 254224.
+SHA256 e0d7b6752bb16a49b6e5291622b2d418d78e78136c68e71972e68d08c1eff7e7; byte identical to origin.
+Offline network default none. MediaSession actual paused positions 1091, 6721 after Home, 12062 after Settings, 19397 after screen off.
+While screen asleep, MediaSession PLAYING and Android media track started.
+Notification Pause button -> PAUSED at 42384ms. Next and Previous returned to downloaded MP3.
+Scanner read MP3/WAV in Music and FLAC in Download. Denied permission retained owned MP3.
+FLAC imported via SAF with denied MediaStore permission. Exactly one visible after regrant; removed synthetic FLAC and rescanned.
+Equalizer 5 bands at -15..+15dB on downloaded MP3.
+Room: 2 actual download listening events totaling 178497ms in this check.
+YouTube IFrame PLAYING, SoundCloud Widget PLAY_PROGRESS. Unsupported taps left download task count unchanged.
+YouTube -> local produced one active USAGE_MEDIA track.
+Recents swipe removed the activity task; foreground MediaSession and AudioTrack remained active.
+Force Stop ended playback; reopened paused same MP3 at 56751 ms.
+

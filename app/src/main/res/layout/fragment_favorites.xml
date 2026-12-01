@@ -1,11 +1,26 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/hero_panel" android:padding="@dimen/space_16">
-        <ImageView android:layout_width="32dp" android:layout_height="32dp" android:importantForAccessibility="no" android:src="@drawable/ic_nav_heart" app:tint="@color/ds_accent"/>
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Screen" android:text="@string/nav_favorites"/>
-        <TextView android:id="@+id/count" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" tools:text="1 bài hát"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/hero_panel" android:gravity="center_vertical" android:padding="@dimen/space_16">
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Display" android:text="@string/nav_favorites" />
+            <TextView android:id="@+id/count" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" tools:text="1 bài hát" />
+        </LinearLayout>
+        <ImageView android:layout_width="48dp" android:layout_height="48dp" android:importantForAccessibility="no" android:src="@drawable/ic_nav_heart" app:tint="@color/ds_accent" />
     </LinearLayout>
-    <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/favorites_empty" android:layout_marginTop="@dimen/space_16"/>
-    <com.google.android.material.button.MaterialButton android:id="@+id/open_library" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/nav_library" style="@style/Widget.NgheNhac.Secondary"/>
-    <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="@dimen/space_8" tools:listitem="@layout/row_track"/>
+    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.NgheNhac.Search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:hint="@string/personal_favorite_search" app:endIconMode="clear_text">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/favorite_query" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <LinearLayout android:id="@+id/favorite_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <com.google.android.material.button.MaterialButton android:id="@+id/play_all" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/personal_play_all" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/shuffle_play" style="@style/Widget.NgheNhac.Secondary" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/space_8" android:text="@string/personal_shuffle_play" />
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/order" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/personal_sort" app:srcCompat="@drawable/ic_sort" />
+    </LinearLayout>
+    <TextView android:id="@+id/no_matches" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/space_12" android:text="@string/personal_no_results" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:visibility="gone" />
+    <LinearLayout android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_24" android:orientation="vertical" android:gravity="center" android:padding="@dimen/space_24" android:background="@drawable/mini_panel">
+        <ImageView android:layout_width="36dp" android:layout_height="36dp" android:importantForAccessibility="no" android:src="@drawable/ic_favorite_outline" app:tint="@color/ds_accent" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_12" android:gravity="center" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/favorites_empty" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/open_library" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:text="@string/nav_library" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/favorite_discover" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/favorite_discover" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="@dimen/space_8" tools:listitem="@layout/row_track" />
 </LinearLayout>

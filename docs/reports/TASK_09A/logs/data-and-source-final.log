@@ -1,0 +1,15 @@
+FINAL TASK09A Room version 3 counts {'android_metadata': 1, 'local_tracks': 22, 'favorites': 1, 'playlists': 2, 'playlist_tracks': 22, 'listening_history': 9, 'playlist_covers': 1, 'listening_events': 81, 'saved_links': 1, 'download_tasks': 10}
+INTEGRITY ok
+CCC OUTPUT state=COMPLETED mime=audio/mpeg bytes=42175542 durationMs=2635920 Room locator empty=true
+MEDIASTORE Row: 0 relative_path=Music/NgheNhac/, _display_name=Lightningtalks [8ada5b3b].mp3, _size=42175542, is_pending=0
+PRESERVED favorites 1 / 1
+PRESERVED playlists 2 / 2
+PRESERVED playlist_tracks 22 / 22
+PRESERVED playlist_covers 1 / 1
+PRESERVED saved_links 1 / 1
+PRESERVED download_tasks 9 / 9
+PRESERVED listening_history 8 / 8
+PRESERVED listening_events 74 / 74
+PROTECTED SOURCE PASS 75 files
+PASS final Developer Tool reuses valid local output before Python; no duplicate job
+PASS final state: app Home/paused, network enabled, font1.0/density440; no adb reverse: ''

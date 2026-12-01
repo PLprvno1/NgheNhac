@@ -2,7 +2,8 @@
 <resources>
     <string-array name="search_sources">
         <item>YouTube</item>
-        <item>Nhạc cục bộ</item>
+        <item>SoundCloud</item>
+        <item>Thiết bị</item>
         <item>Fixture · Dữ liệu mẫu</item>
     </string-array>
     <string-array name="youtube_samples">

@@ -1,0 +1,18 @@
+PASS Light Mode: Settings and Wrapped readable; real data preserved
+PASS System Theme selection and Activity recreation
+PASS Search at 320dp / font 1.3: input, keyboard insets, local results
+PASS Library and Download Manager at 320dp/font 1.3: controls visible
+PASS narrow Settings sections and personalization page
+python : Traceback (most recent call last):
+At line:2 char:1
++ python -X utf8 C:\Users\holon\AppData\Local\NgheNhacBuild\task09\resp ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\responsive09.py", line 46, in <module>
+    main();clickscroll('home_wrapped');by(text='phút');capture('wrapped-320-font13')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\responsive09.py", line 19, in clickscroll
+    raise RuntimeError('Not reachable '+str((resource,text)))
+RuntimeError: Not reachable ('home_wrapped', None)

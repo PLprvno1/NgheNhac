@@ -1,0 +1,20 @@
+<resources>
+    <string name="playback_speed">Tốc độ phát</string>
+    <string name="actual_speed">Tốc độ hiện tại %1$s</string>
+    <string name="speed_description">Tốc độ phát %1$s</string>
+    <string name="speed_reset">Đặt lại 1.0x</string>
+    <string name="skip_back_ten">Tua lùi 10 giây</string>
+    <string name="skip_forward_ten">Tua tới 10 giây</string>
+    <string name="playback_interrupted">Tạm gián đoạn âm thanh</string>
+    <string name="queue_section_current">Đang phát</string>
+    <string name="queue_section_upcoming">Phát tiếp theo</string>
+    <string name="queue_section_wrap">Phát lại sau khi hết hàng đợi</string>
+    <string name="queue_repeat_current_hint">Đang lặp bài hiện tại. Các bài dưới đây vẫn chọn được.</string>
+    <string name="queue_clear_editable_question">Xóa các bài sắp phát trong phần có thể sắp xếp? Bài hiện tại và các bài ở mục phát lại được giữ lại.</string>
+    <string name="queue_upcoming_time">%1$s · %2$s</string>
+    <string name="youtube_session_title">Danh sách video đang phát</string>
+    <string name="youtube_session_current">Video hiện tại</string>
+    <string name="youtube_session_unavailable">Video không khả dụng</string>
+    <string name="youtube_session_row_index">%1$d · %2$s</string>
+    <plurals name="queue_upcoming_count"><item quantity="other">%d bài sắp phát</item></plurals>
+</resources>

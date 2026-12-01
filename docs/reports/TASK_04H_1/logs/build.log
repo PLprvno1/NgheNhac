@@ -1,0 +1,8 @@
+> Task :app:generateReleaseBuildConfig UP-TO-DATE
+> Task :app:testDebugUnitTest UP-TO-DATE
+> Task :app:lintDebug
+> Task :app:assembleDebug
+BUILD SUCCESSFUL in 1s
+15 unit tests, 0 failures.
+Lint: 0 errors, 13 warnings.
+Debug APK contains configured key; release BuildConfig value is empty.

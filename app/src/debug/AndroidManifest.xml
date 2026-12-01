@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:networkSecurityConfig="@xml/streaming_poc_network_security">
+        <activity android:name=".ui.settings.UrlResolverTestActivity" android:exported="false" />
+        <activity android:name=".ui.settings.DeveloperToolsActivity" android:exported="false" />
+        <activity
+            android:name=".playback.soundcloud.SoundCloudPlayerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".playback.nativeaudio.StreamingPocActivity"
+            android:exported="true"
+            android:label="@string/stream_poc_title"
+            android:taskAffinity="${applicationId}.streaming_poc" />
+    </application>
+</manifest>

@@ -1,0 +1,9 @@
+2026-11-28 ICT | Windows | Python 3.14.10 | tool venv yt-dlp 2026.11.23
+Source: media.ccc.de, Lightningtalks, gpn21-6-lightningtalks, Sarah / Entropia / CCC, CC BY 4.0.
+Single CCC extractor, audio-only MP3 format, extract_info(download=False), cache disabled.
+yt-dlp=2026.11.23 extractor=CCC id=12091 title=Lightningtalks
+descriptor MP3 vcodec=none protocol=https duration_s=2635 resolve_ms=1480
+media files created=0, postprocessors=0, JS runtimes=0
+range host=ffmuc.media.ccc.de status=206 MIME=audio/mpeg bytes=1024 range=bytes 0-1023/42175542 elapsed_ms=1316
+Range was requested separately from the selected unsigned CCC CDN address. The response was read in memory.
+YouTube extractor requests=0; Media3 playback runs=0.

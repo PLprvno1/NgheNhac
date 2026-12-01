@@ -12,11 +12,19 @@ public final class Appearance {
     private Appearance() {}
 
     public static int mode(Context context) {
-        return context.getSharedPreferences("appearance", Context.MODE_PRIVATE).getInt("night_mode", SYSTEM);
+        return context.getSharedPreferences("appearance", Context.MODE_PRIVATE).getInt("night_mode", DARK);
     }
 
     public static void select(Context context, int mode) {
         context.getSharedPreferences("appearance", Context.MODE_PRIVATE).edit().putInt("night_mode", mode).apply();
         AppCompatDelegate.setDefaultNightMode(mode);
+    }
+
+    public static boolean dynamicColor(Context context) {
+        return context.getSharedPreferences("appearance", Context.MODE_PRIVATE).getBoolean("dynamic_color", true);
+    }
+
+    public static void setDynamicColor(Context context, boolean enabled) {
+        context.getSharedPreferences("appearance", Context.MODE_PRIVATE).edit().putBoolean("dynamic_color", enabled).apply();
     }
 }

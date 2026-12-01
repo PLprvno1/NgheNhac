@@ -1,16 +1,19 @@
 <resources>
-    <color name="ds_canvas">#F8F6FC</color>
+    <color name="ds_lyric_past">#52645A</color>
+    <color name="ds_canvas">#F3F7F3</color>
     <color name="ds_panel">#FFFFFF</color>
-    <color name="ds_raised">#EEE9F6</color>
-    <color name="ds_primary">#6335BC</color>
+    <color name="ds_raised">#E8F0EA</color>
+    <color name="ds_primary">#12653B</color>
     <color name="ds_on_primary">#FFFFFF</color>
-    <color name="ds_primary_container">#E9DFFE</color>
-    <color name="ds_on_primary_container">#33205B</color>
-    <color name="ds_ink">#191624</color>
-    <color name="ds_muted">#5F566D</color>
-    <color name="ds_accent">#AA1F50</color>
+    <color name="ds_primary_container">#DBF0E1</color>
+    <color name="ds_on_primary_container">#153824</color>
+    <color name="ds_ink">#10231A</color>
+    <color name="ds_muted">#526158</color>
+    <color name="ds_accent">#12653B</color>
+    <color name="ds_line">#C6D2C9</color>
+    <color name="ds_hero">#CDEADB</color>
     <color name="ds_error">#B3261E</color>
     <color name="ds_success">#17773D</color>
-    <color name="ds_logo_base">#281947</color>
-    <color name="ds_logo_mark">#E9DFFF</color>
+    <color name="ds_logo_base">#142C20</color>
+    <color name="ds_logo_mark">#87F3AE</color>
 </resources>

@@ -1,0 +1,15 @@
+Pixel_4 API 37 | AndroidJUnitRunner | 29/11/2026
+Task07AudioToolsTest: PASS (2)
+Task07StatsTest: PASS (1)
+Task05CPlaybackTest: PASS (2)
+Task06MigrationTest: PASS (1)
+OK (6 tests)
+Equalizer READY, 5 bands, gain -1500..1500 mB, BassBoost advertised.
+Visualizer standalone Android AudioFX check: no measurable 220 Hz peak.
+Visualizer integrated: tone 220 Hz -> FFT 215 Hz; tone 1760 Hz -> FFT 1765 Hz.
+Both tones provided waveform peak 16 in signed 8-bit steps.
+Silence, release on Pause and leave, Resume retains position.
+Sleep Timer: 2x wall time, Pause/Resume, natural end with multiple items and Repeat One, Next and switch to embedded.
+Room isolated: qualified plays and checkpoints, interrupted records, legacy exclusion, clear History and normalize artist text on Android.
+Migration 1 to 2: retains legacy rows, order and foreign keys.
+

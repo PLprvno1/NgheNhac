@@ -1,0 +1,21 @@
+
+com.example.nghenhac.data.download.Task09EFinalSourceTest:
+Error in finalDefaultBridgeStillResolvesTheNewLicensedVideo(com.example.nghenhac.data.download.Task09EFinalSourceTest):
+org.junit.ComparisonFailure: expected:<[CANDIDATE]> but was:<[BLOCKED]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.example.nghenhac.data.download.Task09EFinalSourceTest.finalDefaultBridgeStillResolvesTheNewLicensedVideo(Task09EFinalSourceTest.java:26)
+
+
+Time: 0.095
+There was 1 failure:
+1) finalDefaultBridgeStillResolvesTheNewLicensedVideo(com.example.nghenhac.data.download.Task09EFinalSourceTest)
+org.junit.ComparisonFailure: expected:<[CANDIDATE]> but was:<[BLOCKED]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.example.nghenhac.data.download.Task09EFinalSourceTest.finalDefaultBridgeStillResolvesTheNewLicensedVideo(Task09EFinalSourceTest.java:26)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

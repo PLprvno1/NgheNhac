@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/screen_padding">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/personal_add_playlist" android:textAppearance="@style/TextAppearance.NgheNhac.Section"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/create" style="@style/Widget.NgheNhac.Secondary"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8"
+        android:text="@string/personal_create"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/playlists" android:layout_width="match_parent"
+        android:layout_height="240dp" android:clipToPadding="false"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/save" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="@string/personal_save"/>
+</LinearLayout>

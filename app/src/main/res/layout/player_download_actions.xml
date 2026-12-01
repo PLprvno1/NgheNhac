@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_4" android:layout_marginBottom="@dimen/space_8" android:gravity="center_vertical">
+    <com.google.android.material.button.MaterialButton android:id="@+id/bookmark"
+        style="@style/Widget.NgheNhac.Secondary" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/download_bookmark"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/download"
+        style="@style/Widget.NgheNhac.Secondary" android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/space_8"
+        android:minHeight="@dimen/touch_target" android:maxLines="2" android:text="@string/download_mp3"
+        app:icon="@drawable/ic_file_download" app:iconSize="24dp" app:iconGravity="textStart"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/share"
+        style="@style/Widget.NgheNhac.Secondary" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/download_share"/>
+</LinearLayout>

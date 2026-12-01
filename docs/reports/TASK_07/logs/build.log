@@ -1,0 +1,8 @@
+NgheNhac TASK 07 | Gradle debug | Java 17 | Media3 1.11.1
+assembleDebug: PASS
+testDebugUnitTest: PASS | 33 tests, 0 failures, 0 errors, 0 skipped
+lintDebug: PASS | 0 errors, 15 warnings
+assembleDebugAndroidTest: PASS
+BUILD SUCCESSFUL
+git diff --check: exit 0
+

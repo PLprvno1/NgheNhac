@@ -1,0 +1,18 @@
+{
+  "reports": 14,
+  "screenshots": 6,
+  "files": 47,
+  "secret_scan": "PASS",
+  "zip_created": false,
+  "unit": {
+    "tests": 47,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "normal_instrumentation": 8,
+  "optin_instrumentation": 8,
+  "optin_offline_additional": 3,
+  "room_version": 3,
+  "lint_final": "0 errors, 5 warnings"
+}

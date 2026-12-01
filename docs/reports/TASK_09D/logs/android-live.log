@@ -1,0 +1,44 @@
+--------- beginning of main
+11-30 18:45:34.830  3959  3975 I Task09D : OFFLINE_BACKGROUND source=YTDLP_YOUTUBE:vxZL0Fizx-E home=1493->2597 screenOff=2891->3919 notification=true
+11-30 18:45:36.097  3959  3975 I Task09D : REGRESSION youtubeLiveDescriptor=true localMp3=true downloadManagerJournal=true
+11-30 18:45:37.047  3959  3959 I SoundCloudPlayer: oEmbed OK
+11-30 18:45:43.096  3959  3959 I SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-30 18:45:43.286  3959  3959 I SoundCloudPlayer: PLAYLIST index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-30 18:45:43.322  3959  3959 I SoundCloudPlayer: playlist rows=6
+11-30 18:45:43.385  3959  3959 I SoundCloudPlayer: TRACK_CHANGING index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-30 18:45:43.585  3959  3959 I SoundCloudPlayer: TRACK_CHANGING index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-30 18:45:43.600  3959  3959 I SoundCloudPlayer: PLAY index=1 total=6 position=0 duration=236356 published=236356 previewFlag=false
+11-30 18:45:43.988  3959  3975 I Task09D : PLAYLIST_IDENTITY first=https://soundcloud.com/scottbuckley/i-walk-with-ghosts-cc-by second=https://soundcloud.com/scottbuckley/life-in-silico-cc-by staleSelectionRejected=true currentWidgetVerified=true
+11-30 18:45:44.030  3959  3959 I SoundCloudPlayer: widget unmounted
+11-30 18:45:45.797  3959  3959 I SoundCloudPlayer: oEmbed OK
+11-30 18:45:47.652  3959  3959 I SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-30 18:45:47.664  3959  3959 I SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+11-30 18:45:47.687  3959  3959 I SoundCloudPlayer: playlist rows=1
+11-30 18:45:47.804  3959  3959 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+11-30 18:45:47.851  3959  3959 I SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+11-30 18:45:49.735  3959  3959 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=202 duration=346227 published=346227 previewFlag=false
+11-30 18:45:49.737  3959  3959 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=207 duration=346227 published=346227 previewFlag=false
+11-30 18:45:49.753  3959  3959 I SoundCloudPlayer: PLAY index=0 total=1 position=207 duration=346227 published=346227 previewFlag=false
+11-30 18:45:50.399  3959  3959 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=868 duration=346227 published=346227 previewFlag=false
+11-30 18:45:51.365  3959  3959 I Task09D : SC_BEGIN page=https://soundcloud.com/scottbuckley/hiraeth-cc-by generation=5 mappingFallback=false
+11-30 18:45:53.104  3959  3959 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=3487 duration=346227 published=346227 previewFlag=false
+11-30 18:45:54.950  3959  3959 I Task09D : SC_RESULT {"status":"BLOCKED","stage":"SOURCE","code":"UPLOADER_DOWNLOAD_DISABLED","error":"UPLOADER_DOWNLOAD_DISABLED","track":{"id":"838919956","permalink":"https:\/\/soundcloud.com\/scottbuckley\/hiraeth-cc-by","title":"Hiraeth (CC-BY)","creator":"Scott Buckley","license":"cc-by","downloadable":false,"has_downloads_left":false,"policy":"ALLOW","public":true},"requests":[{"route":"PUBLIC_PAGE","method":"GET","status":200,"bytes":82800},{"route":"PUBLIC_JS_CLIENT_ID","method":"GET","status":200,"bytes":2957147},{"route":"TRACK_METADATA","method":"GET","status":200,"bytes":6800}],"warnings":[],"runtime":{"python":"3.13.16","ytdlp":"2026.11.23","original_only":true,"stream_fallback":false,"cookies":false,"account_tokens":false,"client_id_source":"public first-party JS, RAM only"},"elapsed_ms":3574}
+11-30 18:45:55.251  3959  3975 I Task09D : SC_END_TO_END BLOCKED code=UPLOADER_DOWNLOAD_DISABLED newMp3=0 mappingFallback=false
+11-30 18:45:55.280  3959  3959 I SoundCloudPlayer: widget unmounted
+11-30 18:47:08.158  4663  4663 I SoundCloudPlayer: oEmbed OK
+11-30 18:47:11.398  4663  4663 I SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-30 18:47:11.430  4663  4663 I SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=397228 published=397228 previewFlag=false
+11-30 18:47:11.533  4663  4663 I SoundCloudPlayer: playlist rows=1
+11-30 18:47:11.590  4663  4663 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=0 duration=397228 published=397228 previewFlag=false
+11-30 18:47:11.626  4663  4663 I SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=397228 published=397228 previewFlag=false
+11-30 18:47:13.439  4663  4663 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=106 duration=397228 published=397228 previewFlag=false
+11-30 18:47:13.455  4663  4663 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=110 duration=397228 published=397228 previewFlag=false
+11-30 18:47:13.466  4663  4663 I SoundCloudPlayer: PLAY index=0 total=1 position=110 duration=397228 published=397228 previewFlag=false
+11-30 18:47:14.088  4663  4663 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=786 duration=397228 published=397228 previewFlag=false
+11-30 18:47:15.135  4663  4663 I Task09D : SC_BEGIN page=https://soundcloud.com/the80m/the-following generation=5 mappingFallback=false
+11-30 18:47:16.718  4663  4663 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=3484 duration=397228 published=397228 previewFlag=false
+11-30 18:47:19.347  4663  4663 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=6083 duration=397228 published=397228 previewFlag=false
+11-30 18:47:19.721  4663  4663 I Task09D : SC_RESULT {"status":"BLOCKED","stage":"SOURCE","code":"ORIGINAL_REQUIRES_AUTH","error":"ORIGINAL_REQUIRES_AUTH","track":{"id":"343609555","permalink":"https:\/\/soundcloud.com\/the80m\/the-following","title":"The Following","creator":"80M","license":"all-rights-reserved","downloadable":true,"has_downloads_left":true,"policy":"ALLOW","public":true},"requests":[{"route":"PUBLIC_PAGE","method":"GET","status":200,"bytes":82773},{"route":"PUBLIC_JS_CLIENT_ID","method":"GET","status":200,"bytes":2957147},{"route":"TRACK_METADATA","method":"GET","status":200,"bytes":3747},{"route":"ORIGINAL_DOWNLOAD_API","method":"GET","status":401}],"warnings":[],"runtime":{"python":"3.13.16","ytdlp":"2026.11.23","original_only":true,"stream_fallback":false,"cookies":false,"account_tokens":false,"client_id_source":"public first-party JS, RAM only"},"elapsed_ms":3811}
+11-30 18:47:20.220  4663  4676 I Task09D : SC_END_TO_END BLOCKED code=ORIGINAL_REQUIRES_AUTH newMp3=0 mappingFallback=false
+11-30 18:47:20.259  4663  4663 I SoundCloudPlayer: widget unmounted
+11-30 18:51:06.794  5359  5381 I Task09D : DOWNLOAD_MANAGER existingRowsVisible=true sourceKeysUnique=true noNewTransfer=true

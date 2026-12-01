@@ -1,0 +1,9 @@
+PASS local explicit search, native result rows and source selector
+PASS real local playback and Full Player
+PASS Back keeps Search results; Mini Player reflects active track
+PASS Android SubMenu reaches Download Manager
+PASS downloaded/device filters and existing files
+PASS About version, source/privacy descriptions
+PASS fixtures and public sample videos isolated under debug Developer Tools
+PASS Wrapped pages, preview and actual Android chooser
+DONE frontend dark smoke

@@ -54,7 +54,13 @@ public final class OnlineCollectionActivity extends AppCompatActivity {
         binding.collectionSection.setText(channel ? R.string.online_uploads : R.string.online_playlist_videos);
         binding.collectionBrand.getRoot().setContentDescription(getString(R.string.youtube_label));
         binding.collectionBrand.getRoot().setVisibility(View.VISIBLE);
-        binding.collectionExternal.setOnClickListener(v -> Ui.openExternal(this, Uri.parse(summary.url())));
+        binding.collectionBrand.getRoot().setOnClickListener(v -> binding.collectionVideos.scrollToPosition(0));
+        if (com.example.nghenhac.BuildConfig.DEBUG) {
+            binding.collectionToolbar.getMenu().add(R.string.online_open_external).setOnMenuItemClickListener(item -> {
+                Ui.openExternal(this, Uri.parse(summary.url()));
+                return true;
+            });
+        }
         binding.collectionDescription.setOnClickListener(v -> new AlertDialog.Builder(this)
                 .setTitle(shown.title()).setMessage(shown.description())
                 .setPositiveButton(android.R.string.ok, null).show());

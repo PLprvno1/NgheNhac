@@ -1,0 +1,7 @@
+NDK r28c; LAME archive SHA256 3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb.
+Android API 24 target linker binaries; Android app targetSdk 37.
+arm64-v8a: AArch64, libmp3lame.so 259144 bytes, JNI 9064 bytes.
+x86_64: AMD X86-64, libmp3lame.so 276864 bytes, JNI 8648 bytes.
+All ELF PT_LOAD p_align=0x4000. APK zipalign -c -P 16 -v 4: Verification successful.
+Pixel_4 getconf PAGE_SIZE: 4096. ADB reverse list: empty.
+

@@ -1,0 +1,38 @@
+[playlist.log]
+PLAYLIST https://soundcloud.com/project-life-88100663/sets/free-music index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+PLAY_PROGRESS https://soundcloud.com/project-life-88100663/sets/free-music index=0 total=6 position=3491 duration=484180 published=484180 previewFlag=false
+PLAY https://soundcloud.com/project-life-88100663/sets/free-music index=1 total=6 position=282 duration=236356 published=236356 previewFlag=false
+PLAY https://soundcloud.com/project-life-88100663/sets/free-music index=0 total=6 position=5614 duration=484180 published=484180 previewFlag=false
+Widget playlist titles ['I Walk With Ghosts (CC-BY)', 'Life In Silico (CC-BY)', 'This Too Shall Pass (CC-BY)', 'Wistful Rain [Relaxing Piano]', 'Golden Hour (CC-BY)', '6']
+PLAY_PROGRESS https://soundcloud.com/project-life-88100663/sets/free-music index=2 total=6 position=3374 duration=447086 published=447086 previewFlag=false
+FINISH https://soundcloud.com/project-life-88100663/sets/free-music index=2 total=6 position=447105 duration=447086 published=447086 previewFlag=false
+PLAY https://soundcloud.com/project-life-88100663/sets/free-music index=3 total=6 position=274 duration=120033 published=120033 previewFlag=false
+[lifecycle.log]
+READY https://soundcloud.com/den1305/den-co-gai-ban-ben-ft-lynk-lee index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+PLAY_PROGRESS https://soundcloud.com/den1305/den-co-gai-ban-ben-ft-lynk-lee index=0 total=1 position=3567 duration=200690 published=200690 previewFlag=false
+KEYCODE_HOME widget unmounted
+READY https://soundcloud.com/den1305/den-co-gai-ban-ben-ft-lynk-lee index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+PLAY_PROGRESS https://soundcloud.com/den1305/den-co-gai-ban-ben-ft-lynk-lee index=0 total=1 position=3552 duration=200690 published=200690 previewFlag=false
+KEYCODE_SLEEP widget unmounted
+failed https://soundcloud.com/scottbuckley/nghenhac-04f-no-such-track
+input rejected
+offline failed https://soundcloud.com/den1305/den-co-gai-ban-ben-ft-lynk-lee
+retry READY https://soundcloud.com/den1305/den-co-gai-ban-ben-ft-lynk-lee index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+[extra.log]
+Widget getVolume/setVolume True [100, 67]
+Widget play/isPaused True False
+Widget pause/getPosition True [True, 1968.463]
+Widget load callback True LẠ LÙNG - Vũ. (Original)
+Widget ERROR failed https://soundcloud.com/ghostrifter-official/on-my-way
+[preview.log]
+FINISH https://soundcloud.com/hieuthuhai-sc/kh-ng-th-say-live-at-genfest index=0 total=1 position=29753 duration=327027 published=327027 previewFlag=true
+preview UI label: True
+[interop-final.log]
+com.example.nghenhac.Task04FInterop:.
+com.example.nghenhac.Task04CVideoSmoke:.
+Time: 33.577
+OK (2 tests)
+[final-ui.log]
+READY https://soundcloud.com/den1305/den-co-gai-ban-ben-ft-lynk-lee index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+PLAY_PROGRESS https://soundcloud.com/den1305/den-co-gai-ban-ben-ft-lynk-lee index=0 total=1 position=3552 duration=200690 published=200690 previewFlag=false
+Search opened external activity: True

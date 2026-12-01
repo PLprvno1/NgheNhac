@@ -1,0 +1,45 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+    android:background="@drawable/player_backdrop">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" app:title="@string/music_visualizer" app:navigationIcon="@drawable/ic_nav_back"
+        app:navigationContentDescription="@string/back"/>
+    <com.google.android.material.chip.ChipGroup android:id="@+id/modes" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:paddingHorizontal="@dimen/screen_padding"
+        app:singleSelection="true" app:selectionRequired="true"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:layout_marginHorizontal="@dimen/screen_padding" android:background="@drawable/mini_panel">
+        <com.example.nghenhac.ui.player.SessionSignalView android:id="@+id/signal" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:importantForAccessibility="no"/>
+        <ImageView android:id="@+id/artwork" android:layout_width="88dp" android:layout_height="88dp" android:layout_gravity="center"
+            android:background="@drawable/artwork_mask" android:scaleType="centerCrop" android:importantForAccessibility="no"
+            android:visibility="gone"/>
+    </FrameLayout>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:paddingHorizontal="@dimen/screen_padding" android:paddingTop="@dimen/space_8"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Caption"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/permission" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:text="@string/visual_permission_button"
+        android:visibility="gone"/>
+    <TextView android:id="@+id/track_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:paddingHorizontal="@dimen/screen_padding" android:maxLines="1" android:ellipsize="end"
+        android:layout_marginTop="@dimen/space_8" android:textAppearance="@style/TextAppearance.NgheNhac.Section"/>
+    <TextView android:id="@+id/artist" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:paddingHorizontal="@dimen/screen_padding" android:maxLines="1" android:ellipsize="end"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Body"/>
+    <SeekBar android:id="@+id/seek" android:layout_width="match_parent" android:layout_height="@dimen/touch_target"
+        android:layout_marginHorizontal="@dimen/screen_padding" android:contentDescription="@string/audio_seek"
+        android:progressTint="@color/ds_primary" android:thumbTint="@color/ds_primary"/>
+    <TextView android:id="@+id/time" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:textAppearance="@style/TextAppearance.NgheNhac.Caption"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center">
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/previous" style="@style/Widget.NgheNhac.PlayerIcon"
+            android:contentDescription="@string/previous" app:srcCompat="@drawable/ic_previous"/>
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/toggle"
+            android:layout_width="52dp" android:layout_height="52dp" android:layout_marginHorizontal="@dimen/space_12"
+            android:background="@drawable/player_disc" android:contentDescription="@string/play" android:scaleType="centerInside"
+            app:srcCompat="@drawable/ic_play" app:tint="@color/ds_on_primary"/>
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/next" style="@style/Widget.NgheNhac.PlayerIcon"
+            android:contentDescription="@string/next" app:srcCompat="@drawable/ic_next"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+Build: assembleDebug, testDebugUnitTest, lintDebug, assembleDebugAndroidTest all passed.
+Unit: 35 tests, zero failures. Lint: 0 errors, 14 warnings.
+Instrumentation: 5 tests passed (three conversion tests, exact video switching, migration 2 to 3).
+Distinct YouTube IDs switch download capability; unrelated animated video has no mapping.
+YouTube Player action -> verified Wikimedia Ogg -> MP3 -> MediaStore -> offline playback.
+SoundCloud Player action -> Free Music Archive original MP3 -> MediaStore -> local playback.
+Conversion of separate Prelude reached CONVERTING, then COMPLETED in Android Home; output 2576306 bytes.
+Download Manager captured actual PCM conversion at 59% on a separate SAF WAV fixture.
+Device WAV still existed under Music after MP3 published under Music/NgheNhac; 31752132 and 4320929 bytes respectively.
+Converted Fugue continued playing in Android Home without an active default network; MediaSession notification present.
+Equalizer actual 5 bands -15..15 dB. Room v3 recorded 6585 ms for the converted Fugue.
+

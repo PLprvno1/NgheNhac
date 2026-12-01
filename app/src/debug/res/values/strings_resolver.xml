@@ -1,0 +1,21 @@
+<resources>
+    <item name="resolver_runtime" type="id"/><item name="resolver_status" type="id"/>
+    <item name="resolver_check" type="id"/><item name="resolver_resolve" type="id"/>
+    <item name="resolver_cancel" type="id"/><item name="resolver_download" type="id"/>
+    <string name="resolver_tool_title">URL Resolver Test</string>
+    <string name="resolver_tool_scope">Thử nghiệm nội bộ opt-in. Chỉ xử lý bản ghi CCC đã xác minh; không trích xuất YouTube/SoundCloud.</string>
+    <string name="resolver_runtime_idle">Python chưa khởi tạo</string>
+    <string name="resolver_runtime_loading">Đang khởi tạo trên worker…</string>
+    <string name="resolver_runtime_versions">Python %1$s\nyt-dlp %2$s\nHàm thử: 2 + 3 = %3$d</string>
+    <string name="resolver_runtime_error">Không đọc được trạng thái runtime.</string>
+    <string name="resolver_check_runtime">Kiểm tra runtime</string>
+    <string name="resolver_ready">Sẵn sàng kiểm chứng URL trang nội dung.</string>
+    <string name="resolver_resolve">Xác định nguồn CCC</string>
+    <string name="resolver_resolving">Đang xác định nguồn…</string>
+    <string name="resolver_cancelled">Đã hủy; kết quả đến muộn sẽ bị bỏ.</string>
+    <string name="resolver_error">Không hoàn tất: %1$s</string>
+    <string name="resolver_download">Chuyển sang Download Manager</string>
+    <string name="resolver_download_error">Không thể tạo tác vụ tải; hãy thử xác định nguồn lại.</string>
+    <string name="resolver_already_downloaded">Đã có file hợp lệ. Mở Tải xuống để nghe; không chạy resolver lại.</string>
+    <string name="resolver_descriptor">%1$s\n%2$s\nĐịnh dạng: %3$s · Codec: %4$s\nThời lượng: %5$s giây\nCC BY 4.0 · descriptor đã qua kiểm tra Java</string>
+</resources>

@@ -12,8 +12,10 @@ import androidx.core.content.ContextCompat;
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 import androidx.media3.common.C;
+import androidx.media3.common.Format;
 import androidx.media3.common.MediaItem;
 import androidx.media3.common.PlaybackException;
+import androidx.media3.common.PlaybackParameters;
 import androidx.media3.common.Player;
 import androidx.media3.common.util.UnstableApi;
 import androidx.media3.session.MediaController;
@@ -44,7 +46,8 @@ public final class NativePlayback {
     private MediaController controller;
     private boolean ready;
     private int clients;
-    private boolean videoActive;
+    private Object embeddedOwner;
+    private Runnable stopEmbedded;
     private Runnable pauseService;
 
     public NativePlayback(Context context) {
@@ -91,7 +94,7 @@ public final class NativePlayback {
                     if (!accepted) { connectionError(); return; }
                     ready = true;
                     queue.setValue(QueueState.read(connected));
-                    while (!pending.isEmpty() && !videoActive) pending.removeFirst().accept(connected);
+                    while (!pending.isEmpty() && !isEmbeddedPlaybackActive()) pending.removeFirst().accept(connected);
                     publish();
                 });
             } catch (ExecutionException e) {
@@ -127,12 +130,38 @@ public final class NativePlayback {
             items.add(item);
         }
         if (initialIndex < 0) return;
-        int start = initialIndex;
-        withController(player -> {
+        playItems(items, initialIndex);
+    }
+
+    boolean playItems(List<MediaItem> items, int start) {
+        return withController(player -> {
             player.setMediaItems(items, start, C.TIME_UNSET);
             player.prepare();
             player.play();
         });
+    }
+
+    public void playCollection(List<MusicTrack> tracks, int start, boolean shuffled) {
+        List<MediaItem> items = new ArrayList<>();
+        for (MusicTrack track : tracks) {
+            MediaItem item = QueueMedia.fromTrack(track);
+            if (item == null) return;
+            items.add(item);
+        }
+        if (start < 0 || start >= items.size()) return;
+        withController(player -> {
+            player.setShuffleModeEnabled(shuffled);
+            player.setMediaItems(items, start, C.TIME_UNSET);
+            player.prepare();
+            player.play();
+        });
+    }
+
+    public void resumeItem(String mediaId) {
+        if (!isCurrent(mediaId)) return;
+        if (controller.getPlaybackState() == Player.STATE_ENDED) return;
+        if (controller.getPlaybackState() == Player.STATE_IDLE) controller.prepare();
+        controller.play();
     }
 
     public void toggle() {
@@ -151,6 +180,49 @@ public final class NativePlayback {
     }
 
     public void seek(long position) { withController(player -> player.seekTo(position)); }
+
+    public void skipBy(String mediaId, int deltaMs) {
+        if (!isCurrent(mediaId) || !QueueMedia.isLocal(QueueMedia.uri(controller.getCurrentMediaItem()))) return;
+        Bundle args = itemCommand(QueueEdit.SKIP_BY, mediaId);
+        args.putInt(QueueEdit.DELTA, deltaMs);
+        send(controller, args, null);
+    }
+
+    public void setSpeed(String mediaId, float speed) {
+        if (isCurrent(mediaId) && PlaybackControls.SPEEDS.contains(speed)
+                && QueueMedia.isLocal(QueueMedia.uri(controller.getCurrentMediaItem()))
+                && controller.isCommandAvailable(Player.COMMAND_SET_SPEED_AND_PITCH)) {
+            controller.setPlaybackParameters(new PlaybackParameters(speed, 1f));
+        }
+    }
+
+    public long positionInItem(String mediaId) {
+        return isCurrent(mediaId) ? controller.getCurrentPosition() : -1;
+    }
+
+    public boolean seekInItem(String mediaId, long position) {
+        if (!isCurrent(mediaId) || !controller.isCurrentMediaItemSeekable()
+                || controller.getDuration() <= 0 || position >= controller.getDuration()) return false;
+        controller.seekTo(Math.max(0, position));
+        return true;
+    }
+
+    public Format audioFormat(String mediaId) {
+        if (!isCurrent(mediaId)) return null;
+        for (var group : controller.getCurrentTracks().getGroups()) {
+            if (group.getType() != C.TRACK_TYPE_AUDIO) continue;
+            for (int i = 0; i < group.length; i++) {
+                if (group.isTrackSelected(i)) return group.getTrackFormat(i);
+            }
+        }
+        return null;
+    }
+
+    private boolean isCurrent(String mediaId) {
+        if (mediaId == null || controller == null || !ready || isEmbeddedPlaybackActive()) return false;
+        MediaItem current = controller.getCurrentMediaItem();
+        return current != null && current.mediaId.equals(mediaId);
+    }
     public void next() { withController(Player::seekToNextMediaItem); }
     public void previous() { withController(Player::seekToPrevious); }
 
@@ -207,23 +279,41 @@ public final class NativePlayback {
         }, ContextCompat.getMainExecutor(context));
     }
 
-    public void attachService(Runnable service) { this.pauseService = service; }
+    private Runnable serviceSourceChanged;
 
-    public void enterVideo() {
-        videoActive = true;
-        pauseForYouTube();
+    public void attachService(Runnable service, Runnable sourceChanged) {
+        this.pauseService = service;
+        this.serviceSourceChanged = sourceChanged;
     }
 
-    public void pauseForYouTube() {
+    public void enterEmbeddedPlayback(Object owner, Runnable stop) {
+        if (embeddedOwner == owner) return;
+        Runnable previous = stopEmbedded;
+        embeddedOwner = owner;
+        stopEmbedded = stop;
+        if (previous != null) previous.run();
+        if (serviceSourceChanged != null) serviceSourceChanged.run();
+        pauseNativePlayback();
+        if (ready) publish();
+    }
+
+    public void pauseNativePlayback() {
         pending.clear();
         if (pauseService != null) pauseService.run();
     }
 
-    public void leaveVideo() { videoActive = false; }
-    boolean isVideoActive() { return videoActive; }
+    public void leaveEmbeddedPlayback(Object owner) {
+        if (embeddedOwner != owner) return;
+        embeddedOwner = null;
+        stopEmbedded = null;
+        if (serviceSourceChanged != null) serviceSourceChanged.run();
+        if (ready) publish();
+    }
+
+    boolean isEmbeddedPlaybackActive() { return embeddedOwner != null; }
 
     private boolean withController(Consumer<MediaController> action) {
-        if (videoActive) return false;
+        if (isEmbeddedPlaybackActive()) return false;
         if (controller != null && ready) {
             action.accept(controller);
             return true;
@@ -241,19 +331,31 @@ public final class NativePlayback {
         handler.removeCallbacks(tick);
         if (controller == null) return;
         int status = controller.getPlaybackState();
-        boolean present = controller.getCurrentMediaItem() != null;
+        MediaItem item = controller.getCurrentMediaItem();
+        boolean present = item != null;
+        boolean localControls = ready && !isEmbeddedPlaybackActive() && QueueMedia.isLocal(QueueMedia.uri(item));
         boolean seek = controller.isCurrentMediaItemSeekable();
-        state.setValue(new PlaybackState(controller.getCurrentMediaItem(), controller.getCurrentPosition(),
+        state.setValue(new PlaybackState(item, controller.getCurrentPosition(),
                 controller.getDuration(), controller.isPlaying(),
                 controller.getPlayWhenReady() && status != Player.STATE_ENDED,
                 status == Player.STATE_BUFFERING, seek, present && (seek || controller.hasPreviousMediaItem()),
-                controller.hasNextMediaItem(), errorMessage(controller.getPlayerError())));
+                controller.hasNextMediaItem(), errorMessage(controller.getPlayerError()),
+                controller.getPlaybackParameters().speed,
+                localControls && controller.isCommandAvailable(Player.COMMAND_SET_SPEED_AND_PITCH),
+                localControls && seek && controller.isCommandAvailable(Player.COMMAND_SEEK_IN_CURRENT_MEDIA_ITEM),
+                controller.getPlayWhenReady()
+                        && controller.getPlaybackSuppressionReason() != Player.PLAYBACK_SUPPRESSION_REASON_NONE));
         if (controller.isPlaying()) handler.postDelayed(tick, 1000);
     }
 
     private static int errorMessage(PlaybackException error) {
         if (error == null) return 0;
         switch (error.errorCode) {
+            case PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_FAILED:
+            case PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_TIMEOUT:
+                return R.string.audio_network_error;
+            case PlaybackException.ERROR_CODE_IO_BAD_HTTP_STATUS:
+                return R.string.audio_server_error;
             case PlaybackException.ERROR_CODE_IO_FILE_NOT_FOUND:
             case PlaybackException.ERROR_CODE_IO_NO_PERMISSION:
                 return R.string.queue_source_missing;
@@ -271,7 +373,7 @@ public final class NativePlayback {
         notice(R.string.queue_connection_error);
         if (state.getValue() == null) {
             state.setValue(new PlaybackState(null, 0, 0, false, false, false,
-                    false, false, false, R.string.queue_connection_error));
+                    false, false, false, R.string.queue_connection_error, 1f, false, false, false));
         }
         Log.w("NativePlayback", "MediaController unavailable");
     }

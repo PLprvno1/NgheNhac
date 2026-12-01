@@ -1,0 +1,65 @@
+{
+  "status": "CANDIDATE",
+  "stage": "DESCRIPTOR",
+  "video_id": "vxZL0Fizx-E",
+  "generation": 1,
+  "descriptor_meta": {
+    "format": "m4a",
+    "codec": "mp4a.40.5",
+    "license": null,
+    "duration": 116,
+    "first_party": true,
+    "challenge_processed": false,
+    "mapping": false
+  },
+  "warnings": [
+    "[youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  [URL_REMOVED]  for details on installing one"
+  ],
+  "dependencies": {
+    "python": "3.13.16",
+    "ytdlp": "2026.11.23",
+    "yt_dlp_ejs": false,
+    "js_runtimes": {
+      "deno": false,
+      "node": false,
+      "quickjs": false,
+      "qjs": false,
+      "bun": false
+    },
+    "policy": {
+      "player_client": "upstream_default",
+      "player_js_metadata": true,
+      "challenge_solver": false,
+      "public_visitor_header": true,
+      "cookies": false,
+      "po_token": false,
+      "alternate_client_retry": false
+    }
+  },
+  "requests": [
+    {
+      "route": "WATCH",
+      "status": 200,
+      "bytes": 1403615
+    },
+    {
+      "route": "PUBLIC_PLAYER_API",
+      "status": 200,
+      "bytes": 56362,
+      "client_name": "VISIONOS",
+      "playability_status": "OK",
+      "playability_reason": "",
+      "response_video_id": "vxZL0Fizx-E",
+      "formats": 0,
+      "sabr_manifest_present": true,
+      "hls_manifest_present": true,
+      "dash_manifest_present": false,
+      "adaptive_formats": 8,
+      "audio_tracks": 3,
+      "audio_direct_urls": 3,
+      "audio_signature_ciphers": 0,
+      "audio_n_challenges": 0,
+      "audio_drm_entries": 0
+    }
+  ]
+}

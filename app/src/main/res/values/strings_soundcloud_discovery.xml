@@ -1,0 +1,34 @@
+<resources>
+    <string name="sc_source">SoundCloud</string>
+    <string name="sc_discovery_title">Khám phá SoundCloud</string>
+    <string name="sc_share_target">SoundCloud trong NgheNhac</string>
+    <string name="sc_back">Quay lại</string>
+    <string name="sc_catalog_hint">Tìm trong danh mục tuyển chọn</string>
+    <string name="sc_search_source">Tìm trên SoundCloud</string>
+    <string name="sc_link_panel">Nhập liên kết</string>
+    <string name="sc_link_hint">URL công khai của bài hoặc playlist</string>
+    <string name="sc_paste">Dán</string>
+    <string name="sc_load_link">Mở liên kết</string>
+    <string name="sc_bad_link">Hãy dùng URL HTTPS của bài hát hoặc playlist công khai trên SoundCloud.</string>
+    <string name="sc_resolving_link">Đang mở liên kết rút gọn…</string>
+    <string name="sc_short_failed">Liên kết rút gọn chưa mở được. Hãy thử lại hoặc dùng URL đầy đủ của bài hoặc playlist.</string>
+    <string name="sc_no_results">Không tìm thấy mục phù hợp trong danh mục này.</string>
+    <string name="sc_catalog_error">Không đọc được danh mục. Bạn vẫn có thể mở liên kết SoundCloud.</string>
+    <plurals name="sc_catalog_count">
+        <item quantity="other">%d mục tuyển chọn</item>
+    </plurals>
+    <string name="sc_group_all">Tất cả</string>
+    <string name="sc_group_viet">Nhạc Việt</string>
+    <string name="sc_group_world">Quốc tế</string>
+    <string name="sc_group_edm">EDM</string>
+    <string name="sc_group_remix">Remix</string>
+    <string name="sc_group_lofi">Lo-fi</string>
+    <string name="sc_group_chill">Chill</string>
+    <string name="sc_group_indie">Indie</string>
+    <string name="sc_group_playlists">Playlist</string>
+    <string name="sc_catalog_full">Đã thử phát trọn</string>
+    <string name="sc_catalog_preview">Nghe thử</string>
+    <string name="sc_catalog_unknown">Chưa kiểm tra playback</string>
+    <string name="sc_catalog_caption">%1$s · %2$s</string>
+    <string name="sc_catalog_caption_playlist">Playlist · %1$s</string>
+</resources>

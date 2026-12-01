@@ -4,10 +4,7 @@
     <string name="theme_system">Theo hệ thống</string>
     <string name="theme_light">Sáng</string>
     <string name="theme_dark">Tối</string>
-    <string name="settings_library">Mở thư viện nhạc</string>
-    <string name="settings_sources">Nguồn nhạc và quyền riêng tư</string>
     <string name="settings_version">Phiên bản %1$s</string>
-    <string name="settings_stack">Android · Java/XML · Media3</string>
     <string name="playlists_section">Danh sách phát</string>
     <string name="playlist_empty_state">Chưa có danh sách phát.</string>
     <string name="youtube_video_header">Video YouTube</string>

@@ -1,0 +1,6 @@
+2026-11-28 ICT | Pixel_4 API 37 | One UI search: Faded
+11-28 11:18:59.975 I/MusicPoc(12146): YouTube search.list: request #1
+11-28 11:19:00.769 I/MusicPoc(12146): YouTube search.list: HTTP 200 OK elapsedMs=794
+11-28 11:19:00.790 I/MusicPoc(12146): YouTube videos.list: request #1
+11-28 11:19:00.899 I/MusicPoc(12146): YouTube videos.list: HTTP 200 OK elapsedMs=109
+11-28 11:19:00.899 I/MusicPoc(12146): YouTube search parsed results=10

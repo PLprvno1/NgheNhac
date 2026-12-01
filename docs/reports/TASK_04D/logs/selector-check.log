@@ -1,0 +1,11 @@
+2026-11-28 ICT | Java 17 | NewPipe Extractor v0.27.1
+javap checked StreamInfo.getAudioStreams/getDuration, Stream.isUrl/getContent/getFormat/getDeliveryMethod, and AudioStream.getAverageBitrate/getCodec in the pinned JAR.
+Gradle command:
+gradlew.bat --offline --no-configuration-cache -I app/src/debug/tools/newpipe-probe.init.gradle :app:testDebugUnitTest --tests *NewPipeAudioResolverTest
+BUILD SUCCESSFUL. 6 tests, 0 failures, 0 errors, 0 skipped.
+Verified priority AAC-LC/M4A > Opus/WebM > MP3 and fallback within the supplied URI rule.
+Verified adaptive/inline, video-only, insecure, unapproved, wrong-ID, expired, and paid cases.
+Verified descriptor redacts the playback URI in diagnostics.
+Default debug compile: gradlew.bat --offline :app:compileDebugJavaWithJavac, BUILD SUCCESSFUL.
+The test used only in-memory metadata and reserved example.invalid addresses.
+Live YouTube requests: 0. Media downloads: 0. Emulator playback checks: 0.

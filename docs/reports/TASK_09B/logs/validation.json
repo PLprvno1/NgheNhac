@@ -1,0 +1,19 @@
+{
+  "unit": {
+    "tests": 50,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fresh_e2e": "PASS",
+  "reuse_offline": "PASS",
+  "owner_room_version": 3,
+  "owner_data": "all baseline rows and snapshot preserved",
+  "video_id": "vxZL0Fizx-E",
+  "output_bytes": 2783819,
+  "output_bitrate": 192000,
+  "output_duration_ms": 115984,
+  "fresh_test_user": 10,
+  "restored_user": 0,
+  "report_zip": false
+}

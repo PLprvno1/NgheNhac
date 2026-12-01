@@ -12,6 +12,7 @@ import androidx.lifecycle.MutableLiveData;
 
 import com.example.nghenhac.R;
 import com.example.nghenhac.app.MusicApplication;
+import com.example.nghenhac.data.soundcloud.SoundCloudSearchClient;
 import com.example.nghenhac.data.youtube.YouTubeCollection;
 import com.example.nghenhac.data.youtube.YouTubeFailure;
 import com.example.nghenhac.data.youtube.YouTubeOptions;
@@ -33,7 +34,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 public final class SearchViewModel extends AndroidViewModel {
-    public enum Source { YOUTUBE, LOCAL, FIXTURE }
+    public enum Source { YOUTUBE, SOUNDCLOUD, LOCAL, FIXTURE }
 
     public static final class State {
         private final List<MusicTrack> tracks;
@@ -44,8 +45,15 @@ public final class SearchViewModel extends AndroidViewModel {
         private final boolean retry;
         private final String error;
         private final String nextToken;
+        private final List<SoundCloudSearchClient.Result> soundCloud;
 
         public State(List<MusicTrack> tracks, List<YouTubeCollection> collections, boolean loading, boolean searched, boolean partial, boolean retry, String error, String nextToken) {
+            this(tracks, collections, loading, searched, partial, retry, error, nextToken, List.of());
+        }
+
+        private State(List<MusicTrack> tracks, List<YouTubeCollection> collections, boolean loading,
+                      boolean searched, boolean partial, boolean retry, String error, String nextToken,
+                      List<SoundCloudSearchClient.Result> soundCloud) {
             this.tracks = tracks;
             this.collections = collections;
             this.loading = loading;
@@ -54,6 +62,7 @@ public final class SearchViewModel extends AndroidViewModel {
             this.retry = retry;
             this.error = error;
             this.nextToken = nextToken;
+            this.soundCloud = soundCloud;
         }
 
         public List<MusicTrack> tracks() { return tracks; }
@@ -64,8 +73,9 @@ public final class SearchViewModel extends AndroidViewModel {
         public boolean retry() { return retry; }
         public String error() { return error; }
         public String nextToken() { return nextToken; }
+        public List<SoundCloudSearchClient.Result> soundCloud() { return soundCloud; }
 
-        int count() { return tracks.size() + collections.size(); }
+        int count() { return tracks.size() + collections.size() + soundCloud.size(); }
     }
 
     private final MusicApplication app;
@@ -73,12 +83,15 @@ public final class SearchViewModel extends AndroidViewModel {
     private final MutableLiveData<State> state = new MutableLiveData<>(initial());
     private final MutableLiveData<List<String>> history = new MutableLiveData<>();
     private final Handler main = new Handler(Looper.getMainLooper());
+    private final SoundCloudSearchClient soundCloud = new SoundCloudSearchClient();
     private CancellationSignal active;
     private String lastQuery = "";
     private String retryToken;
-    private Source source = Source.YOUTUBE;
+    private Source source = com.example.nghenhac.BuildConfig.DEBUG?Source.SOUNDCLOUD:Source.YOUTUBE;
     private YouTubeOptions options = YouTubeOptions.DEFAULT;
     private LibraryViewModel.Sort localSort = LibraryViewModel.Sort.TITLE;
+    private State retainedSoundCloud = initial();
+    private String retainedSoundCloudQuery = "";
 
     public SearchViewModel(@NonNull Application application) {
         super(application);
@@ -95,8 +108,23 @@ public final class SearchViewModel extends AndroidViewModel {
 
     void source(Source selection) {
         if (source == selection) return;
+        if (source == Source.SOUNDCLOUD && !state.getValue().loading()) {
+            retainedSoundCloud = state.getValue();
+            retainedSoundCloudQuery = lastQuery;
+        }
         source = selection;
-        clear();
+        if (source == Source.SOUNDCLOUD) {
+            cancel();
+            lastQuery = retainedSoundCloudQuery;
+            retryToken = null;
+            state.setValue(retainedSoundCloud);
+        } else {
+            clear();
+        }
+    }
+
+    void editSoundCloudQuery(String text) {
+        if (!lastQuery.isEmpty() && !text.trim().equals(lastQuery)) clear();
     }
 
     void options(YouTubeOptions selection) {
@@ -178,6 +206,10 @@ public final class SearchViewModel extends AndroidViewModel {
                 previous.partial(), false, null, previous.nextToken()));
         CancellationSignal signal = new CancellationSignal();
         active = signal;
+        if (selected == Source.SOUNDCLOUD) {
+            worker.execute(() -> searchSoundCloud(query, signal));
+            return;
+        }
         worker.execute(() -> {
             try {
                 if (selected == Source.YOUTUBE) YouTubeFailure.checkAccess(app);
@@ -206,6 +238,45 @@ public final class SearchViewModel extends AndroidViewModel {
                 });
             }
         });
+    }
+
+    private void searchSoundCloud(String query, CancellationSignal signal) {
+        try {
+            var result = soundCloud.search(query, signal);
+            main.post(() -> {
+                if (active == signal) state.setValue(soundCloudResults(result));
+            });
+            var enriched = soundCloud.enrich(query, result, signal);
+            main.post(() -> {
+                if (active != signal) return;
+                active = null;
+                if (!result.equals(enriched)) state.setValue(soundCloudResults(enriched));
+            });
+        } catch (SoundCloudSearchClient.Failure error) {
+            main.post(() -> {
+                if (active != signal) return;
+                active = null;
+                int message = switch (error.code) {
+                    case "API_KEY_MISSING" -> R.string.sc_search_missing_key;
+                    case "API_KEY_INVALID" -> R.string.sc_search_invalid_key;
+                    case "QUOTA_EXCEEDED" -> R.string.sc_search_quota;
+                    case "RATE_LIMITED" -> R.string.sc_search_rate_limit;
+                    case "FREE_PLAN_REQUIRED" -> R.string.sc_search_free_plan;
+                    case "TIMEOUT" -> R.string.sc_search_timeout;
+                    case "NETWORK_ERROR" -> R.string.sc_search_network;
+                    case "INVALID_RESULT" -> R.string.sc_search_invalid_result;
+                    case "INVALID_QUERY" -> R.string.sc_search_invalid_query;
+                    default -> R.string.sc_search_network;
+                };
+                boolean retry = message != R.string.sc_search_quota && message != R.string.sc_search_invalid_query
+                        && message != R.string.sc_search_free_plan;
+                fail(initial(), app.getString(message), retry);
+            });
+        }
+    }
+
+    private static State soundCloudResults(List<SoundCloudSearchClient.Result> rows) {
+        return new State(List.of(), List.of(), false, true, false, false, null, null, rows);
     }
 
     private State fetch(Source selected, YouTubeOptions filters, String query, String token,

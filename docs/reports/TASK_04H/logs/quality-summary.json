@@ -1,0 +1,582 @@
+[
+  {
+    "query": "Nơi Này Có Anh",
+    "http": 200,
+    "ms": 2796,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 18,
+      "playlists": 0,
+      "duplicates": 0,
+      "invalid": 2,
+      "no_keyword_overlap": 0
+    },
+    "below_token_threshold": 0,
+    "outside_catalog": 18,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/dat-tran-387371976/n-i-n-y-c-anh-s-n-t-ng-mtp",
+        "title": "Nơi Này Có Anh - Sơn Tùng MTP - Uncle Toni Remix ( Nhạc Giải Trí Free DownLoad )",
+        "uploader": "Uncle Toni - Toni Deep",
+        "type": "track",
+        "version": "remix",
+        "score": 0.55805606
+      },
+      {
+        "permalink": "https://soundcloud.com/vanhung-470082987/s-m-mu-n-th-x-n-i-n-y-c-anh",
+        "title": "Sớm Muộn Thì x Nơi Này Có Anh (Neyunoo Remix)",
+        "uploader": "VanHung",
+        "type": "track",
+        "version": "remix",
+        "score": 0.5512718
+      },
+      {
+        "permalink": "https://soundcloud.com/neyunoo7/anh-trai-say-hi-son-tung-mtp-som-muon-thi-x-noi-nay-co-anh-neyunoo-remix",
+        "title": "Sơn Tùng MTP | Sớm Muộn Thì x Nơi Này Có Anh (Neyunoo Remix) ...",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.54410505
+      },
+      {
+        "permalink": "https://soundcloud.com/ngle26122008/mashup-phonecert-x-track-06-x",
+        "title": "Mashup Phonecert x Track 06 x Nơi Này Có Anh Remix - thảo lyn Remix",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.5433176
+      },
+      {
+        "permalink": "https://soundcloud.com/nguyen_thao_anh2k/ch-ch-t-x-n-i-n-y-c-anh-drill",
+        "title": "Chờ Chút x Nơi Này Có Anh drill",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.54234827
+      }
+    ]
+  },
+  {
+    "query": "Sơn Tùng M-TP",
+    "http": 200,
+    "ms": 1157,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 12,
+      "playlists": 0,
+      "duplicates": 0,
+      "invalid": 8,
+      "no_keyword_overlap": 0
+    },
+    "below_token_threshold": 5,
+    "outside_catalog": 12,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/user-167787390/there-no-one-at-all-another",
+        "title": "sơn tùng m-tp | there's no one at all (another version)",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.6380463
+      },
+      {
+        "permalink": "https://soundcloud.com/user-657066387/making-my-way-s-n-t-ng-m-tp-1",
+        "title": "Making My Way - Sơn Tùng M-TP,Nhạc Hot Tik Tok 2023 (Japan ...",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.6145097
+      },
+      {
+        "permalink": "https://soundcloud.com/dj-dat-ninetyeight/live-set-10-nonstop-vi-t-mix-s",
+        "title": "Nonstop Việt Mix 2026 - Sơn Tùng M-TP Collection - BIllyD",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.59608054
+      },
+      {
+        "permalink": "https://soundcloud.com/rmrwqa0lwmgl/son-tung-mtp-dizz-hoang-ke",
+        "title": "Kết Liễu Một Con Gà - Sơn Tùng M-TP ft. Mr D, Mr Ben (diss Hoàng ...",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.5876473
+      },
+      {
+        "permalink": "https://soundcloud.com/rmrwqa0lwmgl/con-cho-hai-mat-son-tung-mtp-x-mr-d",
+        "title": "Con chó hai mặt - Sơn Tùng M-TP ft Mr.D",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.5794004
+      }
+    ]
+  },
+  {
+    "query": "Chúng Ta Của Hiện Tại",
+    "http": 200,
+    "ms": 1125,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 19,
+      "playlists": 0,
+      "duplicates": 0,
+      "invalid": 1,
+      "no_keyword_overlap": 0
+    },
+    "below_token_threshold": 1,
+    "outside_catalog": 19,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/vietlv/chung-ta-cua-hien-tai-son-tung-mtp-live",
+        "title": "Chúng Ta Của Hiện Tại | Sơn Tùng M-TP | Live Stage Version",
+        "uploader": "",
+        "type": "track",
+        "version": "live",
+        "score": 0.6266955
+      },
+      {
+        "permalink": "https://soundcloud.com/itspapie/chung-ta-cua-hien-tai-son-tung-mtp-chinese-cover-hoang-mai-x-superchinese",
+        "title": "Chúng Ta Của Hiện Tại - Sơn Tùng MTP 现在的我们(Chinese Cover ...",
+        "uploader": "",
+        "type": "track",
+        "version": "cover",
+        "score": 0.6097566
+      },
+      {
+        "permalink": "https://soundcloud.com/thanhvuofficial/chung-ta-cua-hien-tai-son-tung-m-tp-ft-thanh-vu",
+        "title": "CHÚNG TA CỦA HIỆN TẠI - SƠN TÙNG M-TP ft. THÀNH VŨ",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.60474914
+      },
+      {
+        "permalink": "https://soundcloud.com/tr-n-ph-c-325199282/intro-chung-ta-cua-hien-tai-karaoke-ver",
+        "title": "intro + chúng ta của hiện tại - sơn tùng m-tp - karaoke ver.",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.6010668
+      },
+      {
+        "permalink": "https://soundcloud.com/vadaihiep/chung-ta-cua-hien-tai-beat-chuan-son-tung-mtp",
+        "title": "Chúng ta của hiện tại (Beat chuẩn) - Sơn Tùng MTP",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.58296597
+      }
+    ]
+  },
+  {
+    "query": "HIEUTHUHAI",
+    "http": 200,
+    "ms": 1141,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 15,
+      "playlists": 0,
+      "duplicates": 0,
+      "invalid": 5,
+      "no_keyword_overlap": 1
+    },
+    "below_token_threshold": 1,
+    "outside_catalog": 15,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/hieuthuhai/embietma",
+        "title": "HIEUTHUHAI x \"KNG\" - EMBIETMA (prod.",
+        "uploader": "GC)",
+        "type": "track",
+        "version": "",
+        "score": 0.50073576
+      },
+      {
+        "permalink": "https://soundcloud.com/bati12365/hieuthuhai-don-quijote-ft",
+        "title": "HIEUTHUHAI - Don Quijote ft. HURRYKNG (Prod.",
+        "uploader": "NIMBIA)",
+        "type": "track",
+        "version": "",
+        "score": 0.5102143
+      },
+      {
+        "permalink": "https://soundcloud.com/kallawpie/goin-up-kallawpie-x-hieuthuhai",
+        "title": "Listen to GOIN' UP - KallawPie x HIEUTHUHAI ( Prod by Blanq ...",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.4941142
+      },
+      {
+        "permalink": "https://soundcloud.com/djbonize_official3112/trinh-hieuthuhai-bonize",
+        "title": "TRÌNH - HIEUTHUHAI (BONIZE MIXMASH EDIT)",
+        "uploader": "BONIZE",
+        "type": "track",
+        "version": "",
+        "score": 0.48559967
+      },
+      {
+        "permalink": "https://soundcloud.com/jinxftremusic/ngaongo",
+        "title": "HIEUTHUHAI, Atus, Jsol, Erik - NGÁO NGƠ (ft. Orange) (Jinx FTRE Remix) (BUY = FREE DL)",
+        "uploader": "Jinx FTRE",
+        "type": "track",
+        "version": "remix",
+        "score": 0.4832369
+      }
+    ]
+  },
+  {
+    "query": "Đen Vâu",
+    "http": 200,
+    "ms": 1109,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 10,
+      "playlists": 3,
+      "duplicates": 0,
+      "invalid": 7,
+      "no_keyword_overlap": 1
+    },
+    "below_token_threshold": 4,
+    "outside_catalog": 13,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/user-683561081/so-ng-gio-so-n-tu-ng-mtp-en-va",
+        "title": "SÓNG GIÓ | SƠN TÙNG MTP - ĐEN VÂU (AI)",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.48879433
+      },
+      {
+        "permalink": "https://soundcloud.com/b-h-b-802989526/full-track-nha-c-en-va-u-remix",
+        "title": "FULL TRACK NHẠC ĐEN VÂU REMIX CỰC CHILL ...",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.4869262
+      },
+      {
+        "permalink": "https://soundcloud.com/user-129910178/let-me-feel-you-x-den-vau-htune-remaster-123",
+        "title": "Let Me Feel You X Đen Vâu - HTune Remix by HTune ...",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.48597327
+      },
+      {
+        "permalink": "https://soundcloud.com/hiwatts/den-vau-phuong-dao-loi-nho-hiwatts-remix",
+        "title": "Listen to Đen Vâu & Phương Đào - Lối Nhỏ (Hiwatts Remix) by ...",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.47590974
+      },
+      {
+        "permalink": "https://soundcloud.com/vux0501/gieo-que-vux-remix-hoang-thuy-linh-x-den-vau",
+        "title": "gieo quẻ (vux remix) - hoàng thùy linh x đen vâu",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.40174648
+      }
+    ]
+  },
+  {
+    "query": "Vũ Lạ Lùng",
+    "http": 200,
+    "ms": 1297,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 16,
+      "playlists": 0,
+      "duplicates": 1,
+      "invalid": 3,
+      "no_keyword_overlap": 0
+    },
+    "below_token_threshold": 0,
+    "outside_catalog": 15,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/decabrodamusicvietnam/vu-la-lung-lador-x-duki-remix",
+        "title": "Vũ. - Lạ Lùng (Lador x Duki Remix)",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.63883525
+      },
+      {
+        "permalink": "https://soundcloud.com/huyruoi/live-session-21062021-vu-la-lung-smooth-jazz-cover",
+        "title": "[Live Session 21.06.2021] Vũ. - Lạ Lùng | Smooth Jazz ...",
+        "uploader": "",
+        "type": "track",
+        "version": "live",
+        "score": 0.60235405
+      },
+      {
+        "permalink": "https://soundcloud.com/tien-nguyen-227/vu-la-lung-lador-x-duki-remix",
+        "title": "Vũ. - Lạ Lùng (Lador X Duki Remix ) by Nguyen Lador ...",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.56937385
+      },
+      {
+        "permalink": "https://soundcloud.com/capuchino2898/vu-la-lung",
+        "title": "Vũ. - Lạ lùng (Guitar ver) by LeO | Listen online for free on ...",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.5262819
+      },
+      {
+        "permalink": "https://soundcloud.com/namart/la-lung-vu-acoustic-cover",
+        "title": "Lạ lùng (Vũ)- Acoustic Cover - Nam Art",
+        "uploader": "",
+        "type": "track",
+        "version": "cover",
+        "score": 0.6327297
+      }
+    ]
+  },
+  {
+    "query": "Alan Walker Faded",
+    "http": 200,
+    "ms": 1110,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 18,
+      "playlists": 1,
+      "duplicates": 0,
+      "invalid": 1,
+      "no_keyword_overlap": 1
+    },
+    "below_token_threshold": 0,
+    "outside_catalog": 19,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/r3z-musicc/alan-walker-faded",
+        "title": "Alan Walker - Faded",
+        "uploader": "R3Z Music",
+        "type": "track",
+        "version": "",
+        "score": 0.64556694
+      },
+      {
+        "permalink": "https://soundcloud.com/kevinkitchen/faded-kevin-kitchen-remix",
+        "title": "Alan Walker - Faded (Kevin Kitchen Remix)",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.68815416
+      },
+      {
+        "permalink": "https://soundcloud.com/sheshizm2/alan-walker-faded-original-copy",
+        "title": "Alan Walker - Faded || ( Medium Quality )",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.6779006
+      },
+      {
+        "permalink": "https://soundcloud.com/basswarcaox/alan-walker-faded-basswar-caox-hardstyle-remix",
+        "title": "Alan Walker - Faded (BassWar & CaoX Hardstyle Remix)",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.6515766
+      },
+      {
+        "permalink": "https://soundcloud.com/vvnzquan/alan-walker-faded-vvn-xan-remix",
+        "title": "Alan Walker - Faded (VVN & XAN Remix)",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.6467949
+      }
+    ]
+  },
+  {
+    "query": "Marshmello Happier",
+    "http": 200,
+    "ms": 3703,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 13,
+      "playlists": 0,
+      "duplicates": 1,
+      "invalid": 6,
+      "no_keyword_overlap": 0
+    },
+    "below_token_threshold": 1,
+    "outside_catalog": 12,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/tdbnks/happier-td-bnk-flip",
+        "title": "Marshmello - Happier (feat. Bastille) [TD BNK$ FLIP]",
+        "uploader": "TD BNK$",
+        "type": "track",
+        "version": "",
+        "score": 0.6930576
+      },
+      {
+        "permalink": "https://soundcloud.com/parkersvault/marshmello-happier-ft-bastille-parker-remix",
+        "title": "Marshmello - Happier (ft. Bastille) [Parker Remix]",
+        "uploader": "ParkersVault",
+        "type": "track",
+        "version": "remix",
+        "score": 0.6658453
+      },
+      {
+        "permalink": "https://soundcloud.com/k-391/marshmello-bastille-happier-k-391-remix",
+        "title": "Marshmello & Bastille - Happier (K-391 Remix)",
+        "uploader": "K-391",
+        "type": "track",
+        "version": "remix",
+        "score": 0.7089184
+      },
+      {
+        "permalink": "https://soundcloud.com/marshmellomusic/happier-ft-bastille",
+        "title": "Happier (ft. Bastille)",
+        "uploader": "marshmello",
+        "type": "track",
+        "version": "",
+        "score": 0.6978149
+      },
+      {
+        "permalink": "https://soundcloud.com/walialeemmusic/marshmello-ft-bastille-happier-wali-aleem-remix",
+        "title": "Marshmello Ft. Bastille - Happier (Wali Aleem Remix)",
+        "uploader": "wali aleem",
+        "type": "track",
+        "version": "remix",
+        "score": 0.69357675
+      }
+    ]
+  },
+  {
+    "query": "Taylor Swift",
+    "http": 200,
+    "ms": 1156,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 11,
+      "playlists": 2,
+      "duplicates": 0,
+      "invalid": 7,
+      "no_keyword_overlap": 0
+    },
+    "below_token_threshold": 0,
+    "outside_catalog": 13,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/bemyfiasco/taylorswift",
+        "title": "Taylor Swift",
+        "uploader": "BeMyFiasco",
+        "type": "track",
+        "version": "",
+        "score": 0.36003888
+      },
+      {
+        "permalink": "https://soundcloud.com/user21489332/sets/taylor-swift",
+        "title": "Taylor Swift",
+        "uploader": "",
+        "type": "playlist",
+        "version": "",
+        "score": 0.37828684
+      },
+      {
+        "permalink": "https://soundcloud.com/deniz-ahin-843618577/taylor-swift-i-did-something",
+        "title": "Taylor Swift - I Did Something Bad Live at Reputation Tour",
+        "uploader": "",
+        "type": "track",
+        "version": "live",
+        "score": 0.42387533
+      },
+      {
+        "permalink": "https://soundcloud.com/justdesti-el/you-are-in-love-taylor-swift",
+        "title": "You are in love- Taylor Swift (1989) Live Acoustic cover",
+        "uploader": "",
+        "type": "track",
+        "version": "cover",
+        "score": 0.40721554
+      },
+      {
+        "permalink": "https://soundcloud.com/morvaofficialmusic/taylor-swift-i-knew-it-i-knew",
+        "title": "Taylor Swift - I Knew It, I Knew You (Morva Remix) [From Toy Story 5]",
+        "uploader": "",
+        "type": "track",
+        "version": "remix",
+        "score": 0.39484245
+      }
+    ]
+  },
+  {
+    "query": "Lo-fi Chill",
+    "http": 200,
+    "ms": 1437,
+    "credits": 1,
+    "stats": {
+      "raw": 20,
+      "tracks": 10,
+      "playlists": 6,
+      "duplicates": 1,
+      "invalid": 3,
+      "no_keyword_overlap": 4
+    },
+    "below_token_threshold": 9,
+    "outside_catalog": 16,
+    "top5": [
+      {
+        "permalink": "https://soundcloud.com/blacklbeatz/lull",
+        "title": "lo-fi chill hop guitar type beat | relaxing smooth study instrumental free 2025",
+        "uploader": "",
+        "type": "track",
+        "version": "instrumental",
+        "score": 0.5925487
+      },
+      {
+        "permalink": "https://soundcloud.com/blacklbeatz/cute-slowed",
+        "title": "lo fi chill hop guitar type beat | relaxing smooth study instrumental free 2025",
+        "uploader": "",
+        "type": "track",
+        "version": "instrumental",
+        "score": 0.5792219
+      },
+      {
+        "permalink": "https://soundcloud.com/blacklbeatz/cute",
+        "title": "lo fi chill hop guitar type beat | relaxing smooth study instrumental free 2026",
+        "uploader": "",
+        "type": "track",
+        "version": "instrumental",
+        "score": 0.57767403
+      },
+      {
+        "permalink": "https://soundcloud.com/lofi_girl/moments-i-forgot",
+        "title": "Listen to moments i forgot by Lofi Girl in LO-FI CHILL playlist online for free on ...",
+        "uploader": "",
+        "type": "track",
+        "version": "",
+        "score": 0.52223265
+      },
+      {
+        "permalink": "https://soundcloud.com/user524571521/sets/lo-fi-nights-lofi-chill-beats",
+        "title": "LO-FI NIGHTS | lofi chill beats | lofi-hip hop beats to study to",
+        "uploader": "",
+        "type": "playlist",
+        "version": "",
+        "score": 0.5440142
+      }
+    ]
+  }
+]

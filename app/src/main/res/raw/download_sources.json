@@ -1,0 +1,45 @@
+[
+  {
+    "key": "LICENSED:bwv846",
+    "title": "Bach · Prelude and Fugue BWV 846",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ac/JS_Bach_-_Well_Tempered_Clavier_-_Prelude_in_Fugue_No.1_in_C_major.ogg/JS_Bach_-_Well_Tempered_Clavier_-_Prelude_in_Fugue_No.1_in_C_major.ogg.mp3",
+    "format": "MP3",
+    "artist": "",
+    "rights": "CC0 1.0",
+    "attribution": "Musopen · Wikimedia Commons",
+    "licenseSource": "https://commons.wikimedia.org/wiki/File:JS_Bach_-_Well_Tempered_Clavier_-_Prelude_in_Fugue_No.1_in_C_major.ogg"
+  },
+  {
+    "key": "YOUTUBE:vxZL0Fizx-E",
+    "title": "Fugue No. 2 in C minor, BWV 847",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier%2C_Book_1_-_04_Fugue_No._2_in_C_minor%2C_BWV_847.ogg",
+    "format": "OGG",
+    "artist": "Kimiko Ishizaka",
+    "rights": "CC0 1.0",
+    "attribution": "Open Well-Tempered Clavier · Wikimedia Commons",
+    "licenseSource": "https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_04_Fugue_No._2_in_C_minor,_BWV_847.ogg",
+    "sha1": "b80b0ba0ea6fe440b900975790d9610df657526b"
+  },
+  {
+    "key": "LICENSED:kimiko-bwv847-prelude",
+    "title": "Prelude No. 2 in C minor, BWV 847",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier%2C_Book_1_-_03_Prelude_No._2_in_C_minor%2C_BWV_847.ogg",
+    "format": "OGG",
+    "artist": "Kimiko Ishizaka",
+    "rights": "CC0 1.0",
+    "attribution": "Open Well-Tempered Clavier · Wikimedia Commons",
+    "licenseSource": "https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_03_Prelude_No._2_in_C_minor,_BWV_847.ogg",
+    "sha1": "6fd2c4a59835db7aea43f8d207c4c68044a2e1e8"
+  },
+  {
+    "key": "SOUNDCLOUD:https://soundcloud.com/open-goldberg/kimiko-ishizaka-goldberg-12",
+    "title": "Goldberg Variations · Variatio 7",
+    "url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/Kimiko_Ishizaka/The_Open_Goldberg_Variations/Kimiko_Ishizaka_-_08_-_Variatio_7_a_1_ovvero_2_Clav.mp3",
+    "format": "MP3",
+    "artist": "Kimiko Ishizaka",
+    "rights": "CC0 1.0",
+    "attribution": "Open Goldberg Variations · Free Music Archive",
+    "licenseSource": "https://freemusicarchive.org/music/Kimiko_Ishizaka/The_Open_Goldberg_Variations/KIMIKO_ISHIZAKA_-_Goldberg_Variations_BWV_988_-_08_-_Variatio_7_a_1_ovvero_2_Clav__44k-24b/",
+    "sha1": "352be7f09ad707dac16e3a4412b020901825cea0"
+  }
+]

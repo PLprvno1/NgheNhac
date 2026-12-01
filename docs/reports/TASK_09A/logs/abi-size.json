@@ -1,0 +1,324 @@
+{
+  "before": {
+    "apk_bytes": 13275994,
+    "jni": [
+      {
+        "name": "lib/arm64-v8a/libmp3lame.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 259144
+      },
+      {
+        "name": "lib/arm64-v8a/libnghenhac_encoder.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 9064
+      },
+      {
+        "name": "lib/x86_64/libmp3lame.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 276864
+      },
+      {
+        "name": "lib/x86_64/libnghenhac_encoder.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 8648
+      }
+    ],
+    "python_assets": 0
+  },
+  "normal": {
+    "apk_bytes": 12581326,
+    "jni": [
+      {
+        "name": "lib/arm64-v8a/libmp3lame.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 259144
+      },
+      {
+        "name": "lib/arm64-v8a/libnghenhac_encoder.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 9064
+      },
+      {
+        "name": "lib/x86_64/libmp3lame.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 276864
+      },
+      {
+        "name": "lib/x86_64/libnghenhac_encoder.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 8648
+      }
+    ],
+    "python_assets": 0
+  },
+  "optin": {
+    "apk_bytes": 54696427,
+    "jni": [
+      {
+        "name": "lib/arm64-v8a/libchaquopy_java.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 156744
+      },
+      {
+        "name": "lib/arm64-v8a/libcrypto_chaquopy.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384
+        ],
+        "bytes": 3784
+      },
+      {
+        "name": "lib/arm64-v8a/libcrypto_python.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 4544368
+      },
+      {
+        "name": "lib/arm64-v8a/libmp3lame.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 259144
+      },
+      {
+        "name": "lib/arm64-v8a/libnghenhac_encoder.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 9064
+      },
+      {
+        "name": "lib/arm64-v8a/libpython3.13.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 5419800
+      },
+      {
+        "name": "lib/arm64-v8a/libpython3.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384
+        ],
+        "bytes": 3736
+      },
+      {
+        "name": "lib/arm64-v8a/libsqlite3_chaquopy.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384
+        ],
+        "bytes": 3784
+      },
+      {
+        "name": "lib/arm64-v8a/libsqlite3_python.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 1217120
+      },
+      {
+        "name": "lib/arm64-v8a/libssl_chaquopy.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384
+        ],
+        "bytes": 3768
+      },
+      {
+        "name": "lib/arm64-v8a/libssl_python.so",
+        "elf_machine": 183,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 963112
+      },
+      {
+        "name": "lib/x86_64/libchaquopy_java.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 161752
+      },
+      {
+        "name": "lib/x86_64/libcrypto_chaquopy.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384
+        ],
+        "bytes": 3520
+      },
+      {
+        "name": "lib/x86_64/libcrypto_python.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 4640208
+      },
+      {
+        "name": "lib/x86_64/libmp3lame.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 276864
+      },
+      {
+        "name": "lib/x86_64/libnghenhac_encoder.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 8648
+      },
+      {
+        "name": "lib/x86_64/libpython3.13.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 5346200
+      },
+      {
+        "name": "lib/x86_64/libpython3.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384
+        ],
+        "bytes": 3480
+      },
+      {
+        "name": "lib/x86_64/libsqlite3_chaquopy.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384
+        ],
+        "bytes": 3520
+      },
+      {
+        "name": "lib/x86_64/libsqlite3_python.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 1205160
+      },
+      {
+        "name": "lib/x86_64/libssl_chaquopy.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384
+        ],
+        "bytes": 3504
+      },
+      {
+        "name": "lib/x86_64/libssl_python.so",
+        "elf_machine": 62,
+        "load_align": [
+          16384,
+          16384,
+          16384
+        ],
+        "bytes": 1010720
+      }
+    ],
+    "python_assets": 17126880
+  },
+  "unit": {
+    "tests": 47,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

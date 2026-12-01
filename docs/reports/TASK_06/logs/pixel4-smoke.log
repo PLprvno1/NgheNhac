@@ -1,0 +1,18 @@
+Pixel_4 API 37, debug app installed over existing data
+Room 2 at startup: 3 local tracks, 3 recent timestamps, 0 new listening events before playback
+Created playlist, added two local tracks, observed collage
+Edited name and description, SAF selected a new artwork, private bounded JPEG stored
+Dragged B ahead of A; real Media3 Timeline Play All and Shuffle checked
+Force Stop preserved playlist, custom artwork and order
+Bottom Sheet added a third track; Favorites and local search reflect database state
+At 2.0x 3666 ms real listened versus 6576 ms position change
+Pause, seek and waiting leave the measured listening duration unchanged
+Continue Listening resumed unchanged queue entry and source position of 71995 ms
+History groups actual playback; Repeat and Auto Next event end reasons observed in Room
+Portrait–landscape Lyrics regression passed; dark and light library views work
+Playlist entry removed; deleting its playlist during playback preserved track, favorites and active queue
+SoundCloud and YouTube bookmarks both survived Force Stop and played through existing provider embeds
+SoundCloud progress 3612 ms and Android audio started; YouTube IFrame ready -> playing with audio session
+Both bookmarks were removed after verification
+Favorites removal and restoration reflected across two screens and the Full Player
+Full Player created a playlist with the active local track; existing membership appeared in the picker

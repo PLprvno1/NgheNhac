@@ -1,0 +1,25 @@
+
+com.example.nghenhac.data.download.resolver.Task09AResolverTest:.....
+com.example.nghenhac.data.download.Task09ADownloadTest:.
+Error in actualCccMp3IsPublishedWithAttributionAndNoMediaLocatorInRoom(com.example.nghenhac.data.download.Task09ADownloadTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.example.nghenhac.data.download.Task09ADownloadTest.actualCccMp3IsPublishedWithAttributionAndNoMediaLocatorInRoom(Task09ADownloadTest.java:51)
+
+com.example.nghenhac.data.download.Task07BConversionTest:...
+
+Time: 6.448
+There was 1 failure:
+1) actualCccMp3IsPublishedWithAttributionAndNoMediaLocatorInRoom(com.example.nghenhac.data.download.Task09ADownloadTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.example.nghenhac.data.download.Task09ADownloadTest.actualCccMp3IsPublishedWithAttributionAndNoMediaLocatorInRoom(Task09ADownloadTest.java:51)
+
+FAILURES!!!
+Tests run: 10,  Failures: 1
+
+

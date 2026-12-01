@@ -1,0 +1,19 @@
+Noi Nay Co Anh 14 kết quả trực tuyến · SoundCloud
+HIEUTHUHAI 12 kết quả trực tuyến · SoundCloud
+Alan Walker Faded 18 kết quả trực tuyến · SoundCloud
+Widget Sẵn sàng
+Track Alan Walker - Faded
+PLAY_PROGRESS index=0 total=1 position=3580 duration=210330 published=210330 previewFlag=false
+Playback audio output: True
+Back retained the results
+11-28 15:09:13.452  5528  6195 I TavilySearch: memory cache hit
+Offline Không kết nối được dịch vụ tìm kiếm SoundCloud.
+Retry 18 kết quả trực tuyến · SoundCloud
+11-28 15:08:10.276  5528  6042 I TavilySearch: GET /usage HTTP 200 free plan verified
+11-28 15:08:11.765  5528  6042 I TavilySearch: POST /search HTTP 200 credits=1 raw=20
+11-28 15:08:25.849  5528  6195 I TavilySearch: POST /search HTTP 200 credits=1 raw=20
+11-28 15:08:42.263  5528  6042 I TavilySearch: POST /search HTTP 200 credits=1 raw=18
+11-28 15:09:13.452  5528  6195 I TavilySearch: memory cache hit
+11-28 15:09:34.037  5528  6195 I TavilySearch: POST /search HTTP 200 credits=1 raw=20
+Standalone Android smoke PASS
+Missing key Bản debug chưa được cấu hình khóa Tavily.

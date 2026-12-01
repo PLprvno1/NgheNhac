@@ -1,0 +1,7 @@
+TASK 05C / Android debug
+Gradle: :app:assembleDebug :app:testDebugUnitTest :app:lintDebug :app:assembleDebugAndroidTest (--offline)
+BUILD SUCCESSFUL
+JUnit XML: 24 tests, 0 failures, 0 errors
+Lint: 0 errors, 12 warnings
+ADB install -r (app and instrumentation): Success
+Task05CPlaybackTest: OK (2 tests)

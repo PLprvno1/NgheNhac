@@ -1,0 +1,34 @@
+<resources>
+    <string name="polish_smart_all">Xem playlist thông minh</string>
+    <string name="polish_smart_title">Playlist thông minh</string>
+    <string name="polish_smart_caption">Daily Mix và những bài dành cho bạn</string>
+    <string name="personal_daily_short">Daily Mix</string>
+    <string name="polish_home_import">Chưa có nhạc thiết bị. Quét hoặc nhập nhạc để bắt đầu.</string>
+    <string name="polish_cold_start">Bắt đầu từ thư viện và yêu thích. Gợi ý sẽ tốt hơn sau khi bạn nghe nhạc.</string>
+    <plurals name="polish_daily_count"><item quantity="other">Daily Mix có %d bài từ thư viện và lịch sử của bạn.</item></plurals>
+    <string name="polish_storage">Thư viện và lưu trữ</string>
+    <string name="polish_listening">Nghe nhạc</string>
+    <string name="polish_information">Thông tin</string>
+    <string name="polish_about">Về NgheNhac</string>
+    <string name="polish_description">Âm nhạc theo cách của bạn. Tìm nhạc trực tuyến, giữ playlist riêng và mang thư viện thiết bị đi cùng bạn.</string>
+    <string name="polish_capabilities">Nhạc thiết bị hỗ trợ nghe offline và phát nền. YouTube và SoundCloud phát trong màn hình của nhà cung cấp. Nút tải chỉ khả dụng khi có file độc lập phù hợp.</string>
+    <string name="polish_licenses">Giấy phép thư viện</string>
+    <string name="polish_credits">YouTube: IFrame Player và Data API. SoundCloud: Widget, hiển thị thương hiệu và giới hạn của nguồn. Tavily: tìm trang SoundCloud công khai; kết quả không đại diện toàn bộ thư viện.</string>
+    <string name="polish_privacy">Dữ liệu thư viện, lịch sử nghe, đề xuất và Wrapped được xử lý trên thiết bị. Tìm kiếm trực tuyến gửi từ khóa đến dịch vụ đã chọn. Không cần tạo tài khoản trong NgheNhac.</string>
+    <string name="polish_libraries">AndroidX, Room, Media3 và Material Components: Apache License 2.0. LAME 4.0: LGPL; bản giấy phép đi kèm bên dưới.</string>
+    <string name="polish_scan_import">Quét và nhập nhạc</string>
+    <string name="polish_developer">Công cụ nhà phát triển</string>
+    <string name="polish_developer_note">Chỉ có trong bản debug. Các màn kiểm thử ở đây không phải nguồn nhạc cho người dùng.</string>
+    <string name="polish_convert">Chuyển MP3</string>
+    <string name="polish_add_link">Thêm liên kết file</string>
+    <string name="polish_library_error">Chưa đọc được thư viện. Hãy kiểm tra quyền truy cập rồi quét lại.</string>
+    <string name="polish_close">Đóng</string>
+    <string-array name="polish_mix_titles">
+        <item>Daily Mix</item><item>Nghe nhiều nhất</item><item>Đã lâu chưa nghe</item>
+        <item>Nhạc mới thêm</item><item>Yêu thích phát lại</item>
+    </string-array>
+    <string-array name="polish_wrapped_periods">
+        <item>7 ngày</item><item>30 ngày</item><item>Năm hiện tại</item><item>Tất cả</item>
+    </string-array>
+    <string name="polish_download_incomplete">Chưa hoàn tất</string>
+</resources>

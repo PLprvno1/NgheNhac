@@ -22,17 +22,27 @@ final class QueueEdit {
     static final String ACTION = "action", ID = "id", ANCHOR = "anchor", AFTER = "after", ITEM = "item";
     static final String READY = "ready", ADD = "add", NEXT = "next", REMOVE = "remove", MOVE = "move",
             CLEAR = "clear", SELECT = "select", SHUFFLE = "shuffle", REPEAT = "repeat";
+    static final String SKIP_BY = "skipBy", DELTA = "deltaMs";
 
     private final ExoPlayer player;
 
     QueueEdit(ExoPlayer player) { this.player = player; }
 
-    boolean apply(Bundle args) {
+    boolean apply(Bundle args, boolean streamingPoc) {
         String action = args.getString(ACTION, "");
         String id = args.getString(ID);
         switch (action) {
+            case SKIP_BY:
+                MediaItem current = player.getCurrentMediaItem();
+                int delta = args.getInt(DELTA);
+                if (streamingPoc || current == null || !current.mediaId.equals(id)
+                        || Math.abs((long) delta) != PlaybackControls.SKIP_MS
+                        || !player.isCurrentMediaItemSeekable()) return false;
+                player.seekTo(PlaybackControls.skipPosition(player.getCurrentPosition(), player.getDuration(), delta));
+                return true;
             case ADD:
             case NEXT:
+                if (streamingPoc) return false;
                 Bundle packed = args.getBundle(ITEM);
                 return packed != null && insert(MediaItem.fromBundle(packed), NEXT.equals(action));
             case REMOVE: return remove(id);

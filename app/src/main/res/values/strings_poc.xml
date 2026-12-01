@@ -37,6 +37,8 @@
     <string name="play">Phát</string>
     <string name="pause">Tạm dừng</string>
     <string name="audio_error">Không thể mở hoặc phát tệp âm thanh. Hãy kiểm tra định dạng và quyền đọc.</string>
+    <string name="audio_network_error">Mất kết nối với nguồn audio. Kiểm tra mạng rồi nhấn Phát để thử lại.</string>
+    <string name="audio_server_error">Máy chủ không cung cấp được audio. Hãy thử lại sau.</string>
     <string name="player_loading">Đang tải trình phát YouTube…</string>
     <string name="player_ready">Dùng các nút trên trình phát YouTube để phát hoặc tạm dừng.</string>
     <string name="player_playing">YouTube · Đang phát</string>

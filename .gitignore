@@ -14,3 +14,9 @@
 .cxx
 local.properties
 /youtube.local.properties
+/tavily.local.properties
+
+# Lightweight debug output, separate from the classroom demo.
+/app/build-standard/
+
+/app/build-demo/

@@ -1,0 +1,74 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 659504 Realtime: 659504
+
+** MEMINFO in pid 5266 [com.example.nghenhac] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    29150    29100        0        0    33024    45080    36593     3982
+  Dalvik Heap     7645     7520        0        0    15508    15009     7505     7504
+ Dalvik Other    12858     5268        0        0    21064                           
+        Stack     1676     1676        0        0     1684                           
+    Other dev       21        0       20        0      360                           
+     .so mmap     5326      912      232        0    58372                           
+    .jar mmap     3134        0      136        0    51376                           
+    .apk mmap      819        0      220        0     3916                           
+    .ttf mmap     1086        0      820        0     1632                           
+    .dex mmap    22647    22636        0        0    23516                           
+    .oat mmap       35        0        0        0     1936                           
+    .art mmap     8225     7976        0        0    24236                           
+   Other mmap     4262        4       80        0    10380                           
+        Memfd       11        0        0        0      660                           
+      Unknown      751      740        0        0     2136                           
+        TOTAL    97646    75832     1508        0   249800    60089    44098    11486
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    15496                          39744
+         Native Heap:    29100                          33024
+                Code:    25340                         156300
+               Stack:     1676                           1684
+            Graphics:        0                              0
+       Private Other:     5728
+              System:    20306
+             Unknown:                                   19048
+ 
+           TOTAL PSS:    97646            TOTAL RSS:   249800      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:      275         ViewRootImpl:        4
+         AppContexts:       11           Activities:        4
+              Assets:       20        AssetManagers:        0
+       Local Binders:       58        Proxy Binders:       99
+       Parcel memory:       12         Parcel count:       50
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+   Bitmap (malloced):       12                           6248
+    Other (malloced):     3143                            299
+ Other (nonmalloced):      174                            113
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:      460
+  PAGECACHE_OVERFLOW:      207          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      148             71    12    89    11  /data/user/0/com.example.nghenhac/databases/nghenhac.db
+         4       16                    0     0     0    (attached) temp
+         4      148             61     2    34     3  /data/user/0/com.example.nghenhac/databases/nghenhac.db (2)
+         4      148            123    29    35    11  /data/user/0/com.example.nghenhac/databases/nghenhac.db (1)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+             43           163            25  /data/user/0/com.example.nghenhac/databases/nghenhac.db
+ 

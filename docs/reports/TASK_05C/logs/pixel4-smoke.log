@@ -1,0 +1,14 @@
+Pixel_4 API 37, debug update
+Media3 control clock: +696 ms at 0.75x, +1429 ms at 1.5x per 950 ms observation
+Speed Bottom Sheet reflected .75x and 1.5x; reset to 1.0x
+Relative seek: 0, 10000 ms, and clamped 99999 ms; stale track UUID rejected
+Queue: three tracks, drag reordered upcoming, current item protected, selection retains active speed
+Force stop: 3 IDs, same current ID and shuffle order, repeat all, 22449 ms, resumed UI paused at 1.0x
+Lyrics: +10, 1.5x, rotation, Repeat One, EOS A to TXT B, EOS B to item without lyrics
+Audio Focus: separate transient client suppresses playback; abandon resumes; permanent focus stops playback
+SoundCloud: public playlist six items, local audio paused, media Play did not restart Local
+SoundCloud list index 1 played, position 3619 ms; remounted paused at the same item, seek 4960 ms only after user Play
+YouTube native search: HTTP 200, ten entries; visible IFrame plays and session changes by row/Previous/Next
+YouTube automatic continuation: first item 16 s, second playing 16.941 seconds after first started; no separate ENDED line observed
+Second YouTube run confirms native UI 1/10 to 2/10 and title On My Way after natural continuation
+Final debug: Room schema 1, preexisting demo track retained, app returned to Home

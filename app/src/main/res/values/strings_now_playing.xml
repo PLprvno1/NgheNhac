@@ -1,0 +1,33 @@
+<resources>
+    <string name="dynamic_color">Màu nền theo ảnh bìa</string>
+    <string name="lyrics_title">Lời bài hát</string>
+    <string name="lyrics_import">Thêm lời bài hát</string>
+    <string name="lyrics_replace">Thay lời bài hát</string>
+    <string name="lyrics_lrc">Chọn tệp LRC đồng bộ</string>
+    <string name="lyrics_txt">Chọn tệp TXT</string>
+    <string name="lyrics_paste">Nhập hoặc dán văn bản</string>
+    <string name="lyrics_paste_hint">Lời bài hát</string>
+    <string name="lyrics_loading">Đang đọc lời bài hát…</string>
+    <string name="lyrics_missing">Bài này chưa có lời</string>
+    <string name="lyrics_missing_detail">Thêm tệp LRC để đồng bộ theo nhạc, hoặc TXT để đọc lời.</string>
+    <string name="lyrics_no_track">Chọn một bài trên thiết bị để xem hoặc thêm lời.</string>
+    <string name="lyrics_error">Không đọc hoặc lưu được lời. Hãy kiểm tra định dạng, UTF-8 và kích thước tối đa 256 KB.</string>
+    <string name="lyrics_sync_label">Đồng bộ từng dòng</string>
+    <string name="lyrics_plain_label">Văn bản · Không đồng bộ</string>
+    <string name="lyrics_follow">Về dòng đang phát</string>
+    <string name="lyrics_remove">Xóa lời bài hát</string>
+    <string name="lyrics_remove_message">Xóa bản lời đã lưu trong NgheNhac cho bài này?</string>
+    <string name="lyrics_save">Lưu lời</string>
+    <string name="lyrics_sync">Đồng bộ lời bài hát</string>
+    <string name="lyrics_earlier">Sớm hơn 0,5 giây</string>
+    <string name="lyrics_later">Muộn hơn 0,5 giây</string>
+    <string name="lyrics_reset">Đặt lại</string>
+    <string name="lyrics_offset_summary">Độ lệch của bạn %1$+.1f giây</string>
+    <string name="lyrics_offset_dialog">Độ lệch của bạn %1$+.1f giây · LRC %2$+d ms</string>
+    <string name="lyrics_unseekable">Vị trí này hiện không tua được.</string>
+    <string name="track_info_summary">Tên bài · %1$s\nNghệ sĩ · %2$s\nAlbum · %3$s\nThời lượng · %4$s\nNguồn · %5$s\nĐịnh dạng audio · %6$s\nLời bài hát · %7$s</string>
+    <string name="track_info_bitrate">Bitrate · %1$d kbps</string>
+    <string name="track_info_sample_rate">Tần số lấy mẫu · %1$d Hz</string>
+    <string name="track_info_unknown">Chưa có thông tin</string>
+    <string name="track_info_lyrics_error">Lỗi đọc lời</string>
+</resources>

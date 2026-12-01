@@ -1,0 +1,13 @@
+PASS Favorite add/remove on an originally unliked track
+PASS Next/Previous preserve queue and select expected native track
+python : Traceback (most recent call last):
+At line:2 char:151
++ ... -after.log; python -X utf8 C:\Users\holon\AppData\Local\NgheNhacBuild ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\local09.py", line 32, in <module>
+    press('shuffle');assert snapshot()['shuffle']!=original['shuffle']
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

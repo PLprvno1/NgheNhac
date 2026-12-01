@@ -1,0 +1,5 @@
+<resources>
+    <string name="sc_playlist_position_label">Bài %1$d/%2$d</string>
+    <string name="sc_playlist_blocked_item">Không khả dụng</string>
+    <string name="sc_playlist_preview_item">Đoạn nghe thử</string>
+</resources>

@@ -1,6 +1,7 @@
 package com.example.nghenhac.ui.search;
 
 import android.os.Bundle;
+import android.content.Intent;
 import android.text.Editable;
 import android.text.TextWatcher;
 import android.view.View;
@@ -23,10 +24,12 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import com.example.nghenhac.BuildConfig;
 import com.example.nghenhac.R;
 import com.example.nghenhac.app.MusicApplication;
+import com.example.nghenhac.data.soundcloud.SoundCloudSearchClient;
 import com.example.nghenhac.data.youtube.YouTubeCollection;
 import com.example.nghenhac.data.youtube.YouTubeOptions;
 import com.example.nghenhac.data.youtube.YouTubePrivacy;
 import com.example.nghenhac.databinding.FragmentSearchBinding;
+import com.example.nghenhac.playback.soundcloud.SoundCloudDiscoveryActivity;
 import com.example.nghenhac.ui.TrackAdapter;
 import com.example.nghenhac.ui.Ui;
 import com.example.nghenhac.ui.discovery.OnlineCards;
@@ -44,6 +47,7 @@ public final class SearchFragment extends Fragment {
     private SearchViewModel model;
     private TrackAdapter tracks;
     private OnlineCards<YouTubeCollection> collections;
+    private OnlineCards<SoundCloudSearchClient.Result> soundCloud;
     private final EnumMap<SearchViewModel.Source, Chip> sources = new EnumMap<>(SearchViewModel.Source.class);
     private SearchViewModel.State latest;
     private boolean keyboardVisible;
@@ -57,11 +61,16 @@ public final class SearchFragment extends Fragment {
         AppCompatActivity activity = (AppCompatActivity) requireActivity();
         var app = MusicApplication.from(activity);
         model = new ViewModelProvider(activity).get(SearchViewModel.class);
+        var nativeMenu = new NativeTrackMenu(this, track -> app.playback.play(tracks.tracks(), track));
         tracks = new TrackAdapter(track -> {
             if (track.capabilities.nativeAudio) app.playback.play(tracks.tracks(), track);
             else Ui.openOnlineTrack(activity, track, tracks.tracks());
-        }, new NativeTrackMenu(this, track -> app.playback.play(tracks.tracks(), track)));
+        }, nativeMenu);
+        nativeMenu.follow(tracks);
+        tracks.setBookmarks(track -> com.example.nghenhac.ui.library.SavedLinks.choose(activity, "YOUTUBE", track.key.id));
         collections = new OnlineCards<>(false, row -> OnlineCollectionActivity.open(activity, row));
+        soundCloud = new OnlineCards<>(false, row -> SoundCloudDiscoveryActivity.openPublicLink(activity, row.permalink(), false));
+        soundCloud.setBookmarkAction(row -> com.example.nghenhac.ui.library.SavedLinks.choose(activity, "SOUNDCLOUD", row.permalink()));
         binding.tracks.setLayoutManager(new LinearLayoutManager(activity));
         binding.tracks.setAdapter(tracks);
         tracks.followPlayback(getViewLifecycleOwner(), app.playback);
@@ -71,7 +80,9 @@ public final class SearchFragment extends Fragment {
         binding.query.addTextChangedListener(new TextWatcher() {
             @Override public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
             @Override public void onTextChanged(CharSequence s, int start, int before, int count) {
-                if (!assigningQuery && s.length() == 0) model.clear();
+                if (assigningQuery) return;
+                if (model.source() == SearchViewModel.Source.SOUNDCLOUD) model.editSoundCloudQuery(s.toString());
+                else if (s.length() == 0) model.clear();
             }
             @Override public void afterTextChanged(Editable text) {}
         });
@@ -82,9 +93,11 @@ public final class SearchFragment extends Fragment {
             return true;
         });
         binding.filters.setOnClickListener(v -> showFilters());
+        binding.scSearchDiscovery.setOnClickListener(v ->
+                startActivity(new Intent(activity, SoundCloudDiscoveryActivity.class)));
         binding.retry.setOnClickListener(v -> model.retry());
         binding.loadMore.setOnClickListener(v -> model.loadMore());
-        Ui.linkYouTubeBrand(activity, binding.brand.getRoot());
+        binding.brand.getRoot().setOnClickListener(v -> binding.tracks.scrollToPosition(0));
         Topics.show(binding.suggestions, new Topics[]{Topics.VPOP, Topics.USUK, Topics.LOFI, Topics.STUDY}, this::discover);
         binding.clearHistory.setOnClickListener(v -> new AlertDialog.Builder(activity)
                 .setMessage(R.string.search_clear_history_question).setNegativeButton(android.R.string.cancel, null)
@@ -97,19 +110,35 @@ public final class SearchFragment extends Fragment {
     private void createSources(AppCompatActivity activity) {
         binding.sources.setSaveFromParentEnabled(false);
         String[] labels = getResources().getStringArray(R.array.search_sources);
-        for (SearchViewModel.Source source : SearchViewModel.Source.values()) {
-            if (source == SearchViewModel.Source.FIXTURE && !BuildConfig.DEBUG) continue;
+        for (SearchViewModel.Source source : new SearchViewModel.Source[]{SearchViewModel.Source.SOUNDCLOUD,SearchViewModel.Source.YOUTUBE,SearchViewModel.Source.LOCAL}) {
+            if (source == SearchViewModel.Source.FIXTURE
+                    || source == SearchViewModel.Source.SOUNDCLOUD && !BuildConfig.DEBUG) continue;
             var chip = new Chip(new android.view.ContextThemeWrapper(activity,
                     com.google.android.material.R.style.Widget_Material3_Chip_Filter));
             chip.setId(View.generateViewId());
             chip.setText(labels[source.ordinal()]);
             chip.setCheckable(true);
             chip.setEnsureMinTouchTargetSize(true);
+            chip.setChipBackgroundColor(ContextCompat.getColorStateList(activity, R.color.source_fill));
+            chip.setTextColor(ContextCompat.getColorStateList(activity, R.color.source_ink));
+            chip.setChipStrokeWidth(0);
+            chip.setCheckedIconVisible(false);
             binding.sources.addView(chip);
             chip.setChecked(source == model.source());
-            chip.setOnClickListener(v -> model.source(source));
+            chip.setOnClickListener(v -> {
+                binding.sources.setSelectionRequired(true);
+                model.source(source);
+                if (source == SearchViewModel.Source.SOUNDCLOUD && !model.lastQuery().isEmpty()) setQuery(model.lastQuery());
+            });
             sources.put(source, chip);
         }
+    }
+
+    public void showFixture() {
+        if (!BuildConfig.DEBUG || binding == null) return;
+        binding.sources.setSelectionRequired(false);
+        binding.sources.clearCheck();
+        model.source(SearchViewModel.Source.FIXTURE);
     }
 
     public void discover(Topics topic) {
@@ -173,10 +202,14 @@ public final class SearchFragment extends Fragment {
         latest = state;
         SearchViewModel.Source source = model.source();
         boolean online = source == SearchViewModel.Source.YOUTUBE;
+        boolean soundCloudSelected = source == SearchViewModel.Source.SOUNDCLOUD;
         boolean showCollections = online && model.options().kind() != YouTubeOptions.Kind.VIDEO;
-        var desired = showCollections ? collections : tracks;
+        var desired = soundCloudSelected ? soundCloud : showCollections ? collections : tracks;
         if (binding.tracks.getAdapter() != desired) binding.tracks.setAdapter(desired);
-        if (showCollections) {
+        if (soundCloudSelected) {
+            soundCloud.submitList(state.soundCloud().stream().map(row -> new OnlineCards.Card<>(row.permalink(),
+                    row.title(), soundCloudSubtitle(row), row.artwork(), row)).collect(java.util.stream.Collectors.toList()));
+        } else if (showCollections) {
             collections.submitList(state.collections().stream().map(row -> {
                 int label = row.kind() == YouTubeOptions.Kind.CHANNEL ? R.string.online_channel : R.string.online_playlist;
                 String subtitle = row.channel().isEmpty() || row.channel().equals(row.title()) ? getString(label)
@@ -187,9 +220,12 @@ public final class SearchFragment extends Fragment {
             tracks.submit(state.tracks(), source == SearchViewModel.Source.FIXTURE);
         }
         binding.loading.setVisibility(state.loading() ? View.VISIBLE : View.GONE);
+        binding.searchSkeleton.getRoot().setVisibility(state.loading() && state.count() == 0 && !keyboardVisible
+                ? View.VISIBLE : View.GONE);
         binding.retry.setVisibility(state.retry() ? View.VISIBLE : View.GONE);
         binding.brand.getRoot().setVisibility(online && state.count() > 0 ? View.VISIBLE : View.GONE);
-        binding.filters.setVisibility(source != SearchViewModel.Source.FIXTURE ? View.VISIBLE : View.GONE);
+        binding.filters.setVisibility(online || source == SearchViewModel.Source.LOCAL ? View.VISIBLE : View.GONE);
+        binding.scSearchDiscovery.setVisibility(soundCloudSelected && !state.searched() && !keyboardVisible ? View.VISIBLE : View.GONE);
         binding.suggestionsHeading.setVisibility(online ? View.VISIBLE : View.GONE);
         binding.suggestions.setVisibility(online ? View.VISIBLE : View.GONE);
         hasMore = !state.loading() && state.error() == null && state.nextToken() != null;
@@ -201,15 +237,37 @@ public final class SearchFragment extends Fragment {
         else if (state.error() != null) message = state.error();
         else if (!state.searched()) {
             message = getString(source == SearchViewModel.Source.LOCAL ? R.string.device_music
-                    : source == SearchViewModel.Source.FIXTURE ? R.string.fixture_ready : R.string.search_ready);
-        } else if (state.count() == 0) message = getString(R.string.no_results);
+                    : source == SearchViewModel.Source.FIXTURE ? R.string.fixture_ready
+                    : soundCloudSelected ? R.string.sc_search_hint : R.string.search_ready);
+        } else if (state.count() == 0) message = getString(soundCloudSelected ? R.string.sc_search_empty : R.string.no_results);
         else {
-            message = getString(R.string.result_count, state.count(), label(R.array.search_sources, source.ordinal()));
+            message = soundCloudSelected ? getString(R.string.sc_search_count, state.count())
+                    : getString(R.string.result_count, state.count(), label(R.array.search_sources, source.ordinal()));
             if (state.partial()) message = getString(R.string.partial_metadata, message);
         }
         binding.status.setText(message);
+        boolean emptyOrError = state.error() != null || state.searched() && state.count() == 0 && !state.loading();
+        binding.status.setBackgroundResource(emptyOrError ? R.drawable.mini_panel : 0);
+        int side = emptyOrError ? getResources().getDimensionPixelSize(R.dimen.space_12) : 0;
+        int vertical = getResources().getDimensionPixelSize(getResources().getConfiguration().orientation
+                ==android.content.res.Configuration.ORIENTATION_LANDSCAPE?R.dimen.space_4:R.dimen.space_12);
+        binding.status.setPaddingRelative(side, vertical, side, vertical);
         binding.status.setTextColor(ContextCompat.getColor(requireContext(),
                 state.error() == null ? R.color.ds_muted : R.color.ds_error));
+    }
+
+    private String soundCloudSubtitle(SoundCloudSearchClient.Result row) {
+        String subtitle = getString(row.playlist() ? R.string.sc_search_playlist : R.string.sc_search_track);
+        if (!row.uploader().isBlank()) subtitle = getString(R.string.sc_catalog_caption, row.uploader(), subtitle);
+        int version = switch (row.version()) {
+            case "remix" -> R.string.sc_version_remix;
+            case "cover" -> R.string.sc_version_cover;
+            case "live" -> R.string.sc_version_live;
+            case "instrumental" -> R.string.sc_version_instrumental;
+            case "original" -> R.string.sc_version_original;
+            default -> 0;
+        };
+        return version == 0 ? subtitle : getString(R.string.sc_catalog_caption, subtitle, getString(version));
     }
 
     private String filterSummary() {
@@ -283,13 +341,19 @@ public final class SearchFragment extends Fragment {
 
     public void setKeyboardVisible(boolean visible) {
         keyboardVisible = visible;
-        if (binding != null && latest != null) updateSpace();
+        if (binding != null && latest != null) {
+            binding.searchSkeleton.getRoot().setVisibility(latest.loading() && latest.count() == 0 && !visible
+                    ? View.VISIBLE : View.GONE);
+            updateSpace();
+        }
     }
 
     private void updateSpace() {
         boolean suggestions = !latest.searched() && !latest.loading() && latest.error() == null && !keyboardVisible;
-        binding.searchHeading.setVisibility(keyboardVisible ? View.GONE : View.VISIBLE);
-        binding.filterSummary.setVisibility(!keyboardVisible && model.source() != SearchViewModel.Source.FIXTURE
+        boolean landscape=getResources().getConfiguration().orientation==android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+        binding.searchHeading.setVisibility(keyboardVisible || landscape ? View.GONE : View.VISIBLE);
+        binding.filterSummary.setVisibility(!keyboardVisible && !landscape && (model.source() == SearchViewModel.Source.YOUTUBE
+                || model.source() == SearchViewModel.Source.LOCAL)
                 ? View.VISIBLE : View.GONE);
         binding.searchSuggestions.setVisibility(suggestions ? View.VISIBLE : View.GONE);
         binding.tracks.setVisibility(suggestions ? View.GONE : View.VISIBLE);
@@ -302,6 +366,7 @@ public final class SearchFragment extends Fragment {
         binding = null;
         tracks = null;
         collections = null;
+        soundCloud = null;
         latest = null;
         super.onDestroyView();
     }

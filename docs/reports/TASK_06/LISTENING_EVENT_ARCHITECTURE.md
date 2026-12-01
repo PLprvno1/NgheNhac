@@ -1,0 +1,7 @@
+# Listening Events
+
+`AudioPlaybackService` gọi tracker từ callback Media3. Một event được tạo khi player cục bộ thực sự vào isPlaying. Mỗi event có UUID riêng và giữ queue entry UUID. Đồng hồ elapsedRealtime đo đoạn phát đang chạy, còn UTC epoch millis dùng hiển thị thành ngày theo múi giờ thiết bị. Pause, buffering, mất audio focus và snapshot paused không tạo thời lượng. Seek không nhân thêm khoảng bị bỏ qua. Tốc độ 2.0x chỉ làm nội dung tiến nhanh hơn. Tracker vẫn cộng đúng thời gian thực.
+
+Event được checkpoint mỗi 5 giây trong chu kỳ snapshot sẵn có, khi dừng tích lũy, chuyển bài, EOS hoặc service dừng. Pause/Resume cùng mục nối tiếp cùng event. Repeat One kết thúc event trước và tạo UUID mới nếu Media3 báo mục thật sự bắt đầu lại. Khởi động service đánh dấu các event đang mở từ tiến trình cũ kết thúc tại checkpoint cuối. Khoảng chưa checkpoint có thể mất khi Force Stop. Ghi DB qua executor tuần tự. Xóa lịch sử không bị ghi lại bởi checkpoint vì lệnh sau đó chỉ UPDATE theo ID còn tồn tại.
+
+Đủ điều kiện khi nghe thật ≥30 giây. Với bài dưới 30 giây, một kết thúc được báo thật và lượng nội dung đã chạy ước tính từ thời gian phát nhân tốc độ đủ gần độ dài, dung sai 750 ms. Tua nhảy không cộng quãng bị bỏ qua vào phép xấp xỉ. Nghe lại nhiều đoạn vẫn có thể cộng các đoạn đã chạy. Tổng thời gian nghe luôn dùng thời gian thật và có thể khác phép kiểm tra nội dung. Quy tắc này phục vụ thống kê nội bộ NgheNhac.

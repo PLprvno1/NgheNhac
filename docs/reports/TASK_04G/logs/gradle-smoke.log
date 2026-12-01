@@ -1,0 +1,9 @@
+> Task :app:testDebugUnitTest
+> Task :app:assembleDebug
+> Task :app:assembleDebugAndroidTest UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:lintDebug
+BUILD SUCCESSFUL in 6s
+Unit tests: 12, failures: 0
+Lint: 0 errors, 13 warnings
+Release merged manifest: Discovery + Share; embedded player absent

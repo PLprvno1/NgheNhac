@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="queue_title">Hàng đợi phát</string>
+    <string name="queue_title">Hàng đợi</string>
     <string name="queue_empty">Hàng đợi trống. Chọn một bài trong Thư viện hoặc thêm bài từ menu của bài hát.</string>
     <string name="queue_loading">Đang mở hàng đợi…</string>
     <string name="queue_clear">Xóa các bài sắp phát</string>
@@ -16,7 +16,6 @@
     <string name="queue_current">Bài hiện tại</string>
     <string name="queue_upcoming">Sắp phát</string>
     <string name="queue_previous">Trước bài hiện tại</string>
-    <string name="queue_position">%1$d · %2$s</string>
     <string name="queue_track_caption">%1$s · %2$s</string>
     <string name="queue_shuffle_on">Trộn bật</string>
     <string name="queue_shuffle_off">Trộn tắt</string>
@@ -38,5 +37,4 @@
     <string name="youtube_previous">Video trước</string>
     <string name="youtube_next">Video tiếp theo</string>
     <string name="cancel_action">Hủy</string>
-    <plurals name="queue_count"><item quantity="other">%d mục</item></plurals>
 </resources>

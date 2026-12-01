@@ -1,0 +1,26 @@
+--------- beginning of main
+11-30 10:21:05.126 13698 13698 I Task09B : CLICK videoId=vxZL0Fizx-E generation=1 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:22:24.187 14076 14076 I Task09B : CLICK videoId=vxZL0Fizx-E generation=1 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:22:26.851 14076 14089 I Task09B : STALE_CONFIRMATION rejected; unmapped current video creates no job
+11-30 10:24:44.123 14442 14442 I Task09B : CLICK videoId=vxZL0Fizx-E generation=1 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:24:45.520 14442 14455 I Task09B : STALE_CONFIRMATION rejected; unmapped current video creates no job
+11-30 10:24:49.186 14442 14455 I Task09B : IFRAME_PLAYING=true
+11-30 10:24:49.248 14442 14455 I Task09B : IFRAME_CURRENT verifiedVideoId=vxZL0Fizx-E durationSeconds=115.501
+11-30 10:24:49.719 14442 14442 I Task09B : CLICK videoId=vxZL0Fizx-E generation=3 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:25:47.144 14797 14797 I Task09B : CLICK videoId=vxZL0Fizx-E generation=1 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:26:48.454 15111 15111 I Task09B : CLICK videoId=vxZL0Fizx-E generation=1 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:26:50.003 15111 15124 I Task09B : STALE_CONFIRMATION rejected; unmapped current video creates no job
+11-30 10:26:52.930 15111 15124 I Task09B : IFRAME_PLAYING=true
+11-30 10:26:52.992 15111 15124 I Task09B : IFRAME_CURRENT verifiedVideoId=vxZL0Fizx-E durationSeconds=115.501
+11-30 10:26:53.472 15111 15111 I Task09B : CLICK videoId=vxZL0Fizx-E generation=3 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:30:07.403 15887 15887 I Task09B : IFRAME_ID_CHECK expected=vxZL0Fizx-E matches=true
+11-30 10:30:07.404 15887 15887 I Task09B : CLICK videoId=vxZL0Fizx-E generation=1 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:30:08.735 15887 15900 I Task09B : STALE_CONFIRMATION rejected; unmapped current video creates no job
+11-30 10:30:11.653 15887 15900 I Task09B : IFRAME_PLAYING=true
+11-30 10:30:11.713 15887 15900 I Task09B : IFRAME_CURRENT verifiedVideoId=vxZL0Fizx-E durationSeconds=115.501
+11-30 10:30:12.213 15887 15887 I Task09B : IFRAME_ID_CHECK expected=vxZL0Fizx-E matches=true
+11-30 10:30:12.213 15887 15887 I Task09B : CLICK videoId=vxZL0Fizx-E generation=3 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:30:33.008 15887 15900 I Task09B : FRESH_OUTPUT sourceKey=YOUTUBE:vxZL0Fizx-E mime=audio/mpeg bytes=2783819 bitrate=192000 durationMs=115984 states=[CONNECTING, DOWNLOADING, CONVERTING, VALIDATING_OUTPUT, SAVING, COMPLETED]
+11-30 10:30:36.904 15887 15900 I Task09B : OFFLINE_BACKGROUND positionA=1017 positionB=2219 notification=true
+11-30 10:33:50.483 17060 17060 I Task09B : CLICK videoId=vxZL0Fizx-E generation=1 canonicalCaptured=true authorizedIndependentSource=true
+11-30 10:33:51.888 17060 17333 I Task09B : LOCAL_FIRST offline existing output opened without IFrame ready; no new download

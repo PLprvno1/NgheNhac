@@ -22,14 +22,9 @@
     </LinearLayout>
     <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
-            <com.google.android.material.button.MaterialButton android:id="@+id/collection_external"
-                android:layout_width="wrap_content" android:layout_height="wrap_content"
-                style="@style/Widget.NgheNhac.Secondary" android:minHeight="@dimen/touch_target"
-                android:text="@string/online_open_external"/>
             <com.google.android.material.button.MaterialButton android:id="@+id/collection_description"
                 android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Widget.NgheNhac.Secondary"
-                android:minHeight="@dimen/touch_target" android:text="@string/online_expand_description"
-                android:layout_marginStart="@dimen/space_8"/>
+                android:minHeight="@dimen/touch_target" android:text="@string/online_expand_description"/>
         </LinearLayout>
     </HorizontalScrollView>
     <include layout="@layout/youtube_attribution" android:id="@+id/collection_brand"/>

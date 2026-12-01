@@ -1,0 +1,65 @@
+[first-smoke.log]
+Search unaccented count 1 mục tuyển chọn
+READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+Vietnamese PLAY_PROGRESS index=0 total=1 position=3455 duration=261692 published=261692 previewFlag=false
+SEEK index=0 total=1 position=130846 duration=261692 published=261692 previewFlag=false
+Home widget unmounted
+Resume READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+Phát tiếp từ 02:10
+Resume position SEEK index=0 total=1 position=130922 duration=261692 published=261692 previewFlag=false
+DISCOVERY AND LIFECYCLE PASS
+[first-final.log]
+Search unaccented count 1 mục tuyển chọn
+READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+Vietnamese PLAY_PROGRESS index=0 total=1 position=3471 duration=261692 published=261692 previewFlag=false
+SEEK index=0 total=1 position=130846 duration=261692 published=261692 previewFlag=false
+Home widget unmounted
+Resume READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+Phát tiếp từ 02:11
+Resume position SEEK index=0 total=1 position=131033 duration=261692 published=261692 previewFlag=false
+DISCOVERY AND LIFECYCLE PASS
+[second-smoke.log]
+Cold share accepted
+[final-segments.log]
+Cold share READY without autoplay
+International PLAY_PROGRESS index=0 total=1 position=3563 duration=214380 published=214380 previewFlag=false
+PASS intl
+Playlist playlist rows=6
+First PLAY_PROGRESS index=0 total=6 position=3582 duration=484180 published=484180 previewFlag=false
+Next PLAY_PROGRESS index=1 total=6 position=3562 duration=236356 published=236356 previewFlag=false
+Previous PLAY_PROGRESS index=0 total=6 position=4841 duration=484180 published=484180 previewFlag=false
+Selected index PLAY_PROGRESS index=2 total=6 position=3573 duration=447086 published=447086 previewFlag=false
+FINISH index=2 total=6 position=447105 duration=447086 published=447086 previewFlag=false
+Auto next PLAY_PROGRESS index=3 total=6 position=3560 duration=120033 published=120033 previewFlag=false
+Current indicator Ghostrifter Official · Bài hiện tại
+PASS playlist
+[segments.log]
+FAILED intl Command '['F:\\android\\Sdk\\platform-tools\\adb.exe', 'shell', 'uiautomator dump /sdcard/Download/sc04g-ui.xml']' returned non-zero exit status 137.
+Playlist playlist rows=6
+First PLAY_PROGRESS index=0 total=6 position=3508 duration=484180 published=484180 previewFlag=false
+Next PLAY_PROGRESS index=1 total=6 position=3574 duration=236356 published=236356 previewFlag=false
+Previous PLAY_PROGRESS index=0 total=6 position=4354 duration=484180 published=484180 previewFlag=false
+Selected index PLAY_PROGRESS index=2 total=6 position=3557 duration=447086 published=447086 previewFlag=false
+FINISH index=2 total=6 position=447057 duration=447086 published=447086 previewFlag=false
+Auto next PLAY_PROGRESS index=3 total=6 position=3461 duration=120033 published=120033 previewFlag=false
+Current indicator Ghostrifter Official · Bài hiện tại
+PASS playlist
+Large playlist playlist rows=89
+PASS large
+Short link READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+Short metadata Eradicate
+PASS short
+Preview PLAYLIST index=0 total=1 position=0 duration=327027 published=327027 previewFlag=true
+PLAY_PROGRESS index=0 total=1 position=3542 duration=327027 published=327027 previewFlag=true
+Preview natural end FINISH index=0 total=1 position=29753 duration=327027 published=327027 previewFlag=true
+PASS preview
+Dark READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+PASS dark
+Unavailable failed
+Foreign share rejected
+PASS error
+[instrument-final.log]
+com.example.nghenhac.Task04GSmoke:..
+com.example.nghenhac.Task04CVideoSmoke:.
+Time: 37.825
+OK (3 tests)

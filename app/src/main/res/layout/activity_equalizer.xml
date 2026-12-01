@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+    android:background="@drawable/player_backdrop">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:title="@string/audio_equalizer" app:navigationIcon="@drawable/ic_nav_back" app:navigationContentDescription="@string/back"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding" android:paddingBottom="@dimen/space_24">
+            <TextView  android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Display" android:text="@string/audio_equalizer"/>
+            <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/equalizer_waiting"/>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/effect_enabled" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="@dimen/touch_target" android:text="@string/equalizer_enable"/>
+            <LinearLayout android:id="@+id/effect_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView android:id="@+id/preset_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Track" />
+                <com.example.nghenhac.ui.player.EqualizerCurve android:id="@+id/curve" android:layout_width="match_parent"
+                    android:layout_height="144dp" android:layout_marginVertical="@dimen/space_8" android:background="@drawable/mini_panel"/>
+                <TextView  android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" android:text="@string/equalizer_chart_note"/>
+                <com.google.android.material.chip.ChipGroup android:id="@+id/presets" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="@dimen/space_8"
+                    app:singleSelection="true" app:selectionRequired="true"/>
+                <LinearLayout android:id="@+id/bands" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/reset" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.NgheNhac.Secondary"
+                    android:text="@string/equalizer_reset"/>
+                <TextView android:id="@+id/native_presets" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

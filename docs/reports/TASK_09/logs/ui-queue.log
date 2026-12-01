@@ -1,0 +1,21 @@
+PASS actual Queue drag reorders upcoming tracks; item count remains 19.
+PASS existing Playlist Detail and Add Tracks UI; no saved entries changed.
+python : Traceback (most recent call last):
+At line:2 char:1
++ python -X utf8 C:\Users\holon\AppData\Local\NgheNhacBuild\task09\queu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\queue_finish09.py", line 20, in <module>
+    shell('am','start','-W','-n',pkg+'/.MainActivity','-f','0x24000000');press('nav_home');pause()
+                                                                         ^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\smoke_lib.py", line 20, in press
+    tap(*coords(by(resource,text,desc,timeout)))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\smoke_lib.py", line 18, in by
+    return until(lambda:node(resource,text,desc),timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\smoke_lib.py", line 9, in until
+    raise RuntimeError('Timeout; '+top())
+RuntimeError: Timeout; topResumedActivity=ActivityRecord{82378521 u0 com.example.nghenhac/.MainActivity t105}

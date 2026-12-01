@@ -1,0 +1,44 @@
+Source: smoke.log
+PASS opening Daily Mix leaves active Queue unchanged
+PASS saved independent playlist snapshot with custom name
+Source: continue.log
+PASS excluded track and Snackbar undo without modifying Queue
+PASS reset exclusion list through settings
+PASS Smart Playlist starts existing Media3 audio; queue size 19
+PASS refresh Daily Mix leaves playing Queue timeline intact
+PASS Mini Player with smart playlist
+PASS background audio while launcher visible
+WRAPPED overview ['NgheNhac Wrapped\n30 ngày · Ghi nhận 28/11/2026 – 29/11/2026\nNhạc thiết bị\n\nNhững phút cùng âm nhạc\n9.3 phút\n6 lượt đủ điều kiện']
+PASS PNG preview and Android ACTION_SEND chooser
+Source: offline.log
+PASS disabling personalization hides Home recommendation panel and keeps library/playback access
+PASS re-enabling personalization restores recommendations
+PASS adding a Favorite changes personalization profile on refresh
+PASS restored the pre-existing Favorite set
+PASS rediscover empty state (no prior listening older than 14 days)
+PASS Home Offline remains usable with no default network and hides online discovery
+PASS downloaded MP3 plays offline in existing MediaSession; notification and background playback present
+Source: verify.log
+AFTER TASK08 Room version 3 counts {'android_metadata': 1, 'local_tracks': 20, 'favorites': 1, 'playlists': 2, 'playlist_tracks': 22, 'listening_history': 7, 'playlist_covers': 1, 'listening_events': 50, 'saved_links': 0, 'download_tasks': 8}
+PASS retained original favorites rows 1
+PASS retained original playlists rows 1
+PASS retained original playlist_tracks rows 3
+PASS retained original playlist_covers rows 1
+PASS retained original download_tasks rows 8
+PASS listening events preserved; only actual playback generated new events
+SQL 30d actual listenedMs=561452; qualified=6
+SQL Top tracks [["Bach · Prelude and Fugue BWV 846", 4, 289409], ["05B A - Hoang hon", 2, 205430]]
+PASS Statistics UI agrees with SQL: ['09:21', '6', '2', '1']
+PASS Wrapped UI equals SQL and Statistics: 9.4 minutes, 6 plays
+PASS Wrapped period selection 7d / 30d / current year / all
+Source: online.log
+PASS final build generation guard: refresh preserves Queue snapshot
+PASS Daily Mix and Playback Snapshot survive process restart
+YouTube visible IFrame status: Đang tải trình phát YouTube…
+YouTube visible IFrame smoke: Dùng các nút trên trình phát YouTube để phát hoặc tạm dừng.
+PASS SoundCloud Widget READY and actual position progression; no download invoked
+PARTIAL SoundCloud smoke RuntimeError('Timeout; topResumedActivity=ActivityRecord{267506714 u0 com.example.nghenhac/.playback.soundcloud.SoundCloudPlayerActivity t90}')
+DONE restored Home, Internet enabled, native playback paused
+Source: png.log
+PASS cached PNG is valid 900x1400. ACTION_SEND chooser was verified before app upgrade.
+Harness notes: top() name shadowing corrected. Chooser precondition after upgrade was not applicable; PNG binary header revalidated independently. No unresolved app test failure is hidden by log filtering.

@@ -1,0 +1,37 @@
+
+com.example.nghenhac.data.download.Task09ERecoveryTest:...
+com.example.nghenhac.data.download.Task09EMetadataTest:
+Error in embeddedArtworkSurvivesConversionAndOriginalMp3RemainsByteIdentical(com.example.nghenhac.data.download.Task09EMetadataTest):
+java.lang.SecurityException: com.example.nghenhac has no access to content://media/external_primary/audio/media/79
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3392)
+	at android.os.Parcel.createException(Parcel.java:3376)
+	at android.os.Parcel.readException(Parcel.java:3359)
+	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:225)
+	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:177)
+	at android.content.ContentProviderProxy.delete(ContentProviderNative.java:663)
+	at android.content.ContentResolver.delete(ContentResolver.java:2426)
+	at android.content.ContentResolver.delete(ContentResolver.java:2391)
+	at com.example.nghenhac.data.download.Task09EMetadataTest.embeddedArtworkSurvivesConversionAndOriginalMp3RemainsByteIdentical(Task09EMetadataTest.java:98)
+
+com.example.nghenhac.data.download.Task09EFailureTest:...
+com.example.nghenhac.data.download.resolver.Task09DSoundCloudGuardsTest:..
+com.example.nghenhac.data.download.Task09DSoundCloudTest:..
+
+Time: 22.039
+There was 1 failure:
+1) embeddedArtworkSurvivesConversionAndOriginalMp3RemainsByteIdentical(com.example.nghenhac.data.download.Task09EMetadataTest)
+java.lang.SecurityException: com.example.nghenhac has no access to content://media/external_primary/audio/media/79
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3392)
+	at android.os.Parcel.createException(Parcel.java:3376)
+	at android.os.Parcel.readException(Parcel.java:3359)
+	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:225)
+	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:177)
+	at android.content.ContentProviderProxy.delete(ContentProviderNative.java:663)
+	at android.content.ContentResolver.delete(ContentResolver.java:2426)
+	at android.content.ContentResolver.delete(ContentResolver.java:2391)
+	at com.example.nghenhac.data.download.Task09EMetadataTest.embeddedArtworkSurvivesConversionAndOriginalMp3RemainsByteIdentical(Task09EMetadataTest.java:98)
+
+FAILURES!!!
+Tests run: 11,  Failures: 1
+
+

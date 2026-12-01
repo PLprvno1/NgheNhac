@@ -1,0 +1,14 @@
+2026-11-28 ICT | Windows | Java 17 | NewPipe Extractor v0.27.1
+Source: media.ccc.de, Lightningtalks, gpn21-6-lightningtalks, Sarah / Entropia / CCC, CC BY 4.0.
+Restricted metadata transport: HTTPS GET to the CCC public events and conferences API only.
+CCC public API status=200
+CCC public API status=200
+actual StreamInfo id=gpn21-6-lightningtalks title=Lightningtalks duration_s=2635 audio=2 video=4
+audio format=OPUS delivery=PROGRESSIVE_HTTP isUrl=true
+audio format=MP3 delivery=PROGRESSIVE_HTTP isUrl=true
+descriptor gpn21-6-lightningtalks audio/mpeg mp3 null nominalKbps=null durationMs=2635000
+resolve_ms=3424
+audio bytes requested by NewPipe=0
+Actual StreamInfo was passed through the TASK 04D adapter. Playback URI not included.
+The initial local hostname rule also needed to admit CCC's public conference metadata host.
+YouTube extractor requests=0; Media3 playback runs=0.

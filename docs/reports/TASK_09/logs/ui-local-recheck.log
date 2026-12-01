@@ -1,0 +1,18 @@
+PASS real Shuffle/Repeat snapshot after waiting for the existing 180ms persistence debounce
+python : Traceback (most recent call last):
+At line:2 char:1
++ python -X utf8 C:\Users\holon\AppData\Local\NgheNhacBuild\task09\loca ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\local_finish09.py", line 24, in <module>
+    until(lambda:'QueueActivity' in top());by('queue_title')
+                                           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\smoke_lib.py", line 18, in by
+    return until(lambda:node(resource,text,desc),timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\smoke_lib.py", line 9, in until
+    raise RuntimeError('Timeout; '+top())
+RuntimeError: Timeout; topResumedActivity=ActivityRecord{187822260 u0 com.example.nghenhac/.ui.player.QueueActivity 
+t105}

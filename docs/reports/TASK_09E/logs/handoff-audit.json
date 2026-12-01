@@ -1,0 +1,21 @@
+{
+  "required_documents": 10,
+  "screenshots": 19,
+  "secret_and_signed_locator_scan": "PASS (known local key exact values + patterns)",
+  "raw_db_apk_audio_not_in_reports": true,
+  "room_primary_keys_preserved": true,
+  "youtube_new_mp3": 2,
+  "soundcloud_new_mp3": 0,
+  "soundcloud_status": "BLOCKED ORIGINAL_REQUIRES_AUTH",
+  "unit_per_profile": 61,
+  "final_demo_instrumentation": 12,
+  "final_standard_instrumentation": 3,
+  "protected_sources_unchanged": [
+    "Room/schema",
+    "UI layouts",
+    "native playback service/engine",
+    "C++ LAME",
+    "Windows tool"
+  ],
+  "no_zip_release_commit_push": true
+}

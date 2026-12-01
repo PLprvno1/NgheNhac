@@ -5,9 +5,12 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
 
     <application
@@ -22,15 +25,43 @@
         android:theme="@style/Theme.NgheNhac">
         <activity android:name=".playback.youtube.YouTubePlayerActivity" android:exported="false" />
         <activity android:name=".ui.player.AudioPlayerActivity" android:exported="false" />
+        <activity android:name=".ui.player.EqualizerActivity" android:exported="false" />
+        <activity android:name=".ui.player.VisualizerActivity" android:exported="false" />
+        <activity android:name=".ui.library.PlaylistDetailActivity" android:exported="false" />
+        <activity android:name=".ui.library.ListeningHistoryActivity" android:exported="false" />
+        <activity android:name=".ui.stats.ListeningStatsActivity" android:exported="false" />
+        <activity android:name=".ui.personal.PersonalizationActivity" android:exported="false" />
+        <activity android:name=".ui.personal.WrappedActivity" android:exported="false" />
+        <activity android:name=".ui.download.DownloadManagerActivity" android:exported="false" />
+        <activity android:name=".ui.download.OfflineMusicActivity" android:exported="false" />
+        <activity android:name=".ui.player.LyricsActivity" android:exported="false" />
         <activity android:name=".ui.player.QueueActivity" android:exported="false" />
+        <activity android:name=".ui.settings.AboutActivity" android:exported="false" />
         <activity android:name=".ui.settings.SettingsActivity" android:exported="false" />
         <activity android:name=".ui.discovery.OnlineCollectionActivity" android:exported="false" />
+        <activity android:name=".playback.soundcloud.SoundCloudDiscoveryActivity"
+            android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".playback.soundcloud.SoundCloudShareActivity"
+            android:exported="true" android:noHistory="true" android:excludeFromRecents="true"
+            android:taskAffinity="" android:label="@string/sc_share_target">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
         <service android:name=".playback.nativeaudio.AudioPlaybackService"
             android:exported="false" android:foregroundServiceType="mediaPlayback">
             <intent-filter>
                 <action android:name="androidx.media3.session.MediaSessionService" />
             </intent-filter>
         </service>
+        <service android:name=".data.download.TransferService" android:exported="false"
+            android:foregroundServiceType="dataSync" />
+        <provider android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.downloadfiles" android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/download_file_paths" />
+        </provider>
         <activity
             android:name=".MainActivity"
             android:theme="@style/Theme.NgheNhac.Launch"

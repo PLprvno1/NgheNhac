@@ -1,0 +1,216 @@
+
+F:\NgheNhac>if "Windows_NT" == "Windows_NT" setlocal
+
+F:\NgheNhac>set DIRNAME=F:\NgheNhac\ 
+
+F:\NgheNhac>if "F:\NgheNhac\" == "" set DIRNAME=. 
+
+F:\NgheNhac>set APP_BASE_NAME=gradlew 
+
+F:\NgheNhac>set APP_HOME=F:\NgheNhac\ 
+
+F:\NgheNhac>for %i in ("F:\NgheNhac\") do set APP_HOME=%~fi 
+
+F:\NgheNhac>set APP_HOME=F:\NgheNhac\ 
+
+F:\NgheNhac>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+F:\NgheNhac>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+F:\NgheNhac>set JAVA_HOME=C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2 
+
+F:\NgheNhac>set JAVA_EXE=C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe 
+
+F:\NgheNhac>if exist "C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe" goto execute 
+
+F:\NgheNhac>set CLASSPATH= 
+
+F:\NgheNhac>"C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "F:\NgheNhac\\gradle\wrapper\gradle-wrapper.jar" --offline -PpythonResolver=true -PresolverBuildPython=C:/Users/holon/AppData/Local/NgheNhacBuild/task09a/python313/tools/python.exe :app:clean :app:assembleDebug :app:assembleDebugAndroidTest :app:testDebugUnitTest :app:lintDebug --console=plain 
+Reusing configuration cache.
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :pythonresolver:generateDebugAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :pythonresolver:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :pythonresolver:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :pythonresolver:prepareLintJarForPublish UP-TO-DATE
+> Task :pythonresolver:generateDebugPythonJniLibs UP-TO-DATE
+> Task :pythonresolver:generateDebugPythonMiscAssets UP-TO-DATE
+> Task :pythonresolver:generateDebugResources UP-TO-DATE
+> Task :pythonresolver:processDebugNavigationResources UP-TO-DATE
+> Task :pythonresolver:writeDebugAarMetadata UP-TO-DATE
+> Task :pythonresolver:extractDeepLinksDebug UP-TO-DATE
+> Task :pythonresolver:processDebugManifest UP-TO-DATE
+> Task :pythonresolver:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :pythonresolver:javaPreCompileDebug UP-TO-DATE
+> Task :pythonresolver:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :pythonresolver:checkDebugAarMetadata UP-TO-DATE
+> Task :pythonresolver:preDebugAndroidTestBuild UP-TO-DATE
+> Task :pythonresolver:extractProguardFiles UP-TO-DATE
+> Task :pythonresolver:preDebugUnitTestBuild UP-TO-DATE
+> Task :pythonresolver:writeDebugLintModelMetadata UP-TO-DATE
+> Task :pythonresolver:mergeDebugJniLibFolders UP-TO-DATE
+> Task :pythonresolver:packageDebugResources UP-TO-DATE
+> Task :pythonresolver:prepareDebugArtProfile UP-TO-DATE
+> Task :pythonresolver:parseDebugLocalResources UP-TO-DATE
+> Task :pythonresolver:mergeDebugNativeLibs UP-TO-DATE
+> Task :pythonresolver:compileDebugLibraryResources UP-TO-DATE
+> Task :pythonresolver:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :pythonresolver:generateDebugRFile UP-TO-DATE
+> Task :pythonresolver:findDebugPythonCommand
+> Task :pythonresolver:extractDebugPythonBuildPackages UP-TO-DATE
+> Task :pythonresolver:installDebugPythonRequirements UP-TO-DATE
+> Task :pythonresolver:mergeDebugPythonSources UP-TO-DATE
+> Task :pythonresolver:generateDebugPythonRequirementsAssets UP-TO-DATE
+> Task :pythonresolver:generateDebugPythonSourceAssets UP-TO-DATE
+> Task :pythonresolver:generateDebugPythonProxies UP-TO-DATE
+> Task :pythonresolver:generateDebugPythonBuildAssets UP-TO-DATE
+> Task :pythonresolver:mergeDebugAssets UP-TO-DATE
+> Task :pythonresolver:compileDebugKotlin NO-SOURCE
+> Task :pythonresolver:processDebugJavaRes NO-SOURCE
+> Task :pythonresolver:mergeDebugJavaResource UP-TO-DATE
+> Task :pythonresolver:compileDebugJavaWithJavac UP-TO-DATE
+> Task :pythonresolver:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :pythonresolver:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :pythonresolver:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :pythonresolver:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :pythonresolver:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :pythonresolver:createFullJarDebug UP-TO-DATE
+> Task :pythonresolver:generateDebugLintModel UP-TO-DATE
+> Task :pythonresolver:extractDebugAnnotations UP-TO-DATE
+> Task :pythonresolver:syncDebugLibJars UP-TO-DATE
+> Task :pythonresolver:lintAnalyzeDebug UP-TO-DATE
+> Task :pythonresolver:bundleDebugLocalLintAar UP-TO-DATE
+> Task :pythonresolver:generateDebugUnitTestLintModel UP-TO-DATE
+> Task :pythonresolver:generateDebugAndroidTestLintModel UP-TO-DATE
+> Task :pythonresolver:lintAnalyzeDebugUnitTest UP-TO-DATE
+> Task :pythonresolver:lintAnalyzeDebugAndroidTest UP-TO-DATE
+> Task :app:clean
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugBuildConfig
+> Task :app:processDebugNavigationResources
+> Task :app:extractDeepLinksDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:generateDebugResources
+> Task :app:validateSigningDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:dataBindingMergeDependencyArtifactsDebug
+> Task :app:compileDebugNavigationResources
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:writeDebugAppMetadata
+> Task :app:dataBindingMergeDependencyArtifactsDebugAndroidTest
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:processDebugAndroidTestNavigationResources
+> Task :app:generateDebugAndroidTestResources
+> Task :app:javaPreCompileDebugAndroidTest
+> Task :app:mergeDebugJniLibFolders
+> Task :app:javaPreCompileDebug
+> Task :app:checkDebugDuplicateClasses
+> Task :app:packageDebugAndroidTestResources
+> Task :app:mergeDebugAndroidTestManifest
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:parseDebugAndroidTestLocalResources
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:mergeDebugAssets
+> Task :app:processDebugAndroidTestManifest
+> Task :app:mergeLibDexDebug
+> Task :app:generateDebugAndroidTestRFile
+> Task :app:desugarDebugAndroidTestFileDependencies
+> Task :app:generateDebugAndroidTestBuildConfig
+> Task :app:mapDebugAndroidTestSourceSetPaths
+> Task :app:processDebugMainManifest
+> Task :app:mergeDebugAndroidTestResources
+> Task :app:processDebugManifest
+> Task :app:dataBindingGenBaseClassesDebugAndroidTest
+> Task :app:desugarDebugFileDependencies
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:compileDebugAndroidTestNavigationResources
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:processDebugManifestForPackage
+> Task :app:extractProguardFiles
+> Task :app:mergeLibDexDebugAndroidTest
+> Task :app:mergeDebugNativeLibs
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:generateDebugGlobalSynthetics
+> Task :app:mergeExtDexDebugAndroidTest
+> Task :app:generateDebugAndroidTestGlobalSynthetics
+> Task :app:compressDebugAssets
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libchaquopy_java.so, libcrypto_chaquopy.so, libcrypto_python.so, libmp3lame.so, libnghenhac_encoder.so, libpython3.13.so, libpython3.so, libsqlite3_chaquopy.so, libsqlite3_python.so, libssl_chaquopy.so, libssl_python.so. Run with --info option to learn more.
+
+> Task :app:processDebugAndroidTestResources
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :app:mergeExtDexDebug
+> Task :app:mergeDebugResources
+> Task :app:dataBindingGenBaseClassesDebug
+> Task :app:compileDebugKotlin NO-SOURCE
+> Task :app:processDebugResources
+
+> Task :app:compileDebugJavaWithJavac
+.\gradlew.bat : warning: unknown enum constant Level.FULL
+At line:4 char:1
++ .\gradlew.bat --offline -PpythonResolver=true -PresolverBuildPython=C ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: unknow...tant Level.FULL:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  reason: class file for com.google.j2objc.annotations.ReflectionSupport$Level not found
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 warning
+
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:generateDebugLintReportModel
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:compileDebugAndroidTestKotlin NO-SOURCE
+> Task :app:processDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:compileDebugUnitTestJavaWithJavac
+> Task :app:mergeDebugJavaResource
+> Task :app:compileDebugAndroidTestJavaWithJavac
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:packageDebugAndroidTest
+> Task :app:assembleDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :app:testDebugUnitTest
+> Task :app:packageDebug
+> Task :app:assembleDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:lintAnalyzeDebug
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///F:/NgheNhac/app/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///F:/NgheNhac/app/build/reports/lint-results-debug.sarif
+
+> Task :app:lintDebug
+
+[Incubating] Problems report is available at: file:///F:/NgheNhac/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 18s
+134 actionable tasks: 87 executed, 47 up-to-date
+Configuration cache entry reused.
+
+F:\NgheNhac>if 0 EQU 0 goto mainEnd 
+
+F:\NgheNhac>if "Windows_NT" == "Windows_NT" endlocal

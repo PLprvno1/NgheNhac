@@ -1,0 +1,66 @@
+<resources>
+    <string name="audio_equalizer">Equalizer</string>
+    <string name="equalizer_enable">Bật cân bằng âm thanh</string>
+    <string name="equalizer_waiting">Chọn một bài trên thiết bị để tạo phiên âm thanh.</string>
+    <string name="equalizer_unavailable">Thiết bị hoặc đầu ra hiện tại không hỗ trợ Equalizer.</string>
+    <string name="equalizer_busy">Hiệu ứng đang do bộ điều khiển khác quản lý.</string>
+    <string name="equalizer_preset">Preset %s</string>
+    <string name="equalizer_custom">Tùy chỉnh</string>
+    <string name="equalizer_chart_note">Đường cong thể hiện gain được áp dụng cho các dải tần.</string>
+    <string name="equalizer_band_info">%1$s · %2$s</string>
+    <plurals name="equalizer_range"><item quantity="other">%1$d dải tần · %2$s đến %3$s</item></plurals>
+    <string name="equalizer_native">Preset của thiết bị · %s</string>
+    <string name="equalizer_hz">%s Hz</string>
+    <string name="equalizer_khz">%s kHz</string>
+    <string name="equalizer_db">%1$+.1f dB</string>
+    <string name="equalizer_reset">Khôi phục mặc định</string>
+    <string name="music_visualizer">Visualizer</string>
+    <string name="visual_spectrum">Phổ cột</string>
+    <string name="visual_wave">Dạng sóng</string>
+    <string name="visual_circle">Phổ tròn</string>
+    <string name="visual_permission_button">Cho phép phân tích âm thanh</string>
+    <string name="visual_permission_title">Hiển thị tín hiệu đang phát</string>
+    <string name="visual_permission_message">Android yêu cầu quyền Ghi âm để đọc hiệu ứng Visualizer của phiên nhạc trong NgheNhac. Phân tích chỉ diễn ra trong màn này và không dùng microphone.</string>
+    <string name="visual_permission_missing">Cần quyền Ghi âm để Android cung cấp tín hiệu của phiên nhạc.</string>
+    <string name="visual_waiting">Đang chờ nhạc thiết bị phát</string>
+    <string name="visual_unsupported">Không đọc được tín hiệu từ phiên âm thanh trên thiết bị này.</string>
+    <string name="visual_active">Tín hiệu của phiên nhạc thiết bị</string>
+    <string name="sleep_title">Hẹn giờ tắt nhạc</string>
+    <string name="sleep_end_item">Khi kết thúc bài hiện tại</string>
+    <string name="sleep_minutes">%1$d phút</string>
+    <string name="sleep_custom">Tùy chỉnh · 1 đến 180 phút</string>
+    <string name="sleep_invalid">Nhập số phút từ 1 đến 180</string>
+    <string name="sleep_start">Bắt đầu</string>
+    <string name="sleep_cancel">Hủy hẹn giờ</string>
+    <string name="sleep_inactive">Chưa đặt hẹn giờ</string>
+    <string name="sleep_remaining">Còn %1$s</string>
+    <string name="sleep_timing_note">Tính theo thời gian thực. Khi hết giờ, nhạc thiết bị tạm dừng.</string>
+    <string name="sleep_cancelled_source">Đã hủy hẹn giờ khi chuyển nguồn</string>
+    <string name="sleep_cancelled_item">Đã hủy hẹn giờ cuối bài khi chuyển mục</string>
+    <string name="listening_stats">Thống kê nghe nhạc</string>
+    <string name="stats_heading">Hoạt động nghe nhạc</string>
+    <string name="stats_scope">Nhạc thiết bị · dữ liệu theo ngày bắt đầu lượt nghe</string>
+    <string name="stats_7_days">7 ngày</string>
+    <string name="stats_30_days">30 ngày</string>
+    <string name="stats_all_time">Tất cả</string>
+    <string name="stats_time">Thời gian nghe</string>
+    <string name="stats_plays">Lượt đủ điều kiện</string>
+    <string name="stats_tracks">Bài đã nghe đủ</string>
+    <string name="stats_artists">Nghệ sĩ xác định</string>
+    <plurals name="stats_active_days_count"><item quantity="other">Hoạt động trong %d ngày</item></plurals>
+    <string name="stats_daily_time">Phút nghe theo ngày</string>
+    <string name="stats_daily_plays">Lượt nghe theo ngày</string>
+    <string name="stats_daily_recent">Biểu đồ hiển thị 30 ngày gần đây</string>
+    <string name="stats_rank_tracks">Top bài hát</string>
+    <string name="stats_rank_artists">Top nghệ sĩ</string>
+    <string name="stats_rank_time">Theo thời gian</string>
+    <string name="stats_rank_plays">Theo lượt</string>
+    <string name="stats_rule">Lượt đủ điều kiện khi nghe ít nhất 30 giây, hoặc nghe đến hết bài ngắn theo quy tắc NgheNhac.</string>
+    <string name="stats_empty">Chưa có đủ dữ liệu nghe nhạc</string>
+    <string name="stats_no_rank">Chưa đủ dữ liệu cho cách xếp hạng này</string>
+    <string name="stats_chart_empty">Khoảng này chưa có dữ liệu</string>
+    <string name="stats_rank_detail">%1$d lượt · %2$s</string>
+    <string name="stats_rank_name">%1$d. %2$s</string>
+    <plurals name="stats_chart_accessibility"><item quantity="other">%1$s, %2$d ngày, mức cao nhất %3$s</item></plurals>
+    <string name="stats_error">Chưa đọc được dữ liệu thống kê. Mở lại màn để thử lại.</string>
+</resources>

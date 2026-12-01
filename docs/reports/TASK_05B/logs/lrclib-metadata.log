@@ -1,0 +1,4 @@
+One-time metadata-only evaluation of the public LRCLIB v2 beta endpoint
+Vietnamese sample 1: multiple results around 260 seconds, hasSyncedLyrics=true
+Vietnamese sample 2: result at 188 seconds, hasSyncedLyrics=true
+Requests: 2, lyrics text requested: 0

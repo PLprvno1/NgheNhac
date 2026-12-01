@@ -1,0 +1,406 @@
+11-28 12:48:14.737 SoundCloudPlayer: oEmbed OK
+11-28 12:48:17.655 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:48:17.659 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:48:18.520 SoundCloudPlayer: playlist rows=1
+11-28 12:48:24.395 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:48:26.335 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=185 duration=261692 published=261692 previewFlag=false
+11-28 12:48:26.339 SoundCloudPlayer: PLAY index=0 total=1 position=187 duration=261692 published=261692 previewFlag=false
+11-28 12:48:26.992 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=855 duration=261692 published=261692 previewFlag=false
+11-28 12:48:29.606 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=3455 duration=261692 published=261692 previewFlag=false
+11-28 12:48:30.119 SoundCloudPlayer: SEEK index=0 total=1 position=130846 duration=261692 published=261692 previewFlag=false
+11-28 12:48:30.308 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=130922 duration=261692 published=261692 previewFlag=false
+11-28 12:48:30.849 SoundCloudPlayer: widget unmounted
+11-28 12:48:33.637 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:48:33.667 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:48:33.787 SoundCloudPlayer: playlist rows=1
+11-28 12:48:38.607 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:48:38.682 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=130922 duration=261692 published=261692 previewFlag=false
+11-28 12:48:38.690 SoundCloudPlayer: SEEK index=0 total=1 position=130922 duration=261692 published=261692 previewFlag=false
+11-28 12:48:39.238 SoundCloudPlayer: PLAY index=0 total=1 position=130922 duration=261692 published=261692 previewFlag=false
+11-28 12:48:39.341 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=130935 duration=261692 published=261692 previewFlag=false
+11-28 12:48:41.981 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=133642 duration=261692 published=261692 previewFlag=false
+11-28 12:48:44.611 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=136249 duration=261692 published=261692 previewFlag=false
+11-28 12:48:47.911 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=139551 duration=261692 published=261692 previewFlag=false
+11-28 12:48:50.539 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=142150 duration=261692 published=261692 previewFlag=false
+11-28 12:48:53.861 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=145462 duration=261692 published=261692 previewFlag=false
+11-28 12:48:56.496 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=148172 duration=261692 published=261692 previewFlag=false
+11-28 12:48:59.758 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=151429 duration=261692 published=261692 previewFlag=false
+11-28 12:49:02.378 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=154025 duration=261692 published=261692 previewFlag=false
+11-28 12:49:05.670 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=157315 duration=261692 published=261692 previewFlag=false
+11-28 12:49:08.966 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=160600 duration=261692 published=261692 previewFlag=false
+11-28 12:49:11.612 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=163225 duration=261692 published=261692 previewFlag=false
+11-28 12:49:14.904 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=166509 duration=261692 published=261692 previewFlag=false
+11-28 12:49:17.529 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=169203 duration=261692 published=261692 previewFlag=false
+11-28 12:49:19.791 SoundCloudShare: accepted
+11-28 12:49:21.819 SoundCloudPlayer: oEmbed OK
+11-28 12:49:25.412 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:49:25.417 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=214380 published=214380 previewFlag=false
+11-28 12:49:27.034 SoundCloudPlayer: playlist rows=1
+11-28 12:49:31.769 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=214380 published=214380 previewFlag=false
+11-28 12:49:32.920 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=189 duration=214380 published=214380 previewFlag=false
+11-28 12:49:32.925 SoundCloudPlayer: PLAY index=0 total=1 position=195 duration=214380 published=214380 previewFlag=false
+11-28 12:49:33.581 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=878 duration=214380 published=214380 previewFlag=false
+11-28 12:49:36.226 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=3583 duration=214380 published=214380 previewFlag=false
+11-28 12:49:38.861 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=6196 duration=214380 published=214380 previewFlag=false
+11-28 12:49:42.161 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=9491 duration=214380 published=214380 previewFlag=false
+11-28 12:49:44.827 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=12137 duration=214380 published=214380 previewFlag=false
+11-28 12:49:48.127 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=15420 duration=214380 published=214380 previewFlag=false
+11-28 12:49:50.762 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=18126 duration=214380 published=214380 previewFlag=false
+11-28 12:49:54.044 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=21382 duration=214380 published=214380 previewFlag=false
+11-28 12:49:57.339 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=24670 duration=214380 published=214380 previewFlag=false
+11-28 12:49:59.964 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=27253 duration=214380 published=214380 previewFlag=false
+11-28 12:50:03.260 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=30551 duration=214380 published=214380 previewFlag=false
+11-28 12:50:05.897 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=33168 duration=214380 published=214380 previewFlag=false
+11-28 12:50:09.213 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=36567 duration=214380 published=214380 previewFlag=false
+11-28 12:50:11.862 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=39187 duration=214380 published=214380 previewFlag=false
+11-28 12:50:15.189 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=42469 duration=214380 published=214380 previewFlag=false
+11-28 12:50:17.769 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=45071 duration=214380 published=214380 previewFlag=false
+11-28 12:50:21.060 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=48356 duration=214380 published=214380 previewFlag=false
+11-28 12:50:23.686 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=51035 duration=214380 published=214380 previewFlag=false
+11-28 12:50:26.973 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=54332 duration=214380 published=214380 previewFlag=false
+11-28 12:50:30.285 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=57634 duration=214380 published=214380 previewFlag=false
+11-28 12:50:32.906 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=60226 duration=214380 published=214380 previewFlag=false
+11-28 12:50:36.197 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=63524 duration=214380 published=214380 previewFlag=false
+11-28 12:50:38.831 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=66128 duration=214380 published=214380 previewFlag=false
+11-28 12:50:42.141 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=69437 duration=214380 published=214380 previewFlag=false
+11-28 12:50:44.769 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=72045 duration=214380 published=214380 previewFlag=false
+11-28 12:50:48.068 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=75424 duration=214380 published=214380 previewFlag=false
+11-28 12:50:50.700 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=78032 duration=214380 published=214380 previewFlag=false
+11-28 12:50:53.991 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=81316 duration=214380 published=214380 previewFlag=false
+11-28 12:50:57.263 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=84582 duration=214380 published=214380 previewFlag=false
+11-28 12:50:59.897 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=87199 duration=214380 published=214380 previewFlag=false
+11-28 12:51:03.182 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=90469 duration=214380 published=214380 previewFlag=false
+11-28 12:51:05.795 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=93158 duration=214380 published=214380 previewFlag=false
+11-28 12:51:09.108 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=96424 duration=214380 published=214380 previewFlag=false
+11-28 12:51:11.740 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=99038 duration=214380 published=214380 previewFlag=false
+11-28 12:51:15.034 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=102332 duration=214380 published=214380 previewFlag=false
+11-28 12:51:18.312 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=105606 duration=214380 published=214380 previewFlag=false
+11-28 12:51:20.939 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=108202 duration=214380 published=214380 previewFlag=false
+11-28 12:51:24.204 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=111546 duration=214380 published=214380 previewFlag=false
+11-28 12:51:26.863 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=114192 duration=214380 published=214380 previewFlag=false
+11-28 12:51:30.161 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=117485 duration=214380 published=214380 previewFlag=false
+11-28 12:51:32.788 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=120075 duration=214380 published=214380 previewFlag=false
+11-28 12:51:36.079 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=123373 duration=214380 published=214380 previewFlag=false
+11-28 12:51:39.371 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=126650 duration=214380 published=214380 previewFlag=false
+11-28 12:51:42.005 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=129345 duration=214380 published=214380 previewFlag=false
+11-28 12:51:45.313 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=132655 duration=214380 published=214380 previewFlag=false
+11-28 12:51:49.247 SoundCloudShare: rejected
+11-28 12:52:12.595 SoundCloudShare: accepted
+11-28 12:52:13.999 SoundCloudPlayer: oEmbed OK
+11-28 12:52:16.790 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:52:16.795 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=200690 published=200690 previewFlag=false
+11-28 12:52:17.672 SoundCloudPlayer: playlist rows=1
+11-28 12:52:18.811 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=200690 published=200690 previewFlag=false
+11-28 12:52:20.321 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=186 duration=200690 published=200690 previewFlag=false
+11-28 12:52:20.334 SoundCloudPlayer: PLAY index=0 total=1 position=189 duration=200690 published=200690 previewFlag=false
+11-28 12:52:20.973 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=854 duration=200690 published=200690 previewFlag=false
+11-28 12:52:21.839 SoundCloudPlayer: widget unmounted
+11-28 12:52:22.697 Task04GInterop: warm Share accepted; no autoplay; widget played; local resumed on request; snapshot queue and Room counts retained
+11-28 12:52:25.052 SoundCloudPlayer: oEmbed OK
+11-28 12:52:26.643 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:52:26.899 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:52:27.207 SoundCloudPlayer: playlist rows=1
+11-28 12:52:27.344 Task04GInterop: explicit clipboard paste canonicalized the URL and opened the player paused
+11-28 12:52:27.362 SoundCloudPlayer: widget unmounted
+11-28 12:52:48.238 SoundCloudShare: accepted
+11-28 12:52:50.394 SoundCloudPlayer: oEmbed OK
+11-28 12:52:52.062 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:52:52.080 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=214380 published=214380 previewFlag=false
+11-28 12:52:52.094 SoundCloudPlayer: widget unmounted
+11-28 12:52:53.543 SoundCloudShare: accepted
+11-28 12:52:54.185 SoundCloudPlayer: oEmbed OK
+11-28 12:52:55.801 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:52:55.805 SoundCloudPlayer: PLAYLIST index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 12:52:55.961 SoundCloudPlayer: playlist rows=6
+11-28 12:52:56.458 SoundCloudPlayer: widget unmounted
+11-28 12:52:56.521 SoundCloudShare: accepted
+11-28 12:52:57.120 SoundCloudPlayer: oEmbed OK
+11-28 12:52:58.414 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:52:58.439 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:52:58.642 SoundCloudPlayer: playlist rows=1
+11-28 12:53:07.581 SoundCloudShare: accepted
+11-28 12:53:09.565 SoundCloudPlayer: oEmbed OK
+11-28 12:53:11.274 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:53:11.282 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=214380 published=214380 previewFlag=false
+11-28 12:53:12.674 SoundCloudPlayer: playlist rows=1
+11-28 12:53:18.807 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=214380 published=214380 previewFlag=false
+11-28 12:53:20.773 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=183 duration=214380 published=214380 previewFlag=false
+11-28 12:53:20.777 SoundCloudPlayer: PLAY index=0 total=1 position=185 duration=214380 published=214380 previewFlag=false
+11-28 12:53:21.429 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=862 duration=214380 published=214380 previewFlag=false
+11-28 12:53:24.074 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=3486 duration=214380 published=214380 previewFlag=false
+11-28 12:53:24.763 SoundCloudPlayer: widget unmounted
+11-28 12:53:24.798 SoundCloudShare: accepted
+11-28 12:53:25.244 SoundCloudPlayer: oEmbed OK
+11-28 12:53:26.053 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:53:26.057 SoundCloudPlayer: PLAYLIST index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 12:53:26.083 SoundCloudPlayer: playlist rows=6
+11-28 12:53:41.423 SoundCloudPlayer: PLAY index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 12:53:43.079 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=274 duration=484180 published=484180 previewFlag=false
+11-28 12:53:43.080 SoundCloudPlayer: PLAY index=0 total=6 position=275 duration=484180 published=484180 previewFlag=false
+11-28 12:53:43.729 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=940 duration=484180 published=484180 previewFlag=false
+11-28 12:53:46.359 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=3545 duration=484180 published=484180 previewFlag=false
+11-28 12:53:47.287 SoundCloudPlayer: PAUSE index=0 total=6 position=4437 duration=484180 published=484180 previewFlag=false
+11-28 12:53:47.288 SoundCloudPlayer: PLAY index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 12:53:48.234 SoundCloudPlayer: PLAY_PROGRESS index=1 total=6 position=273 duration=236356 published=236356 previewFlag=false
+11-28 12:53:48.249 SoundCloudPlayer: PLAY index=1 total=6 position=274 duration=236356 published=236356 previewFlag=false
+11-28 12:53:48.891 SoundCloudPlayer: PLAY_PROGRESS index=1 total=6 position=937 duration=236356 published=236356 previewFlag=false
+11-28 12:53:51.535 SoundCloudPlayer: PLAY_PROGRESS index=1 total=6 position=3569 duration=236356 published=236356 previewFlag=false
+11-28 12:53:52.376 SoundCloudPlayer: PAUSE index=1 total=6 position=4309 duration=236356 published=236356 previewFlag=false
+11-28 12:53:52.387 SoundCloudPlayer: PLAY index=1 total=6 position=4438 duration=236356 published=236356 previewFlag=false
+11-28 12:53:52.688 SoundCloudPlayer: PLAY index=0 total=6 position=4714 duration=484180 published=484180 previewFlag=false
+11-28 12:53:52.841 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=4896 duration=484180 published=484180 previewFlag=false
+11-28 12:53:55.474 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=7508 duration=484180 published=484180 previewFlag=false
+11-28 12:53:58.117 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=10224 duration=484180 published=484180 previewFlag=false
+11-28 12:54:01.415 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=13507 duration=484180 published=484180 previewFlag=false
+11-28 12:54:04.064 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=16107 duration=484180 published=484180 previewFlag=false
+11-28 12:54:07.318 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=19369 duration=484180 published=484180 previewFlag=false
+11-28 12:54:10.606 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=22657 duration=484180 published=484180 previewFlag=false
+11-28 12:54:13.243 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=25269 duration=484180 published=484180 previewFlag=false
+11-28 12:54:16.544 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=28658 duration=484180 published=484180 previewFlag=false
+11-28 12:54:19.192 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=31270 duration=484180 published=484180 previewFlag=false
+11-28 12:54:22.490 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=34577 duration=484180 published=484180 previewFlag=false
+11-28 12:54:25.115 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=37175 duration=484180 published=484180 previewFlag=false
+11-28 12:54:28.411 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=40465 duration=484180 published=484180 previewFlag=false
+11-28 12:54:31.047 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=43084 duration=484180 published=484180 previewFlag=false
+11-28 12:54:34.328 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=46445 duration=484180 published=484180 previewFlag=false
+11-28 12:54:36.978 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=49073 duration=484180 published=484180 previewFlag=false
+11-28 12:54:40.285 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=52381 duration=484180 published=484180 previewFlag=false
+11-28 12:54:43.577 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=55663 duration=484180 published=484180 previewFlag=false
+11-28 12:54:46.203 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=58264 duration=484180 published=484180 previewFlag=false
+11-28 12:54:49.499 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=61555 duration=484180 published=484180 previewFlag=false
+11-28 12:54:52.133 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=64166 duration=484180 published=484180 previewFlag=false
+11-28 12:54:55.428 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=67457 duration=484180 published=484180 previewFlag=false
+11-28 12:54:58.048 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=70145 duration=484180 published=484180 previewFlag=false
+11-28 12:55:01.348 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=73438 duration=484180 published=484180 previewFlag=false
+11-28 12:55:03.995 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=76063 duration=484180 published=484180 previewFlag=false
+11-28 12:55:07.281 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=79335 duration=484180 published=484180 previewFlag=false
+11-28 12:55:10.563 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=82614 duration=484180 published=484180 previewFlag=false
+11-28 12:55:13.209 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=85219 duration=484180 published=484180 previewFlag=false
+11-28 12:55:16.506 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=88626 duration=484180 published=484180 previewFlag=false
+11-28 12:55:19.165 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=91260 duration=484180 published=484180 previewFlag=false
+11-28 12:55:22.955 SoundCloudShare: accepted
+11-28 12:55:25.230 SoundCloudPlayer: oEmbed OK
+11-28 12:55:43.442 SoundCloudPlayer: widget unmounted
+11-28 12:55:43.443 SoundCloudPlayer: failed
+11-28 12:55:50.113 SoundCloudShare: accepted
+11-28 12:55:51.591 SoundCloudPlayer: oEmbed OK
+11-28 12:55:54.902 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:55:55.407 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=200690 published=200690 previewFlag=false
+11-28 12:55:56.235 SoundCloudPlayer: playlist rows=1
+11-28 12:55:56.761 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=200690 published=200690 previewFlag=false
+11-28 12:55:58.404 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=184 duration=200690 published=200690 previewFlag=false
+11-28 12:55:58.411 SoundCloudPlayer: PLAY index=0 total=1 position=191 duration=200690 published=200690 previewFlag=false
+11-28 12:55:59.058 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=866 duration=200690 published=200690 previewFlag=false
+11-28 12:55:59.879 SoundCloudPlayer: widget unmounted
+11-28 12:56:00.708 Task04GInterop: warm Share accepted; no autoplay; widget played; local resumed on request; snapshot queue and Room counts retained
+11-28 12:56:03.198 SoundCloudPlayer: oEmbed OK
+11-28 12:56:05.689 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:56:05.770 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:56:05.932 SoundCloudPlayer: playlist rows=1
+11-28 12:56:06.351 Task04GInterop: explicit clipboard paste canonicalized the URL and opened the player paused
+11-28 12:56:06.367 SoundCloudPlayer: widget unmounted
+11-28 12:56:17.344 SoundCloudShare: accepted
+11-28 12:56:17.976 SoundCloudPlayer: oEmbed OK
+11-28 12:56:19.228 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:56:19.238 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:56:19.353 SoundCloudPlayer: playlist rows=1
+11-28 12:56:19.736 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:56:20.912 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=274 duration=261692 published=261692 previewFlag=false
+11-28 12:56:20.915 SoundCloudPlayer: PLAY index=0 total=1 position=276 duration=261692 published=261692 previewFlag=false
+11-28 12:56:21.567 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=899 duration=261692 published=261692 previewFlag=false
+11-28 12:56:22.345 Task04GInterop: YouTube IFrame played; SoundCloud Share then played with YouTube offscreen and local paused
+11-28 12:56:22.350 SoundCloudPlayer: widget unmounted
+11-28 12:56:48.185 SoundCloudPlayer: oEmbed OK
+11-28 12:56:49.807 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:56:49.810 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:56:51.291 SoundCloudPlayer: playlist rows=1
+11-28 12:56:56.688 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:56:58.737 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=186 duration=261692 published=261692 previewFlag=false
+11-28 12:56:58.756 SoundCloudPlayer: PLAY index=0 total=1 position=188 duration=261692 published=261692 previewFlag=false
+11-28 12:56:59.388 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=859 duration=261692 published=261692 previewFlag=false
+11-28 12:57:02.019 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=3471 duration=261692 published=261692 previewFlag=false
+11-28 12:57:03.060 SoundCloudPlayer: SEEK index=0 total=1 position=130846 duration=261692 published=261692 previewFlag=false
+11-28 12:57:03.340 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=131033 duration=261692 published=261692 previewFlag=false
+11-28 12:57:03.948 SoundCloudPlayer: widget unmounted
+11-28 12:57:07.136 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:57:07.161 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:57:07.280 SoundCloudPlayer: playlist rows=1
+11-28 12:57:12.176 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:57:12.215 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=131033 duration=261692 published=261692 previewFlag=false
+11-28 12:57:12.216 SoundCloudPlayer: SEEK index=0 total=1 position=131033 duration=261692 published=261692 previewFlag=false
+11-28 12:57:13.128 SoundCloudPlayer: PLAY index=0 total=1 position=131033 duration=261692 published=261692 previewFlag=false
+11-28 12:57:13.212 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=131035 duration=261692 published=261692 previewFlag=false
+11-28 12:57:16.488 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=134307 duration=261692 published=261692 previewFlag=false
+11-28 12:57:18.861 SoundCloudShare: accepted
+11-28 12:57:20.809 SoundCloudPlayer: oEmbed OK
+11-28 12:57:24.092 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:57:24.101 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=214380 published=214380 previewFlag=false
+11-28 12:57:25.123 SoundCloudPlayer: playlist rows=1
+11-28 12:57:26.781 SoundCloudPlayer: widget unmounted
+11-28 12:57:26.842 SoundCloudShare: accepted
+11-28 12:57:27.258 SoundCloudPlayer: oEmbed OK
+11-28 12:57:28.464 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:57:28.478 SoundCloudPlayer: PLAYLIST index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 12:57:28.504 SoundCloudPlayer: playlist rows=6
+11-28 12:57:38.053 SoundCloudPlayer: PLAY index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 12:57:40.004 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=186 duration=484180 published=484180 previewFlag=false
+11-28 12:57:40.199 SoundCloudPlayer: PLAY index=0 total=6 position=187 duration=484180 published=484180 previewFlag=false
+11-28 12:57:40.651 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=873 duration=484180 published=484180 previewFlag=false
+11-28 12:57:43.307 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=3508 duration=484180 published=484180 previewFlag=false
+11-28 12:57:43.890 SoundCloudPlayer: PAUSE index=0 total=6 position=4075 duration=484180 published=484180 previewFlag=false
+11-28 12:57:43.905 SoundCloudPlayer: PLAY index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 12:57:44.892 SoundCloudPlayer: PLAY_PROGRESS index=1 total=6 position=274 duration=236356 published=236356 previewFlag=false
+11-28 12:57:44.904 SoundCloudPlayer: PLAY index=1 total=6 position=276 duration=236356 published=236356 previewFlag=false
+11-28 12:57:45.547 SoundCloudPlayer: PLAY_PROGRESS index=1 total=6 position=944 duration=236356 published=236356 previewFlag=false
+11-28 12:57:48.195 SoundCloudPlayer: PLAY_PROGRESS index=1 total=6 position=3574 duration=236356 published=236356 previewFlag=false
+11-28 12:57:49.401 SoundCloudPlayer: PAUSE index=1 total=6 position=4728 duration=236356 published=236356 previewFlag=false
+11-28 12:57:49.404 SoundCloudPlayer: PLAY index=1 total=6 position=4077 duration=236356 published=236356 previewFlag=false
+11-28 12:57:49.719 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=4354 duration=484180 published=484180 previewFlag=false
+11-28 12:57:49.719 SoundCloudPlayer: PLAY index=0 total=6 position=4355 duration=484180 published=484180 previewFlag=false
+11-28 12:57:50.357 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=4965 duration=484180 published=484180 previewFlag=false
+11-28 12:57:50.745 SoundCloudPlayer: PAUSE index=0 total=6 position=5239 duration=484180 published=484180 previewFlag=false
+11-28 12:57:50.748 SoundCloudPlayer: PLAY index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 12:57:52.115 SoundCloudPlayer: PLAY_PROGRESS index=2 total=6 position=269 duration=447086 published=447086 previewFlag=false
+11-28 12:57:52.117 SoundCloudPlayer: PLAY index=2 total=6 position=270 duration=447086 published=447086 previewFlag=false
+11-28 12:57:52.779 SoundCloudPlayer: PLAY_PROGRESS index=2 total=6 position=863 duration=447086 published=447086 previewFlag=false
+11-28 12:57:55.400 SoundCloudPlayer: PLAY_PROGRESS index=2 total=6 position=3557 duration=447086 published=447086 previewFlag=false
+11-28 12:57:56.427 SoundCloudPlayer: SEEK index=2 total=6 position=445058 duration=447086 published=447086 previewFlag=false
+11-28 12:57:56.714 SoundCloudPlayer: PLAY_PROGRESS index=2 total=6 position=445224 duration=447086 published=447086 previewFlag=false
+11-28 12:57:58.584 SoundCloudPlayer: SEEK index=2 total=6 position=447057 duration=447086 published=447086 previewFlag=false
+11-28 12:57:58.585 SoundCloudPlayer: PAUSE index=2 total=6 position=447057 duration=447086 published=447086 previewFlag=false
+11-28 12:57:58.589 SoundCloudPlayer: FINISH index=2 total=6 position=447057 duration=447086 published=447086 previewFlag=false
+11-28 12:57:58.619 SoundCloudPlayer: PLAY index=2 total=6 position=0 duration=447086 published=447086 previewFlag=false
+11-28 12:57:59.896 SoundCloudPlayer: PLAY_PROGRESS index=3 total=6 position=184 duration=120033 published=120033 previewFlag=false
+11-28 12:57:59.899 SoundCloudPlayer: PLAY index=3 total=6 position=188 duration=120033 published=120033 previewFlag=false
+11-28 12:58:00.551 SoundCloudPlayer: PLAY_PROGRESS index=3 total=6 position=856 duration=120033 published=120033 previewFlag=false
+11-28 12:58:03.176 SoundCloudPlayer: PLAY_PROGRESS index=3 total=6 position=3461 duration=120033 published=120033 previewFlag=false
+11-28 12:58:03.733 SoundCloudPlayer: PAUSE index=3 total=6 position=4013 duration=120033 published=120033 previewFlag=false
+11-28 12:58:03.890 SoundCloudPlayer: SEEK index=3 total=6 position=4013 duration=120033 published=120033 previewFlag=false
+11-28 12:58:03.905 SoundCloudPlayer: SEEK index=3 total=6 position=4013 duration=120033 published=120033 previewFlag=false
+11-28 12:58:06.142 SoundCloudPlayer: widget unmounted
+11-28 12:58:06.179 SoundCloudShare: accepted
+11-28 12:58:06.629 SoundCloudPlayer: oEmbed OK
+11-28 12:58:08.008 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:58:08.051 SoundCloudPlayer: PLAYLIST index=0 total=89 position=0 duration=140865 published=140865 previewFlag=false
+11-28 12:58:08.157 SoundCloudPlayer: playlist rows=89
+11-28 12:58:13.246 SoundCloudPlayer: widget unmounted
+11-28 12:58:13.319 SoundCloudShare: accepted
+11-28 12:58:14.733 SoundCloudPlayer: oEmbed OK
+11-28 12:58:16.402 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:58:16.404 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=137169 published=137169 previewFlag=false
+11-28 12:58:16.429 SoundCloudPlayer: playlist rows=1
+11-28 12:58:19.033 SoundCloudPlayer: widget unmounted
+11-28 12:58:19.094 SoundCloudShare: accepted
+11-28 12:58:19.507 SoundCloudPlayer: oEmbed OK
+11-28 12:58:20.754 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:58:20.757 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=327027 published=327027 previewFlag=true
+11-28 12:58:20.781 SoundCloudPlayer: playlist rows=1
+11-28 12:58:25.530 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=327027 published=327027 previewFlag=true
+11-28 12:58:27.444 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=186 duration=327027 published=327027 previewFlag=true
+11-28 12:58:27.445 SoundCloudPlayer: PLAY index=0 total=1 position=189 duration=327027 published=327027 previewFlag=true
+11-28 12:58:28.116 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=861 duration=327027 published=327027 previewFlag=true
+11-28 12:58:30.725 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=3542 duration=327027 published=327027 previewFlag=true
+11-28 12:58:33.364 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=6156 duration=327027 published=327027 previewFlag=true
+11-28 12:58:36.661 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=9445 duration=327027 published=327027 previewFlag=true
+11-28 12:58:39.314 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=12076 duration=327027 published=327027 previewFlag=true
+11-28 12:58:42.609 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=15367 duration=327027 published=327027 previewFlag=true
+11-28 12:58:45.238 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=18056 duration=327027 published=327027 previewFlag=true
+11-28 12:58:48.511 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=21325 duration=327027 published=327027 previewFlag=true
+11-28 12:58:51.805 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=24618 duration=327027 published=327027 previewFlag=true
+11-28 12:58:54.456 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=27248 duration=327027 published=327027 previewFlag=true
+11-28 12:58:57.001 SoundCloudPlayer: PAUSE index=0 total=1 position=29753 duration=327027 published=327027 previewFlag=true
+11-28 12:58:57.017 SoundCloudPlayer: FINISH index=0 total=1 position=29753 duration=327027 published=327027 previewFlag=true
+11-28 12:58:57.017 SoundCloudPlayer: SEEK index=0 total=1 position=0 duration=327027 published=327027 previewFlag=true
+11-28 12:58:59.750 SoundCloudPlayer: widget unmounted
+11-28 12:58:59.782 SoundCloudShare: accepted
+11-28 12:59:00.217 SoundCloudPlayer: oEmbed OK
+11-28 12:59:01.058 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:59:01.069 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:59:01.108 SoundCloudPlayer: playlist rows=1
+11-28 12:59:01.732 SoundCloudPlayer: widget unmounted
+11-28 12:59:02.258 SoundCloudPlayer: oEmbed OK
+11-28 12:59:02.775 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:59:02.796 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 12:59:02.805 SoundCloudPlayer: playlist rows=1
+11-28 12:59:05.483 SoundCloudPlayer: widget unmounted
+11-28 12:59:05.824 SoundCloudPlayer: oEmbed OK
+11-28 12:59:05.932 SoundCloudPlayer: widget unmounted
+11-28 12:59:05.973 SoundCloudShare: accepted
+11-28 12:59:06.439 SoundCloudPlayer: failed
+11-28 12:59:09.432 SoundCloudShare: rejected
+11-28 12:59:32.191 SoundCloudShare: accepted
+11-28 12:59:34.195 SoundCloudPlayer: oEmbed OK
+11-28 12:59:36.657 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:59:36.667 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=214380 published=214380 previewFlag=false
+11-28 12:59:38.045 SoundCloudPlayer: playlist rows=1
+11-28 12:59:42.835 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=214380 published=214380 previewFlag=false
+11-28 12:59:44.249 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=185 duration=214380 published=214380 previewFlag=false
+11-28 12:59:44.272 SoundCloudPlayer: PLAY index=0 total=1 position=192 duration=214380 published=214380 previewFlag=false
+11-28 12:59:44.905 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=869 duration=214380 published=214380 previewFlag=false
+11-28 12:59:47.532 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=3563 duration=214380 published=214380 previewFlag=false
+11-28 12:59:47.861 SoundCloudPlayer: widget unmounted
+11-28 12:59:47.974 SoundCloudShare: accepted
+11-28 12:59:48.435 SoundCloudPlayer: oEmbed OK
+11-28 12:59:50.248 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 12:59:50.329 SoundCloudPlayer: PLAYLIST index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 12:59:50.414 SoundCloudPlayer: playlist rows=6
+11-28 12:59:59.895 SoundCloudPlayer: PLAY index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 13:00:01.095 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=274 duration=484180 published=484180 previewFlag=false
+11-28 13:00:01.104 SoundCloudPlayer: PLAY index=0 total=6 position=275 duration=484180 published=484180 previewFlag=false
+11-28 13:00:01.751 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=950 duration=484180 published=484180 previewFlag=false
+11-28 13:00:04.405 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=3582 duration=484180 published=484180 previewFlag=false
+11-28 13:00:05.540 SoundCloudPlayer: PAUSE index=0 total=6 position=4632 duration=484180 published=484180 previewFlag=false
+11-28 13:00:05.540 SoundCloudPlayer: PLAY index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 13:00:07.194 SoundCloudPlayer: PLAY_PROGRESS index=1 total=6 position=277 duration=236356 published=236356 previewFlag=false
+11-28 13:00:07.196 SoundCloudPlayer: PLAY index=1 total=6 position=281 duration=236356 published=236356 previewFlag=false
+11-28 13:00:07.845 SoundCloudPlayer: PLAY_PROGRESS index=1 total=6 position=944 duration=236356 published=236356 previewFlag=false
+11-28 13:00:10.479 SoundCloudPlayer: PLAY_PROGRESS index=1 total=6 position=3562 duration=236356 published=236356 previewFlag=false
+11-28 13:00:11.487 SoundCloudPlayer: PAUSE index=1 total=6 position=4545 duration=236356 published=236356 previewFlag=false
+11-28 13:00:11.489 SoundCloudPlayer: PLAY index=1 total=6 position=4637 duration=236356 published=236356 previewFlag=false
+11-28 13:00:11.809 SoundCloudPlayer: PLAY index=0 total=6 position=4823 duration=484180 published=484180 previewFlag=false
+11-28 13:00:11.826 SoundCloudPlayer: PLAY_PROGRESS index=0 total=6 position=4841 duration=484180 published=484180 previewFlag=false
+11-28 13:00:12.841 SoundCloudPlayer: PAUSE index=0 total=6 position=5798 duration=484180 published=484180 previewFlag=false
+11-28 13:00:12.842 SoundCloudPlayer: PLAY index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+11-28 13:00:14.065 SoundCloudPlayer: PLAY_PROGRESS index=2 total=6 position=273 duration=447086 published=447086 previewFlag=false
+11-28 13:00:14.067 SoundCloudPlayer: PLAY index=2 total=6 position=274 duration=447086 published=447086 previewFlag=false
+11-28 13:00:14.737 SoundCloudPlayer: PLAY_PROGRESS index=2 total=6 position=933 duration=447086 published=447086 previewFlag=false
+11-28 13:00:17.370 SoundCloudPlayer: PLAY_PROGRESS index=2 total=6 position=3573 duration=447086 published=447086 previewFlag=false
+11-28 13:00:17.922 SoundCloudPlayer: SEEK index=2 total=6 position=445058 duration=447086 published=447086 previewFlag=false
+11-28 13:00:18.040 SoundCloudPlayer: PLAY_PROGRESS index=2 total=6 position=445095 duration=447086 published=447086 previewFlag=false
+11-28 13:00:20.062 SoundCloudPlayer: PAUSE index=2 total=6 position=447105 duration=447086 published=447086 previewFlag=false
+11-28 13:00:20.070 SoundCloudPlayer: FINISH index=2 total=6 position=447105 duration=447086 published=447086 previewFlag=false
+11-28 13:00:20.090 SoundCloudPlayer: PLAY index=2 total=6 position=0 duration=447086 published=447086 previewFlag=false
+11-28 13:00:21.333 SoundCloudPlayer: PLAY_PROGRESS index=3 total=6 position=270 duration=120033 published=120033 previewFlag=false
+11-28 13:00:21.338 SoundCloudPlayer: PLAY index=3 total=6 position=271 duration=120033 published=120033 previewFlag=false
+11-28 13:00:21.989 SoundCloudPlayer: PLAY_PROGRESS index=3 total=6 position=858 duration=120033 published=120033 previewFlag=false
+11-28 13:00:24.622 SoundCloudPlayer: PLAY_PROGRESS index=3 total=6 position=3560 duration=120033 published=120033 previewFlag=false
+11-28 13:00:24.750 SoundCloudPlayer: PAUSE index=3 total=6 position=3683 duration=120033 published=120033 previewFlag=false
+11-28 13:00:24.904 SoundCloudPlayer: SEEK index=3 total=6 position=3683 duration=120033 published=120033 previewFlag=false
+11-28 13:00:31.855 SoundCloudShare: accepted
+11-28 13:00:33.311 SoundCloudPlayer: oEmbed OK
+11-28 13:00:36.658 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 13:00:37.197 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=200690 published=200690 previewFlag=false
+11-28 13:00:38.129 SoundCloudPlayer: playlist rows=1
+11-28 13:00:38.897 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=200690 published=200690 previewFlag=false
+11-28 13:00:40.976 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=183 duration=200690 published=200690 previewFlag=false
+11-28 13:00:40.990 SoundCloudPlayer: PLAY index=0 total=1 position=186 duration=200690 published=200690 previewFlag=false
+11-28 13:00:41.643 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=869 duration=200690 published=200690 previewFlag=false
+11-28 13:00:42.475 SoundCloudPlayer: widget unmounted
+11-28 13:00:43.311 Task04GInterop: warm Share accepted; no autoplay; widget played; local resumed on request; snapshot queue and Room counts retained
+11-28 13:00:45.988 SoundCloudPlayer: oEmbed OK
+11-28 13:00:47.979 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 13:00:48.003 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 13:00:48.290 SoundCloudPlayer: playlist rows=1
+11-28 13:00:48.332 Task04GInterop: explicit clipboard paste canonicalized the URL and opened the player paused
+11-28 13:00:48.368 SoundCloudPlayer: widget unmounted
+11-28 13:01:02.022 SoundCloudShare: accepted
+11-28 13:01:02.643 SoundCloudPlayer: oEmbed OK
+11-28 13:01:03.792 SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+11-28 13:01:03.796 SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 13:01:04.027 SoundCloudPlayer: playlist rows=1
+11-28 13:01:04.123 SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=261692 published=261692 previewFlag=false
+11-28 13:01:05.052 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=275 duration=261692 published=261692 previewFlag=false
+11-28 13:01:05.067 SoundCloudPlayer: PLAY index=0 total=1 position=280 duration=261692 published=261692 previewFlag=false
+11-28 13:01:05.703 SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=944 duration=261692 published=261692 previewFlag=false
+11-28 13:01:06.530 Task04GInterop: YouTube IFrame played; SoundCloud Share then played with YouTube offscreen and local paused
+11-28 13:01:06.538 SoundCloudPlayer: widget unmounted

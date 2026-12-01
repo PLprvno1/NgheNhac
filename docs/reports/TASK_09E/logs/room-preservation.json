@@ -1,0 +1,75 @@
+{
+  "integrity": "ok",
+  "room_version": 3,
+  "android_metadata": {
+    "before": 1,
+    "after": 1,
+    "unchanged_old_rows": 1,
+    "all_original_keys_preserved": null
+  },
+  "local_tracks": {
+    "before": 24,
+    "after": 26,
+    "unchanged_old_rows": 24,
+    "all_original_keys_preserved": true
+  },
+  "favorites": {
+    "before": 0,
+    "after": 0,
+    "unchanged_old_rows": 0,
+    "all_original_keys_preserved": true
+  },
+  "playlists": {
+    "before": 2,
+    "after": 2,
+    "unchanged_old_rows": 2,
+    "all_original_keys_preserved": true
+  },
+  "playlist_tracks": {
+    "before": 22,
+    "after": 22,
+    "unchanged_old_rows": 22,
+    "all_original_keys_preserved": true
+  },
+  "listening_history": {
+    "before": 11,
+    "after": 13,
+    "unchanged_old_rows": 11,
+    "all_original_keys_preserved": true
+  },
+  "room_master_table": {
+    "before": 1,
+    "after": 1,
+    "unchanged_old_rows": 1,
+    "all_original_keys_preserved": true
+  },
+  "playlist_covers": {
+    "before": 1,
+    "after": 1,
+    "unchanged_old_rows": 1,
+    "all_original_keys_preserved": true
+  },
+  "listening_events": {
+    "before": 85,
+    "after": 92,
+    "unchanged_old_rows": 84,
+    "all_original_keys_preserved": true
+  },
+  "saved_links": {
+    "before": 1,
+    "after": 1,
+    "unchanged_old_rows": 1,
+    "all_original_keys_preserved": true
+  },
+  "download_tasks": {
+    "before": 13,
+    "after": 15,
+    "unchanged_old_rows": 12,
+    "all_original_keys_preserved": true
+  },
+  "schema_sql_unchanged": true,
+  "soundcloud_direct_jobs": 0,
+  "controlled_metadata_fixture_in_owner_library": 0,
+  "snapshot_xml_valid": true,
+  "snapshot_updated_by_real_playback": true
+}

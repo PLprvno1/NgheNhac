@@ -1,0 +1,11 @@
+> Task :app:assembleDebug
+> Task :app:testDebugUnitTest
+> Task :app:lintDebug
+BUILD SUCCESSFUL in 7s
+0 errors, 13 warnings
+Android unit tests: 12, failures: 0
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.052s
+
+OK

@@ -1,7 +1,9 @@
 package com.example.nghenhac;
 
 import android.content.Intent;
+import android.app.ActivityOptions;
 import android.os.Bundle;
+import android.text.TextUtils;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
@@ -40,11 +42,13 @@ public class MainActivity extends AppCompatActivity {
     private ActivityMainBinding binding;
     private NativePlayback playback;
     private LibraryViewModel library;
+    private com.example.nghenhac.data.local.LocalMediaObserver localMedia;
     private OnBackPressedCallback back;
     private int tab = R.id.nav_home;
     private boolean audioErrorShown;
     private boolean keyboardVisible;
     private String miniMediaId;
+    private String miniAudioUri, miniArtworkUri;
 
     @Override protected void onCreate(Bundle state) {
         setTheme(R.style.Theme_NgheNhac);
@@ -55,28 +59,37 @@ public class MainActivity extends AppCompatActivity {
         Ui.applySystemInsets(binding.getRoot(), this::updateKeyboardVisibility);
         setSupportActionBar(binding.toolbar);
         library = new ViewModelProvider(this).get(LibraryViewModel.class);
+        localMedia = new com.example.nghenhac.data.local.LocalMediaObserver(this, library::refresh);
         playback = MusicApplication.from(this).playback;
         playback.state().observe(this, current -> {
             var item = current.item;
             boolean showMini = item != null && !keyboardVisible;
             boolean appeared = showMini && binding.miniPlayer.getVisibility() != View.VISIBLE;
             binding.miniPlayer.setVisibility(showMini ? View.VISIBLE : View.GONE);
+            landscapeNavigation(showMini);
             if (item != null) {
-                binding.miniTitle.setText(Ui.or(this, item.mediaMetadata.title, R.string.track_missing_title));
-                binding.miniArtist.setText(Ui.or(this, item.mediaMetadata.artist, R.string.unknown_artist));
-                binding.miniDetails.setContentDescription(getString(R.string.mini_open,
-                        binding.miniTitle.getText(), binding.miniArtist.getText()));
+                String title = Ui.or(this, item.mediaMetadata.title, R.string.track_missing_title);
+                String artist = Ui.or(this, item.mediaMetadata.artist, R.string.unknown_artist);
+                if (!TextUtils.equals(binding.miniTitle.getText(), title)
+                        || !TextUtils.equals(binding.miniArtist.getText(), artist)) {
+                    binding.miniTitle.setText(title);
+                    binding.miniArtist.setText(artist);
+                    binding.miniDetails.setContentDescription(getString(R.string.mini_open, title, artist));
+                }
                 binding.miniToggle.setContentDescription(getString(current.willPlay ? R.string.pause : R.string.play));
                 binding.miniToggle.setImageResource(current.willPlay ? R.drawable.ic_pause : R.drawable.ic_play);
                 binding.miniNext.setVisibility(current.hasNext ? View.VISIBLE : View.GONE);
                 binding.miniProgress.setProgress(current.durationMs <= 0 ? 0 : (int) Math.min(
                         1000, 1000.0 * current.positionMs / current.durationMs));
-                if (!item.mediaId.equals(miniMediaId)) {
-                    miniMediaId = item.mediaId;
-                    Ui.cover(binding.miniArtwork, item.mediaMetadata.artworkUri == null ? null
-                                    : item.mediaMetadata.artworkUri.toString(),
-                            QueueMedia.uri(item));
+                String artwork = item.mediaMetadata.artworkUri == null ? null : item.mediaMetadata.artworkUri.toString();
+                String audio = QueueMedia.uri(item);
+                if (miniMediaId == null || !TextUtils.equals(miniAudioUri, audio)
+                        || !TextUtils.equals(miniArtworkUri, artwork)) {
+                    miniAudioUri = audio;
+                    miniArtworkUri = artwork;
+                    Ui.cover(binding.miniArtwork, artwork, audio);
                 }
+                miniMediaId = item.mediaId;
                 if (appeared && Ui.motionsEnabled()) {
                     binding.miniPlayer.setAlpha(0f);
                     binding.miniPlayer.animate().alpha(1f).setDuration(180).start();
@@ -101,7 +114,17 @@ public class MainActivity extends AppCompatActivity {
                 library.clearMessage();
             }
         });
-        binding.miniDetails.setOnClickListener(v -> startActivity(new Intent(this, AudioPlayerActivity.class)));
+        binding.miniDetails.setOnClickListener(v -> {
+            Intent intent = new Intent(this, AudioPlayerActivity.class);
+            View artwork = binding.miniArtwork;
+            if (Ui.motionsEnabled() && artwork.isLaidOut()) {
+                startActivity(intent, ActivityOptions.makeScaleUpAnimation(artwork, 0, 0,
+                        artwork.getWidth(), artwork.getHeight()).toBundle());
+            } else {
+                startActivity(intent);
+            }
+        });
+        binding.miniPlayer.setOnClickListener(v -> binding.miniDetails.performClick());
         binding.miniToggle.setOnClickListener(v -> playback.toggle());
         binding.miniNext.setOnClickListener(v -> playback.next());
         back = new OnBackPressedCallback(false) {
@@ -116,6 +139,7 @@ public class MainActivity extends AppCompatActivity {
             showTab(item.getItemId(), true);
             return true;
         });
+        handleDeveloperIntent(getIntent());
     }
 
     public void navigateTo(int destination) { binding.bottomNav.setSelectedItemId(destination); }
@@ -125,9 +149,20 @@ public class MainActivity extends AppCompatActivity {
         keyboardVisible = visible;
         binding.bottomNav.setVisibility(visible ? View.GONE : View.VISIBLE);
         binding.miniPlayer.setVisibility(!visible && miniMediaId != null ? View.VISIBLE : View.GONE);
+        landscapeNavigation(!visible && miniMediaId!=null);
         if (getSupportFragmentManager().getPrimaryNavigationFragment() instanceof SearchFragment) {
             ((SearchFragment) getSupportFragmentManager().getPrimaryNavigationFragment()).setKeyboardVisible(visible);
         }
+    }
+
+    private void landscapeNavigation(boolean hasMini){
+        if(getResources().getConfiguration().orientation!=android.content.res.Configuration.ORIENTATION_LANDSCAPE)return;
+        var params=(androidx.constraintlayout.widget.ConstraintLayout.LayoutParams)binding.bottomNav.getLayoutParams();
+        int start=hasMini?androidx.constraintlayout.widget.ConstraintLayout.LayoutParams.UNSET:
+                androidx.constraintlayout.widget.ConstraintLayout.LayoutParams.PARENT_ID;
+        int after=hasMini?R.id.land_split:androidx.constraintlayout.widget.ConstraintLayout.LayoutParams.UNSET;
+        if(params.startToStart==start && params.startToEnd==after)return;
+        params.startToStart=start;params.startToEnd=after;binding.bottomNav.setLayoutParams(params);
     }
 
     public void discover(Topics topic) {
@@ -147,6 +182,15 @@ public class MainActivity extends AppCompatActivity {
     @Override protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         if (intent.getBooleanExtra(OPEN_LIBRARY, false)) navigateTo(R.id.nav_library);
+        handleDeveloperIntent(intent);
+    }
+
+    private void handleDeveloperIntent(Intent intent){
+        if(BuildConfig.DEBUG && intent.getBooleanExtra("developerFixture",false)){
+            navigateTo(R.id.nav_search);
+            if(getSupportFragmentManager().getPrimaryNavigationFragment() instanceof SearchFragment fragment)fragment.showFixture();
+            intent.removeExtra("developerFixture");
+        }
     }
 
     private void showTab(int id, boolean animate) {
@@ -160,7 +204,7 @@ public class MainActivity extends AppCompatActivity {
         }
         var transaction = manager.beginTransaction().setReorderingAllowed(true);
         if (animate) {
-            if (Ui.motionsEnabled()) transaction.setCustomAnimations(android.R.anim.fade_in, android.R.anim.fade_out);
+            if (Ui.motionsEnabled()) transaction.setCustomAnimations(R.anim.tab_enter,R.anim.tab_exit);
             var insets = ViewCompat.getWindowInsetsController(binding.getRoot());
             if (insets != null) insets.hide(WindowInsetsCompat.Type.ime());
         }
@@ -205,11 +249,12 @@ public class MainActivity extends AppCompatActivity {
         return true;
     }
 
-    @Override protected void onStart() { super.onStart(); playback.connect(); }
-    @Override protected void onStop() { playback.disconnect(); super.onStop(); }
+    @Override protected void onStart() { super.onStart(); playback.connect(); localMedia.start(); }
+    @Override protected void onStop() { localMedia.stop(); playback.disconnect(); super.onStop(); }
 
     @Override protected void onResume() {
         super.onResume();
+        library.refreshIfStale();
         if (!YouTubePrivacy.accepted(this)) {
             new ViewModelProvider(this).get(SearchViewModel.class).clearYouTube();
             new ViewModelProvider(this).get(HomeViewModel.class).clear();

@@ -1,0 +1,7 @@
+<resources>
+    <string name="home_play_spotlight">Phát ngay</string>
+    <string name="home_spotlight_artist">%1$s · YouTube</string>
+    <string name="favorite_discover">Khám phá nhạc</string>
+    <string name="soundcloud_player_title">Đang phát</string>
+    <string name="youtube_results_brand">Nội dung YouTube trong NgheNhac</string>
+</resources>

@@ -1,0 +1,48 @@
+{
+  "status": "BLOCKED",
+  "stage": "SOURCE",
+  "code": "UPLOADER_DOWNLOAD_DISABLED",
+  "error": "UPLOADER_DOWNLOAD_DISABLED",
+  "track": {
+    "id": "838919956",
+    "permalink": "https:\/\/soundcloud.com\/scottbuckley\/hiraeth-cc-by",
+    "title": "Hiraeth (CC-BY)",
+    "creator": "Scott Buckley",
+    "license": "cc-by",
+    "downloadable": false,
+    "has_downloads_left": false,
+    "policy": "ALLOW",
+    "public": true
+  },
+  "requests": [
+    {
+      "route": "PUBLIC_PAGE",
+      "method": "GET",
+      "status": 200,
+      "bytes": 82800
+    },
+    {
+      "route": "PUBLIC_JS_CLIENT_ID",
+      "method": "GET",
+      "status": 200,
+      "bytes": 2957147
+    },
+    {
+      "route": "TRACK_METADATA",
+      "method": "GET",
+      "status": 200,
+      "bytes": 6800
+    }
+  ],
+  "warnings": [],
+  "runtime": {
+    "python": "3.13.16",
+    "ytdlp": "2026.11.23",
+    "original_only": true,
+    "stream_fallback": false,
+    "cookies": false,
+    "account_tokens": false,
+    "client_id_source": "public first-party JS, RAM only"
+  },
+  "elapsed_ms": 3574
+}

@@ -1,0 +1,53 @@
+{
+  "status": "BLOCKED",
+  "stage": "SOURCE",
+  "code": "ORIGINAL_REQUIRES_AUTH",
+  "error": "ORIGINAL_REQUIRES_AUTH",
+  "track": {
+    "id": "343609555",
+    "permalink": "https:\/\/soundcloud.com\/the80m\/the-following",
+    "title": "The Following",
+    "creator": "80M",
+    "license": "all-rights-reserved",
+    "downloadable": true,
+    "has_downloads_left": true,
+    "policy": "ALLOW",
+    "public": true
+  },
+  "requests": [
+    {
+      "route": "PUBLIC_PAGE",
+      "method": "GET",
+      "status": 200,
+      "bytes": 82773
+    },
+    {
+      "route": "PUBLIC_JS_CLIENT_ID",
+      "method": "GET",
+      "status": 200,
+      "bytes": 2957147
+    },
+    {
+      "route": "TRACK_METADATA",
+      "method": "GET",
+      "status": 200,
+      "bytes": 3747
+    },
+    {
+      "route": "ORIGINAL_DOWNLOAD_API",
+      "method": "GET",
+      "status": 401
+    }
+  ],
+  "warnings": [],
+  "runtime": {
+    "python": "3.13.16",
+    "ytdlp": "2026.11.23",
+    "original_only": true,
+    "stream_fallback": false,
+    "cookies": false,
+    "account_tokens": false,
+    "client_id_source": "public first-party JS, RAM only"
+  },
+  "elapsed_ms": 3811
+}

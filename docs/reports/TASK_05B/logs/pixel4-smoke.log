@@ -1,0 +1,15 @@
+Android Emulator Pixel_4 API 37 | debug update
+LOCAL A audio started | Studio 05B | audio/mpeg | 96 kbps | 44100 Hz
+SAF LRC selected, UTF-8 Vietnamese read and timed mode enabled
+PAUSE frozen at 00:10 | RESUME advanced to 00:16 and changed line
+Tap forward: 00:17 | tap back: 00:05 | manual scroll and follow verified
+Offset +500 ms on A | Next B has no A lyrics | SAF TXT displayed without sync
+Full Player and Mini Player display B with the same artwork
+Gradient samples (20, 220): A #432118 | B #17284B | B dynamic off #163328 | B light #D7E1EF
+Dark and Light modes observed; returned to Dark
+Force stop and launch: B TXT restored, Previous A kept LRC and +500 ms
+No artwork: placeholder and fixed green-black gradient
+Room schema 1 before and after | preexisting local test track remains
+SoundCloud native search 15 results | Widget progress 3639 ms | Android media started
+YouTube search HTTP 200, 10 results | official IFrame ready and playing | Android media started
+Paste, replacement and confirmed delete on a local fixture: PASS

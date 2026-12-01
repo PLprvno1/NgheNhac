@@ -1,0 +1,7 @@
+> Task :app:testDebugUnitTest
+> Task :app:assembleDebugAndroidTest UP-TO-DATE
+> Task :app:assembleDebug
+> Task :app:lintDebug
+BUILD SUCCESSFUL in 14s
+Unit tests: 7, failures: 0
+Lint: 0 errors, 13 warnings

@@ -5,6 +5,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.SystemClock;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -14,9 +15,17 @@ import androidx.media3.common.AudioAttributes;
 import androidx.media3.common.C;
 import androidx.media3.common.MediaItem;
 import androidx.media3.common.PlaybackException;
+import androidx.media3.common.PlaybackParameters;
 import androidx.media3.common.Player;
+import androidx.media3.common.audio.AudioProcessor;
 import androidx.media3.common.util.UnstableApi;
+import androidx.media3.datasource.DefaultDataSource;
+import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.ExoPlayer;
+import androidx.media3.exoplayer.DefaultRenderersFactory;
+import androidx.media3.exoplayer.audio.AudioSink;
+import androidx.media3.exoplayer.audio.DefaultAudioSink;
+import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
 import androidx.media3.session.MediaSession;
 import androidx.media3.session.MediaSessionService;
 import androidx.media3.session.SessionCommand;
@@ -24,8 +33,11 @@ import androidx.media3.session.SessionError;
 import androidx.media3.session.SessionResult;
 
 import com.example.nghenhac.R;
+import com.example.nghenhac.BuildConfig;
 import com.example.nghenhac.app.MusicApplication;
 import com.example.nghenhac.data.local.LocalMusicProvider;
+import com.example.nghenhac.data.database.ListeningEventEntity;
+import com.example.nghenhac.domain.model.MusicTrack;
 import com.example.nghenhac.ui.player.AudioPlayerActivity;
 import com.google.common.util.concurrent.Futures;
 import com.google.common.util.concurrent.ListenableFuture;
@@ -47,38 +59,106 @@ public class AudioPlaybackService extends MediaSessionService {
     private ExoPlayer player;
     private MediaSession session;
     private QueueEdit edits;
-    private String lastRecorded;
+    private ListeningTracker listening;
+    private LocalAudioTools tools;
+    private boolean pausedByEnd;
+    private int transition = -1;
     private String anchorAfterReplacement;
     private boolean restored;
+    private boolean streamingPoc;
 
     @Override public void onCreate() {
         super.onCreate();
         app = MusicApplication.from(this);
-        player = new ExoPlayer.Builder(this).build();
+        app.libraryWorker.execute(app.repository::closeInterruptedListening);
+        listening = new ListeningTracker(new ListeningTracker.Store() {
+            @Override public void begin(MusicTrack track, ListeningEventEntity event) {
+                app.libraryWorker.execute(() -> app.repository.beginListening(track, event));
+            }
+            @Override public void update(ListeningEventEntity event) {
+                app.libraryWorker.execute(() -> app.repository.checkpointListening(event));
+            }
+        }, SystemClock::elapsedRealtime, System::currentTimeMillis);
+        var pcmSignal = new PlaybackPcmSignal(main);
+        var renderers = new DefaultRenderersFactory(this) {
+            @Override protected AudioSink buildAudioSink(android.content.Context context, boolean floatOutput,
+                                                        boolean outputPlaybackParameters) {
+                return new DefaultAudioSink.Builder(context).setEnableFloatOutput(floatOutput)
+                        .setEnableAudioOutputPlaybackParameters(outputPlaybackParameters)
+                        .setAudioProcessors(new AudioProcessor[]{pcmSignal}).build();
+            }
+        };
+        var builder = new ExoPlayer.Builder(this, renderers);
+        if (BuildConfig.DEBUG) {
+            var http = new DefaultHttpDataSource.Factory().setUserAgent(QueueMedia.FIXTURE_USER_AGENT);
+            builder.setMediaSourceFactory(new DefaultMediaSourceFactory(new DefaultDataSource.Factory(this, http)));
+        }
+        player = builder.build();
         edits = new QueueEdit(player);
         snapshots = new PlaybackSnapshot(this);
         player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA)
                 .setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(), true);
         player.setHandleAudioBecomingNoisy(true);
         player.setWakeMode(C.WAKE_MODE_LOCAL);
-        app.playback.attachService(player::pause);
+        tools = new LocalAudioTools(this, app.playbackTools, app.playback, player, main, pcmSignal);
+        app.playbackTools.attach(tools);
+        app.playback.attachService(player::pause, tools::sync);
         player.addListener(new Player.Listener() {
             @Override public void onPlayWhenReadyChanged(boolean playWhenReady, int reason) {
-                if (playWhenReady && app.playback.isVideoActive()) player.pause();
+                if (!playWhenReady && reason == Player.PLAY_WHEN_READY_CHANGE_REASON_END_OF_MEDIA_ITEM) {
+                    pausedByEnd = true;
+                }
+                if (playWhenReady && app.playback.isEmbeddedPlaybackActive()) player.pause();
             }
+
+            @Override public void onAudioSessionIdChanged(int id) { tools.sync(); }
 
             @Override public void onIsPlayingChanged(boolean playing) {
                 Log.i("NativePlayback", "playing=" + playing);
-                if (playing) recordCurrent();
+                if (streamingPoc && playing) {
+                    Log.i("StreamingPoc", "playing audio=" + player.getCurrentTracks().isTypeSelected(C.TRACK_TYPE_AUDIO)
+                            + " video=" + player.getCurrentTracks().isTypeSelected(C.TRACK_TYPE_VIDEO)
+                            + " seekable=" + player.isCurrentMediaItemSeekable()
+                            + " bufferedMs=" + player.getBufferedPosition() + " durationMs=" + player.getDuration());
+                    for (var group : player.getCurrentTracks().getGroups()) {
+                        if (group.getType() != C.TRACK_TYPE_AUDIO) continue;
+                        for (int track = 0; track < group.length; track++) {
+                            if (group.isTrackSelected(track)) {
+                                Log.i("StreamingPoc", "sampleMime=" + group.getTrackFormat(track).sampleMimeType);
+                            }
+                        }
+                    }
+                }
                 main.removeCallbacks(saveProgress);
                 if (playing) main.postDelayed(saveProgress, SNAPSHOT_INTERVAL_MS);
             }
 
             @Override public void onMediaItemTransition(MediaItem item, int reason) {
-                if (player.isPlaying()) recordCurrent();
+                transition = reason;
             }
 
             @Override public void onEvents(Player source, Player.Events events) {
+                boolean atEnd = pausedByEnd;
+                pausedByEnd = false;
+                if (events.containsAny(Player.EVENT_IS_PLAYING_CHANGED, Player.EVENT_MEDIA_ITEM_TRANSITION,
+                        Player.EVENT_PLAYBACK_STATE_CHANGED, Player.EVENT_PLAY_WHEN_READY_CHANGED)) {
+                    MediaItem item = player.getCurrentMediaItem();
+                    tools.onTransition(item == null ? null : item.mediaId, transition, atEnd);
+                    tools.sync();
+                }
+                if (events.containsAny(Player.EVENT_IS_PLAYING_CHANGED, Player.EVENT_MEDIA_ITEM_TRANSITION,
+                        Player.EVENT_PLAYBACK_STATE_CHANGED, Player.EVENT_POSITION_DISCONTINUITY,
+                        Player.EVENT_PLAYBACK_PARAMETERS_CHANGED)) {
+                    MediaItem item = player.getCurrentMediaItem();
+                    int reason = transition;
+                    transition = -1;
+                    listening.observe(localTrack(item), item == null ? null : item.mediaId, player.isPlaying(),
+                            reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO
+                                    || reason == Player.MEDIA_ITEM_TRANSITION_REASON_REPEAT,
+                            reason == Player.MEDIA_ITEM_TRANSITION_REASON_REPEAT,
+                            player.getPlaybackState() == Player.STATE_ENDED || (atEnd && reason < 0),
+                            player.getPlaybackParameters().speed);
+                }
                 if (!restored) return;
                 if (events.contains(Player.EVENT_SHUFFLE_MODE_ENABLED_CHANGED) && player.getShuffleModeEnabled()) {
                     MediaItem current = player.getCurrentMediaItem();
@@ -138,36 +218,53 @@ public class AudioPlaybackService extends MediaSessionService {
             return Futures.transform(ready, opened -> {
                 String action = args.getString(QueueEdit.ACTION);
                 boolean success = Boolean.TRUE.equals(opened) && player != null && (QueueEdit.READY.equals(action)
-                        || (!app.playback.isVideoActive() && edits.apply(args)));
+                        || (!app.playback.isEmbeddedPlaybackActive() && edits.apply(args, streamingPoc)));
                 return new SessionResult(success ? SessionResult.RESULT_SUCCESS : SessionError.ERROR_INVALID_STATE);
             }, ContextCompat.getMainExecutor(AudioPlaybackService.this));
         }
 
         @Override @NonNull public ListenableFuture<List<MediaItem>> onAddMediaItems(@NonNull MediaSession session,
                 @NonNull MediaSession.ControllerInfo controller, @NonNull List<MediaItem> items) {
-            var ids = new HashSet<String>();
-            boolean valid = restored && isApp(controller) && !app.playback.isVideoActive()
-                    && items.stream().allMatch(item -> item.localConfiguration != null
-                    && QueueMedia.isLocal(QueueMedia.uri(item)) && ids.add(item.mediaId));
+            boolean valid = canChangeQueue(controller) && !streamingPoc && validItems(items, false);
             return Futures.immediateFuture(valid ? items : Collections.emptyList());
         }
 
         @Override @NonNull public ListenableFuture<MediaSession.MediaItemsWithStartPosition> onSetMediaItems(
                 @NonNull MediaSession session, @NonNull MediaSession.ControllerInfo controller,
                 @NonNull List<MediaItem> items, int startIndex, long startPositionMs) {
-            return Futures.transform(onAddMediaItems(session, controller, items), allowed -> {
-                if (allowed == null || startIndex < 0 || startIndex >= allowed.size()) {
-                    throw new IllegalArgumentException("Invalid local replacement queue");
-                }
-                if (player.getShuffleModeEnabled()) anchorAfterReplacement = allowed.get(startIndex).mediaId;
-                return new MediaSession.MediaItemsWithStartPosition(allowed, startIndex, startPositionMs);
-            }, ContextCompat.getMainExecutor(AudioPlaybackService.this));
+            if (!canChangeQueue(controller) || startIndex < 0 || startIndex >= items.size()) {
+                return Futures.immediateFailedFuture(new IllegalArgumentException("Invalid replacement queue"));
+            }
+            boolean fixtures = BuildConfig.DEBUG && validItems(items, true);
+            if (!fixtures && !validItems(items, false)) {
+                return Futures.immediateFailedFuture(new IllegalArgumentException("Invalid replacement queue items"));
+            }
+            if (fixtures != streamingPoc) {
+                if (fixtures) captureSnapshot();
+                streamingPoc = fixtures;
+                player.setWakeMode(fixtures ? C.WAKE_MODE_NETWORK : C.WAKE_MODE_LOCAL);
+            }
+            if (player.getShuffleModeEnabled()) anchorAfterReplacement = items.get(startIndex).mediaId;
+            player.setPlaybackParameters(PlaybackParameters.DEFAULT);
+            return Futures.immediateFuture(new MediaSession.MediaItemsWithStartPosition(items, startIndex, startPositionMs));
+        }
+
+        private boolean canChangeQueue(MediaSession.ControllerInfo controller) {
+            return restored && isApp(controller) && !app.playback.isEmbeddedPlaybackActive();
+        }
+
+        private boolean validItems(List<MediaItem> items, boolean fixtures) {
+            var ids = new HashSet<String>();
+            return items.stream().allMatch(item -> item.localConfiguration != null
+                    && (fixtures ? QueueMedia.isStreamingFixture(QueueMedia.uri(item))
+                                 : QueueMedia.isLocal(QueueMedia.uri(item)))
+                    && ids.add(item.mediaId));
         }
 
         @SuppressWarnings("deprecation")
         @Override public int onPlayerCommandRequest(@NonNull MediaSession session,
                 @NonNull MediaSession.ControllerInfo controller, int command) {
-            if (app.playback.isVideoActive()) {
+            if (app.playback.isEmbeddedPlaybackActive()) {
                 switch (command) {
                     case Player.COMMAND_PLAY_PAUSE:
                     case Player.COMMAND_CHANGE_MEDIA_ITEMS:
@@ -181,10 +278,15 @@ public class AudioPlaybackService extends MediaSessionService {
                     case Player.COMMAND_SEEK_TO_PREVIOUS:
                     case Player.COMMAND_SEEK_FORWARD:
                     case Player.COMMAND_SEEK_BACK:
+                    case Player.COMMAND_SET_SPEED_AND_PITCH:
                         return SessionResult.RESULT_ERROR_PERMISSION_DENIED;
                     default:
                         break;
                 }
+            }
+            if (command == Player.COMMAND_SEEK_TO_NEXT || command == Player.COMMAND_SEEK_TO_NEXT_MEDIA_ITEM
+                    || command == Player.COMMAND_SEEK_TO_PREVIOUS || command == Player.COMMAND_SEEK_TO_PREVIOUS_MEDIA_ITEM) {
+                tools.manualNavigation();
             }
             return SessionResult.RESULT_SUCCESS;
         }
@@ -196,6 +298,7 @@ public class AudioPlaybackService extends MediaSessionService {
 
     private void restore(PlaybackSnapshot.Data data) {
         if (player == null) return;
+        player.setPlaybackParameters(PlaybackParameters.DEFAULT);
         if (!data.items.isEmpty()) {
             player.setMediaItems(data.items, data.currentIndex(), data.position);
             QueueEdit.applyOrder(player, data.shuffled);
@@ -223,26 +326,24 @@ public class AudioPlaybackService extends MediaSessionService {
 
     private void saveProgress() {
         captureSnapshot();
+        listening.checkpoint();
         if (player != null && player.isPlaying()) main.postDelayed(saveProgress, SNAPSHOT_INTERVAL_MS);
     }
 
     private void captureSnapshot() {
-        if (!restored || player == null) return;
+        if (!restored || player == null || streamingPoc) return;
         PlaybackSnapshot.Data data = PlaybackSnapshot.capture(player);
         app.snapshotWorker.execute(() -> snapshots.write(data));
     }
 
-    private void recordCurrent() {
-        MediaItem item = player.getCurrentMediaItem();
-        if (item == null || item.localConfiguration == null || item.mediaId.equals(lastRecorded)) return;
-        lastRecorded = item.mediaId;
+    private MusicTrack localTrack(MediaItem item) {
+        if (!QueueMedia.isLocal(QueueMedia.uri(item)) || item.localConfiguration == null) return null;
         var metadata = item.mediaMetadata;
-        var track = LocalMusicProvider.track(item.localConfiguration.uri,
+        return LocalMusicProvider.track(item.localConfiguration.uri,
                 metadata.title == null ? null : metadata.title.toString(),
                 metadata.artist == null ? null : metadata.artist.toString(),
                 metadata.albumTitle == null ? null : metadata.albumTitle.toString(),
                 player.getDuration() > 0 ? player.getDuration() : null);
-        app.libraryWorker.execute(() -> app.repository.recordPlayback(track));
     }
 
     @Override public MediaSession onGetSession(@NonNull MediaSession.ControllerInfo controllerInfo) {
@@ -251,9 +352,11 @@ public class AudioPlaybackService extends MediaSessionService {
 
     @Override public void onDestroy() {
         main.removeCallbacksAndMessages(null);
+        tools.close();
+        listening.close();
         captureSnapshot();
         ready.set(false);
-        app.playback.attachService(null);
+        app.playback.attachService(null, null);
         if (session != null) session.release();
         if (player != null) player.release();
         player = null;

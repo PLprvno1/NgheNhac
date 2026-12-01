@@ -1,0 +1,24 @@
+<resources>
+    <string name="sc_external">Mở trên SoundCloud</string>
+    <string name="sc_from_share">Đã nhận liên kết chia sẻ</string>
+    <string name="sc_loading">Đang tải SoundCloud…</string>
+    <string name="sc_ready">Sẵn sàng</string>
+    <string name="sc_playing">Đang phát</string>
+    <string name="sc_stopped">Đã tạm dừng</string>
+    <string name="sc_finished">Đã hết bài</string>
+    <string name="sc_preview_finished">Đã hết đoạn nghe thử</string>
+    <string name="sc_preview_notice">Preview · SoundCloud chỉ cho nghe đoạn trích</string>
+    <string name="sc_limited">Đoạn phát ngắn hơn thời lượng công bố</string>
+    <string name="sc_unavailable">Thông tin nhúng của bài hát hoặc playlist không khả dụng.</string>
+    <string name="sc_error">SoundCloud chưa tải được. Kiểm tra mạng và thử lại.</string>
+    <string name="sc_widget_error">Widget báo không thể phát nội dung này.</string>
+    <string name="sc_retry">Thử lại</string>
+    <string name="sc_seek">Tua SoundCloud</string>
+    <string name="sc_elapsed">%1$s / %2$s</string>
+    <string name="sc_resume_position">Phát tiếp từ %1$s</string>
+    <string name="sc_playlist">Xem playlist</string>
+    <string name="sc_close_playlist">Thu gọn playlist</string>
+    <string name="sc_playlist_number">%1$d. %2$s</string>
+    <string name="sc_playlist_missing">Không có thông tin bài</string>
+    <string name="sc_playlist_current">Bài hiện tại</string>
+</resources>

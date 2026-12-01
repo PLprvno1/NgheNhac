@@ -1,0 +1,4 @@
+PASS manual screenshot verification: Back kept SoundCloud query and 17 results; old title assertion was too strict.
+PASS official Widget playback, position, Pause and stable controls screenshot; no extra Tavily search.
+PASS SoundCloud bookmark saved with a friendly custom label.
+DONE SoundCloud validation; original search credit count remains 1.

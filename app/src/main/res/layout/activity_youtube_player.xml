@@ -1,29 +1,16 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools" android:id="@+id/player_root" android:orientation="vertical"
-    android:layout_width="match_parent" android:layout_height="match_parent">
-    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/youtube_toolbar"
-        android:layout_width="match_parent" android:layout_height="wrap_content" app:title="@string/youtube_video_header"/>
-    <LinearLayout android:id="@+id/video_metadata" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding" android:paddingBottom="@dimen/space_8">
-        <TextView android:id="@+id/video_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2"
-            android:ellipsize="end" android:textAppearance="@style/TextAppearance.NgheNhac.Section" tools:text="Tên video"/>
-        <TextView android:id="@+id/video_channel" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1"
-            android:ellipsize="end" android:textAppearance="@style/TextAppearance.NgheNhac.Body" tools:text="Tên kênh"/>
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/player_root" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/player_backdrop">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/youtube_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:title="@string/youtube_video_header" />
+    <LinearLayout android:id="@+id/video_metadata" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding" android:paddingBottom="@dimen/space_16">
+        <TextView android:id="@+id/video_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:ellipsize="end" android:textAppearance="@style/TextAppearance.NgheNhac.Screen" tools:text="Tên video" />
+        <TextView android:id="@+id/video_channel" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:ellipsize="end" android:textAppearance="@style/TextAppearance.NgheNhac.Body" tools:text="Tên kênh" />
+        <include android:id="@+id/online_actions" layout="@layout/player_download_actions" />
     </LinearLayout>
-    <WebView android:id="@+id/video_player" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
-        tools:background="@color/ds_panel"/>
-    <TextView android:id="@+id/player_status" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:paddingHorizontal="@dimen/screen_padding" android:paddingVertical="@dimen/space_8"
-        android:accessibilityLiveRegion="polite" android:textAppearance="@style/TextAppearance.NgheNhac.Body" tools:text="@string/player_ready"/>
-    <include layout="@layout/youtube_session_controls"/>
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/space_8">
-        <com.google.android.material.button.MaterialButton android:id="@+id/reload_player" style="@style/Widget.NgheNhac.Secondary"
-            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/retry"/>
-        <com.google.android.material.button.MaterialButton android:id="@+id/open_youtube" style="@style/Widget.NgheNhac.Secondary"
-            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:layout_marginStart="@dimen/space_8"
-            android:text="@string/open_youtube"/>
-    </LinearLayout>
-    <com.google.android.material.button.MaterialButton android:id="@+id/player_privacy" style="@style/Widget.Material3.Button.TextButton"
-        android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target"
-        android:text="@string/youtube_privacy"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="246dp" android:layout_marginHorizontal="@dimen/space_12" android:padding="@dimen/space_8" android:background="@drawable/player_frame">
+        <WebView android:id="@+id/video_player" android:layout_width="match_parent" android:layout_height="match_parent" tools:background="@color/ds_panel" />
+    </FrameLayout>
+    <TextView android:id="@+id/player_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/screen_padding" android:paddingVertical="@dimen/space_8" android:accessibilityLiveRegion="polite" android:textAppearance="@style/TextAppearance.NgheNhac.Body" tools:text="@string/player_ready" />
+    <include layout="@layout/youtube_session_controls" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/reload_player" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/screen_padding" android:text="@string/retry" android:visibility="gone" />
+    <include layout="@layout/youtube_session_panel" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
 </LinearLayout>

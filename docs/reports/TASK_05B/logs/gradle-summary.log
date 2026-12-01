@@ -1,0 +1,6 @@
+TASK 05B / Android debug
+Tasks: :app:assembleDebug :app:testDebugUnitTest :app:lintDebug (--offline)
+BUILD SUCCESSFUL
+JUnit XML: 22 tests, 0 failures, 0 errors
+Lint report: 0 errors, 12 warnings
+ADB install -r: Success

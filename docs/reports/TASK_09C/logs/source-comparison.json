@@ -1,0 +1,19 @@
+{
+  "existing_files_unchanged": 338,
+  "changed": [
+    "app\\src\\main\\java\\com\\example\\nghenhac\\data\\download\\AudioDownloadClient.java",
+    "app\\src\\main\\java\\com\\example\\nghenhac\\data\\download\\DownloadRepository.java",
+    "app\\src\\main\\java\\com\\example\\nghenhac\\data\\download\\DownloadSourceResolver.java",
+    "app\\src\\main\\java\\com\\example\\nghenhac\\data\\download\\resolver\\PythonMediaResolver.java",
+    "app\\src\\main\\java\\com\\example\\nghenhac\\ui\\download\\OnlineDownloadAction.java",
+    "pythonresolver\\src\\main\\python\\youtube_resolver.py",
+    "pythonresolver\\src\\main\\java\\com\\example\\nghenhac\\python\\EmbeddedPythonBridge.java",
+    "app\\build.gradle.kts"
+  ],
+  "new": [
+    "app\\src\\test\\java\\com\\example\\nghenhac\\data\\download\\YouTubeDirectTransportTest.java",
+    "app\\src\\main\\java\\com\\example\\nghenhac\\data\\download\\resolver\\YouTubeDirectDescriptor.java",
+    "app\\src\\androidTest\\java\\com\\example\\nghenhac\\data\\download\\Task09CYouTubeDirectTest.java"
+  ],
+  "baseline_note": "youtube_resolver.py was added before baseline hash capture; it is a new TASK09C module."
+}

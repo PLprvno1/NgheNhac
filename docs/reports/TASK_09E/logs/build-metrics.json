@@ -1,0 +1,41 @@
+{
+  "apk": {
+    "demo": {
+      "bytes": 54750399,
+      "MiB": 52.21,
+      "python_entries": 52
+    },
+    "standard": {
+      "bytes": 12738580,
+      "MiB": 12.15,
+      "python_entries": 0
+    }
+  },
+  "pss_samples": {
+    "standard": {
+      "before_KiB": 76101,
+      "after_KiB": 75485,
+      "before_MiB": 74.32,
+      "after_MiB": 73.72
+    },
+    "demo": {
+      "before_KiB": 76543,
+      "after_KiB": 113121,
+      "before_MiB": 74.75,
+      "after_MiB": 110.47
+    }
+  },
+  "demo_unit": {
+    "tests": 61,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "standard_unit": {
+    "tests": 61,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "note": "One lightweight PSS sample per profile, not peak memory. Latest samples after AVD restart with 2GiB RAM."
+}

@@ -1,0 +1,21 @@
+<resources>
+    <string name="stream_poc_title">Streaming PoC</string>
+    <string name="stream_poc_direct">Phát hai bản MP3 qua HTTPS</string>
+    <string name="stream_poc_loopback">Phát audio tự tạo từ máy thử nghiệm</string>
+    <string name="stream_poc_resolver">Thử Audio Resolver · AAC và Opus</string>
+    <string name="stream_poc_aac">AAC · M4A</string>
+    <string name="stream_poc_opus">Opus · WebM</string>
+    <string name="stream_poc_short_tone">Âm thử ngắn</string>
+    <string name="stream_poc_long_tone">Âm thử dài</string>
+    <string name="stream_poc_synthetic">Audio tự tạo</string>
+    <string name="stream_poc_keyword">Từ khóa kho Wikimedia Commons</string>
+    <string name="stream_poc_default_query">Anchors Aweigh</string>
+    <string name="stream_poc_search">Tìm trên Wikimedia Commons</string>
+    <string name="stream_poc_prompt">PoC chỉ phát hai bản thu Anchors Aweigh đã kiểm tra quyền sử dụng.</string>
+    <string name="stream_poc_searching">Đang tìm kiếm…</string>
+    <string name="stream_poc_not_found">Không tìm thấy bản thu đủ điều kiện.</string>
+    <string name="stream_poc_search_failed">Không tải được kết quả. Hãy kiểm tra mạng và thử lại.</string>
+    <string name="stream_poc_choose">Chọn một bản thu để phát toàn bài.</string>
+    <string name="stream_poc_home">Mở NgheNhac</string>
+    <string name="stream_poc_track">%1$s · %2$s</string>
+</resources>

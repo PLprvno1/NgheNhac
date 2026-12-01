@@ -1,0 +1,1 @@
+AudioPlaybackConfiguration piid:1007 deviceIds:[2] type:AAudio u/pid:10235/25725 state:started attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN source=DEFAULT flags=0x0 tags= bundle=null sessionId:-1 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=48000}

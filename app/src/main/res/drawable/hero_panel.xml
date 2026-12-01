@@ -1,1 +1,4 @@
-<shape xmlns:android="http://schemas.android.com/apk/res/android"><solid android:color="@color/ds_primary_container"/><corners android:radius="@dimen/corner_large"/></shape>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:angle="0" android:startColor="@color/ds_hero" android:endColor="@color/ds_panel"/>
+    <corners android:radius="@dimen/corner_large"/>
+</shape>

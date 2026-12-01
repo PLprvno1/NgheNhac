@@ -1,0 +1,79 @@
+{
+  "integrity_check": "ok",
+  "room_version": 3,
+  "android_metadata": {
+    "before": 1,
+    "after": 1,
+    "original_unchanged_rows": 1
+  },
+  "local_tracks": {
+    "before": 22,
+    "after": 23,
+    "original_unchanged_rows": 22
+  },
+  "favorites": {
+    "before": 1,
+    "after": 1,
+    "original_unchanged_rows": 1
+  },
+  "playlists": {
+    "before": 2,
+    "after": 2,
+    "original_unchanged_rows": 2
+  },
+  "playlist_tracks": {
+    "before": 22,
+    "after": 22,
+    "original_unchanged_rows": 22
+  },
+  "listening_history": {
+    "before": 9,
+    "after": 10,
+    "original_unchanged_rows": 9
+  },
+  "room_master_table": {
+    "before": 1,
+    "after": 1,
+    "original_unchanged_rows": 1
+  },
+  "playlist_covers": {
+    "before": 1,
+    "after": 1,
+    "original_unchanged_rows": 1
+  },
+  "listening_events": {
+    "before": 81,
+    "after": 82,
+    "original_unchanged_rows": 81
+  },
+  "saved_links": {
+    "before": 1,
+    "after": 1,
+    "original_unchanged_rows": 1
+  },
+  "download_tasks": {
+    "before": 10,
+    "after": 11,
+    "original_unchanged_rows": 10
+  },
+  "direct_download": {
+    "id": "7ebcadc4-6d3e-4ba7-a191-1fe517a7ffff",
+    "sourceKey": "YTDLP_YOUTUBE:vxZL0Fizx-E",
+    "title": "J.S. Bach, Well-Tempered Clavier Book 1, Fugue 2, C Minor, BWV 847, Kimiko Ishizaka",
+    "state": "COMPLETED",
+    "artist": "OpenGoldberg",
+    "album": null,
+    "localUri": "content://media/external_primary/audio/media/76",
+    "trackKey": "LOCAL:content://media/external_primary/audio/media/76",
+    "mime": "audio/mpeg",
+    "failure": null,
+    "bytes": 2776310,
+    "total": 2776310,
+    "createdAt": 1796011746182,
+    "completedAt": 1796011814101,
+    "durationMs": 115670,
+    "attempts": 1
+  },
+  "snapshot_xml_valid": true,
+  "snapshot_changed_by_real_playback": true
+}

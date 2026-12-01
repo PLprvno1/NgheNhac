@@ -1,0 +1,5 @@
+PASS landscape Search: explicit Search button and result rows visible, list height=280 px
+PASS landscape Library and all four navigation tabs; compact real Mini Player remains visible
+PASS landscape Full Player scroll exposes playback controls
+PASS animation scale 0: visible and interactive Daily Mix
+DONE orientation, font/density and animation values restored

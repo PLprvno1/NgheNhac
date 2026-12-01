@@ -1,0 +1,22 @@
+<resources>
+    <string name="sc_search_curated">Danh mục tuyển chọn</string>
+    <string name="sc_search_hint">Nhập bài hát hoặc nghệ sĩ để tìm trên các trang SoundCloud được lập chỉ mục.</string>
+    <string name="sc_search_count">%d kết quả trực tuyến · SoundCloud</string>
+    <string name="sc_search_empty">Không tìm thấy kết quả SoundCloud phù hợp.</string>
+    <string name="sc_search_track">SoundCloud · Bài hát</string>
+    <string name="sc_search_playlist">SoundCloud · Playlist</string>
+    <string name="sc_version_remix">Remix</string>
+    <string name="sc_version_cover">Cover</string>
+    <string name="sc_version_live">Live</string>
+    <string name="sc_version_instrumental">Instrumental</string>
+    <string name="sc_version_original">Original</string>
+    <string name="sc_search_missing_key">Bản debug chưa được cấu hình khóa Tavily.</string>
+    <string name="sc_search_invalid_key">Tavily từ chối khóa tìm kiếm của bản debug.</string>
+    <string name="sc_search_quota">Tavily đã hết hạn mức miễn phí. Bạn có thể mở danh mục tuyển chọn.</string>
+    <string name="sc_search_rate_limit">Bạn vừa tìm quá nhanh. Chờ một lát rồi thử lại.</string>
+    <string name="sc_search_free_plan">Tìm kiếm yêu cầu gói Tavily miễn phí và đã tắt trả phí theo lượt.</string>
+    <string name="sc_search_timeout">Tìm kiếm SoundCloud quá thời gian chờ. Hãy thử lại.</string>
+    <string name="sc_search_network">Không kết nối được dịch vụ tìm kiếm SoundCloud.</string>
+    <string name="sc_search_invalid_result">Dịch vụ trả về liên kết hoặc định dạng không hợp lệ.</string>
+    <string name="sc_search_invalid_query">Nhập tên bài hát hoặc nghệ sĩ, tối đa 160 ký tự.</string>
+</resources>

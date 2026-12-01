@@ -1,0 +1,6 @@
+# Giới hạn đã xác định
+
+- Phép thử JVM chứng minh thư viện đi từ ID đến ranh giới transport. Nó chưa kiểm chứng phản hồi thật, mức ổn định, điều kiện xác thực, tình trạng DRM hoặc trường hợp bị từ chối truy cập.
+- Adapter opt-in xử lý dữ liệu cung cấp sẵn trên worker theo hợp đồng của interface. Nó không có client mạng hoặc retry. `NO_AUDIO_STREAM`, `UNSUPPORTED_FORMAT`, `SOURCE_UNAVAILABLE`, `ACCESS_DENIED` và `EXPIRED_RESOURCE` là lỗi cục bộ đã thử. `NETWORK_ERROR`, `TIMEOUT` và `PLAYBACK_ERROR` là mã dành cho tầng truy cập và playback. Seekability và expiry thiếu thông tin được giữ là chưa biết.
+- Data API và sample IFrame công khai chỉ đáp ứng metadata và nhúng video theo các interface chính thức đã kiểm tra. Hiện chưa có môi trường được xác minh cho luồng audio trực tiếp qua NewPipe. [Video resource](https://developers.google.com/youtube/data/reference/rest/v3/videos) · [Developer resources](https://developers.google.com/youtube/resources)
+- YouTube Studio và Google Takeout có đường xuất video do chủ tài khoản đã tải lên. Đường xuất file MP4 đó không cung cấp API audio stream từ Video ID. Một bản audio gốc qua nguồn riêng có thể hỗ trợ Media3 trong phạm vi quyền của nội dung đó. [YouTube Studio và Takeout](https://support.google.com/youtube/answer/56100)

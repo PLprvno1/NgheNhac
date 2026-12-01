@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding" android:background="@drawable/player_backdrop">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" app:title="@string/playlists_section" app:navigationIcon="@drawable/ic_nav_back" app:navigationContentDescription="@string/back"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="@dimen/space_8">
+        <ImageView android:id="@+id/cover" android:layout_width="124dp" android:layout_height="124dp" android:scaleType="centerCrop"
+            android:background="@drawable/player_frame" android:contentDescription="@string/personal_cover_preview"/>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_16" android:orientation="vertical">
+            <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Display" android:maxLines="3" android:ellipsize="end"/>
+            <TextView android:id="@+id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:maxLines="5" android:ellipsize="end"/>
+            <TextView android:id="@+id/summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:textAppearance="@style/TextAppearance.NgheNhac.Caption"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_12" android:gravity="center_vertical">
+        <com.google.android.material.button.MaterialButton android:id="@+id/play_all"  android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/personal_play_all"/>
+        <Space android:layout_width="@dimen/space_8" android:layout_height="1dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/shuffle_play" style="@style/Widget.NgheNhac.Secondary" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/personal_shuffle_play"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <com.google.android.material.button.MaterialButton android:id="@+id/add" style="@style/Widget.NgheNhac.Secondary" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/personal_add_tracks"/>
+        <Space android:layout_width="@dimen/space_8" android:layout_height="1dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/edit" style="@style/Widget.NgheNhac.Secondary" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/personal_edit"/>
+    </LinearLayout>
+    <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/space_12"
+        android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/personal_empty" android:visibility="gone"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/entries" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="@dimen/space_8"/>
+</LinearLayout>

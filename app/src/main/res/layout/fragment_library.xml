@@ -1,17 +1,17 @@
-<?xml version="1.0" ?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding">
-    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Screen" android:text="@string/nav_library"/>
-    <TextView android:id="@+id/count" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" tools:text="3 bài hát"/>
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding">
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
-        <com.google.android.material.button.MaterialButton android:id="@+id/import_audio" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="@dimen/touch_target" android:text="@string/import_audio" app:icon="@drawable/ic_import"/>
-        <com.google.android.material.button.MaterialButton android:id="@+id/refresh" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="@dimen/touch_target" android:text="@string/library_refresh" style="@style/Widget.NgheNhac.Secondary" android:layout_marginStart="@dimen/space_8"/>
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Display" android:text="@string/nav_library" />
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/create" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/personal_create" app:srcCompat="@android:drawable/ic_input_add" />
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/order" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/personal_sort" app:srcCompat="@drawable/ic_sort" />
     </LinearLayout>
-    <com.google.android.material.button.MaterialButton android:id="@+id/grant_audio" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/grant_audio" style="@style/Widget.NgheNhac.Secondary"/>
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/hero_panel" android:padding="@dimen/space_16">
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:text="@string/playlists_section"/>
-        <TextView android:id="@+id/playlists" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/playlist_empty_state"/>
-    </LinearLayout>
-    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/device_music" android:layout_marginTop="@dimen/space_16"/>
-    <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/library_empty"/>
-    <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="@dimen/space_8" tools:listitem="@layout/row_track"/>
+    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.NgheNhac.Search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:hint="@string/personal_library_search" app:endIconMode="clear_text">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/library_query" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+        <com.google.android.material.chip.ChipGroup android:id="@+id/library_filters" android:layout_width="wrap_content" android:layout_height="wrap_content" app:singleLine="true" app:singleSelection="true" app:selectionRequired="true" />
+    </HorizontalScrollView>
+    <com.google.android.material.button.MaterialButton android:id="@+id/grant_audio" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/grant_audio" style="@style/Widget.NgheNhac.Secondary" />
+    <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/mini_panel" android:padding="@dimen/space_16" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:visibility="gone" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="@dimen/space_8" />
 </LinearLayout>

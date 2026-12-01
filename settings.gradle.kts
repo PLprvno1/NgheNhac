@@ -24,3 +24,8 @@ dependencyResolutionManagement {
 
 rootProject.name = "NgheNhac"
 include(":app")
+
+// Classroom demo is the default debug configuration; one switch builds the lightweight fallback.
+val demoDownloads = providers.gradleProperty("demoDownloads").orNull?.toBooleanStrict() ?: true
+val pythonEnabled = providers.gradleProperty("pythonResolver").orNull?.toBooleanStrict() ?: demoDownloads
+if (pythonEnabled) include(":pythonresolver")

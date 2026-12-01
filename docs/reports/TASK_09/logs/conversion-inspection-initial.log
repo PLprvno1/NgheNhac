@@ -1,0 +1,14 @@
+CONVERSION POLL Room version 3 counts {'android_metadata': 1, 'local_tracks': 20, 'favorites': 1, 'playlists': 2, 'playlist_tracks': 22, 'listening_history': 7, 'playlist_covers': 1, 'listening_events': 73, 'saved_links': 1, 'download_tasks': 8}
+python : Traceback (most recent call last):
+At line:2 char:1
++ python -X utf8 "$env:LOCALAPPDATA\NgheNhacBuild\task09\convert_finish ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\convert_finish09.py", line 14, in <module>
+    app_db('CONVERSION POLL')
+  File "C:\Users\holon\AppData\Local\NgheNhacBuild\task09\smoke_lib.py", line 52, in app_db
+    tables[table]=set(db.execute('select * from "'+table+'"').fetchall())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.DatabaseError: database disk image is malformed

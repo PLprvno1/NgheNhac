@@ -1,0 +1,16 @@
+2026-11-28 ICT | Public Audius REST search, limit=5, 8 reads, no authentication.
+Only metadata read. No audio request was made for these results.
+
+Son Tung M-TP | 5 results | METADATA_ONLY | Lac Troi title variants credited to Toronono (233 s) and Hwngtrijnh (272 s).
+Noi Nay Co Anh | 5 results | NO_MATCH | The sample includes AMEE and Khac Viet titles, no matching recording.
+HIEUTHUHAI | 5 results | METADATA_ONLY | Mama Boy and Cua were returned under Nolan Lee.
+Den Vau | 5 results | NO_MATCH | Results included Descending Hyperium and other unrelated titles.
+Alan Walker | 5 results | METADATA_ONLY | Faded results include instrumental, OneUpped, and another uploader.
+Taylor Swift | 5 results | METADATA_ONLY | Opalite mix, Anti-Hero remix, and Delicate under another uploader.
+Blinding Lights | 5 results | METADATA_ONLY | Remix, cover, and lo-fi variants.
+Shape of You | 5 results | METADATA_ONLY | Spanish remix, mashup, and cover versions.
+
+Public Commons MediaWiki Search and Imageinfo returned both approved fixtures for "Anchors Aweigh".
+Direct HTTPS Range 0-1023: United States Navy Band HTTP 206, 1024 bytes, audio/mpeg.
+Direct HTTPS Range 0-1023: US Naval Academy Band HTTP 206, 1024 bytes, audio/mpeg.
+No response headers, credentials, or audio payloads retained in this log.

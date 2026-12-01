@@ -1,0 +1,21 @@
+
+com.example.nghenhac.data.download.Task09DSoundCloudTest:
+Error in downloadManagerShowsExistingJobsWithoutDuplicates(com.example.nghenhac.data.download.Task09DSoundCloudTest):
+java.lang.AssertionError: Existing manager rows
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.await(Task09DSoundCloudTest.java:34)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.downloadManagerShowsExistingJobsWithoutDuplicates(Task09DSoundCloudTest.java:176)
+
+
+Time: 10.435
+There was 1 failure:
+1) downloadManagerShowsExistingJobsWithoutDuplicates(com.example.nghenhac.data.download.Task09DSoundCloudTest)
+java.lang.AssertionError: Existing manager rows
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.await(Task09DSoundCloudTest.java:34)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.downloadManagerShowsExistingJobsWithoutDuplicates(Task09DSoundCloudTest.java:176)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

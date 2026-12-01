@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent"
+        android:layout_height="wrap_content" app:title="@string/polish_about" app:navigationIcon="@drawable/ic_nav_back" app:navigationContentDescription="@string/back"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/screen_padding">
+            <ImageView android:layout_width="72dp" android:layout_height="72dp" android:src="@drawable/ic_brand_small" android:importantForAccessibility="no"/>
+            <TextView style="@style/PolishSection" android:text="@string/app_name"/>
+            <TextView android:id="@+id/version" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption"/>
+            <TextView style="@style/PolishSection" android:text="@string/polish_description" android:textAppearance="@style/TextAppearance.NgheNhac.Body"/>
+            <TextView style="@style/PolishSection" android:text="@string/polish_capabilities" android:textAppearance="@style/TextAppearance.NgheNhac.Body"/>
+            <TextView style="@style/PolishSection" android:text="@string/polish_credits" android:textAppearance="@style/TextAppearance.NgheNhac.Body"/>
+            <TextView style="@style/PolishSection" android:text="@string/polish_privacy" android:textAppearance="@style/TextAppearance.NgheNhac.Body"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/licenses" style="@style/PolishSetting" android:text="@string/polish_licenses"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

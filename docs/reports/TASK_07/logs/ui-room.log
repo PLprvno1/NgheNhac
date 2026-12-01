@@ -1,0 +1,17 @@
+Pixel_4 | API 37 | In-place debug upgrade.
+AudioFX Equalizer: enabled, EDM gains +6.0 +3.0 -1.0 +3.0 +5.0 dB.
+Manual Band 60 Hz changed to -11.0 dB. Custom and enabled restored after Force Stop.
+Reset applied Flat and disabled.
+Visualizer permission denied, then opted in; playback continued.
+3 Visualizer modes captured while Media3 position was advancing.
+Natural-end alarm set, displayed in Full Player, reopened and canceled.
+Media3 fixture 07 generated 10 events totaling 40905 ms in seven calendar days.
+Room v2 seven-day SUM(listenedMs)=235901 and SUM(qualified)=2.
+Statistics UI: 03:55 duration, 2 qualified plays, 1 qualified track and 1 qualified artist.
+Top Tracks and Top Artists present.
+Playlist Play All, Mini Player, Queue, Lyrics and paused Snapshot after a timer Force Stop: PASS.
+Dynamic Color changed Full Player backdrop pixels; Light and Dark selectors: PASS.
+SoundCloud Search HTTP 200 on free plan; Widget PLAY_PROGRESS at 3499 ms; Android media started.
+SoundCloud bookmark added from Search, displayed in Library, and removed.
+YouTube Search HTTP 200; official IFrame PLAYING; Android media started.
+

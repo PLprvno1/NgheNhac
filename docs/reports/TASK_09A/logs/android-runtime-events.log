@@ -1,0 +1,40 @@
+--------- beginning of main
+11-30 09:26:39.112  3807  3807 I Task09A : RUNTIME python=3.13.16 ytdlp=2026.11.23 hello=5
+11-30 09:26:52.012  3807  3807 I Task09A : DESCRIPTOR identity=CCC:gpn21-6-lightningtalks format=mp3 durationMs=2635000 license=CC-BY-4.0 verified=true
+11-30 09:29:37.486  5266  5266 I Task09A : RUNTIME python=3.13.16 ytdlp=2026.11.23 hello=5
+11-30 09:29:48.114  5266  5266 I Task09A : DESCRIPTOR identity=CCC:gpn21-6-lightningtalks format=mp3 durationMs=2635000 license=CC-BY-4.0 verified=true
+11-30 09:29:54.609  5266  5725 I Task09A : HTTP endpointHost=cdn.media.ccc.de status=302
+11-30 09:29:57.731  5266  5725 I Task09A : HTTP endpointHost=ffmuc.media.ccc.de status=200
+11-30 09:32:10.108  6228  6247 I Task09A : ANDROID_RUNTIME_TEST python=3.13.16 ytdlp=2026.11.23
+11-30 09:32:47.686  6343  6358 I Task09A : OFFLINE_BACKGROUND positionA=294 positionB=1396 notification=true
+11-30 09:32:48.641  6343  6358 I Task07B : Decoder progress triggered cancellation in the middle of real WAV encoding
+11-30 09:32:49.275  6343  6358 I Task07B : wav -> MP3 72769 bytes, 3030 ms, 44100 Hz, 2ch
+11-30 09:32:49.587  6343  6358 I Task07B : m4a -> MP3 73404 bytes, 3056 ms, 44100 Hz, 2ch
+11-30 09:32:49.681  6343  6358 I Task07B : flac -> MP3 72779 bytes, 3030 ms, 44100 Hz, 2ch
+11-30 09:32:49.929  6343  6358 I Task07B : ogg -> MP3 72777 bytes, 3030 ms, 44100 Hz, 2ch
+11-30 09:34:07.735  6608  6622 I Task09A : OFFLINE_BACKGROUND positionA=307 positionB=1413 notification=true
+11-30 09:34:08.311  6608  6622 I Task09A : OUTPUT completed bytes=42175542 mime=audio/mpeg durationMs=2635920 mediaLocatorInRoom=false attribution=true
+11-30 09:34:08.861  6608  6622 I Task07B : Decoder progress triggered cancellation in the middle of real WAV encoding
+11-30 09:34:09.075  6608  6622 I Task07B : wav -> MP3 72769 bytes, 3030 ms, 44100 Hz, 2ch
+11-30 09:34:09.351  6608  6622 I Task07B : m4a -> MP3 73404 bytes, 3056 ms, 44100 Hz, 2ch
+11-30 09:34:09.442  6608  6622 I Task07B : flac -> MP3 72779 bytes, 3030 ms, 44100 Hz, 2ch
+11-30 09:34:09.694  6608  6622 I Task07B : ogg -> MP3 72777 bytes, 3030 ms, 44100 Hz, 2ch
+11-30 09:36:09.004  6869  6882 I Task09A : ANDROID_RUNTIME_TEST python=3.13.16 ytdlp=2026.11.23
+11-30 09:36:14.578  6869  6882 I Task09A : LIVE_RESOLVER_FINAL pageIdentity=CCC:gpn21-6-lightningtalks format=mp3 verified=true
+11-30 09:36:56.223  6942  6957 I Task09A : OFFLINE_BACKGROUND positionA=334 positionB=1436 notification=true
+11-30 09:36:56.785  6942  6957 I Task09A : OUTPUT completed bytes=42175542 mime=audio/mpeg durationMs=2635920 mediaLocatorInRoom=false attribution=true
+11-30 09:42:12.051  8175  8189 I Task09A : OFFLINE_BACKGROUND positionA=308 positionB=1410 notification=true
+11-30 09:42:12.497  8175  8189 I Task09A : OUTPUT completed bytes=42175542 mime=audio/mpeg durationMs=2635920 mediaLocatorInRoom=false attribution=true
+11-30 09:42:12.686  8175  8189 I Task07B : Decoder progress triggered cancellation in the middle of real WAV encoding
+11-30 09:42:13.383  8175  8189 I Task07B : wav -> MP3 72769 bytes, 3030 ms, 44100 Hz, 2ch
+11-30 09:42:13.683  8175  8189 I Task07B : m4a -> MP3 73404 bytes, 3056 ms, 44100 Hz, 2ch
+11-30 09:42:13.781  8175  8189 I Task07B : flac -> MP3 72779 bytes, 3030 ms, 44100 Hz, 2ch
+11-30 09:42:14.027  8175  8189 I Task07B : ogg -> MP3 72777 bytes, 3030 ms, 44100 Hz, 2ch
+11-30 09:42:14.043  8175  8189 I Task09A : VERIFIED_MAPPING provider=YOUTUBE completed=true bytes=2783819 nativeMp3=true
+11-30 09:42:14.052  8175  8189 I Task09A : VERIFIED_MAPPING provider=SOUNDCLOUD completed=true bytes=3490627 nativeMp3=true
+11-30 09:42:59.303  8426  8439 I Task09A : ANDROID_RUNTIME_TEST python=3.13.16 ytdlp=2026.11.23
+11-30 09:43:05.687  8426  8439 I Task09A : LIVE_RESOLVER_FINAL pageIdentity=CCC:gpn21-6-lightningtalks format=mp3 verified=true
+11-30 09:43:05.708  8426  8439 I Task09A : VERIFIED_MAPPING provider=YOUTUBE completed=true bytes=2783819 nativeMp3=true
+11-30 09:43:05.721  8426  8439 I Task09A : VERIFIED_MAPPING provider=SOUNDCLOUD completed=true bytes=3490627 nativeMp3=true
+11-30 09:44:39.777  8638  8651 I Task09A : OFFLINE_BACKGROUND positionA=323 positionB=1425 notification=true
+11-30 09:44:40.014  8638  8651 I Task09A : OUTPUT completed bytes=42175542 mime=audio/mpeg durationMs=2635920 mediaLocatorInRoom=false attribution=true

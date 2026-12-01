@@ -1,0 +1,49 @@
+2026-11-28 ICT | Pixel_4 x86_64 | API 37 | Media3 1.11.1
+
+Build: assembleDebug, assembleDebugAndroidTest, testDebugUnitTest,
+processReleaseMainManifest, compileReleaseJavaWithJavac, lintDebug: PASS.
+Unit tests: 3 passed. Lint: 0 errors, 12 warnings.
+Targeted instrumentation: Task04QueueTest and ExampleInstrumentedTest, OK (2 tests).
+Merged manifests: debug contains StreamingPocActivity and loopback network security config.
+Release contains neither declaration. No release APK was assembled.
+
+Selected Android logcat evidence:
+09:59:56.118 StreamingPoc Commons approved search results=2
+10:00:03.347 StreamingPoc playing audio=true video=false seekable=true bufferedMs=59112 durationMs=170966
+10:02:16.707 StreamingPoc playing audio=true video=false seekable=true bufferedMs=16901 durationMs=40353
+10:03:01.102 NativePlayback playback error ERROR_CODE_IO_BAD_HTTP_STATUS
+10:04:32.785 NativePlayback playback error ERROR_CODE_IO_BAD_HTTP_STATUS
+CDN status observed: 429 (Retry-After: 600 seconds).
+10:06:23.726 StreamingPoc playing audio=true video=false seekable=true bufferedMs=14262 durationMs=35999
+10:07:22.645 StreamingPoc playing audio=true video=false seekable=true bufferedMs=18886 durationMs=149999
+10:07:24.668 StreamingPoc playing audio=true video=false seekable=true bufferedMs=35166 durationMs=35999
+10:11:10.598 NativePlayback playback error ERROR_CODE_IO_NETWORK_CONNECTION_FAILED
+10:11:12.053 StreamingPoc playing audio=true video=false seekable=true bufferedMs=1724 durationMs=35999
+10:12:26.987 NativePlayback snapshot restored items=1 skipped=0
+
+Loopback server seek evidence:
+GET /short.mp3 HTTP/1.1 206
+/short.mp3: offset=543861 bytes_sent=33383 total=577244
+
+Pause held local MediaSession position at 21217 ms; Play advanced again.
+Next reached the 150 s fixture; Previous returned to the first fixture.
+Seek moved to 33917 ms, then Media3 automatically advanced at end.
+Background + screen-off MediaSession PLAYING position: 1133 -> 7115 ms.
+Audio focus acquired: GAIN, USAGE_MEDIA, CONTENT_TYPE_MUSIC.
+MediaSession PAUSE / PLAY keys updated the expected states.
+Disconnecting loopback produced a visible playback error, restoring it and pressing Play recovered.
+Local snapshot v1 contained one item at 3310 ms before/during PoC; it was restored paused after force-stop.
+Room user_version=1, local play history present, fixture URLs in history=0.
+
+YouTube checks:
+10:12:50 One videos.list request (Home), no search.list request in this check.
+10:12:51 HTTP 403 ACCESS_DENIED. No Data API retry in the IFrame regression check.
+Direct control with a public IFrame-enabled video ID reused from TASK 04: OK (1 test).
+10:15:16.956 IFrame ready
+10:15:22.896 IFrame playing
+10:15:25.730 IFrame foreground left; unload
+Native audio paused on IFrame entry and ignored its toggle command while video was active.
+
+Final build after CDN cooldown: direct HTTPS Navy Band fixture reached PLAYING.
+Final build Commons search returned two approved recordings.
+Android switched to dark theme while loopback playback stayed PLAYING.

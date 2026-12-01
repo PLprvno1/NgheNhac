@@ -1,22 +1,33 @@
-<?xml version="1.0" ?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding" android:paddingBottom="@dimen/space_24">
-        <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:title="@string/settings"/>
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/hero_panel" android:padding="@dimen/space_16">
-            <androidx.appcompat.widget.AppCompatTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" app:drawableStartCompat="@drawable/ic_brand_small" android:drawablePadding="@dimen/space_12" android:text="@string/app_name" android:textAppearance="@style/TextAppearance.NgheNhac.Section"/>
-            <TextView android:id="@+id/version" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" android:layout_marginTop="@dimen/space_16" tools:text="Phiên bản 1.0"/>
-            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/settings_stack"/>
-        </LinearLayout>
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/appearance_title" android:layout_marginTop="@dimen/space_16"/>
-        <RadioGroup android:id="@+id/appearance" android:layout_width="match_parent" android:layout_height="wrap_content">
-            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_system" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/theme_system"/>
-            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/theme_light"/>
-            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_dark" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/theme_dark"/>
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:paddingHorizontal="@dimen/screen_padding" android:paddingBottom="@dimen/space_24">
+        <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+            android:layout_width="match_parent" android:layout_height="wrap_content" app:title="@string/settings"/>
+        <TextView style="@style/PolishSection" android:text="@string/appearance_title"/>
+        <RadioGroup android:id="@+id/appearance" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_dark"
+                style="@style/PolishThemeChoice" android:text="@string/theme_dark"/>
+            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_light"
+                style="@style/PolishThemeChoice" android:text="@string/theme_light"/>
+            <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_system"
+                style="@style/PolishThemeChoice" android:text="@string/theme_system"/>
         </RadioGroup>
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/nav_library" android:layout_marginTop="@dimen/space_16"/>
-        <com.google.android.material.button.MaterialButton android:id="@+id/library" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/settings_library" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_folder"/>
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/settings_sources" android:layout_marginTop="@dimen/space_16"/>
-        <com.google.android.material.button.MaterialButton android:id="@+id/privacy" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/youtube_privacy" style="@style/Widget.NgheNhac.Secondary"/>
-        <com.google.android.material.button.MaterialButton android:id="@+id/samples" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/public_samples" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_video"/>
+        <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/dynamic_color"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/dynamic_color"/>
+        <TextView style="@style/PolishSection" android:text="@string/polish_listening"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/equalizer" style="@style/PolishSetting" android:text="@string/audio_equalizer"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/visualizer" style="@style/PolishSetting" android:text="@string/music_visualizer"/>
+        <TextView style="@style/PolishSection" android:text="@string/polish_storage"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/library" app:icon="@drawable/ic_folder" style="@style/PolishSetting" android:text="@string/polish_scan_import"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/downloads" style="@style/PolishSetting" android:text="@string/download_manager"/>
+        <TextView style="@style/PolishSection" android:text="@string/personal_config"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/personalization" style="@style/PolishSetting" android:text="@string/personal_config"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/wrapped" style="@style/PolishSetting" android:text="@string/personal_wrapped"/>
+        <TextView style="@style/PolishSection" android:text="@string/polish_information"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/about" style="@style/PolishSetting" android:text="@string/polish_about"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/privacy" style="@style/PolishSetting" android:text="@string/youtube_privacy"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/developer" style="@style/PolishSetting" android:text="@string/polish_developer" android:visibility="gone"/>
     </LinearLayout>
 </ScrollView>

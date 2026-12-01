@@ -1,0 +1,29 @@
+2026-11-28 ICT | Pixel_4 API 37 x86_64 | Media3 1.11.1 | Default debug build
+
+Synthetic fixture descriptors, selected audio track, and error events:
+11:25:09.153 AudioResolverPoc fixture-aac audio/mp4 m4a mp4a.40.2 nominalKbps=128 durationMs=36000
+11:25:09.153 AudioResolverPoc fixture-opus audio/webm webm opus nominalKbps=96 durationMs=150000
+11:25:09.537 StreamingPoc playing audio=true video=false seekable=true bufferedMs=1160 durationMs=36000
+11:25:09.537 StreamingPoc sampleMime=audio/mp4a-latm
+11:26:04.148 StreamingPoc playing audio=true video=false seekable=true bufferedMs=1081 durationMs=150008
+11:26:04.149 StreamingPoc sampleMime=audio/opus
+11:26:31.481 NativePlayback ERROR_CODE_IO_NETWORK_CONNECTION_FAILED
+11:26:32.683 StreamingPoc playing audio=true video=false seekable=true bufferedMs=1160 durationMs=36000
+
+AAC playback advanced from 159 to 2813 ms. Full Player Pause held 2813 ms, then resume passed.
+Queue displayed two entries. Next reached Opus, Previous reached AAC.
+AAC seek near the end passed and Media3 automatically advanced to Opus.
+Home and screen off kept Opus PLAYING from 1141 to 7018 ms.
+MediaSession Pause / Play from system controls passed.
+Disconnecting the fixture transport showed a playback error. Restore transport and press Play once recovered.
+Dark theme changed during AAC playback; playback continued between Library and Favorites.
+
+Regression:
+Local snapshot v1 retained one MP3 at 3338 ms during AAC streaming. Relaunch restored it paused.
+Local synthetic MP3 appeared in Favorites. Room user_version=1; zero fixture stream addresses in local_tracks.
+Task04QueueTest and ExampleInstrumentedTest: OK (2 tests).
+Visible IFrame check with a video reused from TASK 04: OK (1 test).
+IFrame paused native playback and rejected native toggle while foreground.
+11:28:16.481 IFrame ready
+11:28:24.222 IFrame playing
+11:28:25.451 IFrame foreground left; unload

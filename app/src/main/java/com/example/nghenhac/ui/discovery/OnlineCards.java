@@ -1,7 +1,10 @@
 package com.example.nghenhac.ui.discovery;
 
 import android.view.LayoutInflater;
+import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.DiffUtil;
@@ -9,7 +12,6 @@ import androidx.recyclerview.widget.ListAdapter;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.nghenhac.R;
-import com.example.nghenhac.databinding.RowOnlineCardBinding;
 import com.example.nghenhac.ui.Ui;
 
 import java.util.function.Consumer;
@@ -38,6 +40,7 @@ public final class OnlineCards<T> extends ListAdapter<OnlineCards.Card<T>, Onlin
     }
     private final Consumer<T> click;
     private final boolean horizontal;
+    private Consumer<T> bookmarkAction;
 
     public OnlineCards(boolean horizontal, Consumer<T> click) {
         super(new DiffUtil.ItemCallback<Card<T>>() {
@@ -57,29 +60,43 @@ public final class OnlineCards<T> extends ListAdapter<OnlineCards.Card<T>, Onlin
     }
 
     @NonNull @Override public Holder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        var binding = RowOnlineCardBinding.inflate(LayoutInflater.from(parent.getContext()), parent, false);
-        if (horizontal) {
-            var params = binding.getRoot().getLayoutParams();
-            params.width = parent.getResources().getDimensionPixelSize(R.dimen.discovery_card_width);
-            binding.getRoot().setLayoutParams(params);
-        }
-        return new Holder(binding);
+        int layout = horizontal ? R.layout.row_online_card : R.layout.row_online_result;
+        return new Holder(LayoutInflater.from(parent.getContext()).inflate(layout, parent, false));
     }
 
     @Override public void onBindViewHolder(@NonNull Holder holder, int position) {
         Card<T> card = getItem(position);
-        holder.binding.onlineTitle.setText(card.title());
-        holder.binding.onlineSubtitle.setText(card.subtitle());
-        Ui.cover(holder.binding.onlineArtwork, card.artwork(), null);
-        holder.binding.getRoot().setOnClickListener(v -> click.accept(card.item()));
+        holder.title.setText(card.title());
+        holder.subtitle.setText(card.subtitle());
+        Ui.cover(holder.artwork, card.artwork(), null);
+        holder.itemView.setOnClickListener(v -> click.accept(card.item()));
+        if (holder.bookmark != null) {
+            boolean enabled = bookmarkAction != null;
+            holder.bookmark.setVisibility(enabled ? View.VISIBLE : View.GONE);
+            holder.arrow.setVisibility(enabled ? View.GONE : View.VISIBLE);
+            holder.bookmark.setOnClickListener(enabled ? v -> bookmarkAction.accept(card.item()) : null);
+        }
     }
 
-    static final class Holder extends RecyclerView.ViewHolder {
-        final RowOnlineCardBinding binding;
+    @Override public void onViewRecycled(@NonNull Holder holder){
+        Ui.cancelCover(holder.artwork);super.onViewRecycled(holder);
+    }
 
-        Holder(RowOnlineCardBinding binding) {
-            super(binding.getRoot());
-            this.binding = binding;
+    public void setBookmarkAction(Consumer<T> action) { bookmarkAction = action; }
+
+    static final class Holder extends RecyclerView.ViewHolder {
+        final TextView title;
+        final TextView subtitle;
+        final ImageView artwork;
+        final View bookmark, arrow;
+
+        Holder(View row) {
+            super(row);
+            title = row.findViewById(R.id.online_title);
+            subtitle = row.findViewById(R.id.online_subtitle);
+            artwork = row.findViewById(R.id.online_artwork);
+            bookmark = row.findViewById(R.id.online_bookmark);
+            arrow = row.findViewById(R.id.online_open);
         }
     }
 }

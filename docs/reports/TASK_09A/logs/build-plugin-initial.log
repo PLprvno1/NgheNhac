@@ -1,0 +1,69 @@
+
+F:\NgheNhac>if "Windows_NT" == "Windows_NT" setlocal
+
+F:\NgheNhac>set DIRNAME=F:\NgheNhac\ 
+
+F:\NgheNhac>if "F:\NgheNhac\" == "" set DIRNAME=. 
+
+F:\NgheNhac>set APP_BASE_NAME=gradlew 
+
+F:\NgheNhac>set APP_HOME=F:\NgheNhac\ 
+
+F:\NgheNhac>for %i in ("F:\NgheNhac\") do set APP_HOME=%~fi 
+
+F:\NgheNhac>set APP_HOME=F:\NgheNhac\ 
+
+F:\NgheNhac>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+F:\NgheNhac>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+F:\NgheNhac>set JAVA_HOME=C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2 
+
+F:\NgheNhac>set JAVA_EXE=C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe 
+
+F:\NgheNhac>if exist "C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe" goto execute 
+
+F:\NgheNhac>set CLASSPATH= 
+
+F:\NgheNhac>"C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "F:\NgheNhac\\gradle\wrapper\gradle-wrapper.jar" -PpythonResolver=true -PresolverBuildPython=C:/Users/holon/AppData/Local/NgheNhacBuild/task09a/python313/tools/python.exe :pythonresolver:assembleDebug --console=plain 
+Starting a Gradle Daemon, 8 busy Daemons could not be reused, use --status for details
+Calculating task graph as no cached configuration is available for tasks: :pythonresolver:assembleDebug
+.\gradlew.bat : 
+At line:4 char:1
++ .\gradlew.bat -PpythonResolver=true -PresolverBuildPython=C:/Users/ho ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file 'F:\NgheNhac\pythonresolver\build.gradle.kts' line: 1
+
+* What went wrong:
+Error resolving plugin [id: 'com.android.library', version: '9.3.3']
+> The request for this plugin could not be satisfied because the plugin is already on the classpath with an unknown 
+version, so compatibility cannot be checked.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at [URL_REMOVED]
+
+BUILD FAILED in 40s
+Configuration cache entry stored.
+
+F:\NgheNhac>if 1 EQU 0 goto mainEnd 
+
+F:\NgheNhac>rem Set variable GRADLE_EXIT_CONSOLE if you need the _script_ return code instead of 
+
+F:\NgheNhac>rem the _cmd.exe /c_ return code! 
+
+F:\NgheNhac>set EXIT_CODE=1 
+
+F:\NgheNhac>if 1 EQU 0 set EXIT_CODE=1 
+
+F:\NgheNhac>if not "" == "" exit 1 
+
+F:\NgheNhac>exit /b 1 

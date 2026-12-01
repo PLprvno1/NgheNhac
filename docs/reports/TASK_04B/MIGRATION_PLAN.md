@@ -1,0 +1,13 @@
+# Kế hoạch triển khai sau TASK 04B
+
+**Phương án đề xuất** giữ tài liệu và debug PoC, chọn nguồn tách biệt theo mục tiêu. Commons/danh mục mở đã duyệt phục vụ demo, Navidrome cho thư viện cá nhân. Nếu ưu tiên mainstream, đợi đối tác xác nhận quyền và điều kiện trước khi thiết kế tích hợp.
+
+1. Giữ lớp lưu trữ Room schema 1, MediaStore/SAF, `LocalMusicProvider`, `MusicRepository`, YouTube Data API, IFrame, bộ UI phát và một `AudioPlaybackService`. Giữ enum YouTube hiện có để tương thích TrackKey đã lưu.
+2. Nếu chọn nguồn mới, thêm `MusicSource.ONLINE_AUDIO`, TrackKey có namespace provider, capability theo từng item, interface tìm kiếm và resolver. Các điểm mở rộng chính là `MusicTrack`, `TrackKey`, `PlaybackCapabilities`, `PlaybackResolver` và một adapter cạnh `MusicRepository`. Tách query, display metadata và quyền phát.
+3. Tại `QueueMedia`, `QueueEdit`, `AudioPlaybackService` và `PlaybackSnapshot`, thiết kế thứ tự queue cho nguồn hỗn hợp, lifecycle URL/token, retry, thiếu mạng, lỗi quyền và vị trí seek. Nếu phiên hạn chế nền, kiểm soát cả lệnh hệ thống và foreground lifecycle. Snapshot mới tương thích đọc v1, chỉ lưu định danh. Thu thập tín hiệu playback trong bộ nhớ hoặc log đã lọc.
+4. Mở rộng Search/Library hiển thị nguồn đã chọn, trạng thái đầy đủ/preview, credit, lỗi và nút retry. Giữ YouTube Home/Channel/Playlist định tuyến video. Mini/Full/Queue nhận artwork và capability theo nguồn, giữ UI Media3 khi provider cho phép. Thử xử lý phần UI trong release chỉ khi đã có quyết định. HTTPS progressive có thể dùng Media3 hiện tại. Chỉ thêm Media3 HLS/DASH theo định dạng thực tế hoặc SDK khi hợp đồng yêu cầu.
+5. Đặt cờ tích hợp và snapshot theo phiên bản. Để rollback, tắt provider và quay về local + IFrame, giữ dữ liệu thư viện, xử lý an toàn bản snapshot v1 và tách snapshot online nếu cần. Rủi ro chính là thay điều khoản, link hết hạn hoặc CDN không ổn định, lẫn ID giữa provider, và nội dung mất quyền sau khi đã queue.
+
+Ước lượng cho một dev quen codebase và có quyền API: provider progressive 1–2 ngày, tích hợp resolver/session/queue và xử lý nguồn lỗi 2–3 ngày, UI + smoke test 1–2 ngày. Snapshot online tương thích/kiểm thử thêm 1–2 ngày nếu được yêu cầu. Triển khai Navidrome trên PC có sẵn và đọc OpenSubsonic dự kiến thêm 1–2 ngày tùy HTTPS/xác thực. Thời gian thỏa thuận cấp nội dung nằm ngoài ước lượng.
+
+TASK 05 tiếp tục tạm hoãn. Lyrics, Equalizer, Visualizer và Sleep Timer cần đánh giá theo capability và audio session của nguồn thật. Lịch sử, favorites, playlist và thống kê về sau cần namespace provider và quy định về lưu dữ liệu. Không có migration Room trong TASK 04B.
