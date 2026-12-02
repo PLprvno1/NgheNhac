@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.example.nghenhac/.MainActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.example.nghenhac/.MainActivity
+TotalTime: 1818
+WaitTime: 1828
+Complete

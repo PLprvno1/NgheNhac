@@ -1,0 +1,203 @@
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task14FixtureFlowTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task14FixtureFlowTest:
+INSTRUMENTATION_STATUS: test=accentedSearchSourceSwitchArtworkAndLocalFlow
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task14FixtureFlowTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=accentedSearchSourceSwitchArtworkAndLocalFlow
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.soundcloud.Task14SoundCloudTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.soundcloud.Task14SoundCloudTest:
+INSTRUMENTATION_STATUS: test=controlledPaginationDedupExpiryAndBoundedEnrichment
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.soundcloud.Task14SoundCloudTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<2> but was:<4>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at com.example.nghenhac.data.soundcloud.Task14SoundCloudTest.controlledPaginationDedupExpiryAndBoundedEnrichment(Task14SoundCloudTest.java:53)
+
+INSTRUMENTATION_STATUS: stream=
+Error in controlledPaginationDedupExpiryAndBoundedEnrichment(com.example.nghenhac.data.soundcloud.Task14SoundCloudTest):
+java.lang.AssertionError: expected:<2> but was:<4>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at com.example.nghenhac.data.soundcloud.Task14SoundCloudTest.controlledPaginationDedupExpiryAndBoundedEnrichment(Task14SoundCloudTest.java:53)
+
+INSTRUMENTATION_STATUS: test=controlledPaginationDedupExpiryAndBoundedEnrichment
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.repository.Task14LocalIndexTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.repository.Task14LocalIndexTest:
+INSTRUMENTATION_STATUS: test=matchesTextWithoutMergingDifferentVersions
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.repository.Task14LocalIndexTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=matchesTextWithoutMergingDifferentVersions
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.youtube.Task14YouTubeCacheTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.youtube.Task14YouTubeCacheTest:
+INSTRUMENTATION_STATUS: test=keysRefreshExpiryAndFailureIsolation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.youtube.Task14YouTubeCacheTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=keysRefreshExpiryAndFailureIsolation
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.search.Task14SearchCancellationTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.ui.search.Task14SearchCancellationTest:
+INSTRUMENTATION_STATUS: test=editingAndSourceSwitchCancelScheduledRequests
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.search.Task14SearchCancellationTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=editingAndSourceSwitchCancelScheduledRequests
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest:
+INSTRUMENTATION_STATUS: test=corruptMissingDuplicateAndSensitiveSnapshotEntriesAreSafe
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest.corruptMissingDuplicateAndSensitiveSnapshotEntriesAreSafe(Task10SnapshotTest.java:20)
+
+INSTRUMENTATION_STATUS: stream=
+Error in corruptMissingDuplicateAndSensitiveSnapshotEntriesAreSafe(com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest.corruptMissingDuplicateAndSensitiveSnapshotEntriesAreSafe(Task10SnapshotTest.java:20)
+
+INSTRUMENTATION_STATUS: test=corruptMissingDuplicateAndSensitiveSnapshotEntriesAreSafe
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task12OfflineOwnershipTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task12OfflineOwnershipTest:
+INSTRUMENTATION_STATUS: test=offlineMiniDoesNotExposeParkedNativeQueue
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task12OfflineOwnershipTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=offlineMiniDoesNotExposeParkedNativeQueue
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AFlowTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task12AFlowTest:
+INSTRUMENTATION_STATUS: test=offlineReloadGenerationInvalidatesStoppedWork
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AFlowTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=offlineReloadGenerationInvalidatesStoppedWork
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13IntegrityTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task13IntegrityTest:
+INSTRUMENTATION_STATUS: test=sameSizeCorruptionAndRepairRetainIdentity
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13IntegrityTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=sameSizeCorruptionAndRepairRetainIdentity
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13IntegrityTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=startupCleansOnlyOwnedNamesAndChecksCompleted
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13IntegrityTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=10
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=startupCleansOnlyOwnedNamesAndChecksCompleted
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 74.95
+There were 2 failures:
+1) controlledPaginationDedupExpiryAndBoundedEnrichment(com.example.nghenhac.data.soundcloud.Task14SoundCloudTest)
+java.lang.AssertionError: expected:<2> but was:<4>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at com.example.nghenhac.data.soundcloud.Task14SoundCloudTest.controlledPaginationDedupExpiryAndBoundedEnrichment(Task14SoundCloudTest.java:53)
+2) corruptMissingDuplicateAndSensitiveSnapshotEntriesAreSafe(com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest.corruptMissingDuplicateAndSensitiveSnapshotEntriesAreSafe(Task10SnapshotTest.java:20)
+
+FAILURES!!!
+Tests run: 10,  Failures: 2
+
+
+INSTRUMENTATION_CODE: -1

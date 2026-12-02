@@ -1,0 +1,65 @@
+{
+  "version": 3,
+  "integrity": "ok",
+  "tables": {
+    "android_metadata": {
+      "schema": "9153d42af7a53f72c7bd7875fc9b47359184ad32de408d1025c8851c488ff25c",
+      "rows": {
+        "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d": "b76cb8e34738fc01dba8847ff515e2c48d17824cc353803e58fe78425f42b5ec"
+      },
+      "count": 1
+    },
+    "local_tracks": {
+      "schema": "b6eabf1c962cf0f262675ae6708181e60c093613b1629e8920d1f5b5dd242fb0",
+      "rows": {},
+      "count": 0
+    },
+    "favorites": {
+      "schema": "c961513ee3c43ff4a424d97d0fa51400a64e5e48f1a436b2a37e05279e18bba3",
+      "rows": {},
+      "count": 0
+    },
+    "playlists": {
+      "schema": "43703be16efd4ad39b907ad68c4234afe7c5cd2f8b71b9895513638503d943cc",
+      "rows": {},
+      "count": 0
+    },
+    "playlist_tracks": {
+      "schema": "969c1a4025bc271638db374cc932bb83c3b86725c3cd21d648604ea68c709d63",
+      "rows": {},
+      "count": 0
+    },
+    "listening_history": {
+      "schema": "1c5b0a712bd03a5e9b468d4ac0ffd9003fe954bce810d162ff1d91a05c655af8",
+      "rows": {},
+      "count": 0
+    },
+    "playlist_covers": {
+      "schema": "766102b7bc76e22341e1e219deab8d8d5135a3f21f4d92ef4a77da1f1ceaa7ec",
+      "rows": {},
+      "count": 0
+    },
+    "listening_events": {
+      "schema": "d6dcf61af7eb68dca75a733ac81dc9fd19412bffd1171a19df7ba8df7adeb7f7",
+      "rows": {},
+      "count": 0
+    },
+    "saved_links": {
+      "schema": "77a2eb2b2e3f29db49a52481e8bb3e6a9e49d8e3edef911555a813373daff948",
+      "rows": {},
+      "count": 0
+    },
+    "download_tasks": {
+      "schema": "c5487046b9dceab88367de842f6588f813f124bf832e0fce8b90eb6c2aa744c5",
+      "rows": {},
+      "count": 0
+    },
+    "room_master_table": {
+      "schema": "35358bed8da88a8dc1c9e38621feb78c6536f49e552e906081deff86f18e7de6",
+      "rows": {
+        "41f79b5ef5ad1e2eb210f7de0701a0d93d5b0f6f94d578f0dcb5b65a263d2655": "853869866dd3f7b811e52994eea3877833719065ab72d2dffdc42aabd62b3611"
+      },
+      "count": 1
+    }
+  }
+}

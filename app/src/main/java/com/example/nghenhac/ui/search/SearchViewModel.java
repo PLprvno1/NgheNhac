@@ -4,6 +4,9 @@ import android.app.Application;
 import android.os.CancellationSignal;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.OperationCanceledException;
+import android.os.SystemClock;
+import android.util.Log;
 
 import androidx.annotation.NonNull;
 import androidx.lifecycle.AndroidViewModel;
@@ -11,6 +14,8 @@ import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 
 import com.example.nghenhac.R;
+import com.example.nghenhac.BuildConfig;
+import com.example.nghenhac.data.repository.SearchText;
 import com.example.nghenhac.app.MusicApplication;
 import com.example.nghenhac.data.soundcloud.SoundCloudSearchClient;
 import com.example.nghenhac.data.youtube.YouTubeCollection;
@@ -28,6 +33,8 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
+import java.util.HashSet;
+import java.util.Set;
 import java.util.List;
 import java.util.Objects;
 import java.util.concurrent.ExecutorService;
@@ -83,15 +90,15 @@ public final class SearchViewModel extends AndroidViewModel {
     private final MutableLiveData<State> state = new MutableLiveData<>(initial());
     private final MutableLiveData<List<String>> history = new MutableLiveData<>();
     private final Handler main = new Handler(Looper.getMainLooper());
-    private final SoundCloudSearchClient soundCloud = new SoundCloudSearchClient();
+    private final Set<String> loadedTokens = new HashSet<>();
     private CancellationSignal active;
+    private Runnable scheduled;
     private String lastQuery = "";
     private String retryToken;
-    private Source source = com.example.nghenhac.BuildConfig.DEBUG?Source.SOUNDCLOUD:Source.YOUTUBE;
+    private boolean retryRefresh;
+    private Source source = BuildConfig.DEBUG ? Source.SOUNDCLOUD : Source.YOUTUBE;
     private YouTubeOptions options = YouTubeOptions.DEFAULT;
-    private LibraryViewModel.Sort localSort = LibraryViewModel.Sort.TITLE;
-    private State retainedSoundCloud = initial();
-    private String retainedSoundCloudQuery = "";
+    private LibraryViewModel.Sort localSort;
 
     public SearchViewModel(@NonNull Application application) {
         super(application);
@@ -101,30 +108,21 @@ public final class SearchViewModel extends AndroidViewModel {
 
     Source source() { return source; }
     YouTubeOptions options() { return options; }
-    LibraryViewModel.Sort localSort() { return localSort; }
+    int localSortIndex() { return localSort == null ? 0 : localSort.ordinal() + 1; }
     String lastQuery() { return lastQuery; }
     LiveData<State> state() { return state; }
     LiveData<List<String>> history() { return history; }
 
     void source(Source selection) {
         if (source == selection) return;
-        if (source == Source.SOUNDCLOUD && !state.getValue().loading()) {
-            retainedSoundCloud = state.getValue();
-            retainedSoundCloudQuery = lastQuery;
-        }
         source = selection;
-        if (source == Source.SOUNDCLOUD) {
-            cancel();
-            lastQuery = retainedSoundCloudQuery;
-            retryToken = null;
-            state.setValue(retainedSoundCloud);
-        } else {
-            clear();
-        }
+        clear();
     }
 
-    void editSoundCloudQuery(String text) {
-        if (!lastQuery.isEmpty() && !text.trim().equals(lastQuery)) clear();
+    void editQuery(String text) {
+        State current = state.getValue();
+        if ((active != null || current.searched() || current.error() != null)
+                && !lastQuery.equals(SearchText.query(text))) clear();
     }
 
     void options(YouTubeOptions selection) {
@@ -133,13 +131,10 @@ public final class SearchViewModel extends AndroidViewModel {
         clear();
     }
 
-    void localSort(LibraryViewModel.Sort selection) {
-        localSort = selection;
+    void localSort(int index) {
+        localSort = index == 0 ? null : LibraryViewModel.Sort.values()[index - 1];
         State old = state.getValue();
-        if (source == Source.LOCAL && old.searched() && !old.loading()) {
-            state.setValue(new State(sorted(old.tracks(), selection), old.collections(), false,
-                    true, false, old.retry(), old.error(), null));
-        }
+        if (source == Source.LOCAL && (old.searched() || old.loading())) request(lastQuery, null, false, false);
     }
 
     public void clearYouTube() {
@@ -150,25 +145,31 @@ public final class SearchViewModel extends AndroidViewModel {
         cancel();
         lastQuery = "";
         retryToken = null;
+        retryRefresh = false;
+        loadedTokens.clear();
         state.setValue(initial());
     }
 
     private void cancel() {
-        if (active == null) return;
-        CancellationSignal old = active;
-        active = null;
-        old.cancel();
+        if (scheduled != null) {
+            main.removeCallbacks(scheduled);
+            scheduled = null;
+        }
+        if (active != null) {
+            CancellationSignal old = active;
+            active = null;
+            old.cancel();
+        }
     }
 
     void search(String query, boolean remember) {
-        String text = query.trim();
+        String text = SearchText.query(query);
+        if (active != null && text.equals(lastQuery)) return;
         if (remember && !text.isEmpty()) {
             app.searchHistory.remember(text);
             history.setValue(app.searchHistory.terms());
         }
-        State previous = state.getValue();
-        if (text.equals(lastQuery) && previous.loading()) return;
-        request(text, null);
+        request(text, null, false, true);
     }
 
     void removeHistory(String term) {
@@ -181,146 +182,178 @@ public final class SearchViewModel extends AndroidViewModel {
         history.setValue(app.searchHistory.terms());
     }
 
-    void retry() { request(lastQuery, retryToken); }
+    void refresh() {
+        if (!state.getValue().loading()) request(lastQuery, null, true, false);
+    }
+
+    void retry() {
+        if (!state.getValue().loading()) request(lastQuery, retryToken, retryRefresh, false);
+    }
 
     void loadMore() {
         State current = state.getValue();
-        if (!current.loading() && current.error() == null && current.nextToken() != null) {
-            request(lastQuery, current.nextToken());
+        if (!current.loading() && current.error() == null && current.nextToken() != null
+                && !loadedTokens.contains(current.nextToken())) {
+            request(lastQuery, current.nextToken(), false, false);
         }
     }
 
-    private void request(String query, String token) {
+    private void request(String query, String token, boolean refresh, boolean debounce) {
         cancel();
+        State previous = token != null || query.equals(lastQuery) ? state.getValue() : initial();
+        State base = token == null ? initial() : previous;
+        if (token == null) loadedTokens.clear();
         lastQuery = query;
         retryToken = token;
-        State previous = token == null ? initial() : state.getValue();
+        retryRefresh = refresh;
         Source selected = source;
         YouTubeOptions filters = options;
+        LibraryViewModel.Sort sort = localSort;
         if (query.isEmpty() && selected != Source.LOCAL) {
-            fail(previous, getApplication().getString(R.string.empty_query), false);
+            fail(initial(), app.getString(R.string.empty_query), false);
             return;
         }
 
         state.setValue(new State(previous.tracks(), previous.collections(), true, previous.searched(),
-                previous.partial(), false, null, previous.nextToken()));
+                previous.partial(), false, null, previous.nextToken(), previous.soundCloud()));
         CancellationSignal signal = new CancellationSignal();
         active = signal;
-        if (selected == Source.SOUNDCLOUD) {
-            worker.execute(() -> searchSoundCloud(query, signal));
-            return;
+        scheduled = () -> {
+            scheduled = null;
+            worker.execute(() -> {
+                long started = SystemClock.elapsedRealtime();
+                try {
+                    if (selected == Source.SOUNDCLOUD) {
+                        searchSoundCloud(query, token, refresh, base, signal, started);
+                    } else {
+                        State result = fetch(selected, filters, query, token, refresh, sort, signal, base);
+                        main.post(() -> complete(selected, token, signal, result, started));
+                    }
+                } catch (OperationCanceledException ignored) {
+                    // A newer query or source handles the UI.
+                } catch (IOException | JSONException | SecurityException error) {
+                    main.post(() -> {
+                        if (active != signal) return;
+                        active = null;
+                        if (error instanceof SoundCloudSearchClient.Failure failure) {
+                            soundCloudFailure(previous, failure);
+                        } else if (selected == Source.LOCAL || selected == Source.FIXTURE) {
+                            fail(previous, app.getString(selected == Source.LOCAL
+                                    ? R.string.library_unavailable : R.string.invalid_data), true);
+                        } else {
+                            YouTubeFailure failure = YouTubeFailure.from(app, error);
+                            fail(previous, failure.message(), failure.retry());
+                        }
+                    });
+                }
+            });
+        };
+        boolean remote = selected == Source.YOUTUBE || selected == Source.SOUNDCLOUD;
+        main.postDelayed(scheduled, debounce && remote ? 220 : 0);
+    }
+
+    private void complete(Source source, String token, CancellationSignal signal, State result, long started) {
+        if (active != signal) return;
+        active = null;
+        publish(source, token, result, started);
+    }
+
+    private void publish(Source source, String token, State result, long started) {
+        if (token != null) loadedTokens.add(token);
+        if (loadedTokens.contains(result.nextToken()) || Objects.equals(token, result.nextToken())) {
+            result = new State(result.tracks(), result.collections(), false, result.searched(),
+                    result.partial(), false, null, null, result.soundCloud());
         }
-        worker.execute(() -> {
-            try {
-                if (selected == Source.YOUTUBE) YouTubeFailure.checkAccess(app);
-                State result = fetch(selected, filters, query, token, signal, previous);
-                main.post(() -> {
-                    if (active != signal) return;
-                    active = null;
-                    if (selected == Source.LOCAL) {
-                        state.setValue(new State(sorted(result.tracks(), localSort), result.collections(), false,
-                                true, false, false, null, null));
-                    } else {
-                        state.setValue(result);
-                    }
-                });
-            } catch (IOException | JSONException | SecurityException error) {
-                main.post(() -> {
-                    if (active != signal) return;
-                    active = null;
-                    if (selected == Source.LOCAL || selected == Source.FIXTURE) {
-                        fail(previous, app.getString(selected == Source.LOCAL
-                                ? R.string.library_unavailable : R.string.invalid_data), true);
-                    } else {
-                        YouTubeFailure failure = YouTubeFailure.from(app, error);
-                        fail(previous, failure.message(), failure.retry());
-                    }
-                });
+        state.setValue(result);
+        if (BuildConfig.DEBUG) Log.d("SearchPerf", source.name().toLowerCase(java.util.Locale.ROOT)
+                + " result elapsedMs=" + (SystemClock.elapsedRealtime() - started) + " rows=" + result.count()
+                + " phase=" + (token == null ? "first" : "more"));
+    }
+
+    private void soundCloudFailure(State previous, SoundCloudSearchClient.Failure error) {
+        int message = switch (error.code) {
+            case "API_KEY_MISSING" -> R.string.sc_search_missing_key;
+            case "API_KEY_INVALID" -> R.string.sc_search_invalid_key;
+            case "QUOTA_EXCEEDED" -> R.string.sc_search_quota;
+            case "RATE_LIMITED" -> R.string.sc_search_rate_limit;
+            case "FREE_PLAN_REQUIRED" -> R.string.sc_search_free_plan;
+            case "TIMEOUT" -> R.string.sc_search_timeout;
+            case "INVALID_RESULT" -> R.string.sc_search_invalid_result;
+            case "INVALID_QUERY" -> R.string.sc_search_invalid_query;
+            case "PAGE_EXPIRED" -> R.string.search_page_expired;
+            default -> R.string.sc_search_network;
+        };
+        boolean retry = message == R.string.sc_search_timeout || message == R.string.sc_search_network
+                || message == R.string.sc_search_invalid_result;
+        fail(previous, app.getString(message), retry);
+    }
+
+    private void searchSoundCloud(String query, String token, boolean refresh, State base,
+                                  CancellationSignal signal, long started) throws SoundCloudSearchClient.Failure {
+        var client = app.soundCloudSearch;
+        var page = client.page(query, token, refresh, signal);
+        State result = soundCloudResults(base, page.rows(), page.nextToken());
+        main.post(() -> {
+            if (active == signal) publish(Source.SOUNDCLOUD, token, result, started);
+        });
+        var enriched = client.enrich(page.rows(), signal);
+        main.post(() -> {
+            if (active != signal) return;
+            active = null;
+            if (!page.rows().equals(enriched)) {
+                state.setValue(soundCloudResults(base, enriched, state.getValue().nextToken()));
             }
         });
     }
 
-    private void searchSoundCloud(String query, CancellationSignal signal) {
-        try {
-            var result = soundCloud.search(query, signal);
-            main.post(() -> {
-                if (active == signal) state.setValue(soundCloudResults(result));
-            });
-            var enriched = soundCloud.enrich(query, result, signal);
-            main.post(() -> {
-                if (active != signal) return;
-                active = null;
-                if (!result.equals(enriched)) state.setValue(soundCloudResults(enriched));
-            });
-        } catch (SoundCloudSearchClient.Failure error) {
-            main.post(() -> {
-                if (active != signal) return;
-                active = null;
-                int message = switch (error.code) {
-                    case "API_KEY_MISSING" -> R.string.sc_search_missing_key;
-                    case "API_KEY_INVALID" -> R.string.sc_search_invalid_key;
-                    case "QUOTA_EXCEEDED" -> R.string.sc_search_quota;
-                    case "RATE_LIMITED" -> R.string.sc_search_rate_limit;
-                    case "FREE_PLAN_REQUIRED" -> R.string.sc_search_free_plan;
-                    case "TIMEOUT" -> R.string.sc_search_timeout;
-                    case "NETWORK_ERROR" -> R.string.sc_search_network;
-                    case "INVALID_RESULT" -> R.string.sc_search_invalid_result;
-                    case "INVALID_QUERY" -> R.string.sc_search_invalid_query;
-                    default -> R.string.sc_search_network;
-                };
-                boolean retry = message != R.string.sc_search_quota && message != R.string.sc_search_invalid_query
-                        && message != R.string.sc_search_free_plan;
-                fail(initial(), app.getString(message), retry);
-            });
-        }
+    private static State soundCloudResults(State base, List<SoundCloudSearchClient.Result> rows, String nextToken) {
+        var unique = new LinkedHashMap<String, SoundCloudSearchClient.Result>();
+        for (var row : base.soundCloud()) unique.put(row.permalink(), row);
+        for (var row : rows) unique.putIfAbsent(row.permalink(), row);
+        return new State(List.of(), List.of(), false, true, false, false, null, nextToken,
+                List.copyOf(unique.values()));
     }
 
-    private static State soundCloudResults(List<SoundCloudSearchClient.Result> rows) {
-        return new State(List.of(), List.of(), false, true, false, false, null, null, rows);
-    }
-
-    private State fetch(Source selected, YouTubeOptions filters, String query, String token,
-                        CancellationSignal signal, State previous) throws IOException, JSONException {
+    private State fetch(Source selected, YouTubeOptions filters, String query, String token, boolean refresh,
+                        LibraryViewModel.Sort sort, CancellationSignal signal, State previous)
+            throws IOException, JSONException {
         if (selected == Source.YOUTUBE && filters.kind() != YouTubeOptions.Kind.VIDEO) {
-            var page = app.youtube.collections(query, token, filters, signal);
+            var page = app.youtube.collections(query, token, filters, signal, refresh);
             var rows = new LinkedHashMap<String, YouTubeCollection>();
             for (var row : previous.collections()) rows.put(row.id(), row);
             for (var row : page.items()) rows.putIfAbsent(row.id(), row);
-            return new State(java.util.Collections.emptyList(), new ArrayList<>(rows.values()), false, true, false, false, null,
-                    Objects.equals(token, page.nextToken()) ? null : page.nextToken());
+            return new State(List.of(), List.copyOf(rows.values()), false, true, false, false, null, page.nextToken());
         }
         var page = app.repository.search(new SearchRequest(selected == Source.LOCAL ? MusicSource.LOCAL
-                : MusicSource.YOUTUBE, query, token, selected == Source.FIXTURE, filters), signal);
+                : MusicSource.YOUTUBE, query, token, selected == Source.FIXTURE, filters, refresh), signal);
         var rows = new LinkedHashMap<TrackKey, MusicTrack>();
         for (var row : previous.tracks()) rows.put(row.key, row);
         for (var row : page.tracks) rows.putIfAbsent(row.key, row);
-        return new State(new ArrayList<>(rows.values()), java.util.Collections.emptyList(), false, true,
-                previous.partial() || page.partialMetadata, false, null,
-                Objects.equals(token, page.nextToken) ? null : page.nextToken);
+        List<MusicTrack> result = new ArrayList<>(rows.values());
+        if (selected == Source.LOCAL && (sort != null || query.isEmpty())) {
+            sort(result, sort == null ? LibraryViewModel.Sort.TITLE : sort);
+        }
+        return new State(result, List.of(), false, true,
+                previous.partial() || page.partialMetadata, false, null, page.nextToken);
     }
 
-    private static List<MusicTrack> sorted(List<MusicTrack> rows, LibraryViewModel.Sort by) {
-        Comparator<MusicTrack> title = Comparator.comparing(row -> Objects.toString(row.title, ""),
-                String.CASE_INSENSITIVE_ORDER);
-        Comparator<MusicTrack> order = title;
-        if (by == LibraryViewModel.Sort.ARTIST) {
-            order = Comparator.comparing(row -> Objects.toString(row.artistOrChannel, ""),
-                    String.CASE_INSENSITIVE_ORDER);
-        } else if (by == LibraryViewModel.Sort.DURATION) {
-            order = Comparator.comparing(row -> row.durationMs, Comparator.nullsLast(Long::compareTo));
-        }
-        List<MusicTrack> sorted = new ArrayList<>(rows);
-        sorted.sort(order.thenComparing(title));
-        return sorted;
+    private static void sort(List<MusicTrack> rows, LibraryViewModel.Sort by) {
+        Comparator<MusicTrack> title = Comparator.comparing(row -> SearchText.local(row.title));
+        Comparator<MusicTrack> order = switch (by) {
+            case TITLE -> title;
+            case ARTIST -> Comparator.comparing(row -> SearchText.local(row.artistOrChannel));
+            case DURATION -> Comparator.comparing(row -> row.durationMs, Comparator.nullsLast(Long::compareTo));
+        };
+        rows.sort(order.thenComparing(title));
     }
 
     private void fail(State previous, String message, boolean retry) {
         state.setValue(new State(previous.tracks(), previous.collections(), false, previous.searched(),
-                previous.partial(), retry, message, previous.nextToken()));
+                previous.partial(), retry, message, previous.nextToken(), previous.soundCloud()));
     }
 
     private static State initial() {
-        return new State(java.util.Collections.emptyList(), java.util.Collections.emptyList(), false, false, false, false, null, null);
+        return new State(List.of(), List.of(), false, false, false, false, null, null);
     }
 
     @Override protected void onCleared() {

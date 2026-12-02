@@ -78,7 +78,7 @@ public final class YouTubeSearch {
     }
 
     static Page search(Context context, String query, String pageToken, YouTubeOptions options,
-                       CancellationSignal cancellation)
+                       CancellationSignal cancellation, boolean refresh)
             throws IOException, JSONException {
         String fingerprint = signingFingerprint(context);
         Uri.Builder uri = searchUri(query, pageToken, options)
@@ -87,11 +87,11 @@ public final class YouTubeSearch {
                 .appendQueryParameter("videoSyndicated", "true")
                 .appendQueryParameter("regionCode", MARKET)
                 .appendQueryParameter("videoDuration", options.length().parameter);
-        JSONObject response = request("search", uri.build(), context, fingerprint, cancellation);
+        JSONObject response = request("search", uri.build(), context, fingerprint, cancellation, refresh);
         Page page = new Page(parse(response), response.optString("nextPageToken", ""));
         if (!page.videos.isEmpty()) {
             try {
-                enrich(page, context, fingerprint, cancellation, false);
+                enrich(page, context, fingerprint, cancellation, false, refresh);
             } catch (IOException | JSONException e) {
                 if (cancellation.isCanceled()) {
                     throw e;
@@ -132,9 +132,9 @@ public final class YouTubeSearch {
     }
 
     static YouTubeCollection.Page collections(Context context, String query, String token, YouTubeOptions options,
-                                               CancellationSignal signal) throws IOException, JSONException {
+                                                CancellationSignal signal, boolean refresh) throws IOException, JSONException {
         JSONObject response = request("search", searchUri(query, token, options).build(), context,
-                signingFingerprint(context), signal);
+                signingFingerprint(context), signal, refresh);
         JSONArray items = response.getJSONArray("items");
         List<YouTubeCollection> collections = new ArrayList<>();
         var kind = options.kind();
@@ -175,7 +175,7 @@ public final class YouTubeSearch {
             if (validVideoId(videoId)) videos.add(video(videoId, item.getJSONObject("snippet"), false));
         }
         Page page = new Page(videos, token(response));
-        if (!videos.isEmpty()) enrich(page, context, fingerprint, signal, true);
+        if (!videos.isEmpty()) enrich(page, context, fingerprint, signal, true, false);
         return page;
     }
 
@@ -189,7 +189,7 @@ public final class YouTubeSearch {
         if (pageToken != null) uri.appendQueryParameter("pageToken", pageToken);
         JSONObject response = request("search", uri.build(), context, fingerprint, cancellation);
         Page page = new Page(parse(response), token(response));
-        if (!page.videos.isEmpty()) enrich(page, context, fingerprint, cancellation, true);
+        if (!page.videos.isEmpty()) enrich(page, context, fingerprint, cancellation, true, false);
         return page;
     }
 
@@ -197,6 +197,7 @@ public final class YouTubeSearch {
         Uri.Builder uri = endpoint("search").appendQueryParameter("part", "snippet")
                 .appendQueryParameter("type", options.kind().parameter)
                 .appendQueryParameter("order", options.order().parameter)
+                .appendQueryParameter("fields", "nextPageToken,items(id,snippet(title,channelTitle,thumbnails(medium,default,high)))")
                 .appendQueryParameter("maxResults", "10")
                 .appendQueryParameter("q", query);
         if (token != null) uri.appendQueryParameter("pageToken", token);
@@ -226,7 +227,7 @@ public final class YouTubeSearch {
     }
 
     private static void enrich(Page page, Context context, String fingerprint, CancellationSignal cancellation,
-                               boolean markMissing)
+                               boolean markMissing, boolean refresh)
             throws IOException, JSONException {
         Map<String, List<Video>> byId = new java.util.LinkedHashMap<>();
         for (Video video : page.videos) {
@@ -237,7 +238,7 @@ public final class YouTubeSearch {
                 .appendQueryParameter("id", TextUtils.join(",", byId.keySet()))
                 .appendQueryParameter("fields", "items(id,contentDetails(duration,regionRestriction),status/embeddable)")
                 .build();
-        JSONArray items = request("videos", uri, context, fingerprint, cancellation).getJSONArray("items");
+        JSONArray items = request("videos", uri, context, fingerprint, cancellation, refresh).getJSONArray("items");
         for (int index = 0; index < items.length(); index++) {
             JSONObject item = items.getJSONObject(index);
             List<Video> matches = byId.remove(item.optString("id"));
@@ -285,8 +286,16 @@ public final class YouTubeSearch {
 
     private static JSONObject request(String resource, Uri uri, Context context, String fingerprint,
                                       CancellationSignal cancellation) throws IOException, JSONException {
-        if (!YouTubePrivacy.accepted(context)) throw new IOException("YouTube access disabled");
-        return SESSION.get(uri.toString(), cancellation, () -> fetch(resource, uri, context, fingerprint, cancellation));
+        return request(resource, uri, context, fingerprint, cancellation, false);
+    }
+
+    private static JSONObject request(String resource, Uri uri, Context context, String fingerprint,
+                                      CancellationSignal cancellation, boolean refresh) throws IOException, JSONException {
+        YouTubeFailure.checkCredentials(context);
+        JSONObject response = SESSION.get(uri.toString(), resource, cancellation, refresh,
+                () -> fetch(resource, uri, context, fingerprint, cancellation));
+        YouTubeFailure.checkCredentials(context);
+        return response;
     }
 
     public static void clearSession() { SESSION.clear(); }
@@ -296,6 +305,7 @@ public final class YouTubeSearch {
         if (cancellation.isCanceled()) {
             throw new InterruptedIOException();
         }
+        YouTubeFailure.checkNetwork(context);
         HttpsURLConnection connection = (HttpsURLConnection) new URL(uri.toString()).openConnection();
         connection.setConnectTimeout(8000);
         connection.setReadTimeout(8000);

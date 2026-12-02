@@ -19,6 +19,9 @@ public abstract class LibraryDao {
     @Query("SELECT * FROM local_tracks WHERE imported = 1")
     public abstract List<LocalTrackEntity> imports();
 
+    @Query("SELECT * FROM local_tracks")
+    public abstract List<LocalTrackEntity> storedTracks();
+
     @Query("SELECT local_tracks.* FROM local_tracks JOIN favorites USING (trackKey) ORDER BY addedAt DESC")
     public abstract LiveData<List<LocalTrackEntity>> favorites();
     @Query("SELECT EXISTS(SELECT 1 FROM favorites WHERE trackKey = :key)")

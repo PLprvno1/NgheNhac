@@ -1,0 +1,28 @@
+{
+  "demo": {
+    "unit": {
+      "tests": 68,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "lint": "0 errors, 11 warnings",
+    "apk_bytes": 54768823,
+    "apk_sha256": "2bfd0dbf1cbc6204a22a040e712e9fa267eda0723a7319aca52588698d57adbc"
+  },
+  "standard": {
+    "unit": {
+      "tests": 68,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "lint": "0 errors, 11 warnings",
+    "apk_bytes": 12768634,
+    "apk_sha256": "ad4587cec1fbeb659ddf7604ca1dc847be249f8a25e57505ace302b6bd5dcc86"
+  },
+  "installed_profile": "demo",
+  "installed_matches_demo": true,
+  "device": "Pixel_4",
+  "api": "37"
+}

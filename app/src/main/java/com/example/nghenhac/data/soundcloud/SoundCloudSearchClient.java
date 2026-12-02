@@ -1,90 +1,143 @@
 package com.example.nghenhac.data.soundcloud;
 
 import android.os.CancellationSignal;
+import android.os.SystemClock;
+import android.util.Log;
 
+import com.example.nghenhac.BuildConfig;
+import com.example.nghenhac.data.repository.ExpiringLru;
+import com.example.nghenhac.data.repository.SearchText;
 import com.example.nghenhac.playback.soundcloud.SoundCloudEmbedClient;
 
+import org.json.JSONArray;
 import org.json.JSONException;
 
 import java.io.IOException;
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
-
-import android.os.SystemClock;
-import android.util.Log;
+import java.util.Optional;
+import java.util.function.LongSupplier;
 
 public final class SoundCloudSearchClient {
     public record Result(String permalink, String title, String uploader, boolean playlist,
                          String version, String artwork) {
-        Result withEmbed(SoundCloudEmbedClient.Embed embed) {
-            String name = embed.title().trim();
-            String author = embed.artist().trim();
+        Result withMetadata(Metadata metadata) {
+            String name = SearchText.query(metadata.title());
+            String author = SearchText.query(metadata.author());
             String byline = " by " + author;
             if (!author.isEmpty() && name.endsWith(byline)) name = name.substring(0, name.length() - byline.length());
             return new Result(permalink, name.isEmpty() ? title : name, author.isEmpty() ? uploader : author,
-                    playlist, version, embed.thumbnail());
+                    playlist, version, metadata.artwork() == null ? artwork : metadata.artwork());
         }
     }
+
+    public record Page(List<Result> rows, String nextToken) {}
+    record Metadata(String title, String author, String artwork) {}
+    interface IndexLookup { JSONArray fetch(String query, CancellationSignal signal) throws Failure; }
+    interface MetadataLookup { Metadata fetch(String permalink, CancellationSignal signal) throws IOException, JSONException; }
 
     public static final class Failure extends IOException {
         public final String code;
         Failure(String code) { super(code); this.code = code; }
     }
 
-    private static final long CACHE_TTL_MS = 600_000;
-    private static final int CACHE_LIMIT = 48;
-    private record Cached(long expiresAt, List<Result> rows) {}
+    private static final int PAGE_SIZE = 8;
+    private static final int ENRICH_LIMIT = 2;
+    private static final long SEARCH_TTL = 600_000;
+    private static final long METADATA_TTL = 300_000;
+    private static final long FAILED_METADATA_TTL = 45_000;
 
-    private final SoundCloudEmbedClient embeds = new SoundCloudEmbedClient();
-    private final TavilySearchClient tavily = new TavilySearchClient();
-    private final LinkedHashMap<String, Cached> cache = new LinkedHashMap<>(16, 0.75f, true);
+    private final IndexLookup indexLookup;
+    private final MetadataLookup metadataLookup;
+    private final ExpiringLru<String, List<Result>> searchCache;
+    private final ExpiringLru<String, Optional<Metadata>> metadataCache;
+    private final Object metadataFetchLock = new Object();
 
-    public synchronized List<Result> search(String query, CancellationSignal signal) throws Failure {
-        if (signal.isCanceled()) return Collections.emptyList();
-        if (query.length() > 160 || query.contains("://") || query.chars().anyMatch(c -> c < 32)
-                || SoundCloudResultNormalizer.normalize(query).isEmpty()) throw new Failure("INVALID_QUERY");
-        String text = query.trim().replaceAll("\\s+", " ");
-        String key = cacheKey(text);
-        Cached cached = cache.get(key);
-        if (cached != null && cached.expiresAt() > SystemClock.elapsedRealtime()) {
-            Log.i("TavilySearch", "memory cache hit");
-            return cached.rows();
+    public SoundCloudSearchClient() {
+        this(new TavilySearchClient()::search, new SoundCloudEmbedClient(), SystemClock::elapsedRealtime);
+    }
+
+    private SoundCloudSearchClient(IndexLookup indexLookup, SoundCloudEmbedClient embeds, LongSupplier clock) {
+        this(indexLookup, (url, signal) -> {
+            var embed = embeds.load(url, signal);
+            return new Metadata(embed.title(), embed.artist(), embed.thumbnail());
+        }, clock);
+    }
+
+    SoundCloudSearchClient(IndexLookup indexLookup, MetadataLookup metadataLookup, LongSupplier clock) {
+        this.indexLookup = indexLookup;
+        this.metadataLookup = metadataLookup;
+        searchCache = new ExpiringLru<>(32, clock);
+        metadataCache = new ExpiringLru<>(96, clock);
+    }
+
+    public synchronized Page page(String query, String token, boolean refresh, CancellationSignal signal) throws Failure {
+        signal.throwIfCanceled();
+        String text = SearchText.query(query);
+        if (text.length() > 160 || text.contains("://") || text.chars().anyMatch(c -> c < 32)
+                || SoundCloudResultNormalizer.normalize(text).isEmpty()) throw new Failure("INVALID_QUERY");
+
+        int offset;
+        try {
+            offset = token == null ? 0 : Integer.parseInt(token);
+            if (offset < 0 || offset % PAGE_SIZE != 0 || offset >= TavilySearchClient.LIMIT) throw new NumberFormatException();
+        } catch (NumberFormatException badToken) {
+            throw new Failure("PAGE_EXPIRED");
         }
-        var raw = tavily.search(text, signal);
-        var rows = SoundCloudResultNormalizer.rows(text, raw);
-        if (signal.isCanceled()) return Collections.emptyList();
-        if (rows.isEmpty() && raw.length() != 0) throw new Failure("INVALID_RESULT");
-        var result = Collections.unmodifiableList(rows);
-        cache.put(key, new Cached(SystemClock.elapsedRealtime() + CACHE_TTL_MS, result));
-        if (cache.size() > CACHE_LIMIT) cache.remove(cache.keySet().iterator().next());
-        return result;
+        String key = text.toLowerCase(Locale.ROOT);
+        List<Result> index = refresh ? null : searchCache.get(key);
+        metric("soundcloud cache " + (index != null ? "hit" : "miss"));
+        if (index == null) {
+            if (token != null) throw new Failure("PAGE_EXPIRED");
+            var raw = indexLookup.fetch(text, signal);
+            signal.throwIfCanceled();
+            index = List.copyOf(SoundCloudResultNormalizer.rows(text, raw));
+            if (index.isEmpty() && raw.length() != 0) throw new Failure("INVALID_RESULT");
+            searchCache.put(key, index, SEARCH_TTL);
+        }
+
+        int end = Math.min(index.size(), offset + PAGE_SIZE);
+        if (offset > end) throw new Failure("PAGE_EXPIRED");
+        var result = new ArrayList<Result>(end - offset);
+        for (Result row : index.subList(offset, end)) {
+            Optional<Metadata> cached = metadataCache.get(row.permalink());
+            result.add(cached == null ? row : cached.map(row::withMetadata).orElse(row));
+        }
+        return new Page(List.copyOf(result), end < index.size() ? Integer.toString(end) : null);
     }
 
-    private static String cacheKey(String query) {
-        return query.toLowerCase(Locale.ROOT);
+    public List<Result> enrich(List<Result> page, CancellationSignal signal) {
+        var rows = new ArrayList<>(page);
+        for (int i = 0; i < Math.min(ENRICH_LIMIT, rows.size()) && !signal.isCanceled(); i++) {
+            Result row = rows.get(i);
+            Optional<Metadata> cached = metadataCache.get(row.permalink());
+            if (cached == null) {
+                cached = loadMetadata(row.permalink(), signal);
+            }
+            if (cached != null && cached.isPresent()) rows.set(i, row.withMetadata(cached.get()));
+        }
+        return List.copyOf(rows);
     }
 
-    public List<Result> enrich(String query, List<Result> results, CancellationSignal signal) {
-        var rows = new ArrayList<>(results);
-        for (int i = 0; i < Math.min(3, rows.size()) && !signal.isCanceled(); i++) {
-            var row = rows.get(i);
-            if (row.artwork() != null) continue;
+    private Optional<Metadata> loadMetadata(String permalink, CancellationSignal signal) {
+        synchronized (metadataFetchLock) {
+            Optional<Metadata> cached = metadataCache.get(permalink);
+            if (cached != null || signal.isCanceled()) return cached;
             try {
-                rows.set(i, row.withEmbed(embeds.load(row.permalink())));
-            } catch (IOException | JSONException ignored) {
-                // Retain the indexed metadata and placeholder on enrichment failure.
+                metric("oembed request");
+                cached = Optional.of(metadataLookup.fetch(permalink, signal));
+            } catch (IOException | JSONException error) {
+                cached = Optional.empty();
             }
-        }
-        synchronized (this) {
-            String key = cacheKey(query.trim().replaceAll("\\s+", " "));
-            var existing = cache.get(key);
-            if (!signal.isCanceled() && existing != null && existing.rows() == results) {
-                cache.put(key, new Cached(existing.expiresAt(), Collections.unmodifiableList(rows)));
+            if (!signal.isCanceled()) {
+                metadataCache.put(permalink, cached, cached.isPresent() ? METADATA_TTL : FAILED_METADATA_TTL);
             }
+            return cached;
         }
-        return rows;
+    }
+
+    private static void metric(String message) {
+        if (BuildConfig.DEBUG) Log.d("SearchPerf", message);
     }
 }

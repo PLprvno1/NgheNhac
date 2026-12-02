@@ -3,6 +3,7 @@ package com.example.nghenhac.playback.soundcloud;
 import org.json.JSONException;
 import org.json.JSONObject;
 import android.text.Html;
+import android.os.CancellationSignal;
 
 import java.io.IOException;
 import java.io.InputStreamReader;
@@ -32,6 +33,11 @@ public final class SoundCloudEmbedClient {
     }
 
     public Embed load(String link) throws IOException, JSONException {
+        return load(link, new CancellationSignal());
+    }
+
+    public Embed load(String link, CancellationSignal signal) throws IOException, JSONException {
+        signal.throwIfCanceled();
         if (!link.equals(SoundCloudLink.canonical(link))) throw new IllegalArgumentException("Invalid public link");
         var url = new URL("https://soundcloud.com/oembed?format=json&url="
                 + URLEncoder.encode(link, StandardCharsets.UTF_8.name()));
@@ -39,8 +45,11 @@ public final class SoundCloudEmbedClient {
         connection.setInstanceFollowRedirects(false);
         connection.setConnectTimeout(7000);
         connection.setReadTimeout(7000);
+        connection.setUseCaches(false);
         connection.setRequestProperty("Accept", "application/json");
+        signal.setOnCancelListener(connection::disconnect);
         try {
+            signal.throwIfCanceled();
             int status = connection.getResponseCode();
             if (status == 400 || status == 401 || status == 403 || status == 404 || status == 410) {
                 throw new Unavailable(status);
@@ -62,6 +71,7 @@ public final class SoundCloudEmbedClient {
                     Html.fromHtml(player.group(1), Html.FROM_HTML_MODE_LEGACY).toString(),
                     isThumbnail(thumbnail) ? thumbnail : null);
         } finally {
+            signal.setOnCancelListener(null);
             connection.disconnect();
         }
     }

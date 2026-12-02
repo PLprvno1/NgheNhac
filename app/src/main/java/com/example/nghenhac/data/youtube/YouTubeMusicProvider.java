@@ -28,7 +28,7 @@ public final class YouTubeMusicProvider {
     public SearchPage search(SearchRequest request, CancellationSignal signal) throws IOException, JSONException {
         YouTubeSearch.Page response = request.fixture
                 ? new YouTubeSearch.Page(YouTubeSearch.fixtures(context, request.query), null)
-                : YouTubeSearch.search(context, request.query, request.pageToken, request.options, signal);
+                : YouTubeSearch.search(context, request.query, request.pageToken, request.options, signal, request.refresh);
         return tracks(response, request.fixture);
     }
 
@@ -37,8 +37,8 @@ public final class YouTubeMusicProvider {
     }
 
     public YouTubeCollection.Page collections(String query, String token, YouTubeOptions options,
-                                              CancellationSignal signal) throws IOException, JSONException {
-        return YouTubeSearch.collections(context, query, token, options, signal);
+                                              CancellationSignal signal, boolean refresh) throws IOException, JSONException {
+        return YouTubeSearch.collections(context, query, token, options, signal, refresh);
     }
 
     public YouTubeCollection collection(String id, YouTubeOptions.Kind kind,

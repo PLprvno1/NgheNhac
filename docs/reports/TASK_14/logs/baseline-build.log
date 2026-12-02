@@ -1,0 +1,99 @@
+
+D:\Android\NgheNhac>if "Windows_NT" == "Windows_NT" setlocal
+
+D:\Android\NgheNhac>set DIRNAME=D:\Android\NgheNhac\ 
+
+D:\Android\NgheNhac>if "D:\Android\NgheNhac\" == "" set DIRNAME=. 
+
+D:\Android\NgheNhac>set APP_BASE_NAME=gradlew 
+
+D:\Android\NgheNhac>set APP_HOME=D:\Android\NgheNhac\ 
+
+D:\Android\NgheNhac>for %i in ("D:\Android\NgheNhac\") do set APP_HOME=%~fi 
+
+D:\Android\NgheNhac>set APP_HOME=D:\Android\NgheNhac\ 
+
+D:\Android\NgheNhac>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+D:\Android\NgheNhac>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+D:\Android\NgheNhac>set JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\ 
+
+D:\Android\NgheNhac>set JAVA_EXE=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\/bin/java.exe 
+
+D:\Android\NgheNhac>if exist "C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\/bin/java.exe" goto execute 
+
+D:\Android\NgheNhac>set CLASSPATH= 
+
+D:\Android\NgheNhac>"C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "D:\Android\NgheNhac\\gradle\wrapper\gradle-wrapper.jar" --no-daemon assembleDebug assembleDebugAndroidTest -PdemoDownloads=true -PpythonResolver=true 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as no cached configuration is available for tasks: assembleDebug assembleDebugAndroidTest
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :pythonresolver:generateDebugAssets UP-TO-DATE
+> Task :pythonresolver:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :pythonresolver:preBuild UP-TO-DATE
+> Task :pythonresolver:preDebugAndroidTestBuild UP-TO-DATE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :pythonresolver:preDebugBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :pythonresolver:generateDebugResources
+> Task :pythonresolver:processDebugNavigationResources
+> Task :app:generateDebugBuildConfig
+> Task :pythonresolver:javaPreCompileDebug
+> Task :pythonresolver:packageDebugResources
+> Task :pythonresolver:findDebugPythonCommand
+> Task :pythonresolver:generateDebugPythonJniLibs
+> Task :pythonresolver:extractDebugPythonBuildPackages
+> Task :pythonresolver:installDebugPythonRequirements FAILED
+> Task :app:javaPreCompileDebug
+> Task :app:processDebugNavigationResources
+> Task :app:dataBindingMergeDependencyArtifactsDebug
+> Task :pythonresolver:prepareLintJarForPublish
+> Task :pythonresolver:parseDebugLocalResources
+> Task :app:checkDebugDuplicateClasses
+> Task :app:packageDebugResources
+> Task :pythonresolver:generateDebugPythonMiscAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:generateDebugGlobalSynthetics
+> Task :app:mergeDebugResources
+.\gradlew.bat : 
+At line:3 char:1
++ .\gradlew.bat --no-daemon assembleDebug assembleDebugAndroidTest -Pde ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':pythonresolver:installDebugPythonRequirements' (registered by plugin 'com.chaquo.python').
+> Couldn't find Python 3.13. See https://chaquo.com/chaquopy/doc/current/android.html#buildpython.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 37s
+21 actionable tasks: 21 executed
+Configuration cache entry stored.
+
+D:\Android\NgheNhac>if 1 EQU 0 goto mainEnd 
+
+D:\Android\NgheNhac>rem Set variable GRADLE_EXIT_CONSOLE if you need the _script_ return code instead of 
+
+D:\Android\NgheNhac>rem the _cmd.exe /c_ return code! 
+
+D:\Android\NgheNhac>set EXIT_CODE=1 
+
+D:\Android\NgheNhac>if 1 EQU 0 set EXIT_CODE=1 
+
+D:\Android\NgheNhac>if not "" == "" exit 1 
+
+D:\Android\NgheNhac>exit /b 1 

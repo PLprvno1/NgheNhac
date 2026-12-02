@@ -1,0 +1,11 @@
+--------- beginning of main
+12-02 16:58:52.879 31958 32052 D SearchPerf: local cache miss elapsedMs=17 rows=2
+12-02 16:58:52.881 31958 31958 D SearchPerf: local result elapsedMs=19 rows=2 phase=first
+12-02 16:58:53.542 31958 32056 D SearchPerf: local cache hit elapsedMs=0 rows=2
+12-02 16:58:53.547 31958 31958 D SearchPerf: local result elapsedMs=6 rows=2 phase=first
+12-02 16:58:54.486 31958 32052 D SearchPerf: local cache hit elapsedMs=0 rows=0
+12-02 16:58:54.494 31958 31958 D SearchPerf: local result elapsedMs=9 rows=0 phase=first
+12-02 16:58:55.899 31958 32056 D SearchPerf: local cache hit elapsedMs=0 rows=2
+12-02 16:58:55.907 31958 31958 D SearchPerf: local result elapsedMs=8 rows=2 phase=first
+12-02 16:58:59.701 31958 32152 D SearchPerf: local cache hit elapsedMs=0 rows=2
+12-02 16:58:59.708 31958 31958 D SearchPerf: local result elapsedMs=6 rows=2 phase=first

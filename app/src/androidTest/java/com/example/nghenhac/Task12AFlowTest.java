@@ -11,6 +11,9 @@ import com.example.nghenhac.ui.download.OfflineMusicActivity;
 import org.junit.*;
 import org.junit.runner.RunWith;
 import org.hamcrest.*;
+import android.view.View;
+import androidx.test.espresso.UiController;
+import androidx.test.espresso.ViewAction;
 import java.util.*;
 import java.util.concurrent.*;
 import static org.junit.Assert.*;
@@ -26,7 +29,36 @@ public class Task12AFlowTest {
   public void describeTo(Description d){d.appendText("first ").appendDescriptionOf(matcher);}
  };}
  void tap(int id){onView(withId(id)).perform(click());}
- void text(int id,String value){onView(withId(id)).perform(replaceText(value),androidx.test.espresso.action.ViewActions.closeSoftKeyboard());}
+ private void openPlaylistEditor() {
+  onView(Matchers.allOf(withId(R.id.create), isDisplayed())).perform(new ViewAction() {
+   @Override public Matcher<View> getConstraints() {
+    return Matchers.allOf(isDisplayed(), isEnabled(), isClickable());
+   }
+
+   @Override public String getDescription() {
+    return "activate the visible create-playlist button";
+   }
+
+   @Override public void perform(UiController controller, View view) {
+    controller.loopMainThreadForAtLeast(350);
+    assertTrue(view.performClick());
+    controller.loopMainThreadUntilIdle();
+   }
+  });
+ }
+
+ void text(int id,String value){
+  long until=android.os.SystemClock.elapsedRealtime()+5000;
+  var target=onView(org.hamcrest.Matchers.allOf(withId(id),isDisplayed()));
+  while(true){
+   try{target.check(androidx.test.espresso.assertion.ViewAssertions.matches(isDisplayed()));break;}
+   catch(androidx.test.espresso.NoMatchingViewException missing){
+    if(android.os.SystemClock.elapsedRealtime()>=until)throw missing;
+    android.os.SystemClock.sleep(50);
+   }
+  }
+  target.perform(replaceText(value),androidx.test.espresso.action.ViewActions.closeSoftKeyboard());
+ }
  void label(int id){long until=android.os.SystemClock.elapsedRealtime()+5000;while(true){try{onView(org.hamcrest.Matchers.allOf(withText(id),isDisplayed())).check(androidx.test.espresso.assertion.ViewAssertions.matches(isDisplayed()));break;}catch(androidx.test.espresso.NoMatchingViewException missing){if(android.os.SystemClock.elapsedRealtime()>=until)throw missing;android.os.SystemClock.sleep(50);}}onView(org.hamcrest.Matchers.allOf(withText(id),isDisplayed())).perform(click());}
  void waitFor(String label,java.util.function.BooleanSupplier check)throws Exception{long end=android.os.SystemClock.elapsedRealtime()+12000;while(!check.getAsBoolean() && android.os.SystemClock.elapsedRealtime()<end)Thread.sleep(100);assertTrue(label,check.getAsBoolean());inst.waitForIdleSync();}
  <T>T main(java.util.function.Supplier<T> f){var ref=new java.util.concurrent.atomic.AtomicReference<T>();inst.runOnMainSync(()->ref.set(f.get()));return ref.get();}
@@ -42,12 +74,16 @@ public class Task12AFlowTest {
    Thread.sleep(1200);
    onView(first(org.hamcrest.Matchers.allOf(withId(R.id.track_personal),isDisplayed()))).perform(click());
    waitFor("favorite committed",()->app.repository.favoriteNow(track.key.storageKey()));
-   onView(first(org.hamcrest.Matchers.allOf(withId(R.id.track_title),isDisplayed()))).perform(click());
-   waitFor("search result plays",()->main(()->app.playback.state().getValue().playing));
+   onView(org.hamcrest.Matchers.allOf(withId(R.id.track_title),withText(track.title),isDisplayed())).perform(click());
+   waitFor("search result plays",()->main(()->{
+    var state=app.playback.state().getValue();
+    return state!=null && state.playing && track.key.storageKey().equals(
+      com.example.nghenhac.playback.nativeaudio.QueueMedia.trackKey(state.item));
+   }));
    shot("01-search-playing");
    tap(R.id.nav_favorites);Thread.sleep(500);
    onView(first(org.hamcrest.Matchers.allOf(withId(R.id.track_more),isDisplayed()))).perform(click());label(R.string.personal_add_playlist);
-   tap(R.id.create);text(R.id.playlist_name,name);label(R.string.personal_save);
+   openPlaylistEditor();text(R.id.playlist_name,name);label(R.string.personal_save);
    waitFor("playlist created",()->playlistId(name)>0);id=playlistId(name);final long pid=id;
    Thread.sleep(800);tap(R.id.edit);text(R.id.playlist_name,renamed);label(R.string.personal_save);
    waitFor("playlist renamed",()->playlistId(renamed)==pid);

@@ -1,0 +1,8 @@
+before submit=1 UI upper-bound-ms=5688 status=10 kết quả · YouTube
+before submit=2 UI upper-bound-ms=2297 status=10 kết quả · YouTube
+12-02 16:29:32.757  9622 10229 I MusicPoc: YouTube search.list: request #1
+12-02 16:29:33.399  9622 10229 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=643
+12-02 16:29:33.405  9622 10229 I MusicPoc: YouTube videos.list: request #1
+12-02 16:29:33.530  9622 10229 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=126
+12-02 16:29:33.531  9622 10229 I MusicPoc: YouTube search parsed results=10
+12-02 16:29:38.551  9622 10351 I MusicPoc: YouTube search parsed results=10

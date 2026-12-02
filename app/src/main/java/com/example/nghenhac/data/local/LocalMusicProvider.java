@@ -32,6 +32,10 @@ public final class LocalMusicProvider {
     }
 
     public List<MusicTrack> scan() {
+        return scan(null);
+    }
+
+    public List<MusicTrack> scan(android.os.CancellationSignal signal) {
         var audio = MediaStore.Audio.Media.EXTERNAL_CONTENT_URI;
         String[] columns = {MediaStore.Audio.Media._ID, MediaStore.Audio.Media.TITLE,
                 MediaStore.Audio.Media.ARTIST, MediaStore.Audio.Media.ALBUM,
@@ -39,8 +43,9 @@ public final class LocalMusicProvider {
                 Build.VERSION.SDK_INT >= 29 ? MediaStore.MediaColumns.VOLUME_NAME : MediaStore.Audio.Media._ID};
         List<MusicTrack> tracks = new ArrayList<>();
         String visible = Build.VERSION.SDK_INT >= 29 ? MediaStore.Audio.Media.IS_PENDING + "=0" : null;
-        try (Cursor cursor = context.getContentResolver().query(audio, columns, visible, null, null)) {
+        try (Cursor cursor = context.getContentResolver().query(audio, columns, visible, null, null, signal)) {
             while (cursor != null && cursor.moveToNext()) {
+                if (signal != null) signal.throwIfCanceled();
                 Uri collection = Build.VERSION.SDK_INT >= 29 && cursor.getString(6) != null
                         ? MediaStore.Audio.Media.getContentUri(cursor.getString(6)) : audio;
                 Uri uri = ContentUris.withAppendedId(collection, cursor.getLong(0));
@@ -181,8 +186,9 @@ public final class LocalMusicProvider {
     }
 
     public static MusicTrack restored(LocalTrackEntity row) {
-        return new MusicTrack(new TrackKey(MusicSource.LOCAL, row.uri), known(row.title), row.artist, row.album,
-                row.artwork, row.durationMs, row.uri, MusicTrack.Availability.AVAILABLE);
+        return new MusicTrack(new TrackKey(MusicSource.LOCAL, row.uri), known(row.title), known(row.artist),
+                known(row.album), known(row.artwork), row.durationMs != null && row.durationMs > 0
+                ? row.durationMs : null, row.uri, MusicTrack.Availability.AVAILABLE);
     }
 
     private static String firstKnown(String first, String second) {

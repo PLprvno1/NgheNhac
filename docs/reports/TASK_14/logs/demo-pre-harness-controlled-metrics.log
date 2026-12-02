@@ -1,0 +1,29 @@
+--------- beginning of main
+12-02 16:53:53.585 28033 28126 D SearchPerf: local cache miss elapsedMs=61 rows=2
+12-02 16:53:53.599 28033 28033 D SearchPerf: local result elapsedMs=74 rows=2 phase=first
+12-02 16:53:54.428 28033 28132 D SearchPerf: local cache hit elapsedMs=0 rows=2
+12-02 16:53:54.431 28033 28033 D SearchPerf: local result elapsedMs=4 rows=2 phase=first
+12-02 16:53:55.342 28033 28126 D SearchPerf: local cache hit elapsedMs=1 rows=0
+12-02 16:53:55.347 28033 28033 D SearchPerf: local result elapsedMs=6 rows=0 phase=first
+12-02 16:53:56.804 28033 28132 D SearchPerf: local cache hit elapsedMs=0 rows=2
+12-02 16:53:56.809 28033 28033 D SearchPerf: local result elapsedMs=5 rows=2 phase=first
+12-02 16:54:00.667 28033 28247 D SearchPerf: local cache hit elapsedMs=1 rows=2
+12-02 16:54:00.674 28033 28033 D SearchPerf: local result elapsedMs=8 rows=2 phase=first
+12-02 16:54:06.358 28033 28051 D SearchPerf: soundcloud cache miss
+12-02 16:54:06.379 28033 28051 D SearchPerf: oembed request
+12-02 16:54:06.379 28033 28051 D SearchPerf: oembed request
+12-02 16:54:06.380 28033 28051 D SearchPerf: soundcloud cache hit
+12-02 16:54:06.381 28033 28051 D SearchPerf: soundcloud cache hit
+12-02 16:54:06.382 28033 28051 D SearchPerf: soundcloud cache miss
+12-02 16:54:06.392 28033 28051 D SearchPerf: soundcloud cache miss
+12-02 16:54:06.392 28033 28051 D SearchPerf: soundcloud cache miss
+12-02 16:54:06.398 28033 28051 I Task14  : controlled SC coldNs=27831800 warmNs=527600 first=8 next=5 index=3 oembed=2
+12-02 16:54:06.416 28033 28051 D SearchPerf: youtube search cache miss
+12-02 16:54:06.416 28033 28051 D SearchPerf: youtube search cache hit
+12-02 16:54:06.416 28033 28051 D SearchPerf: youtube search cache miss
+12-02 16:54:06.416 28033 28051 D SearchPerf: youtube search cache miss
+12-02 16:54:06.417 28033 28051 D SearchPerf: youtube search cache miss
+12-02 16:54:06.417 28033 28051 D SearchPerf: youtube search cache hit
+12-02 16:54:06.417 28033 28051 D SearchPerf: youtube search cache miss
+12-02 16:54:06.417 28033 28051 D SearchPerf: youtube search cache miss
+12-02 16:54:06.417 28033 28051 D SearchPerf: youtube search cache miss

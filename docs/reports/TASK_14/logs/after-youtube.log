@@ -1,0 +1,14 @@
+after submit=1 UI upper-bound-ms=3469 status=10 kết quả · YouTube
+after submit=2 UI upper-bound-ms=7108 status=10 kết quả · YouTube
+12-02 16:39:56.996 16776 17375 D SearchPerf: youtube search cache miss
+12-02 16:39:57.013 16776 17375 I MusicPoc: YouTube search.list: request #1
+12-02 16:39:57.360 16776 17375 I MusicPoc: YouTube search.list: HTTP 200 OK elapsedMs=347
+12-02 16:39:57.386 16776 17375 D SearchPerf: youtube videos cache miss
+12-02 16:39:57.387 16776 17375 I MusicPoc: YouTube videos.list: request #2
+12-02 16:39:57.484 16776 17375 I MusicPoc: YouTube videos.list: HTTP 200 OK elapsedMs=97
+12-02 16:39:57.485 16776 17375 I MusicPoc: YouTube search parsed results=10
+12-02 16:39:57.501 16776 16776 D SearchPerf: youtube result elapsedMs=509 rows=10 phase=first
+12-02 16:40:07.510 16776 17513 D SearchPerf: youtube search cache hit
+12-02 16:40:07.530 16776 17513 D SearchPerf: youtube videos cache hit
+12-02 16:40:07.531 16776 17513 I MusicPoc: YouTube search parsed results=10
+12-02 16:40:07.571 16776 16776 D SearchPerf: youtube result elapsedMs=63 rows=10 phase=first

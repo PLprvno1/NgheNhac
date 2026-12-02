@@ -24,6 +24,8 @@ public final class MusicApplication extends Application {
     public MusicRepository repository;
     public PersonalLibrary personal;
     public YouTubeMusicProvider youtube;
+    public final com.example.nghenhac.data.soundcloud.SoundCloudSearchClient soundCloudSearch =
+            new com.example.nghenhac.data.soundcloud.SoundCloudSearchClient();
     public SearchHistory searchHistory;
     public NativePlayback playback;
     public MusicDatabase database;

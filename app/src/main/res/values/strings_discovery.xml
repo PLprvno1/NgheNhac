@@ -63,6 +63,9 @@
         <item>Mọi thời lượng</item><item>Dưới 4 phút</item><item>4–20 phút</item><item>Trên 20 phút</item>
     </string-array>
     <string-array name="local_search_orders">
+        <item>Liên quan</item>
         <item>Theo tên</item><item>Theo nghệ sĩ</item><item>Theo thời lượng</item>
     </string-array>
+    <string name="search_refresh">Làm mới kết quả</string>
+    <string name="search_page_expired">Trang đã hết hạn. Làm mới kết quả để tiếp tục.</string>
 </resources>

@@ -1,0 +1,26 @@
+--------- beginning of main
+12-02 16:43:46.373 20782 21106 D SearchPerf: local cache miss elapsedMs=95 rows=2
+12-02 16:43:46.451 20782 20782 D SearchPerf: local result elapsedMs=173 rows=2 phase=first
+12-02 16:43:48.260 20782 21132 D SearchPerf: local cache hit elapsedMs=1 rows=2
+12-02 16:43:48.385 20782 20782 D SearchPerf: local result elapsedMs=126 rows=2 phase=first
+12-02 16:43:49.674 20782 21106 D SearchPerf: local cache hit elapsedMs=1 rows=0
+12-02 16:43:49.695 20782 20782 D SearchPerf: local result elapsedMs=23 rows=0 phase=first
+12-02 16:43:51.947 20782 21132 D SearchPerf: local cache hit elapsedMs=6 rows=2
+12-02 16:43:51.982 20782 20782 D SearchPerf: local result elapsedMs=54 rows=2 phase=first
+12-02 16:44:00.444 20782 21282 D SearchPerf: local cache hit elapsedMs=1 rows=2
+12-02 16:44:00.450 20782 20782 D SearchPerf: local result elapsedMs=7 rows=2 phase=first
+12-02 16:44:28.093 20782 20823 D SearchPerf: soundcloud cache miss
+12-02 16:44:28.183 20782 20823 D SearchPerf: oembed request
+12-02 16:44:28.184 20782 20823 D SearchPerf: oembed request
+12-02 16:44:28.185 20782 20823 D SearchPerf: soundcloud cache hit
+12-02 16:44:28.186 20782 20823 D SearchPerf: oembed request
+12-02 16:44:28.186 20782 20823 D SearchPerf: oembed request
+12-02 16:44:28.235 20782 20823 D SearchPerf: youtube search cache miss
+12-02 16:44:28.235 20782 20823 D SearchPerf: youtube search cache hit
+12-02 16:44:28.235 20782 20823 D SearchPerf: youtube search cache miss
+12-02 16:44:28.235 20782 20823 D SearchPerf: youtube search cache miss
+12-02 16:44:28.236 20782 20823 D SearchPerf: youtube search cache miss
+12-02 16:44:28.236 20782 20823 D SearchPerf: youtube search cache hit
+12-02 16:44:28.236 20782 20823 D SearchPerf: youtube search cache miss
+12-02 16:44:28.236 20782 20823 D SearchPerf: youtube search cache miss
+12-02 16:44:28.236 20782 20823 D SearchPerf: youtube search cache miss

@@ -24,8 +24,16 @@ public final class YouTubeFailure {
     public boolean retry() { return retry; }
 
     public static void checkAccess(Context context) throws IOException {
+        checkCredentials(context);
+        checkNetwork(context);
+    }
+
+    static void checkCredentials(Context context) throws IOException {
         if (BuildConfig.YOUTUBE_API_KEY.isEmpty()) throw new Access(R.string.missing_key, false);
         if (!YouTubePrivacy.accepted(context)) throw new Access(R.string.online_consent_required, false);
+    }
+
+    static void checkNetwork(Context context) throws IOException {
         ConnectivityManager connectivity = context.getSystemService(ConnectivityManager.class);
         if (connectivity == null || connectivity.getActiveNetwork() == null) {
             throw new Access(R.string.youtube_offline, true);

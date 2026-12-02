@@ -33,16 +33,27 @@ import java.io.InputStream;
 import java.net.URL;
 import java.util.Objects;
 import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
+import java.lang.ref.WeakReference;
+import java.util.concurrent.ArrayBlockingQueue;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.FutureTask;
+import java.util.concurrent.RejectedExecutionException;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicLong;
 import java.util.function.Consumer;
 import java.util.function.Function;
 
 import javax.net.ssl.HttpsURLConnection;
 
 public final class Ui {
-    private static final ExecutorService images = Executors.newFixedThreadPool(3);
-    private record CoverKey(String artwork,String audio) {}
-    private record CoverLoad(CoverKey key) {}
+    private static final ExecutorService images = new ThreadPoolExecutor(3, 3, 30, TimeUnit.SECONDS,
+            new ArrayBlockingQueue<>(64));
+    private static final AtomicLong artworkGeneration = new AtomicLong();
+    private static final ConcurrentHashMap<CoverKey, FutureTask<Bitmap>> inFlight = new ConcurrentHashMap<>();
+    private record CoverKey(String artwork, String audio, long generation) {}
+    private record CoverLoad<T>(CoverKey key, Function<Bitmap, T> analyze, Consumer<T> callback) {}
     private record CachedCover(Bitmap bitmap,long loadedAt) {}
     private static final android.util.LruCache<CoverKey,CachedCover> artworkCache=
             new android.util.LruCache<>(8*1024*1024){
@@ -50,7 +61,10 @@ public final class Ui {
                     return value.bitmap()==null?4096:value.bitmap().getAllocationByteCount();
                 }
             };
-    public static void clearArtworkCache(){artworkCache.evictAll();}
+    public static void clearArtworkCache() {
+        artworkGeneration.incrementAndGet();
+        artworkCache.evictAll();
+    }
     public static void cancelCover(ImageView view){view.setTag(null);view.setImageResource(R.drawable.artwork_placeholder);}
     public static void pulse(View view){
         if(!motionsEnabled())return;
@@ -164,40 +178,73 @@ public final class Ui {
     public static <T> void cover(ImageView view, String artwork, String localAudio,
                                  Function<Bitmap, T> analyze, Consumer<T> result) {
         view.setClipToOutline(true);
-        CoverKey key=new CoverKey(artwork,localAudio);
-        Object previous=view.getTag();
-        if(!(previous instanceof CoverLoad old) || !old.key().equals(key))view.setImageResource(R.drawable.artwork_placeholder);
-        // A fresh token for every bind protects recycled holders, including identical URLs.
-        Object load=new CoverLoad(key);
+        CoverKey key = new CoverKey(artwork, localAudio, artworkGeneration.get());
+        Object previous = view.getTag();
+        if (!(previous instanceof CoverLoad<?> old) || !old.key().equals(key)) {
+            view.setImageResource(R.drawable.artwork_placeholder);
+        }
+        CoverLoad<T> load = new CoverLoad<>(key, analyze, result);
         view.setTag(load);
         if (artwork == null && localAudio == null) return;
         Context context = view.getContext().getApplicationContext();
-        images.execute(() -> {
-            long now=android.os.SystemClock.elapsedRealtime();
-            CachedCover cached=artworkCache.get(key);
-            Bitmap bitmap;
-            if(cached!=null && now-cached.loadedAt()<(cached.bitmap()==null?5000:60000)){
-                bitmap=cached.bitmap();
-            }else{
-                bitmap=readCover(context,artwork,localAudio);
-                artworkCache.put(key,new CachedCover(bitmap,now));
-            }
-            T value = analyze.apply(bitmap);
-            ContextCompat.getMainExecutor(context).execute(() -> {
-                if (view.getTag()!=load) return;
-                result.accept(value);
-                if (bitmap == null) return;
-                if (motionsEnabled() && view.isShown()) {
-                    var transition = new TransitionDrawable(new android.graphics.drawable.Drawable[]{
-                            view.getDrawable(), new BitmapDrawable(view.getResources(), bitmap)});
-                    transition.setCrossFadeEnabled(true);
-                    view.setImageDrawable(transition);
-                    transition.startTransition(170);
-                } else {
-                    view.setImageBitmap(bitmap);
-                }
+        WeakReference<ImageView> target = new WeakReference<>(view);
+        WeakReference<CoverLoad<T>> binding = new WeakReference<>(load);
+        try {
+            images.execute(() -> {
+                if (binding.get() == null || key.generation() != artworkGeneration.get()) return;
+                Bitmap bitmap = loadBitmap(context, key);
+                CoverLoad<T> request = binding.get();
+                if (request == null) return;
+                T value = request.analyze().apply(bitmap);
+                ContextCompat.getMainExecutor(context).execute(() -> {
+                    ImageView attached = target.get();
+                    CoverLoad<T> current = binding.get();
+                    if (attached == null || current == null || attached.getTag() != current
+                            || key.generation() != artworkGeneration.get()) return;
+                    current.callback().accept(value);
+                    if (bitmap == null) return;
+                    if (motionsEnabled() && attached.isShown()) {
+                        var transition = new TransitionDrawable(new android.graphics.drawable.Drawable[]{
+                                attached.getDrawable(), new BitmapDrawable(attached.getResources(), bitmap)});
+                        transition.setCrossFadeEnabled(true);
+                        attached.setImageDrawable(transition);
+                        transition.startTransition(170);
+                    } else {
+                        attached.setImageBitmap(bitmap);
+                    }
+                });
             });
+        } catch (RejectedExecutionException ignored) {
+            // An overloaded artwork queue keeps the placeholder until this view binds again.
+        }
+    }
+
+    private static Bitmap loadBitmap(Context context, CoverKey key) {
+        CachedCover cached = artworkCache.get(key);
+        long now = android.os.SystemClock.elapsedRealtime();
+        if (cached != null && now - cached.loadedAt() < (cached.bitmap() == null ? 5_000 : 60_000)) {
+            return cached.bitmap();
+        }
+        var candidate = new FutureTask<>(() -> {
+            Bitmap bitmap = readCover(context, key.artwork(), key.audio());
+            if (key.generation() == artworkGeneration.get()) {
+                artworkCache.put(key, new CachedCover(bitmap, android.os.SystemClock.elapsedRealtime()));
+            }
+            return bitmap;
         });
+        FutureTask<Bitmap> existing = inFlight.putIfAbsent(key, candidate);
+        try {
+            if (existing != null) return existing.get();
+            candidate.run();
+            return candidate.get();
+        } catch (InterruptedException error) {
+            Thread.currentThread().interrupt();
+        } catch (ExecutionException ignored) {
+            // Optional artwork stays on the placeholder.
+        } finally {
+            if (existing == null) inFlight.remove(key, candidate);
+        }
+        return null;
     }
 
     /** Wrap-content preview inside a parent ScrollView; the parent owns the gesture. */
@@ -216,9 +263,9 @@ public final class Ui {
     }
 
     private static Bitmap readCover(Context context, String artwork, String localAudio) {
-        try {
-            if (isYouTubeArtwork(artwork)
+        if (isYouTubeArtwork(artwork)
                     || com.example.nghenhac.playback.soundcloud.SoundCloudEmbedClient.isThumbnail(artwork)) {
+            try {
                 HttpsURLConnection connection = (HttpsURLConnection) new URL(artwork).openConnection();
                 connection.setConnectTimeout(5000);
                 connection.setReadTimeout(5000);
@@ -228,20 +275,25 @@ public final class Ui {
                     var bytes=new java.io.ByteArrayOutputStream();
                     byte[] buffer=new byte[8192];int count;
                     while((count=body.read(buffer))!=-1){
-                        if(bytes.size()+count>4*1024*1024)return null;
+                        if (bytes.size() + count > 4 * 1024 * 1024) throw new IOException("Artwork exceeds size limit");
                         bytes.write(buffer,0,count);
                     }
-                    return decodeThumbnail(bytes.toByteArray());
+                    Bitmap decoded = decodeThumbnail(bytes.toByteArray());
+                    if (decoded != null) return decoded;
                 } finally {
                     connection.disconnect();
                 }
+            } catch (IOException | RuntimeException ignored) {
+                // Local embedded artwork can still be used when the remote thumbnail fails.
             }
+        }
+        try {
             if (localAudio != null) {
                 byte[] picture = LocalMusicProvider.embeddedArtwork(context, Uri.parse(localAudio));
                 if (picture == null) return null;
                 return decodeThumbnail(picture);
             }
-        } catch (IOException | RuntimeException ignored) {
+        } catch (RuntimeException ignored) {
             // Artwork is optional and the placeholder remains visible.
         }
         return null;

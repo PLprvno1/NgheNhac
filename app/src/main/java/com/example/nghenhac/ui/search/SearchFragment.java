@@ -35,7 +35,6 @@ import com.example.nghenhac.ui.Ui;
 import com.example.nghenhac.ui.discovery.OnlineCards;
 import com.example.nghenhac.ui.discovery.OnlineCollectionActivity;
 import com.example.nghenhac.ui.discovery.Topics;
-import com.example.nghenhac.ui.library.LibraryViewModel;
 import com.example.nghenhac.ui.player.NativeTrackMenu;
 import com.google.android.material.chip.Chip;
 
@@ -81,8 +80,7 @@ public final class SearchFragment extends Fragment {
             @Override public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
             @Override public void onTextChanged(CharSequence s, int start, int before, int count) {
                 if (assigningQuery) return;
-                if (model.source() == SearchViewModel.Source.SOUNDCLOUD) model.editSoundCloudQuery(s.toString());
-                else if (s.length() == 0) model.clear();
+                model.editQuery(s.toString());
             }
             @Override public void afterTextChanged(Editable text) {}
         });
@@ -96,6 +94,7 @@ public final class SearchFragment extends Fragment {
         binding.scSearchDiscovery.setOnClickListener(v ->
                 startActivity(new Intent(activity, SoundCloudDiscoveryActivity.class)));
         binding.retry.setOnClickListener(v -> model.retry());
+        binding.refreshSearch.setOnClickListener(v -> model.refresh());
         binding.loadMore.setOnClickListener(v -> model.loadMore());
         binding.brand.getRoot().setOnClickListener(v -> binding.tracks.scrollToPosition(0));
         Topics.show(binding.suggestions, new Topics[]{Topics.VPOP, Topics.USUK, Topics.LOFI, Topics.STUDY}, this::discover);
@@ -128,7 +127,6 @@ public final class SearchFragment extends Fragment {
             chip.setOnClickListener(v -> {
                 binding.sources.setSelectionRequired(true);
                 model.source(source);
-                if (source == SearchViewModel.Source.SOUNDCLOUD && !model.lastQuery().isEmpty()) setQuery(model.lastQuery());
             });
             sources.put(source, chip);
         }
@@ -230,7 +228,7 @@ public final class SearchFragment extends Fragment {
         binding.suggestions.setVisibility(online ? View.VISIBLE : View.GONE);
         hasMore = !state.loading() && state.error() == null && state.nextToken() != null;
         binding.filterSummary.setText(online ? filterSummary() : source == SearchViewModel.Source.LOCAL
-                ? label(R.array.local_search_orders, model.localSort().ordinal()) : "");
+                ? label(R.array.local_search_orders, model.localSortIndex()) : "");
         updateSpace();
         String message;
         if (state.loading()) message = getString(R.string.searching);
@@ -287,8 +285,8 @@ public final class SearchFragment extends Fragment {
         hideKeyboard();
         if (model.source() == SearchViewModel.Source.LOCAL) {
             new AlertDialog.Builder(requireContext()).setTitle(R.string.search_filter_sort)
-                    .setSingleChoiceItems(R.array.local_search_orders, model.localSort().ordinal(), (dialog, choice) -> {
-                        model.localSort(LibraryViewModel.Sort.values()[choice]);
+                    .setSingleChoiceItems(R.array.local_search_orders, model.localSortIndex(), (dialog, choice) -> {
+                        model.localSort(choice);
                         render(model.state().getValue());
                         dialog.dismiss();
                     }).setNegativeButton(android.R.string.cancel, null).show();
@@ -358,6 +356,9 @@ public final class SearchFragment extends Fragment {
         binding.searchSuggestions.setVisibility(suggestions ? View.VISIBLE : View.GONE);
         binding.tracks.setVisibility(suggestions ? View.GONE : View.VISIBLE);
         binding.loadMore.setVisibility(hasMore && !keyboardVisible ? View.VISIBLE : View.GONE);
+        binding.refreshSearch.setVisibility(latest.searched() && !latest.loading() && !keyboardVisible
+                && model.source() != SearchViewModel.Source.FIXTURE
+                && (latest.error() == null || !latest.retry()) ? View.VISIBLE : View.GONE);
     }
 
     @Override public void onDestroyView() {

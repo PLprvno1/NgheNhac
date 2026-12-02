@@ -1,0 +1,146 @@
+
+D:\Android\NgheNhac>if "Windows_NT" == "Windows_NT" setlocal
+
+D:\Android\NgheNhac>set DIRNAME=D:\Android\NgheNhac\ 
+
+D:\Android\NgheNhac>if "D:\Android\NgheNhac\" == "" set DIRNAME=. 
+
+D:\Android\NgheNhac>set APP_BASE_NAME=gradlew 
+
+D:\Android\NgheNhac>set APP_HOME=D:\Android\NgheNhac\ 
+
+D:\Android\NgheNhac>for %i in ("D:\Android\NgheNhac\") do set APP_HOME=%~fi 
+
+D:\Android\NgheNhac>set APP_HOME=D:\Android\NgheNhac\ 
+
+D:\Android\NgheNhac>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+D:\Android\NgheNhac>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+D:\Android\NgheNhac>set JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\ 
+
+D:\Android\NgheNhac>set JAVA_EXE=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\/bin/java.exe 
+
+D:\Android\NgheNhac>if exist "C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\/bin/java.exe" goto execute 
+
+D:\Android\NgheNhac>set CLASSPATH= 
+
+D:\Android\NgheNhac>"C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "D:\Android\NgheNhac\\gradle\wrapper\gradle-wrapper.jar" --no-daemon assembleDebug assembleDebugAndroidTest -PdemoDownloads=false -PpythonResolver=false 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as configuration cache cannot be reused because Gradle property 'demoDownloads' has changed.
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+> Task :app:desugarDebugFileDependencies
+> Task :app:extractDeepLinksDebug
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:javaPreCompileDebug
+> Task :app:generateDebugAndroidTestResources
+> Task :app:checkDebugDuplicateClasses
+> Task :app:processDebugNavigationResources
+> Task :app:mergeDebugAssets
+> Task :app:checkDebugAarMetadata
+> Task :app:compileDebugNavigationResources
+> Task :app:dataBindingMergeDependencyArtifactsDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :app:compressDebugAssets
+> Task :app:processDebugAndroidTestNavigationResources
+> Task :app:packageDebugAndroidTestResources
+> Task :app:mergeDebugAndroidTestResources
+> Task :app:dataBindingMergeDependencyArtifactsDebugAndroidTest
+> Task :app:javaPreCompileDebugAndroidTest
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:mergeDebugAndroidTestManifest
+> Task :app:processDebugAndroidTestManifest
+> Task :app:generateDebugAndroidTestBuildConfig
+> Task :app:desugarDebugAndroidTestFileDependencies
+> Task :app:processDebugMainManifest
+> Task :app:parseDebugAndroidTestLocalResources
+> Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:mergeLibDexDebug
+> Task :app:mapDebugAndroidTestSourceSetPaths
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:compileDebugAndroidTestNavigationResources
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:mergeDebugNativeLibs
+> Task :app:packageDebugResources
+> Task :app:generateDebugAndroidTestRFile
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+> Task :app:mergeLibDexDebugAndroidTest
+> Task :app:dataBindingGenBaseClassesDebugAndroidTest
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libmp3lame.so, libnghenhac_encoder.so. Run with --info option to learn more.
+
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :app:processDebugAndroidTestResources
+> Task :app:mergeExtDexDebugAndroidTest
+> Task :app:generateDebugAndroidTestGlobalSynthetics
+> Task :app:generateDebugGlobalSynthetics
+> Task :app:mergeDebugResources
+> Task :app:mergeExtDexDebug
+> Task :app:dataBindingGenBaseClassesDebug
+> Task :app:compileDebugKotlin NO-SOURCE
+> Task :app:processDebugResources
+
+> Task :app:compileDebugJavaWithJavac
+.\gradlew.bat : warning: unknown enum constant Level.FULL
+At line:2 char:28
++ ... s/TASK_14'; .\gradlew.bat --no-daemon assembleDebug assembleDebugAndr ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: unknow...tant Level.FULL:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  reason: class file for com.google.j2objc.annotations.ReflectionSupport$Level not found
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 warning
+
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:compileDebugAndroidTestKotlin NO-SOURCE
+> Task :app:processDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:mergeDebugAndroidTestJavaResource
+
+> Task :app:compileDebugAndroidTestJavaWithJavac
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :app:mergeDebugJavaResource
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:packageDebugAndroidTest
+> Task :app:assembleDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:assembleDebug
+> Task :app:createDebugApkListingFileRedirect
+
+[Incubating] Problems report is available at: file:///D:/Android/NgheNhac/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 5s
+72 actionable tasks: 72 executed
+Configuration cache entry stored.
+
+D:\Android\NgheNhac>if 0 EQU 0 goto mainEnd 
+
+D:\Android\NgheNhac>if "Windows_NT" == "Windows_NT" endlocal
