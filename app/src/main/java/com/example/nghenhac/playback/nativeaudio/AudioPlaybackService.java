@@ -65,6 +65,7 @@ public class AudioPlaybackService extends MediaSessionService {
     private int transition = -1;
     private String anchorAfterReplacement;
     private boolean restored;
+    private boolean destroyed;
     private boolean streamingPoc;
 
     @Override public void onCreate() {
@@ -138,6 +139,7 @@ public class AudioPlaybackService extends MediaSessionService {
             }
 
             @Override public void onEvents(Player source, Player.Events events) {
+                if(destroyed)return;
                 boolean atEnd = pausedByEnd;
                 pausedByEnd = false;
                 if (events.containsAny(Player.EVENT_IS_PLAYING_CHANGED, Player.EVENT_MEDIA_ITEM_TRANSITION,
@@ -297,7 +299,7 @@ public class AudioPlaybackService extends MediaSessionService {
     }
 
     private void restore(PlaybackSnapshot.Data data) {
-        if (player == null) return;
+        if (destroyed || player == null) return;
         player.setPlaybackParameters(PlaybackParameters.DEFAULT);
         if (!data.items.isEmpty()) {
             player.setMediaItems(data.items, data.currentIndex(), data.position);
@@ -351,6 +353,7 @@ public class AudioPlaybackService extends MediaSessionService {
     }
 
     @Override public void onDestroy() {
+        destroyed=true;
         main.removeCallbacksAndMessages(null);
         tools.close();
         listening.close();

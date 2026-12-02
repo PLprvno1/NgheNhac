@@ -218,13 +218,25 @@ public final class DownloadManagerActivity extends AppCompatActivity {
                     Snackbar.make(binding.getRoot(), R.string.download_error_interrupted, Snackbar.LENGTH_SHORT).show();
                 }
             });
-            item.item.setOnClickListener(complete ? v -> play(row) : null);
+            item.item.setOnClickListener(complete ? v -> play(row) : row.pending() ? null : v -> {
+                var dialog = new MaterialAlertDialogBuilder(DownloadManagerActivity.this)
+                        .setTitle(row.title).setMessage(R.string.download_dismiss_failure_message)
+                        .setNegativeButton(R.string.cancel_action, null)
+                        .setNeutralButton(R.string.download_dismiss_failure, (d, which) ->
+                                app.downloads.dismissFailure(row.id, removed -> {
+                                    if (!removed && !isDestroyed()) Snackbar.make(binding.getRoot(),
+                                            R.string.download_error_interrupted, Snackbar.LENGTH_SHORT).show();
+                                }));
+                if (app.downloads.canRetry(row)) dialog.setPositiveButton(R.string.retry,
+                        (d, which) -> app.downloads.retry(DownloadManagerActivity.this, row));
+                dialog.show();
+            });
         }
 
         private void play(DownloadTask row) {
             app.downloads.resolve(row.sourceKey, current -> {
                 if (isFinishing() || isDestroyed()) return;
-                if (current != null) OfflineMusicActivity.open(DownloadManagerActivity.this, current.trackKey, false);
+                if (current != null && DownloadTask.COMPLETED.equals(current.state)) OfflineMusicActivity.open(DownloadManagerActivity.this, current.trackKey, false);
                 else Snackbar.make(binding.getRoot(), R.string.download_missing_file, Snackbar.LENGTH_LONG).show();
             });
         }

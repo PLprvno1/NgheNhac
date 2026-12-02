@@ -11,8 +11,15 @@ try{
     $buildArgs=@('--offline')
     if($Standard){$buildArgs+='-PdemoDownloads=false'}
     $buildArgs+=':app:assembleDebug'
-    & .\gradlew.bat @buildArgs
-    if($LASTEXITCODE -ne 0){throw 'Debug build failed.'}
+    # Windows PowerShell wraps native stderr warnings as ErrorRecords. Keep them visible,
+    # but determine build success from Gradle's exit code rather than warning text.
+    $previousErrorPreference=$ErrorActionPreference
+    try {
+        $ErrorActionPreference='Continue'
+        & .\gradlew.bat @buildArgs
+        $gradleExit=$LASTEXITCODE
+    } finally { $ErrorActionPreference=$previousErrorPreference }
+    if($gradleExit -ne 0){throw "Debug build failed (exit $gradleExit)."}
     if($Install){
         $sdkLine=Get-Content -LiteralPath local.properties | Where-Object {$_ -match '^sdk.dir='} | Select-Object -First 1
         $sdkRoot=($sdkLine -replace '^sdk.dir=','').Replace('\\','\').Replace('\:',':')

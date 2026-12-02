@@ -1,0 +1,6 @@
+{
+  "baseline_restored_byte_identical": true,
+  "xml_valid": true,
+  "sha256": "13ca69e5dd84138d198bd59b56bd62a338d8ce29ad204b2d49ac922115fbacdd",
+  "scope": "only native_playback preferences; no Room reset or app data clear"
+}

@@ -41,14 +41,15 @@ public final class PersonalizationActivity extends AppCompatActivity {
         text(body,getString(R.string.polish_smart_device_badge),16).setBackgroundResource(R.drawable.hero_panel);
         text(body,getString(R.string.polish_smart_description),14);
         var playbackActions=row(body);
-        button(playbackActions,getString(R.string.polish_smart_play_all),()->play(false));
-        button(playbackActions,getString(R.string.polish_smart_shuffle),()->play(true));
+        var playAll=button(playbackActions,getString(R.string.polish_smart_play_all),()->play(false));
+        var shuffle=button(playbackActions,getString(R.string.polish_smart_shuffle),()->play(true));
         var collectionActions=row(body);
         button(collectionActions,getString(R.string.polish_smart_refresh),model::forceRefresh);
-        button(collectionActions,getString(R.string.polish_smart_save),()->{
+        var save=button(collectionActions,getString(R.string.polish_smart_save),()->{
             var copy=new ArrayList<>(snapshot);
             if(!copy.isEmpty())PlaylistDialogs.edit(this,null,copy,id->PlaylistDialogs.open(this,id));
         });
+        playAll.setEnabled(false);shuffle.setEnabled(false);save.setEnabled(false);
         rows=new LinearLayout(this);rows.setOrientation(LinearLayout.VERTICAL);body.addView(rows);
         var count=text(rows,getString(R.string.polish_smart_loading),14);
         var empty=text(rows,getString(R.string.polish_smart_empty),22);
@@ -78,6 +79,7 @@ public final class PersonalizationActivity extends AppCompatActivity {
             var items=data.mixes().get(mix);var tracks=new ArrayList<MusicTrack>();reasons.clear();
             for(var item:items){tracks.add(item.track());reasons.put(item.track().key.storageKey(),item.reason());}
             snapshot=Collections.unmodifiableList(tracks);
+            playAll.setEnabled(!tracks.isEmpty());shuffle.setEnabled(!tracks.isEmpty());save.setEnabled(!tracks.isEmpty());
             count.setText(getString(R.string.personal_count,getResources().getQuantityString(R.plurals.track_count,items.size(),items.size()),(data.history().isEmpty()
                     ?getString(R.string.polish_recommend_cold_hint):getString(R.string.polish_recommend_recorded_hint))));
             empty.setVisibility(items.isEmpty()?View.VISIBLE:View.GONE);

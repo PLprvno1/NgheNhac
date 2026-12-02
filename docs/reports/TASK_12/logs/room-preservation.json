@@ -1,0 +1,71 @@
+{
+  "integrity": "ok",
+  "tables": {
+    "android_metadata": {
+      "before": 1,
+      "after": 1,
+      "all_original_primary_keys_preserved": null,
+      "unchanged_rows": 1
+    },
+    "local_tracks": {
+      "before": 26,
+      "after": 26,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 26
+    },
+    "favorites": {
+      "before": 0,
+      "after": 0,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 0
+    },
+    "playlists": {
+      "before": 2,
+      "after": 2,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 2
+    },
+    "playlist_tracks": {
+      "before": 22,
+      "after": 22,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 22
+    },
+    "listening_history": {
+      "before": 13,
+      "after": 13,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 12
+    },
+    "room_master_table": {
+      "before": 1,
+      "after": 1,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 1
+    },
+    "playlist_covers": {
+      "before": 1,
+      "after": 1,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 1
+    },
+    "listening_events": {
+      "before": 117,
+      "after": 119,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 117
+    },
+    "saved_links": {
+      "before": 1,
+      "after": 1,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 1
+    },
+    "download_tasks": {
+      "before": 15,
+      "after": 15,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 15
+    }
+  }
+}

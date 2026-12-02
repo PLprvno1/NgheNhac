@@ -1,0 +1,188 @@
+INFO         | Android emulator version 37.2.12.0 (build_id 16428233) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | Found systemPath F:\android\Sdk\system-images\android-37.0\google_apis_playstore\x86_64\
+INFO         | Guest usage of host flag 'VulkanVirtualQueue' will be ignored.
+INFO         | Increasing RAM size to 4096MB
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: c87d:9472:c301:0:8075:9472:c301:0
+INFO         | Ignore IPv6 address: c87d:9472:c301:0:8075:9472:c301:0
+INFO         | Ignore IPv6 address: c87d:9472:c301:0:8075:9472:c301:0
+INFO         | Guest GLES Driver: Auto (ext controls)
+INFO         | emuglConfig_init: vulkan_mode_selected:host gles_mode_selected:host
+INFO         | emuglConfig_get_vulkan_hardware_gpu_support_info: Found physical GPU 'NVIDIA GeForce RTX 3060', type: VK_PHYSICAL_DEVICE_TYPE_DISCRETE_GPU, apiVersion: 1.4.341, driverVersion: 610.88
+
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasCompatibleHypervisor
+INFO         |      Ok: Hypervisor compatibility to run avd: `Pixel_4` are met
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Warning: Suggested minimum system RAM to run avd 'Pixel_4' is 16384 MiB (available: 16197 MiB)
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU requirements to run avd: `Pixel_4` are passed
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Pixel_4` are met
+USER_WARNING | Suggested minimum system RAM to run avd 'Pixel_4' is 16384 MiB (available: 16197 MiB).
+INFO         | Critical: Failed to load opengl32sw (The specified module could not be found.) (:0, )
+INFO         | Warning: Software OpenGL failed. Falling back to system OpenGL. (:0, )
+INFO         | Storing crashdata in: C:\Users\holon\AppData\Local\Temp\\AndroidEmulator\emu-crash-37.2.12.db, detection is enabled for process: 5920
+INFO         | Initializing gfxstream backend
+INFO         | startOpenglesRendererImpl: gpu info
+INFO         | GPU #1
+  Make: 10de
+  Model: NVIDIA GeForce RTX 3060
+  Device ID: 2503
+
+INFO         | Vulkan 1.4 is not supported for the guest and won't be enabled
+INFO         | Disabling implicit Vulkan layers to avoid compatibility issues. Set VK_LOADER_LAYERS_DISABLE manually to disable this behavior.
+INFO         | SharedLibrary::open for [F:\android\Sdk\emulator\qemu\windows-x86_64\lib64\vulkan\vulkan-1.dll]
+INFO         | SharedLibrary::open for [F:\android\Sdk\emulator\lib64\vulkan\vulkan-1.dll]
+INFO         | Added library: F:\android\Sdk\emulator\lib64\vulkan\vulkan-1.dll
+INFO         | Selecting Vulkan device: NVIDIA GeForce RTX 3060, Version: 1.4.341
+INFO         | Using Vulkan externalMemoryMode: OpaqueWin32 for VkEmulation
+INFO         | Initializing VkEmulation features:
+INFO         |     glInteropSupported: true
+INFO         |     useDeferredCommands: true
+INFO         |     createResourceWithRequirements: true
+INFO         |     useVulkanComposition: false
+INFO         |     useVulkanNativeSwapchain: false
+INFO         |     enable guestRenderDoc: false
+INFO         |     ASTC LDR emulation mode: Gpu
+INFO         |     enable ETC2 emulation: true
+INFO         |     enable Ycbcr emulation: false
+INFO         |     guestVulkanOnly: false
+INFO         |     useDedicatedAllocations: false
+INFO         |     guestVulkanMaxApiVersion: 1.3.0
+INFO         |     enableProtectedMemoryEmulation: false
+INFO         | Graphics Adapter Vendor Google (NVIDIA Corporation)
+INFO         | Graphics Adapter Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 3060/PCIe/SSE2)
+INFO         | Graphics API Version OpenGL ES 3.0 (4.5.0 NVIDIA 610.88)
+INFO         | Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_OVR_multiview2 GL_EXT_multiview_texture_multisample GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 GL_EXT_texture_buffer 
+INFO         | Graphics Device Extensions N/A
+INFO         | Disabling sparse binding feature support
+INFO         | Sending adb public key [QAAAALVRGfdjKwxs5g/ANrHYSJ/Nc3CQ6SdEVi4lwzogcHA2gvsPlvrzKn38xt1dXCMkjFvkHNXh9D1z9v2z4fafN7HLPwSFA8rauQSho8+Rr8gDVTTcaNhl52rkk5znle6J2n9AaB+GFcGkSimr5Iy+D/MBJs7rM8Le1qHGU5X6tmE4go5rpC5Nr/CjRpX5jqeDcJq9Cp30mNsQxx93VsWpFFJcLs/LrDXJ+7V8oYOhWnasSVaB7ssS7jwsCexYH3e6CoJiXQG0xZ9gzAOUGqIV8DntU7MZBLlSLTkqCrh0L2hSGTEgaInBLQu3u5fDzCmkyWiTubVTfkRjUOqebkWlQbqYFSCsRBR+HTSWvlHw3qNJxIF7a661y0b1A2YY5O3QC2g5wibsRmwTkZSFifx89EthRmmcIhh7c1IQw54/epn1CqQYuLbesYk7YcdW7n8hC4NOSpb+1521bBkzTFOT5/2kzLaJxbKjVZQZb8woWVUN3OKugWh/lLxPR18SoTiZCV9+5z5yY1AAd6X8dpdn4oV2Qe8DR1s3CGrxmZak2MEtAUAuu3q7lxVZHGTavtpW2pCT8O4jibx8AQPCfJyjwHm2ZxvE37s+XLNkYQjS/X2utmz/e2mdErFchUy5U3MnRow9knps2cu6XMUy0pmG2Iii2FNbWxo1zBOq9zWY3POwzv4pDQEAAQA= @unknown]
+INFO         | Userspace boot properties:
+INFO         |   androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0
+INFO         |   androidboot.dalvik.vm.heapsize=576m
+INFO         |   androidboot.debug.hwui.renderer=skiagl
+INFO         |   androidboot.debug.sf.nobootanimation=1
+INFO         |   androidboot.hardware=ranchu
+INFO         |   androidboot.hardware.gltransport=pipe
+INFO         |   androidboot.hardware.vulkan=ranchu
+INFO         |   androidboot.logcat=*:V
+INFO         |   androidboot.opengles.version=196609
+INFO         |   androidboot.qemu=1
+INFO         |   androidboot.qemu.adb.pubkey=QAAAALVRGfdjKwxs5g/ANrHYSJ/Nc3CQ6SdEVi4lwzogcHA2gvsPlvrzKn38xt1dXCMkjFvkHNXh9D1z9v2z4fafN7HLPwSFA8rauQSho8+Rr8gDVTTcaNhl52rkk5znle6J2n9AaB+GFcGkSimr5Iy+D/MBJs7rM8Le1qHGU5X6tmE4go5rpC5Nr/CjRpX5jqeDcJq9Cp30mNsQxx93VsWpFFJcLs/LrDXJ+7V8oYOhWnasSVaB7ssS7jwsCexYH3e6CoJiXQG0xZ9gzAOUGqIV8DntU7MZBLlSLTkqCrh0L2hSGTEgaInBLQu3u5fDzCmkyWiTubVTfkRjUOqebkWlQbqYFSCsRBR+HTSWvlHw3qNJxIF7a661y0b1A2YY5O3QC2g5wibsRmwTkZSFifx89EthRmmcIhh7c1IQw54/epn1CqQYuLbesYk7YcdW7n8hC4NOSpb+1521bBkzTFOT5/2kzLaJxbKjVZQZb8woWVUN3OKugWh/lLxPR18SoTiZCV9+5z5yY1AAd6X8dpdn4oV2Qe8DR1s3CGrxmZak2MEtAUAuu3q7lxVZHGTavtpW2pCT8O4jibx8AQPCfJyjwHm2ZxvE37s+XLNkYQjS/X2utmz/e2mdErFchUy5U3MnRow9knps2cu6XMUy0pmG2Iii2FNbWxo1zBOq9zWY3POwzv4pDQEAAQA= @unknown
+INFO         |   androidboot.qemu.avd_name=Pixel_4
+INFO         |   androidboot.qemu.camera_hq_edge_processing=0
+INFO         |   androidboot.qemu.camera_protocol_ver=1
+INFO         |   androidboot.qemu.cpuvulkan.version=4210688
+INFO         |   androidboot.qemu.gltransport.drawFlushInterval=800
+INFO         |   androidboot.qemu.gltransport.name=pipe
+INFO         |   androidboot.qemu.hwcodec.avcdec=2
+INFO         |   androidboot.qemu.hwcodec.hevcdec=2
+INFO         |   androidboot.qemu.hwcodec.vpxdec=2
+INFO         |   androidboot.qemu.settings.system.screen_off_timeout=2147483647
+INFO         |   androidboot.qemu.skin=pixel_4
+INFO         |   androidboot.qemu.virtiowifi=1
+INFO         |   androidboot.qemu.vsync=60
+INFO         |   androidboot.serialno=EMULATOR37X2X12X0
+INFO         |   androidboot.vbmeta.digest=bb50238116ebb95ca407415523d34be28a89696874f73533dd0f9f9168801771
+INFO         |   androidboot.vbmeta.hash_alg=sha256
+INFO         |   androidboot.vbmeta.size=6720
+INFO         |   androidboot.veritymode=enforcing
+WHPX on Windows 10.0.26200 detected.
+Windows Hypervisor Platform accelerator is operational
+INFO         | Monitoring duration of emulator setup.
+WARNING      | The emulator now requires a signed jwt token for gRPC access! Use the -grpc flag if you really want an open unprotected grpc port
+INFO         | Using security allow list from: F:\android\Sdk\emulator\lib\emulator_access.json
+INFO         | The active JSON Web Key Sets can be found here: C:\Users\holon\AppData\Local\Temp\avd\running\5920\jwks\25694ba3-b16c-4596-8c60-1ffd64fddf69\active.jwk
+INFO         | Scanning C:\Users\holon\AppData\Local\Temp\avd\running\5920\jwks\25694ba3-b16c-4596-8c60-1ffd64fddf69 for jwk keys.
+INFO         | Started GRPC server at 127.0.0.1:8554, security: Local, auth: +token
+INFO         | Advertising in: C:\Users\holon\AppData\Local\Temp\avd\running\pid_5920.ini
+INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Activated packet streamer for uwb emulation
+INFO         | Successfully initialized netsim WiFi
+INFO         | Setting display: 0 configuration to: 1080x2280, dpi: 440x440 
+INFO         | setDisplayActiveConfig: id:0, 1080x2280
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasCompatibleHypervisor
+INFO         |      Ok: Hypervisor compatibility to run avd: `Pixel_4` are met
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Warning: Suggested minimum system RAM to run avd 'Pixel_4' is 16384 MiB (available: 16197 MiB)
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU requirements to run avd: `Pixel_4` are passed
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Pixel_4` are met
+WARNING      | getEnvironmentConfig: No environment config is provided
+INFO         | getEnvironmentConfig: Using default virtual scene mode for the environment.
+INFO         | getEnvironmentConfig: Using default configuration for mode mesh3d for the environment.
+INFO         | Initializing a scene with mode: mesh3d, argument: Toren1BD.obj
+USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_rgbcSensorValueWidget_valueChanged() (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_posture_valueChanged(int) (:0, )
+INFO         | TouchpadHolder: registering via hw_xr_led agent for instance=000001C34A113340
+INFO         | Warning: QObject::connect: Cannot queue arguments of type 'std::vector<android::emulation::control::SnapshotInfo>'
+(Make sure 'std::vector<android::emulation::control::SnapshotInfo>' is registered using qRegisterMetaType().) (:0, )
+INFO         | AVD supportsNativeGLES=1, supportsGuestAngle=1
+INFO         | Guest Angle is still unstable for API > 35.
+INFO         | Created extended window in 366.582ms
+WARNING      | adb command 'F:\android\Sdk\platform-tools\adb.exe -s emulator-5554 shell getprop sys.boot_completed ' failed: 'adb.exe: device offline'
+WARNING      | adb command 'F:\android\Sdk\platform-tools\adb.exe -s emulator-5554 shell getprop sys.boot_completed ' failed: 'adb.exe: device offline'
+INFO         | Critical: UpdateLayeredWindowIndirect failed for ptDst=(153, 100), size=(300x21), dirty=(300x21 0, 0) (A device attached to the system is not functioning.) (:0, )
+INFO         | Boot completed in 43109 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: b8d0:a47b:c301:0:70c8:a47b:c301:0
+INFO         | Ignore IPv6 address: b8d0:a47b:c301:0:70c8:a47b:c301:0
+INFO         | Ignore IPv6 address: b8d0:a47b:c301:0:70c8:a47b:c301:0
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: b8d0:a47b:c301:0:70c8:a47b:c301:0
+INFO         | Ignore IPv6 address: b8d0:a47b:c301:0:70c8:a47b:c301:0
+INFO         | Ignore IPv6 address: b8d0:a47b:c301:0:70c8:a47b:c301:0
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: b8d0:a47b:c301:0:70c8:a47b:c301:0
+INFO         | Ignore IPv6 address: b8d0:a47b:c301:0:70c8:a47b:c301:0
+INFO         | Ignore IPv6 address: b8d0:a47b:c301:0:70c8:a47b:c301:0
+INFO         | Created VkInstance:000001C34D812DB0 for application:'' engine:''.
+INFO         | Destroyed VkInstance:000001C34D812DB0 for application:'' engine:''.
+INFO         | Created VkInstance:000001C34E57D730 for application:'' engine:''.
+INFO         | Destroyed VkInstance:000001C34E57D730 for application:'' engine:''.
+INFO         | Created VkInstance:000001C48D806AD0 for application:'' engine:''.
+INFO         | Destroyed VkInstance:000001C48D806AD0 for application:'' engine:''.
+ERROR        | DisplaySurfaceGlContextHelper context was preempted by others, current=0000000000000003, needed=0000000000000003, thread=000001C34D283278
+ERROR        | Failed to restore previous context: 12297
+ERROR        | Failed to import external memory object with error: 1281
+ERROR        | Failed to import memory to ColorBufferGl:541
+INFO         | Created VkInstance:000001C48DD2D130 for application:'' engine:''.
+INFO         | Destroyed VkInstance:000001C48DD2D130 for application:'' engine:''.
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: 68d7:678e:c401:0:20cf:678e:c401:0
+INFO         | Ignore IPv6 address: 68d7:678e:c401:0:20cf:678e:c401:0
+INFO         | Ignore IPv6 address: 68d7:678e:c401:0:20cf:678e:c401:0
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: 68d7:678e:c401:0:20cf:678e:c401:0
+INFO         | Ignore IPv6 address: 68d7:678e:c401:0:20cf:678e:c401:0
+INFO         | Ignore IPv6 address: 68d7:678e:c401:0:20cf:678e:c401:0
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: 68d7:678e:c401:0:20cf:678e:c401:0
+INFO         | Ignore IPv6 address: 68d7:678e:c401:0:20cf:678e:c401:0
+INFO         | Ignore IPv6 address: 68d7:678e:c401:0:20cf:678e:c401:0
+ERROR        | DisplaySurfaceGlContextHelper context was preempted by others, current=0000000000000003, needed=0000000000000003, thread=000001C34D12F718
+ERROR        | Failed to restore previous context: 12297
+INFO         | Created VkInstance:000001C50AD30090 for application:'' engine:''.
+INFO         | Destroyed VkInstance:000001C50AD30090 for application:'' engine:''.
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: 2823:748e:c401:0:e01a:748e:c401:0
+INFO         | Ignore IPv6 address: 2823:748e:c401:0:e01a:748e:c401:0
+INFO         | Ignore IPv6 address: 2823:748e:c401:0:e01a:748e:c401:0
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: 2823:748e:c401:0:e01a:748e:c401:0
+INFO         | Ignore IPv6 address: 2823:748e:c401:0:e01a:748e:c401:0
+INFO         | Ignore IPv6 address: 2823:748e:c401:0:e01a:748e:c401:0
+INFO         | IPv4 server found: 180.148.0.132
+INFO         | Ignore IPv6 address: 2823:748e:c401:0:e01a:748e:c401:0
+INFO         | Ignore IPv6 address: 2823:748e:c401:0:e01a:748e:c401:0
+INFO         | Ignore IPv6 address: 2823:748e:c401:0:e01a:748e:c401:0
+ERROR        | DisplaySurfaceGlContextHelper context was preempted by others, current=0000000000000003, needed=0000000000000003, thread=000001C50AD9E978
+ERROR        | Failed to restore previous context: 12297
+INFO         | Created VkInstance:000001C48E5B2310 for application:'' engine:''.
+INFO         | Destroyed VkInstance:000

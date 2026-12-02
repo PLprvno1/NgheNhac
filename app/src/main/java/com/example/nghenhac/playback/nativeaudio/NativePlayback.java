@@ -46,6 +46,21 @@ public final class NativePlayback {
     private MediaController controller;
     private boolean ready;
     private int clients;
+    private final PlaybackOwnership ownership=new PlaybackOwnership();
+    private final MutableLiveData<OnlinePlaybackState> online=new MutableLiveData<>();
+    public LiveData<OnlinePlaybackState> onlineState(){return online;}
+    public PlaybackOwnership.Source activeSource(){return ownership.source();}
+    public boolean nativeActive(){return !ownership.embedded();}
+    public long enterEmbeddedPlayback(Object owner,PlaybackOwnership.Source source,Runnable stop){
+        boolean same=embeddedOwner==owner;
+        long generation=ownership.enter(owner,source);
+        if(!same)enterEmbeddedPlaybackInternal(owner,stop);
+        return generation;
+    }
+    public boolean publishOnline(Object owner,long token,OnlinePlaybackState value){
+        if(!ownership.accepts(owner,token) || value.sessionId()!=token || value.source()!=ownership.source())return false;
+        online.setValue(value);return true;
+    }
     private Object embeddedOwner;
     private Runnable stopEmbedded;
     private Runnable pauseService;
@@ -97,7 +112,7 @@ public final class NativePlayback {
                     while (!pending.isEmpty() && !isEmbeddedPlaybackActive()) pending.removeFirst().accept(connected);
                     publish();
                 });
-            } catch (ExecutionException e) {
+            } catch (ExecutionException | java.util.concurrent.CancellationException e) {
                 connectionError();
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
@@ -118,15 +133,20 @@ public final class NativePlayback {
         ready = false;
         pending.clear();
         if (future != null) MediaController.releaseFuture(future);
+        var last=state.getValue();
+        if(last!=null)state.setValue(new PlaybackState(last.item,last.positionMs,last.durationMs,false,false,false,
+            false,false,false,0,last.speed,false,false,false,Player.STATE_IDLE));
     }
 
     public void play(List<MusicTrack> source, MusicTrack selected) {
         List<MediaItem> items = new ArrayList<>();
         int initialIndex = -1;
+        boolean identityMatched=false;
         for (MusicTrack track : source) {
             MediaItem item = QueueMedia.fromTrack(track);
             if (item == null) continue;
-            if (track == selected || (initialIndex < 0 && track.key.equals(selected.key))) initialIndex = items.size();
+            if(track==selected && !identityMatched){initialIndex=items.size();identityMatched=true;}
+            else if(initialIndex<0 && track.key.equals(selected.key))initialIndex=items.size();
             items.add(item);
         }
         if (initialIndex < 0) return;
@@ -134,6 +154,7 @@ public final class NativePlayback {
     }
 
     boolean playItems(List<MediaItem> items, int start) {
+        selectNativeSource();
         return withController(player -> {
             player.setMediaItems(items, start, C.TIME_UNSET);
             player.prepare();
@@ -149,6 +170,7 @@ public final class NativePlayback {
             items.add(item);
         }
         if (start < 0 || start >= items.size()) return;
+        selectNativeSource();
         withController(player -> {
             player.setShuffleModeEnabled(shuffled);
             player.setMediaItems(items, start, C.TIME_UNSET);
@@ -287,6 +309,9 @@ public final class NativePlayback {
     }
 
     public void enterEmbeddedPlayback(Object owner, Runnable stop) {
+        enterEmbeddedPlayback(owner,PlaybackOwnership.Source.EMBEDDED,stop);
+    }
+    private void enterEmbeddedPlaybackInternal(Object owner,Runnable stop){
         if (embeddedOwner == owner) return;
         Runnable previous = stopEmbedded;
         embeddedOwner = owner;
@@ -302,8 +327,17 @@ public final class NativePlayback {
         if (pauseService != null) pauseService.run();
     }
 
+    private void selectNativeSource(){
+        Runnable previous=stopEmbedded;
+        embeddedOwner=null;stopEmbedded=null;ownership.nativeSelected();online.setValue(null);
+        if(previous!=null)previous.run();
+        if(serviceSourceChanged!=null)serviceSourceChanged.run();
+        if(ready)publish();
+    }
+
     public void leaveEmbeddedPlayback(Object owner) {
-        if (embeddedOwner != owner) return;
+        if (embeddedOwner != owner || !ownership.leave(owner)) return;
+        online.setValue(null);
         embeddedOwner = null;
         stopEmbedded = null;
         if (serviceSourceChanged != null) serviceSourceChanged.run();
@@ -334,18 +368,18 @@ public final class NativePlayback {
         MediaItem item = controller.getCurrentMediaItem();
         boolean present = item != null;
         boolean localControls = ready && !isEmbeddedPlaybackActive() && QueueMedia.isLocal(QueueMedia.uri(item));
-        boolean seek = controller.isCurrentMediaItemSeekable();
+        boolean seek = localControls && controller.isCurrentMediaItemSeekable();
         state.setValue(new PlaybackState(item, controller.getCurrentPosition(),
-                controller.getDuration(), controller.isPlaying(),
-                controller.getPlayWhenReady() && status != Player.STATE_ENDED,
-                status == Player.STATE_BUFFERING, seek, present && (seek || controller.hasPreviousMediaItem()),
-                controller.hasNextMediaItem(), errorMessage(controller.getPlayerError()),
+                controller.getDuration(), localControls && controller.isPlaying(),
+                localControls && controller.getPlayWhenReady() && status != Player.STATE_ENDED,
+                localControls && status == Player.STATE_BUFFERING, seek, localControls && present && (seek || controller.hasPreviousMediaItem()),
+                localControls && controller.hasNextMediaItem(), errorMessage(controller.getPlayerError()),
                 controller.getPlaybackParameters().speed,
                 localControls && controller.isCommandAvailable(Player.COMMAND_SET_SPEED_AND_PITCH),
                 localControls && seek && controller.isCommandAvailable(Player.COMMAND_SEEK_IN_CURRENT_MEDIA_ITEM),
                 controller.getPlayWhenReady()
-                        && controller.getPlaybackSuppressionReason() != Player.PLAYBACK_SUPPRESSION_REASON_NONE));
-        if (controller.isPlaying()) handler.postDelayed(tick, 1000);
+                        && controller.getPlaybackSuppressionReason() != Player.PLAYBACK_SUPPRESSION_REASON_NONE,status));
+        if (clients>0 && localControls && controller.isPlaying()) handler.postDelayed(tick, 1000);
     }
 
     private static int errorMessage(PlaybackException error) {
@@ -373,7 +407,7 @@ public final class NativePlayback {
         notice(R.string.queue_connection_error);
         if (state.getValue() == null) {
             state.setValue(new PlaybackState(null, 0, 0, false, false, false,
-                    false, false, false, R.string.queue_connection_error, 1f, false, false, false));
+                    false, false, false, R.string.queue_connection_error, 1f, false, false, false,Player.STATE_IDLE));
         }
         Log.w("NativePlayback", "MediaController unavailable");
     }

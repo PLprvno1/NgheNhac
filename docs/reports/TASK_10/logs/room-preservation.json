@@ -1,0 +1,84 @@
+{
+  "integrity": "ok",
+  "version": 3,
+  "schema_unchanged": true,
+  "android_metadata": {
+    "before": 1,
+    "after": 1,
+    "unchanged_original_rows": 1,
+    "original_keys_preserved": null,
+    "changed_columns_counts": {}
+  },
+  "local_tracks": {
+    "before": 26,
+    "after": 26,
+    "unchanged_original_rows": 26,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {}
+  },
+  "favorites": {
+    "before": 0,
+    "after": 0,
+    "unchanged_original_rows": 0,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {}
+  },
+  "playlists": {
+    "before": 2,
+    "after": 2,
+    "unchanged_original_rows": 2,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {}
+  },
+  "playlist_tracks": {
+    "before": 22,
+    "after": 22,
+    "unchanged_original_rows": 22,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {}
+  },
+  "listening_history": {
+    "before": 13,
+    "after": 13,
+    "unchanged_original_rows": 11,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {
+      "playedAt": 2
+    }
+  },
+  "room_master_table": {
+    "before": 1,
+    "after": 1,
+    "unchanged_original_rows": 1,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {}
+  },
+  "playlist_covers": {
+    "before": 1,
+    "after": 1,
+    "unchanged_original_rows": 1,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {}
+  },
+  "listening_events": {
+    "before": 92,
+    "after": 117,
+    "unchanged_original_rows": 92,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {}
+  },
+  "saved_links": {
+    "before": 1,
+    "after": 1,
+    "unchanged_original_rows": 1,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {}
+  },
+  "download_tasks": {
+    "before": 15,
+    "after": 15,
+    "unchanged_original_rows": 15,
+    "original_keys_preserved": true,
+    "changed_columns_counts": {}
+  }
+}

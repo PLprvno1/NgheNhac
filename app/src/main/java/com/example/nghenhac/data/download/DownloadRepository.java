@@ -78,6 +78,8 @@ public final class DownloadRepository {
             if (task != null && DownloadTask.COMPLETED.equals(task.state) && !files.published(task)) {
                 missing(task);
                 task = null;
+            } else if (task != null && DownloadTask.COMPLETED.equals(task.state)) {
+                repairIdentity(task);
             }
             DownloadTask result = task;
             ContextCompat.getMainExecutor(context).execute(() -> callback.accept(result));
@@ -151,14 +153,49 @@ public final class DownloadRepository {
     }
 
     public void reconcileFiles() {
+        control.execute(this::reconcile);
+    }
+
+    public void dismissFailure(String id, Consumer<Boolean> callback) {
         control.execute(() -> {
-            for (DownloadTask task : dao.completed()) if (!files.published(task)) missing(task);
+            DownloadTask row = dao.byId(id);
+            boolean allowed = row != null && (DownloadTask.FAILED.equals(row.state)
+                    || DownloadTask.CANCELLED.equals(row.state)) && !active.containsKey(id) && !refreshing.containsKey(id);
+            if (allowed) {
+                dao.delete(id);
+                directAddresses.remove(row.sourceKey);
+                if (id.matches("[0-9a-fA-F-]{36}")) new File(context.getFilesDir(), "download-attribution/" + id + ".json").delete();
+            }
+            ContextCompat.getMainExecutor(context).execute(() -> callback.accept(allowed));
         });
     }
 
+    private void reconcile() {
+        synchronized (publication) {
+            for (DownloadTask task : dao.reconcilable()) {
+                if (!files.published(task)) {
+                    if (DownloadTask.COMPLETED.equals(task.state)) missing(task);
+                } else if (!DownloadTask.COMPLETED.equals(task.state)) {
+                    task.failure = null;
+                    task.trackKey = "LOCAL:" + task.localUri;
+                    state(task, DownloadTask.COMPLETED);
+                } else {
+                    repairIdentity(task);
+                }
+            }
+        }
+    }
+
+    private void repairIdentity(DownloadTask task) {
+        String key = "LOCAL:" + task.localUri;
+        if (!key.equals(task.trackKey)) {
+            task.trackKey = key;
+            dao.update(task);
+        }
+    }
+
     private void missing(DownloadTask task) {
-        task.localUri = null;
-        task.trackKey = null;
+        // Retain identity for a permission restore/file repair; never remove library relations.
         task.attempts = 0;
         task.failure = "missing";
         state(task, DownloadTask.FAILED);
@@ -509,8 +546,10 @@ public final class DownloadRepository {
                 state(task, DownloadTask.FAILED);
             }
         }
-        File[] parts = cache.listFiles((dir, name) -> name.endsWith(".part"));
+        File[] parts = cache.listFiles((dir, name) -> name.matches(
+                "[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}(?:\\.encoded)?\\.part"));
         if (parts != null) for (File part : parts) part.delete();
+        reconcile();
     }
 
     public MusicTrack asLocal(DownloadTask task) {

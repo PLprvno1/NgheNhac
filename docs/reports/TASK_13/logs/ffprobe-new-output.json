@@ -1,0 +1,22 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "bit_rate": "192000"
+    }
+  ],
+  "format": {
+    "duration": "239.568958",
+    "bit_rate": "192003",
+    "tags": {
+      "title": "Chopin.Nocturne.Es-Dur.opus.9.2.ogg"
+    }
+  },
+  "sha256": "f8d36f821f594170742d0dfdcb88d1e952ac4ae721285a9d6bb42fd4f164c2ab",
+  "bytes": 5749748,
+  "verification_only_on_host": true
+}

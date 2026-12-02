@@ -1,0 +1,163 @@
+--------- beginning of main
+12-01 18:21:34.355  4360  4375 W NativePlayback: Ignored invalid local snapshot
+12-01 18:21:34.486  4360  4375 I Task10  : SNAPSHOT controlled corrupt=true missing=true duplicateTrackEntries=true sensitiveArtworkRejected=true isolatedPreferences=true
+12-01 18:21:36.073  4360  4360 I NativePlayback: snapshot restored items=26 skipped=0
+12-01 18:21:36.644  4360  4360 I NativePlayback: playing=true
+12-01 18:21:36.772  4360  4360 I NativePlayback: playing=false
+12-01 18:21:36.847  4360  4360 I NativePlayback: playing=true
+12-01 18:21:38.220  4360  4360 I NativePlayback: playing=false
+12-01 18:21:41.106  4360  4360 I NativePlayback: playing=true
+12-01 18:21:41.154  4360  4360 I NativePlayback: playing=false
+12-01 18:21:41.341  4360  4360 I NativePlayback: playing=true
+12-01 18:21:41.388  4360  4375 I Task10  : SOURCE_COORD controlled allSixDirections=true parkedQueue=true staleOwnerRejected=true noAutomaticNativeResume=true explicitNativeSwitch=true
+12-01 18:21:41.780  4360  4360 I NativePlayback: playing=false
+12-01 18:23:03.912  4706  4706 I NativePlayback: snapshot restored items=1 skipped=0
+12-01 18:23:04.539  4706  4706 I NativePlayback: playing=true
+12-01 18:23:04.741  4706  4706 I NativePlayback: playing=false
+12-01 18:23:04.828  4706  4706 I NativePlayback: playing=true
+12-01 18:23:06.051  4706  4706 I NativePlayback: playing=false
+12-01 18:23:08.873  4706  4706 I NativePlayback: playing=true
+12-01 18:23:08.920  4706  4706 I NativePlayback: playing=false
+12-01 18:23:09.199  4706  4706 I NativePlayback: playing=true
+12-01 18:23:09.241  4706  4719 I Task10  : SOURCE_COORD controlled allSixDirections=true parkedQueue=true staleOwnerRejected=true noAutomaticNativeResume=true explicitNativeSwitch=true
+12-01 18:23:09.636  4706  4706 I NativePlayback: playing=false
+12-01 18:23:10.550  4706  4706 I NativePlayback: playing=true
+12-01 18:23:11.357  4706  4706 I NativePlayback: playing=false
+12-01 18:23:57.113  4992  4992 I NativePlayback: snapshot restored items=1 skipped=0
+12-01 18:23:57.715  4992  4992 I NativePlayback: playing=true
+12-01 18:23:57.907  4992  4992 I NativePlayback: playing=false
+12-01 18:23:57.970  4992  4992 I NativePlayback: playing=true
+12-01 18:24:00.574  4992  4992 I NativePlayback: playing=false
+12-01 18:24:00.786  4992  4992 I NativePlayback: playing=true
+12-01 18:24:04.368  4992  4992 I NativePlayback: playing=false
+12-01 18:24:04.398  4992  5005 I Task10  : NATIVE queueDuplicates=true edits=true shuffle=true repeat=true seek=true speed=true systemMediaCommands=true background=877->1979 screenOff=2205->3138
+12-01 18:24:52.665  4992  4992 I NativePlayback: playing=true
+12-01 18:24:52.722  4992  4992 I NativePlayback: playing=false
+12-01 18:24:52.946  4992  4992 I NativePlayback: playing=true
+12-01 18:24:53.006  4992  5005 I Task10  : SOURCE_COORD controlled allSixDirections=true parkedQueue=true staleOwnerRejected=true noAutomaticNativeResume=true explicitNativeSwitch=true
+12-01 18:24:53.415  4992  4992 I NativePlayback: playing=false
+12-01 18:24:54.604  4992  4992 I NativePlayback: playing=true
+12-01 18:24:55.194  4992  4992 I NativePlayback: playing=false
+12-01 18:24:57.030  4992  4992 I MusicPoc: YouTube IFrame vxZL0Fizx-E: ready
+12-01 18:24:57.744  4992  4992 I MusicPoc: YouTube IFrame vxZL0Fizx-E: foreground left; unload
+12-01 18:24:58.495  4992  4992 I SoundCloudPlayer: oEmbed OK
+12-01 18:25:01.383  4992  4992 I SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+12-01 18:25:01.481  4992  4992 I SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+12-01 18:25:01.532  4992  4992 I SoundCloudPlayer: playlist rows=1
+12-01 18:25:01.683  4992  4992 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+12-01 18:25:01.722  4992  4992 I SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+12-01 18:25:03.730  4992  4992 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=185 duration=346227 published=346227 previewFlag=false
+12-01 18:25:03.732  4992  4992 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=187 duration=346227 published=346227 previewFlag=false
+12-01 18:25:03.734  4992  4992 I SoundCloudPlayer: PLAY index=0 total=1 position=187 duration=346227 published=346227 previewFlag=false
+12-01 18:25:04.382  4992  4992 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=863 duration=346227 published=346227 previewFlag=false
+12-01 18:25:05.250  4992  4992 I SoundCloudPlayer: widget unmounted
+12-01 18:25:05.517  4992  5005 I Task10  : LIVE_SOURCE YT_ready=true SC_progress=true YT_to_SC_to_YT=true nativeQueuePreserved=true staleDocumentRejected=true noNativeAutoplay=true YouTubeActualPlay=NOT_TESTED
+12-01 18:25:44.935  5581  5594 W NativePlayback: Ignored invalid local snapshot
+12-01 18:25:44.972  5581  5594 I Task10  : SNAPSHOT controlled corrupt=true missing=true duplicateTrackEntries=true sensitiveArtworkRejected=true isolatedPreferences=true
+12-01 18:25:46.200  5581  5581 I NativePlayback: snapshot restored items=1 skipped=0
+12-01 18:25:46.760  5581  5581 I NativePlayback: playing=true
+12-01 18:25:46.942  5581  5581 I NativePlayback: playing=false
+12-01 18:25:47.027  5581  5581 I NativePlayback: playing=true
+12-01 18:25:49.525  5581  5581 I NativePlayback: playing=false
+12-01 18:25:49.766  5581  5581 I NativePlayback: playing=true
+12-01 18:25:53.344  5581  5581 I NativePlayback: playing=false
+12-01 18:25:53.400  5581  5594 I Task10  : NATIVE queueDuplicates=true edits=true shuffle=true repeat=true seek=true speed=true systemMediaCommands=true background=833->1936 screenOff=2160->3189
+12-01 18:25:55.427  5581  5594 I Task10  : RECREATE nativeIdentityPreserved=true noAutoplay=true
+12-01 18:25:56.476  5581  5581 I NativePlayback: playing=true
+12-01 18:25:56.515  5581  5581 I NativePlayback: playing=false
+12-01 18:25:56.747  5581  5581 I NativePlayback: playing=true
+12-01 18:25:56.813  5581  5594 I Task10  : SOURCE_COORD controlled allSixDirections=true parkedQueue=true staleOwnerRejected=true noAutomaticNativeResume=true explicitNativeSwitch=true
+12-01 18:25:57.250  5581  5581 I NativePlayback: playing=false
+12-01 18:26:21.558  5581  5594 I Task10  : FEATURE_SMOKE themeLightDarkSystem=true lyricsOffsetIsolated=true effectsStatisticsRecommendationsWrappedDownloadsScreens=true UIOnlyNoPhysicalClaims=true
+12-01 18:26:22.608  5581  5581 I NativePlayback: playing=true
+12-01 18:26:22.651  5581  5581 I NativePlayback: playing=false
+12-01 18:26:23.220  5581  5581 I NativePlayback: playing=true
+12-01 18:26:23.251  5581  5581 I NativePlayback: playing=false
+12-01 18:26:23.717  5581  5581 I NativePlayback: playing=true
+12-01 18:26:25.954  5581  5581 I NativePlayback: playing=false
+12-01 18:26:25.981  5581  5594 I Task10  : FOCUS transient=true manualPauseDoesNotAutoresume=true permanentLoss=true sleepTimer=true equalizerStatus=READY visualizerFrames=48 physicalHeadset=NOT_TESTED
+12-01 18:26:30.404  5915  5915 I NativePlayback: snapshot restored items=1 skipped=0
+12-01 18:26:31.056  5915  5915 I NativePlayback: playing=true
+12-01 18:26:31.101  5915  5915 I NativePlayback: playing=false
+12-01 18:26:31.866  5915  5928 I Task10  : RESTORE_PREPARE selectedEntrySaved=true entries=3 position=12345 paused=true
+12-01 18:26:53.345  6013  6013 I NativePlayback: snapshot restored items=3 skipped=0
+12-01 18:26:53.763  6013  6026 I Task10  : RESTORE_VERIFY processRecreated=true paused=true entryOrderExact=true positionErrorMs=0 controllerReadyMs=1565
+12-01 18:28:12.167  6215  6215 I NativePlayback: snapshot restored items=3 skipped=0
+12-01 18:28:12.796  6215  6215 I NativePlayback: playing=true
+12-01 18:28:13.138  6215  6215 I NativePlayback: playing=false
+12-01 18:28:15.532  6215  6215 I MusicPoc: YouTube IFrame vxZL0Fizx-E: ready
+12-01 18:28:15.916  6215  6215 I MusicPoc: YouTube IFrame vxZL0Fizx-E: buffering
+12-01 18:28:17.184  6215  6215 I MusicPoc: YouTube IFrame vxZL0Fizx-E: playing
+12-01 18:28:17.194  6215  6228 I Task10  : YOUTUBE_TAP actualPlaying=true foregroundVisible=true
+12-01 18:28:17.490  6215  6215 I MusicPoc: YouTube IFrame vxZL0Fizx-E: foreground left; unload
+12-01 18:28:18.135  6215  6215 I SoundCloudPlayer: oEmbed OK
+12-01 18:28:20.549  6215  6215 I SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+12-01 18:28:20.555  6215  6215 I SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+12-01 18:28:20.582  6215  6215 I SoundCloudPlayer: playlist rows=1
+12-01 18:28:20.748  6215  6215 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+12-01 18:28:20.750  6215  6215 I SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+12-01 18:28:22.385  6215  6215 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=186 duration=346227 published=346227 previewFlag=false
+12-01 18:28:22.390  6215  6215 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=187 duration=346227 published=346227 previewFlag=false
+12-01 18:28:22.392  6215  6215 I SoundCloudPlayer: PLAY index=0 total=1 position=187 duration=346227 published=346227 previewFlag=false
+12-01 18:28:23.047  6215  6215 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=872 duration=346227 published=346227 previewFlag=false
+12-01 18:28:23.979  6215  6215 I SoundCloudPlayer: widget unmounted
+12-01 18:28:24.236  6215  6215 I MusicPoc: YouTube IFrame vxZL0Fizx-E: foreground left; unload
+12-01 18:28:24.425  6215  6228 I Task10  : LIVE_SOURCE YT_ready=true SC_progress=true YT_to_SC_to_YT=true nativeQueuePreserved=true staleDocumentRejected=true noNativeAutoplay=true YouTubePlaybackStatusSeeYOUTUBE_TAP
+12-01 18:28:27.476  6215  6215 I MusicPoc: YouTube IFrame lGvl_94Bb_M: foreground left; unload
+12-01 18:28:28.340  6215  6228 I Task09E : LOCAL_FIRST profile=demo downloadedButton=true offline=true noIFrameIdentityRequired=true nativePlayerOpened=true
+12-01 18:28:28.539  6215  6215 I NativePlayback: playing=true
+12-01 18:28:28.893  6215  6215 I NativePlayback: playing=false
+12-01 18:28:30.949  6215  6617 I Task09E : CONTENT_DEDUP reusedExistingFile=true newMediaStoreFile=false
+12-01 18:28:31.022  6215  6228 I Task09E : CONTENT_DEDUP_TEST differentInputs=true identicalBytes=true sharedMediaStoreFile=true libraryOneItem=true explicitDeleteRetiresAliases=true originalInputsPreserved=true
+12-01 18:28:31.022  6215  6228 I Task09E : METADATA originalMp3ByteIdentical=true title=true artist=true album=true embeddedArtworkAfterConversion=true controlledFixtureOnly=true
+12-01 18:28:31.533  6215  6215 I SoundCloudPlayer: oEmbed OK
+12-01 18:28:33.546  6215  6215 I SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+12-01 18:28:33.555  6215  6215 I SoundCloudPlayer: PLAYLIST index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+12-01 18:28:33.603  6215  6215 I SoundCloudPlayer: playlist rows=6
+12-01 18:28:33.761  6215  6215 I SoundCloudPlayer: TRACK_CHANGING index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+12-01 18:28:33.979  6215  6215 I SoundCloudPlayer: TRACK_CHANGING index=0 total=6 position=0 duration=484180 published=484180 previewFlag=false
+12-01 18:28:34.014  6215  6215 I SoundCloudPlayer: PLAY index=1 total=6 position=0 duration=236356 published=236356 previewFlag=false
+12-01 18:28:34.546  6215  6215 I SoundCloudPlayer: widget unmounted
+12-01 18:29:30.661  6799  6799 I MusicPoc: YouTube IFrame vxZL0Fizx-E: error:TIMEOUT
+12-01 18:29:30.865  6799  6799 I MusicPoc: YouTube IFrame vxZL0Fizx-E: foreground left; unload
+12-01 18:29:31.456  6799  6813 I Task10  : ONLINE_OFFLINE boundedError=true noNativeAutoplay=true sourceReleasedOnClose=true controlledNetworkDisable=true
+12-01 18:33:56.876  7403  7416 W NativePlayback: Ignored invalid local snapshot
+12-01 18:33:56.920  7403  7416 I Task10  : SNAPSHOT controlled corrupt=true missing=true duplicateTrackEntries=true sensitiveArtworkRejected=true isolatedPreferences=true
+12-01 18:33:58.194  7403  7403 I NativePlayback: snapshot restored items=26 skipped=0
+12-01 18:33:58.830  7403  7403 I NativePlayback: playing=true
+12-01 18:33:58.881  7403  7403 I NativePlayback: playing=false
+12-01 18:33:59.166  7403  7403 I NativePlayback: playing=true
+12-01 18:33:59.201  7403  7416 I Task10  : SOURCE_COORD controlled allSixDirections=true parkedQueue=true staleOwnerRejected=true noAutomaticNativeResume=true explicitNativeSwitch=true
+12-01 18:33:59.947  7403  7403 I NativePlayback: playing=false
+12-01 18:34:00.438  7403  7416 I Task09E : MEMORY_SAMPLE profile=standard lazyBefore=true pssBeforeKb=126887 pssAfterKb=126826
+12-01 18:34:02.310  7403  7403 I MusicPoc: YouTube IFrame lGvl_94Bb_M: foreground left; unload
+12-01 18:34:03.179  7403  7416 I Task09E : LOCAL_FIRST profile=standard downloadedButton=true offline=true noIFrameIdentityRequired=true nativePlayerOpened=true
+12-01 18:34:03.488  7403  7403 I NativePlayback: playing=true
+12-01 18:34:03.987  7403  7403 I NativePlayback: playing=false
+12-01 18:37:39.653  8021  8021 I NativePlayback: snapshot restored items=26 skipped=0
+12-01 18:37:40.198  8021  8021 I NativePlayback: playing=true
+12-01 18:37:40.449  8021  8021 I NativePlayback: playing=false
+12-01 18:37:41.793  8021  8021 I MusicPoc: YouTube IFrame vxZL0Fizx-E: ready
+12-01 18:38:09.013  8021  8021 I MusicPoc: YouTube IFrame vxZL0Fizx-E: foreground left; unload
+12-01 18:39:21.719  8355  8355 I NativePlayback: snapshot restored items=1 skipped=0
+12-01 18:39:22.721  8355  8355 I NativePlayback: playing=true
+12-01 18:39:23.068  8355  8355 I NativePlayback: playing=false
+12-01 18:39:24.809  8355  8355 I MusicPoc: YouTube IFrame 87FGM0_3QZE: ready
+12-01 18:39:25.415  8355  8355 I MusicPoc: YouTube IFrame 87FGM0_3QZE: buffering
+12-01 18:39:27.699  8355  8355 I MusicPoc: YouTube IFrame 87FGM0_3QZE: playing
+12-01 18:39:29.210  8355  8368 I Task10  : YOUTUBE_ENGINE "{\"state\":1,\"time\":1.4403879713897705,\"duration\":162.961,\"loadedFraction\":0.12121345598026521}"
+12-01 18:39:29.515  8355  8368 I Task10  : YOUTUBE_TAP actualPlaying=true foregroundVisible=true contentTimeSeconds=1.160904990463257
+12-01 18:39:29.738  8355  8355 I MusicPoc: YouTube IFrame 87FGM0_3QZE: foreground left; unload
+12-01 18:39:30.963  8355  8355 I SoundCloudPlayer: oEmbed OK
+12-01 18:39:33.519  8355  8355 I SoundCloudPlayer: READY index=0 total=0 position=0 duration=0 published=0 previewFlag=false
+12-01 18:39:33.565  8355  8355 I SoundCloudPlayer: PLAYLIST index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+12-01 18:39:33.610  8355  8355 I SoundCloudPlayer: playlist rows=1
+12-01 18:39:33.800  8355  8355 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+12-01 18:39:33.834  8355  8355 I SoundCloudPlayer: PLAY index=0 total=1 position=0 duration=346227 published=346227 previewFlag=false
+12-01 18:39:35.114  8355  8355 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=187 duration=346227 published=346227 previewFlag=false
+12-01 18:39:35.118  8355  8355 I SoundCloudPlayer: TRACK_CHANGING index=0 total=1 position=191 duration=346227 published=346227 previewFlag=false
+12-01 18:39:35.145  8355  8355 I SoundCloudPlayer: PLAY index=0 total=1 position=191 duration=346227 published=346227 previewFlag=false
+12-01 18:39:35.769  8355  8355 I SoundCloudPlayer: PLAY_PROGRESS index=0 total=1 position=865 duration=346227 published=346227 previewFlag=false
+12-01 18:39:36.710  8355  8355 I SoundCloudPlayer: widget unmounted
+12-01 18:39:36.999  8355  8355 I MusicPoc: YouTube IFrame 87FGM0_3QZE: foreground left; unload
+12-01 18:39:37.215  8355  8368 I Task10  : LIVE_SOURCE YT_ready=true SC_progress=true YT_to_SC_to_YT=true nativeQueuePreserved=true staleDocumentRejected=true noNativeAutoplay=true YouTubePlaybackStatusSeeYOUTUBE_TAP

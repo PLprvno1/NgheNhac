@@ -1,0 +1,15 @@
+{
+  "snapshot_restored_byte_identical_while_stopped": true,
+  "apk": {
+    "demo": {
+      "bytes": 54751655,
+      "sha256": "3ebef44329b9ea021ddafa75e15e96e1d32381e7bfb98973bfe7f685dff93009"
+    },
+    "standard": {
+      "bytes": 12744973,
+      "sha256": "69c0f4af9ecbee0b1f5f5f40d333856529572b404b0f1696e35825bdddddb2da"
+    }
+  },
+  "installed_matches_demo": true,
+  "screenshots": 13
+}

@@ -1,0 +1,10 @@
+{
+  "after_main_open_snapshot_same_sha256": false,
+  "media_session_states": [
+    "state=PlaybackState {state=PAUSED(2), position=1060, buffered position=44695, speed=0.0, updated=1568386, actions=7340029, custom actions=[], active item id=17, error=null}"
+  ],
+  "wifi_on": "1",
+  "mobile_data": "1",
+  "latest_restore_telemetry": "12-01 18:41:26.394  8866  8866 I NativePlayback: snapshot restored items=26 skipped=0",
+  "snapshot_handoff_note": "Baseline preferences restored byte-identically while stopped. Opening Main caused the service to serialize its restored native state again; file hash changed afterward."
+}

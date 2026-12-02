@@ -1,0 +1,10 @@
+{
+  "required_reports": 8,
+  "utf8_readable": true,
+  "configured_secret_scan": "PASS",
+  "signed_url_pattern_scan": "PASS",
+  "old_room_primary_keys_preserved": true,
+  "fixture_cleanup": "PASS",
+  "installed_demo_apk_verified": true,
+  "screenshots": 13
+}

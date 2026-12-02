@@ -20,6 +20,8 @@ public interface DownloadDao {
     List<DownloadTask> interrupted();
     @Query("SELECT * FROM download_tasks WHERE state = 'COMPLETED'")
     List<DownloadTask> completed();
+    @Query("SELECT * FROM download_tasks WHERE state = 'COMPLETED' OR (state = 'FAILED' AND failure = 'missing' AND localUri IS NOT NULL)")
+    List<DownloadTask> reconcilable();
     @Insert void insert(DownloadTask task);
     @Update void update(DownloadTask task);
     @Query("DELETE FROM download_tasks WHERE id = :id")

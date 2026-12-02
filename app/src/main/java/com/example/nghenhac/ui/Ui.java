@@ -121,7 +121,23 @@ public final class Ui {
                         .putExtra(YouTubePlayerActivity.VIDEO_CHANNEL, channel)));
     }
 
+    private static final java.util.WeakHashMap<AppCompatActivity,Object> openings=new java.util.WeakHashMap<>();
+    public static void openLocalFirst(AppCompatActivity activity,String directKey,Runnable online){
+        Object token=new Object();openings.put(activity,token);
+        var app=com.example.nghenhac.app.MusicApplication.from(activity);
+        app.downloads.resolve(directKey,row->{
+            if(openings.get(activity)!=token || activity.isFinishing() || activity.isDestroyed()
+                || !activity.getLifecycle().getCurrentState().isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED))return;
+            openings.remove(activity);
+            if(row!=null && com.example.nghenhac.data.download.DownloadTask.COMPLETED.equals(row.state)){
+                com.example.nghenhac.ui.download.OfflineMusicActivity.open(activity,row.trackKey,false);
+            }else online.run();
+        });
+    }
     public static void openOnlineTrack(AppCompatActivity activity, MusicTrack track, java.util.List<MusicTrack> source) {
+        openLocalFirst(activity,"YTDLP_YOUTUBE:"+track.key.id,()->openOnlineTrackOnly(activity,track,source));
+    }
+    private static void openOnlineTrackOnly(AppCompatActivity activity,MusicTrack track,java.util.List<MusicTrack> source){
         if (track.capabilities.embeddedVideo) {
             YouTubePrivacy.requireConsent(activity, () -> YouTubePlayerActivity.open(activity, track, source));
         } else {

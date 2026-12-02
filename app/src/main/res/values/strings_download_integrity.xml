@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="download_dismiss_failure">Xóa mục khỏi danh sách</string>
+    <string name="download_dismiss_failure_message">Mục tải chưa hoàn tất hoặc tệp không còn dùng được. Bạn có thể thử lại nếu nguồn hỗ trợ, hoặc xóa mục lỗi khỏi danh sách. Thao tác này giữ nguyên tệp, playlist, yêu thích và lịch sử.</string>
+</resources>

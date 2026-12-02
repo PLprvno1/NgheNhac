@@ -1,0 +1,23 @@
+
+com.example.nghenhac.ui.download.Task13LiveTest:
+Error in newPermittedHttpsDownloadCancelRetryAndOfflinePlayback(com.example.nghenhac.ui.download.Task13LiveTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.example.nghenhac.ui.download.Task13LiveTest.newPermittedHttpsDownloadCancelRetryAndOfflinePlayback(Task13LiveTest.java:39)
+
+
+Time: 73.712
+There was 1 failure:
+1) newPermittedHttpsDownloadCancelRetryAndOfflinePlayback(com.example.nghenhac.ui.download.Task13LiveTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.example.nghenhac.ui.download.Task13LiveTest.newPermittedHttpsDownloadCancelRetryAndOfflinePlayback(Task13LiveTest.java:39)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

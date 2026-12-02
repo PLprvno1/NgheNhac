@@ -1,0 +1,24 @@
+
+com.example.nghenhac.playback.nativeaudio.Task10NativeTest:
+Error in realNativeQueueUiControllerAndLifecycleRemainConsistent(com.example.nghenhac.playback.nativeaudio.Task10NativeTest):
+java.lang.AssertionError: Activity never becomes requested state "[RESUMED]" (last lifecycle transition = "STOPPED")
+	at androidx.test.core.app.ActivityScenario.waitForActivityToBecomeAnyOf(ActivityScenario.java:454)
+	at androidx.test.core.app.ActivityScenario.moveToState(ActivityScenario.java:689)
+	at androidx.test.core.app.ActivityScenario.recreate(ActivityScenario.java:718)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.realNativeQueueUiControllerAndLifecycleRemainConsistent(Task10NativeTest.java:97)
+.
+com.example.nghenhac.playback.nativeaudio.Task10OnlineTest:.
+
+Time: 70.235
+There was 1 failure:
+1) realNativeQueueUiControllerAndLifecycleRemainConsistent(com.example.nghenhac.playback.nativeaudio.Task10NativeTest)
+java.lang.AssertionError: Activity never becomes requested state "[RESUMED]" (last lifecycle transition = "STOPPED")
+	at androidx.test.core.app.ActivityScenario.waitForActivityToBecomeAnyOf(ActivityScenario.java:454)
+	at androidx.test.core.app.ActivityScenario.moveToState(ActivityScenario.java:689)
+	at androidx.test.core.app.ActivityScenario.recreate(ActivityScenario.java:718)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.realNativeQueueUiControllerAndLifecycleRemainConsistent(Task10NativeTest.java:97)
+
+FAILURES!!!
+Tests run: 3,  Failures: 1
+
+

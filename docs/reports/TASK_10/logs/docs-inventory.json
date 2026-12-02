@@ -1,0 +1,2088 @@
+[
+  {
+    "path": "docs\\research\\ARCHITECTURE_PROPOSAL.md",
+    "bytes": 9924,
+    "headings": [
+      "# Đề xuất kiến trúc TASK 01",
+      "## Hai luồng phát",
+      "## Hợp đồng và dữ liệu",
+      "## Lỗi, mạng và chi phí",
+      "## Công nghệ và yêu cầu môn học",
+      "## Quyết định cần chốt"
+    ]
+  },
+  {
+    "path": "docs\\research\\MUSIC_SOURCE_RESEARCH.md",
+    "bytes": 17825,
+    "headings": [
+      "# Khảo sát nguồn nhạc",
+      "## Nguồn và khả năng tích hợp",
+      "## Điểm có trọng số",
+      "## API bổ trợ",
+      "## Quyết định"
+    ]
+  },
+  {
+    "path": "docs\\research\\MUSIC_SOURCE_TEST_RESULTS.md",
+    "bytes": 12189,
+    "headings": [
+      "# Kết quả kiểm chứng nguồn nhạc",
+      "## Môi trường",
+      "## Từ khóa",
+      "## Search và metadata",
+      "## Phát và lỗi",
+      "## PoC Android"
+    ]
+  },
+  {
+    "path": "docs\\research\\OPEN_SOURCE_REVIEW.md",
+    "bytes": 9882,
+    "headings": [
+      "# Khảo sát mã nguồn mở",
+      "## Kiến trúc và phần có thể học",
+      "### Metrolist",
+      "### SimpMusic",
+      "### OuterTune",
+      "### InnerTune",
+      "### NewPipe",
+      "### NewPipe Extractor",
+      "### Navidrome",
+      "## Cách tái sử dụng"
+    ]
+  },
+  {
+    "path": "docs\\research\\TASK_00_REPORT.md",
+    "bytes": 8578,
+    "headings": [
+      "# TASK 00 — Nguồn nhạc và Proof of Concept",
+      "## 1. Công việc và môi trường",
+      "## 2. Kết quả thử nghiệm và PoC",
+      "## 3. Xếp hạng và lựa chọn",
+      "## 4. Chi phí, giới hạn và rủi ro",
+      "## 5. File và thao tác của người dùng",
+      "## 6. TASK 01 sau khi chốt"
+    ]
+  },
+  {
+    "path": "docs\\research\\USER_ACTION_REQUIRED.md",
+    "bytes": 1860,
+    "headings": [
+      "# Việc cần người dùng thực hiện",
+      "## Tạo API key để thử tìm kiếm YouTube thật"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_00B\\CHANGELOG.md",
+    "bytes": 2466,
+    "headings": [
+      "# Thay đổi TASK 00B",
+      "## Cấu hình",
+      "## Mã nguồn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_00B\\TASK_00B_REPORT.md",
+    "bytes": 4068,
+    "headings": [
+      "# TASK 00B — Tích hợp YouTube và kiểm chứng nguồn nhạc",
+      "## Tích hợp và kết quả",
+      "## Phạm vi và chi phí",
+      "## Đề xuất TASK 01"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_00B\\TEST_RESULTS.md",
+    "bytes": 8907,
+    "headings": [
+      "# Kết quả kiểm thử TASK 00B",
+      "## Build và xác thực",
+      "## Mẫu tìm kiếm thật",
+      "## Phát từ kết quả tìm thật",
+      "## Mất mạng, phân trang và nhạc cục bộ",
+      "## Quota đã dùng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_00B\\USER_ACTION_REQUIRED.md",
+    "bytes": 139,
+    "headings": [
+      "# Việc người dùng cần thực hiện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_01\\ARCHITECTURE.md",
+    "bytes": 4095,
+    "headings": [
+      "# Kiến trúc TASK 01",
+      "## Package"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_01\\CHANGELOG.md",
+    "bytes": 3520,
+    "headings": [
+      "# Thay đổi TASK 01",
+      "## Mã nguồn và cấu hình",
+      "## Dependency bổ sung"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_01\\DATABASE_SCHEMA.md",
+    "bytes": 2248,
+    "headings": [
+      "# Schema Room"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_01\\TASK_01_REPORT.md",
+    "bytes": 2598,
+    "headings": [
+      "# TASK 01 — Nền tảng ứng dụng",
+      "## Kiến trúc",
+      "## Kiểm thử",
+      "## Phạm vi và TASK 02"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_01\\TEST_RESULTS.md",
+    "bytes": 5335,
+    "headings": [
+      "# Kết quả kiểm thử TASK 01",
+      "## Media3",
+      "## YouTube regression"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_01\\USER_ACTION_REQUIRED.md",
+    "bytes": 139,
+    "headings": [
+      "# Việc người dùng cần thực hiện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_02\\ASSET_LICENSES.md",
+    "bytes": 1257,
+    "headings": [
+      "# Tài nguyên và nguồn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_02\\CHANGELOG.md",
+    "bytes": 1774,
+    "headings": [
+      "# Thay đổi TASK 02"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_02\\DESIGN_SYSTEM.md",
+    "bytes": 3506,
+    "headings": [
+      "# Design System NgheNhac",
+      "## Màu và chế độ hiển thị",
+      "## Kiểu chữ, khoảng cách và shape",
+      "## Thành phần"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_02\\TASK_02_REPORT.md",
+    "bytes": 3440,
+    "headings": [
+      "# TASK 02 – Design System và nền tảng giao diện",
+      "## Kết quả triển khai",
+      "## Build và kiểm thử",
+      "## Phạm vi kiểm chứng và chi phí",
+      "## Đề xuất TASK 03"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_02\\TEST_RESULTS.md",
+    "bytes": 4056,
+    "headings": [
+      "# Kết quả kiểm thử TASK 02",
+      "## Build và kiểm tra mã nguồn",
+      "## Android Emulator",
+      "## Mạng trong smoke test"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_02\\UI_UX_REVIEW.md",
+    "bytes": 3152,
+    "headings": [
+      "# Đánh giá giao diện TASK 02",
+      "## Trước và sau",
+      "## Bằng chứng từ emulator",
+      "## Minh chứng môn học"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_02\\USER_ACTION_REQUIRED.md",
+    "bytes": 139,
+    "headings": [
+      "# Việc người dùng cần thực hiện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_03\\API_USAGE.md",
+    "bytes": 5416,
+    "headings": [
+      "# YouTube Data API trong TASK 03",
+      "## Endpoint và quota",
+      "## Kiểm chứng Music ở Việt Nam",
+      "## Tiết kiệm lượt gọi và xử lý lỗi",
+      "## Lượt gọi quan sát được"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_03\\CHANGELOG.md",
+    "bytes": 1373,
+    "headings": [
+      "# Thay đổi TASK 03"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_03\\DISCOVERY_ARCHITECTURE.md",
+    "bytes": 3558,
+    "headings": [
+      "# Kiến trúc khám phá",
+      "## Trang chủ",
+      "## Tìm kiếm",
+      "## Kênh và playlist",
+      "## Lịch sử và quota"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_03\\TASK_03_REPORT.md",
+    "bytes": 3166,
+    "headings": [
+      "# TASK 03 – Khám phá nhạc và tìm kiếm nâng cao",
+      "## Các chức năng đã triển khai",
+      "## Kết quả",
+      "## Giới hạn",
+      "## Đề xuất TASK 04"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_03\\TEST_RESULTS.md",
+    "bytes": 4222,
+    "headings": [
+      "# Kiểm thử TASK 03",
+      "## Build",
+      "## Emulator",
+      "## Ảnh emulator"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_03\\USER_ACTION_REQUIRED.md",
+    "bytes": 139,
+    "headings": [
+      "# Việc người dùng cần thực hiện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04\\CHANGELOG.md",
+    "bytes": 1182,
+    "headings": [
+      "# Thay đổi TASK 04"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04\\PLAYBACK_ARCHITECTURE.md",
+    "bytes": 3459,
+    "headings": [
+      "# Kiến trúc phát nhạc",
+      "## Quyền sở hữu playback",
+      "## Shuffle và vị trí",
+      "## Lưu và khôi phục",
+      "## YouTube foreground"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04\\QUEUE_BEHAVIOR.md",
+    "bytes": 2844,
+    "headings": [
+      "# Hành vi hàng đợi",
+      "## Audio cục bộ",
+      "## Phiên video YouTube"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04\\TASK_04_REPORT.md",
+    "bytes": 3504,
+    "headings": [
+      "# TASK 04 – Hàng đợi và hệ thống phát nâng cao",
+      "## Audio cục bộ",
+      "## Video YouTube",
+      "## Kiểm thử và chi phí",
+      "## Giới hạn",
+      "## Đề xuất TASK 05"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04\\TEST_RESULTS.md",
+    "bytes": 4413,
+    "headings": [
+      "# Kết quả kiểm thử TASK 04",
+      "## Lượt gọi",
+      "## Ảnh chụp"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04\\USER_ACTION_REQUIRED.md",
+    "bytes": 139,
+    "headings": [
+      "# Việc người dùng cần thực hiện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\AUDIO_SOURCE_RESEARCH.md",
+    "bytes": 9589,
+    "headings": [
+      "# Nghiên cứu nguồn audio",
+      "### Kiểm tra mẫu kho"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\CHANGELOG.md",
+    "bytes": 690,
+    "headings": [
+      "# Thay đổi TASK 04B"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\MIGRATION_PLAN.md",
+    "bytes": 3141,
+    "headings": [
+      "# Kế hoạch triển khai sau TASK 04B"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\OPEN_SOURCE_REVIEW.md",
+    "bytes": 10760,
+    "headings": [
+      "# Rà mã nguồn các dự án tham khảo",
+      "### NewPipe Extractor và NewPipe",
+      "### Metrolist",
+      "### SimpMusic",
+      "### InnerTune và OuterTune",
+      "### Navidrome",
+      "## License và quyền nội dung"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\POC_ARCHITECTURE.md",
+    "bytes": 4703,
+    "headings": [
+      "# Kiến trúc PoC và luồng phát",
+      "## Mở rộng sau PoC"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\SOURCE_COMPARISON.md",
+    "bytes": 4863,
+    "headings": [
+      "# So sánh nguồn theo mục tiêu TASK 04B"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\TASK_04B_REPORT.md",
+    "bytes": 4012,
+    "headings": [
+      "# TASK 04B – Nghiên cứu và PoC phát audio online",
+      "## Kết quả",
+      "## Quyết định tiếp theo"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\TEST_RESULTS.md",
+    "bytes": 6775,
+    "headings": [
+      "# Kết quả kiểm thử TASK 04B",
+      "## Nội dung thử",
+      "## Build và hồi quy",
+      "## Audio streaming",
+      "## Cách lặp lại"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\USER_ACTION_REQUIRED.md",
+    "bytes": 206,
+    "headings": [
+      "# Việc cần người dùng quyết định"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04B\\YOUTUBE_AUDIO_FEASIBILITY.md",
+    "bytes": 5223,
+    "headings": [
+      "# YouTube Data API và audio-only"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04C\\AUDIO_RESOLVER_ARCHITECTURE.md",
+    "bytes": 2384,
+    "headings": [
+      "# Audio Resolver độc lập"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04C\\CHANGELOG.md",
+    "bytes": 683,
+    "headings": [
+      "# Thay đổi TASK 04C"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04C\\DEPENDENCY_REVIEW.md",
+    "bytes": 2398,
+    "headings": [
+      "# Kiểm tra dependency NewPipe Extractor"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04C\\KNOWN_LIMITATIONS.md",
+    "bytes": 1313,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04C\\MEDIA3_INTEGRATION.md",
+    "bytes": 2229,
+    "headings": [
+      "# Tích hợp Media3 với fixture đã đăng ký",
+      "## Tái hiện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04C\\TASK_04C_REPORT.md",
+    "bytes": 2620,
+    "headings": [
+      "# TASK 04C – Audio Resolver và Media3"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04C\\TEST_RESULTS.md",
+    "bytes": 4840,
+    "headings": [
+      "# Kết quả kiểm thử TASK 04C",
+      "## Nguồn thử và phạm vi",
+      "## Kết quả"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04C\\USER_ACTION_REQUIRED.md",
+    "bytes": 557,
+    "headings": [
+      "# Điều kiện tiếp tục"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04D\\CHANGELOG.md",
+    "bytes": 792,
+    "headings": [
+      "# Thay đổi TASK 04D"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04D\\KNOWN_LIMITATIONS.md",
+    "bytes": 1508,
+    "headings": [
+      "# Giới hạn đã xác định"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04D\\TASK_04D_REPORT.md",
+    "bytes": 5247,
+    "headings": [
+      "## Mắt xích đã kiểm tra",
+      "## Mốc để nối Media3",
+      "## Vì sao resolver live bị chặn",
+      "## Hướng khả thi"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04D\\TEST_RESULTS.md",
+    "bytes": 2087,
+    "headings": [
+      "# Kết quả kiểm thử TASK 04D"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04D\\USER_ACTION_REQUIRED.md",
+    "bytes": 680,
+    "headings": [
+      "# Điều kiện để tiếp tục"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04E\\AUDIO_RESOLVER_ARCHITECTURE.md",
+    "bytes": 2122,
+    "headings": [
+      "# Kiến trúc Audio Resolver"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04E\\CHANGELOG.md",
+    "bytes": 443,
+    "headings": [
+      "# Thay đổi TASK 04E"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04E\\KNOWN_LIMITATIONS.md",
+    "bytes": 678,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04E\\TASK_04E_REPORT.md",
+    "bytes": 2860,
+    "headings": [
+      "# TASK 04E – Kiểm chứng NewPipe và yt-dlp"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04E\\TECHNICAL_COMPARISON.md",
+    "bytes": 2473,
+    "headings": [
+      "# So sánh kỹ thuật TASK 04E"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04E\\TEST_RESULTS.md",
+    "bytes": 1947,
+    "headings": [
+      "# Kết quả kiểm thử TASK 04E"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04E\\TOOL_SOURCE_REVIEW.md",
+    "bytes": 2255,
+    "headings": [
+      "# Rà mã nguồn tool Windows"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04E\\USER_ACTION_REQUIRED.md",
+    "bytes": 473,
+    "headings": [
+      "# Điều kiện tiếp tục"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04F\\CHANGELOG.md",
+    "bytes": 734,
+    "headings": [
+      "# Thay đổi TASK 04F"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04F\\KNOWN_LIMITATIONS.md",
+    "bytes": 1461,
+    "headings": [
+      "# Giới hạn đã biết"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04F\\MUSIC_CATALOG_TEST.md",
+    "bytes": 2951,
+    "headings": [
+      "# Kho nhạc kiểm chứng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04F\\PLAYBACK_CAPABILITIES.md",
+    "bytes": 1536,
+    "headings": [
+      "# Khả năng phát và điều khiển"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04F\\SOUNDCLOUD_API_REVIEW.md",
+    "bytes": 2576,
+    "headings": [
+      "# SoundCloud API và Widget"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04F\\TASK_04F_REPORT.md",
+    "bytes": 4121,
+    "headings": [
+      "# TASK 04F · SoundCloud audio streaming",
+      "## Kết quả theo mức",
+      "## Trả lời các câu hỏi của task"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04F\\TEST_RESULTS.md",
+    "bytes": 4757,
+    "headings": [
+      "# Kiểm thử TASK 04F",
+      "## Widget JavaScript",
+      "## Ảnh thật từ Pixel_4"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04F\\USER_ACTION_REQUIRED.md",
+    "bytes": 693,
+    "headings": [
+      "# Việc cần chủ dự án xác nhận"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04F\\WIDGET_ARCHITECTURE.md",
+    "bytes": 2070,
+    "headings": [
+      "# Kiến trúc Widget"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04G\\CHANGELOG.md",
+    "bytes": 892,
+    "headings": [
+      "# Changelog TASK 04G"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04G\\KNOWN_LIMITATIONS.md",
+    "bytes": 1400,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04G\\NAVIGATION_AND_INTENTS.md",
+    "bytes": 1349,
+    "headings": [
+      "# Navigation và Android Intent"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04G\\PLAYBACK_LIFECYCLE.md",
+    "bytes": 1647,
+    "headings": [
+      "# Vòng đời phát và điều phối nguồn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04G\\SOUNDCLOUD_DISCOVERY.md",
+    "bytes": 2053,
+    "headings": [
+      "# SoundCloud Discovery"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04G\\SOUNDCLOUD_UI_DESIGN.md",
+    "bytes": 1621,
+    "headings": [
+      "# Giao diện SoundCloud"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04G\\TASK_04G_REPORT.md",
+    "bytes": 1626,
+    "headings": [
+      "# TASK 04G · SoundCloud trong NgheNhac"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04G\\TEST_RESULTS.md",
+    "bytes": 3922,
+    "headings": [
+      "# Kiểm thử TASK 04G",
+      "## Ảnh Emulator"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04G\\USER_ACTION_REQUIRED.md",
+    "bytes": 852,
+    "headings": [
+      "# Hướng dẫn demo và quyết định còn lại"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\API_USAGE.md",
+    "bytes": 1314,
+    "headings": [
+      "# Tavily API và chi phí"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\CHANGELOG.md",
+    "bytes": 636,
+    "headings": [
+      "# Thay đổi TASK 04H"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\KNOWN_LIMITATIONS.md",
+    "bytes": 779,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\SEARCH_ARCHITECTURE.md",
+    "bytes": 1638,
+    "headings": [
+      "# Kiến trúc tìm kiếm"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\SEARCH_BRIDGE_SETUP.md",
+    "bytes": 1045,
+    "headings": [
+      "# Chạy bridge khi demo"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\SEARCH_PROVIDER_REVIEW.md",
+    "bytes": 1132,
+    "headings": [
+      "# Đánh giá nhà cung cấp"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\SEARCH_QUALITY_TEST.md",
+    "bytes": 10504,
+    "headings": [
+      "# Chất lượng 10 truy vấn Tavily",
+      "## Nhận xét",
+      "## Năm kết quả đầu mỗi truy vấn",
+      "### Nơi Này Có Anh",
+      "### Sơn Tùng M-TP",
+      "### Chúng Ta Của Hiện Tại",
+      "### HIEUTHUHAI",
+      "### Đen Vâu",
+      "### Vũ Lạ Lùng",
+      "### Alan Walker Faded",
+      "### Marshmello Happier",
+      "### Taylor Swift"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\TASK_04H_REPORT.md",
+    "bytes": 933,
+    "headings": [
+      "# TASK 04H · Tìm kiếm SoundCloud trực tuyến"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\TEST_RESULTS.md",
+    "bytes": 3367,
+    "headings": [
+      "# Kết quả kiểm thử",
+      "## Ba bài mới đã nghe",
+      "## Ảnh Pixel_4"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H\\USER_ACTION_REQUIRED.md",
+    "bytes": 537,
+    "headings": [
+      "# Demo trên Pixel_4"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H_1\\API_USAGE.md",
+    "bytes": 754,
+    "headings": [
+      "# Tavily API và chi phí"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H_1\\CHANGELOG.md",
+    "bytes": 403,
+    "headings": [
+      "# Thay đổi TASK 04H.1"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H_1\\KNOWN_LIMITATIONS.md",
+    "bytes": 761,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H_1\\STANDALONE_ARCHITECTURE.md",
+    "bytes": 1874,
+    "headings": [
+      "# Kiến trúc Android độc lập"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H_1\\TASK_04H_1_REPORT.md",
+    "bytes": 1159,
+    "headings": [
+      "# TASK 04H.1 · Tìm kiếm SoundCloud trực tiếp trên Android"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H_1\\TEST_RESULTS.md",
+    "bytes": 1790,
+    "headings": [
+      "# Kiểm thử TASK 04H.1",
+      "## Ảnh Emulator"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_04H_1\\USER_ACTION_REQUIRED.md",
+    "bytes": 528,
+    "headings": [
+      "# Cách demo"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05A_UI_REDESIGN\\CHANGELOG.md",
+    "bytes": 694,
+    "headings": [
+      "# Thay đổi TASK 05A"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05A_UI_REDESIGN\\DESIGN_SYSTEM.md",
+    "bytes": 1356,
+    "headings": [
+      "# Design system NgheNhac"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05A_UI_REDESIGN\\KNOWN_LIMITATIONS.md",
+    "bytes": 698,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05A_UI_REDESIGN\\TASK_05A_REPORT.md",
+    "bytes": 1552,
+    "headings": [
+      "# TASK 05A · Thiết kế lại NgheNhac"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05A_UI_REDESIGN\\TEST_RESULTS.md",
+    "bytes": 2491,
+    "headings": [
+      "# Kết quả kiểm thử TASK 05A"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05A_UI_REDESIGN\\UI_SCREEN_SPEC.md",
+    "bytes": 2305,
+    "headings": [
+      "# Giao diện các màn hình"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05A_UI_REDESIGN\\USER_ACTION_REQUIRED.md",
+    "bytes": 470,
+    "headings": [
+      "# Cách demo"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\CHANGELOG.md",
+    "bytes": 576,
+    "headings": [
+      "# Thay đổi TASK 05B"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\DYNAMIC_COLOR_ARCHITECTURE.md",
+    "bytes": 1511,
+    "headings": [
+      "# Dynamic Color"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\KNOWN_LIMITATIONS.md",
+    "bytes": 864,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\LRC_FORMAT_SUPPORT.md",
+    "bytes": 1214,
+    "headings": [
+      "# Hỗ trợ LRC và TXT"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\LYRICS_ARCHITECTURE.md",
+    "bytes": 2055,
+    "headings": [
+      "# Kiến trúc Lyrics"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\LYRICS_SOURCE_REVIEW.md",
+    "bytes": 1949,
+    "headings": [
+      "# Nguồn Lyrics"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\TASK_05B_REPORT.md",
+    "bytes": 1130,
+    "headings": [
+      "# TASK 05B · Now Playing, màu theo ảnh bìa và Lyrics"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\TEST_RESULTS.md",
+    "bytes": 4439,
+    "headings": [
+      "# Kiểm thử TASK 05B",
+      "### Ảnh Pixel_4"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\UI_SCREEN_SPEC.md",
+    "bytes": 1356,
+    "headings": [
+      "# Màn hình"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05B\\USER_ACTION_REQUIRED.md",
+    "bytes": 666,
+    "headings": [
+      "# Cách dùng trên Pixel_4"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\CHANGELOG.md",
+    "bytes": 620,
+    "headings": [
+      "# Thay đổi TASK 05C"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\KNOWN_LIMITATIONS.md",
+    "bytes": 895,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\LYRICS_REGRESSION.md",
+    "bytes": 976,
+    "headings": [
+      "# Hồi quy Lyrics"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\PLAYBACK_CAPABILITY_MATRIX.md",
+    "bytes": 1436,
+    "headings": [
+      "# Khả năng theo nguồn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\PLAYBACK_SPEED_ARCHITECTURE.md",
+    "bytes": 1181,
+    "headings": [
+      "# Tốc độ và tua Media3"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\QUEUE_IMPROVEMENTS.md",
+    "bytes": 1422,
+    "headings": [
+      "# Hàng đợi"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\SOUNDCLOUD_PLAYLIST_IMPROVEMENTS.md",
+    "bytes": 1212,
+    "headings": [
+      "# Playlist SoundCloud"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\TASK_05C_REPORT.md",
+    "bytes": 1550,
+    "headings": [
+      "# TASK 05C · Điều khiển phát và nghe liên tục"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\TEST_RESULTS.md",
+    "bytes": 3666,
+    "headings": [
+      "# Kiểm thử TASK 05C"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\USER_ACTION_REQUIRED.md",
+    "bytes": 816,
+    "headings": [
+      "# Thao tác demo"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_05C\\YOUTUBE_SESSION_PLAYER.md",
+    "bytes": 1627,
+    "headings": [
+      "# Phiên YouTube"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\CHANGELOG.md",
+    "bytes": 478,
+    "headings": [
+      "# Thay đổi TASK 06"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\DATABASE_MIGRATION.md",
+    "bytes": 1712,
+    "headings": [
+      "# Room 1 → 2"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\FAVORITES_IMPLEMENTATION.md",
+    "bytes": 647,
+    "headings": [
+      "# Yêu thích"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\KNOWN_LIMITATIONS.md",
+    "bytes": 912,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\LISTENING_EVENT_ARCHITECTURE.md",
+    "bytes": 1787,
+    "headings": [
+      "# Listening Events"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\LISTENING_HISTORY.md",
+    "bytes": 943,
+    "headings": [
+      "# Lịch sử nghe"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\ONLINE_SAVED_LINKS_REVIEW.md",
+    "bytes": 1826,
+    "headings": [
+      "# Bookmark trực tuyến"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\PERSONAL_LIBRARY_ARCHITECTURE.md",
+    "bytes": 1430,
+    "headings": [
+      "# Thư viện cá nhân"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\PLAYLIST_IMPLEMENTATION.md",
+    "bytes": 1643,
+    "headings": [
+      "# Playlist"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\TASK_06_REPORT.md",
+    "bytes": 1511,
+    "headings": [
+      "# TASK 06 · Thư viện âm nhạc cá nhân"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\TEST_RESULTS.md",
+    "bytes": 3642,
+    "headings": [
+      "# Kết quả kiểm thử TASK 06"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\UI_SCREEN_SPEC.md",
+    "bytes": 989,
+    "headings": [
+      "# Giao diện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_06\\USER_ACTION_REQUIRED.md",
+    "bytes": 794,
+    "headings": [
+      "# Cách demo"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\AUDIO_EFFECTS_ARCHITECTURE.md",
+    "bytes": 1541,
+    "headings": [
+      "# Kiến trúc hiệu ứng âm thanh"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\CHANGELOG.md",
+    "bytes": 692,
+    "headings": [
+      "# Thay đổi TASK 07 · 29/11/2026"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\EQUALIZER_PRESETS.md",
+    "bytes": 1004,
+    "headings": [
+      "# Preset Equalizer"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\KNOWN_LIMITATIONS.md",
+    "bytes": 1243,
+    "headings": [
+      "# Giới hạn đã xác định"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\LISTENING_STATS_ARCHITECTURE.md",
+    "bytes": 1040,
+    "headings": [
+      "# Kiến trúc thống kê"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\PLAYBACK_CAPABILITY_MATRIX.md",
+    "bytes": 793,
+    "headings": [
+      "# Phạm vi theo nguồn phát"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\SLEEP_TIMER_ARCHITECTURE.md",
+    "bytes": 1370,
+    "headings": [
+      "# Kiến trúc hẹn giờ tắt nhạc"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\STATISTICS_CALCULATION.md",
+    "bytes": 1672,
+    "headings": [
+      "# Quy tắc tính thống kê"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\TASK_07_REPORT.md",
+    "bytes": 1874,
+    "headings": [
+      "# TASK 07 · Audio Effects, Visualizer, Sleep Timer và Listening Statistics",
+      "## Kết quả",
+      "## Cách mở"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\TEST_RESULTS.md",
+    "bytes": 3437,
+    "headings": [
+      "# Kết quả kiểm thử TASK 07"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\UI_SCREEN_SPEC.md",
+    "bytes": 1026,
+    "headings": [
+      "# Luồng giao diện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\USER_ACTION_REQUIRED.md",
+    "bytes": 868,
+    "headings": [
+      "# Thao tác demo"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07\\VISUALIZER_ARCHITECTURE.md",
+    "bytes": 1839,
+    "headings": [
+      "# Kiến trúc Visualizer"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\ANDROID_INTEGRATION_REVIEW.md",
+    "bytes": 1696,
+    "headings": [
+      "# Lựa chọn tích hợp Android"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\BACKGROUND_PLAYBACK_TEST.md",
+    "bytes": 1554,
+    "headings": [
+      "# Phát offline và phát nền trên Pixel_4"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\CHANGELOG.md",
+    "bytes": 591,
+    "headings": [
+      "# TASK 07A · 29/11/2026"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\DATABASE_MIGRATION.md",
+    "bytes": 834,
+    "headings": [
+      "# Room 2 → 3"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\DOWNLOAD_ENGINE_ARCHITECTURE.md",
+    "bytes": 1308,
+    "headings": [
+      "# Download Engine và vòng đời"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\DOWNLOAD_SOURCE_CAPABILITIES.md",
+    "bytes": 2198,
+    "headings": [
+      "# Quyền tải theo từng nguồn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\KNOWN_LIMITATIONS.md",
+    "bytes": 1444,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\MEDIASTORE_SCANNER.md",
+    "bytes": 1680,
+    "headings": [
+      "# Quét và lưu nhạc trên thiết bị"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\MP3_CONVERSION.md",
+    "bytes": 1024,
+    "headings": [
+      "# MP3 gốc và chuyển đổi"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\OFFLINE_PLAYBACK.md",
+    "bytes": 892,
+    "headings": [
+      "# Nghe offline"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\TASK_07A_REPORT.md",
+    "bytes": 1762,
+    "headings": [
+      "# TASK 07A · Tải MP3 và nghe offline"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\TEST_RESULTS.md",
+    "bytes": 3346,
+    "headings": [
+      "# Kết quả kiểm thử"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\UI_SCREEN_SPEC.md",
+    "bytes": 933,
+    "headings": [
+      "# Giao diện TASK 07A"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\USER_ACTION_REQUIRED.md",
+    "bytes": 844,
+    "headings": [
+      "# Cách chạy demo"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07A\\WINDOWS_TOOL_REVIEW.md",
+    "bytes": 1841,
+    "headings": [
+      "# Rà soát tool tải âm thanh Windows"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\ANDROID_NATIVE_COMPATIBILITY.md",
+    "bytes": 918,
+    "headings": [
+      "# Android native, ABI và build"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\CHANGELOG.md",
+    "bytes": 597,
+    "headings": [
+      "# TASK 07B · 29/11/2026"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\DOWNLOAD_CAPABILITY_MATRIX.md",
+    "bytes": 921,
+    "headings": [
+      "# Ma trận khả năng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\DOWNLOAD_SOURCE_REVIEW.md",
+    "bytes": 2324,
+    "headings": [
+      "# Danh mục nguồn được cấp quyền"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\KNOWN_LIMITATIONS.md",
+    "bytes": 1146,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\MP3_CONVERSION_ARCHITECTURE.md",
+    "bytes": 1709,
+    "headings": [
+      "# Kiến trúc chuyển mã trên Android"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\MP3_ENCODER_REVIEW.md",
+    "bytes": 1290,
+    "headings": [
+      "# So sánh MP3 encoder"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\ONLINE_DOWNLOAD_INTEGRATION.md",
+    "bytes": 1439,
+    "headings": [
+      "# Tích hợp nút tải ở Player"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\TASK_07B_REPORT.md",
+    "bytes": 1165,
+    "headings": [
+      "# TASK 07B · Chuyển đổi MP3 và hoàn thiện nút tải"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\TEST_RESULTS.md",
+    "bytes": 2516,
+    "headings": [
+      "# Kết quả kiểm thử"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\USER_ACTION_REQUIRED.md",
+    "bytes": 858,
+    "headings": [
+      "# Cách demo trên Pixel_4"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_07B\\WINDOWS_TOOL_REUSE.md",
+    "bytes": 1349,
+    "headings": [
+      "# Tái sử dụng tool Windows"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\CHANGELOG.md",
+    "bytes": 1597,
+    "headings": [
+      "# Thay đổi TASK 08"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\KNOWN_LIMITATIONS.md",
+    "bytes": 1917,
+    "headings": [
+      "# Giới hạn còn lại"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\PERSONALIZATION_SETTINGS.md",
+    "bytes": 1252,
+    "headings": [
+      "# Cài đặt cá nhân hóa"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\PERSONALIZED_HOME.md",
+    "bytes": 1449,
+    "headings": [
+      "# Home cá nhân hóa"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\PRIVACY_AND_DATA_HANDLING.md",
+    "bytes": 1676,
+    "headings": [
+      "# Dữ liệu và quyền riêng tư"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\RECOMMENDATION_ARCHITECTURE.md",
+    "bytes": 1541,
+    "headings": [
+      "# Kiến trúc đề xuất"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\RECOMMENDATION_SCORING.md",
+    "bytes": 1963,
+    "headings": [
+      "# Công thức xếp hạng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\SMART_PLAYLIST_IMPLEMENTATION.md",
+    "bytes": 1641,
+    "headings": [
+      "# Playlist thông minh"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\TASK_08_REPORT.md",
+    "bytes": 2910,
+    "headings": [
+      "# TASK 08 – Cá nhân hóa, Smart Playlist và NgheNhac Wrapped",
+      "## Kết quả",
+      "## Bằng chứng từ Emulator",
+      "## Giới hạn nghiệm thu"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\TEST_RESULTS.md",
+    "bytes": 3321,
+    "headings": [
+      "# Kết quả kiểm thử TASK 08",
+      "## Build và test tự động",
+      "## Smoke trên dữ liệu đang dùng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\UI_SCREEN_SPEC.md",
+    "bytes": 1557,
+    "headings": [
+      "# Màn hình và ảnh thực tế"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\USER_ACTION_REQUIRED.md",
+    "bytes": 1484,
+    "headings": [
+      "# Cách dùng và việc chủ dự án có thể làm"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\WRAPPED_ARCHITECTURE.md",
+    "bytes": 1641,
+    "headings": [
+      "# Kiến trúc Wrapped"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_08\\WRAPPED_STATISTICS.md",
+    "bytes": 1992,
+    "headings": [
+      "# Quy tắc thống kê và đối chiếu"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\ACCESSIBILITY_REVIEW.md",
+    "bytes": 1583,
+    "headings": [
+      "# Accessibility và responsive"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\ANDROID_COMPONENTS_INVENTORY.md",
+    "bytes": 2296,
+    "headings": [
+      "# Thành phần Android"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\ANIMATION_IMPLEMENTATION.md",
+    "bytes": 1082,
+    "headings": [
+      "# Motion"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\FINAL_DESIGN_SYSTEM.md",
+    "bytes": 1291,
+    "headings": [
+      "# Hệ giao diện cuối"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\KNOWN_LIMITATIONS.md",
+    "bytes": 2260,
+    "headings": [
+      "# Giới hạn còn lại"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\NAVIGATION_REVIEW.md",
+    "bytes": 1593,
+    "headings": [
+      "# Rà soát điều hướng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\PERFORMANCE_MEASUREMENTS.md",
+    "bytes": 1386,
+    "headings": [
+      "# Phép đo nhẹ trước/sau"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\PERFORMANCE_REVIEW.md",
+    "bytes": 1522,
+    "headings": [
+      "# Rà soát hiệu năng",
+      "## Thay đổi có cơ sở",
+      "## Kết luận"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\PRODUCT_CLEANUP.md",
+    "bytes": 1584,
+    "headings": [
+      "# Dọn luồng sản phẩm",
+      "## Đã thay đổi"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\SETTINGS_REVIEW.md",
+    "bytes": 1578,
+    "headings": [
+      "# Cài đặt và About",
+      "## Nhóm cuối"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\TASK_09_REPORT.md",
+    "bytes": 3120,
+    "headings": [
+      "# TASK 09 — Hoàn thiện giao diện và chất lượng sản phẩm",
+      "## Kết quả",
+      "## Kiểm chứng",
+      "## Hiệu năng và phạm vi"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\TEST_RESULTS.md",
+    "bytes": 4653,
+    "headings": [
+      "# Kết quả kiểm thử TASK09",
+      "## Build và tự động",
+      "## Smoke trên ứng dụng thật",
+      "## Điều chỉnh harness",
+      "## Phần chưa thử/giới hạn",
+      "## Kiểm tra cuối 30/11"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\UI_AUDIT_BEFORE.md",
+    "bytes": 4278,
+    "headings": [
+      "# UI audit trước chỉnh sửa — 29/11/2026",
+      "## Đối chiếu triển khai cuối"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\UI_POLISH_CHANGELOG.md",
+    "bytes": 1938,
+    "headings": [
+      "# Thay đổi giao diện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\USER_ACTION_REQUIRED.md",
+    "bytes": 1420,
+    "headings": [
+      "# Hướng dẫn nghiệm thu"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\ANDROID_ABI_COMPATIBILITY.md",
+    "bytes": 1289,
+    "headings": [
+      "# ABI và native packaging"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\APK_SIZE_AND_RUNTIME_COST.md",
+    "bytes": 1835,
+    "headings": [
+      "# Kích thước và chi phí runtime",
+      "## APK đo thực",
+      "## Bộ nhớ",
+      "## Chi phí và phạm vi"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\CHANGELOG.md",
+    "bytes": 1504,
+    "headings": [
+      "# Thay đổi TASK09A",
+      "## Thêm",
+      "## Sửa nhỏ cần thiết",
+      "## Giữ nguyên"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\CHAQUOPY_INTEGRATION.md",
+    "bytes": 2356,
+    "headings": [
+      "# Tích hợp Chaquopy",
+      "## Lỗi và kết quả",
+      "## License"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\DOWNLOAD_INTEGRATION.md",
+    "bytes": 2057,
+    "headings": [
+      "# Tích hợp download hiện có",
+      "## Kết quả CCC"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\KNOWN_LIMITATIONS.md",
+    "bytes": 2489,
+    "headings": [
+      "# Giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\PROVIDER_CAPABILITY_MATRIX.md",
+    "bytes": 2340,
+    "headings": [
+      "# Khả năng theo nguồn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\SOURCE_ADAPTER_IMPLEMENTATION.md",
+    "bytes": 2037,
+    "headings": [
+      "# Adapter và validation",
+      "## Phạm vi được duyệt",
+      "## Java kiểm lại"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\TASK_09A_REPORT.md",
+    "bytes": 2980,
+    "headings": [
+      "# TASK 09A — Embedded Python URL Resolver",
+      "## Kết quả nghiệm thu",
+      "## Giới hạn phân biệt"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\TEST_RESULTS.md",
+    "bytes": 4041,
+    "headings": [
+      "# Kiểm thử TASK09A",
+      "## Các LEVEL",
+      "## Build/test cuối",
+      "## Lỗi có mục tiêu",
+      "## Smoke và dữ liệu",
+      "## Các lần sửa/kiểm lại"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\URL_RESOLVER_ARCHITECTURE.md",
+    "bytes": 2286,
+    "headings": [
+      "# Kiến trúc URL Resolver",
+      "## Thứ tự và handoff",
+      "## Bất đồng bộ và hủy"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\USER_ACTION_REQUIRED.md",
+    "bytes": 2243,
+    "headings": [
+      "# Sử dụng bản thử",
+      "## Mở thử",
+      "## Build",
+      "## Nghiệm thu tiếp nếu có thiết bị"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\WINDOWS_TOOL_REUSE.md",
+    "bytes": 1792,
+    "headings": [
+      "# Tái sử dụng tool Windows"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\YTDLP_ANDROID_RUNTIME.md",
+    "bytes": 1889,
+    "headings": [
+      "# yt-dlp trong Android"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09B\\CHANGELOG.md",
+    "bytes": 909,
+    "headings": [
+      "# Thay đổi TASK 09B"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09B\\IMPLEMENTATION.md",
+    "bytes": 1933,
+    "headings": [
+      "# Triển khai",
+      "## Identity và xác nhận",
+      "## Source và file"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09B\\KNOWN_LIMITATIONS.md",
+    "bytes": 1546,
+    "headings": [
+      "# Giới hạn và blocker"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09B\\SOURCE_AUTHORIZATION.md",
+    "bytes": 1636,
+    "headings": [
+      "# Nguồn tương ứng và quyền tải",
+      "## Nội dung duy nhất kiểm chứng",
+      "## Ràng buộc"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09B\\TASK_09B_REPORT.md",
+    "bytes": 2780,
+    "headings": [
+      "# TASK 09B — YouTube URL → MP3",
+      "## Phép thử thực tế",
+      "## Phạm vi nghiệm thu"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09B\\TEST_RESULTS.md",
+    "bytes": 2630,
+    "headings": [
+      "# Kiểm thử",
+      "## Kết quả cuối",
+      "## Các vấn đề đã gặp và xử lý",
+      "## Chưa thử"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09B\\USER_ACTION_REQUIRED.md",
+    "bytes": 1223,
+    "headings": [
+      "# Hướng dẫn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09C\\ARCHITECTURE.md",
+    "bytes": 2650,
+    "headings": [
+      "# Kiến trúc TASK 09C",
+      "## Ràng buộc"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09C\\CHANGELOG.md",
+    "bytes": 1685,
+    "headings": [
+      "# Thay đổi TASK 09C"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09C\\DEPENDENCY_REVIEW.md",
+    "bytes": 1931,
+    "headings": [
+      "# Dependency/runtime review"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09C\\KNOWN_LIMITATIONS.md",
+    "bytes": 1709,
+    "headings": [
+      "# Giới hạn đã biết"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09C\\SOURCE_AUTHORIZATION.md",
+    "bytes": 1499,
+    "headings": [
+      "# Nguồn thử và phạm vi quyền"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09C\\TASK_09C_REPORT.md",
+    "bytes": 4648,
+    "headings": [
+      "# TASK 09C – YouTube yt-dlp Android integration",
+      "## Kết luận",
+      "## Input và output thực tế",
+      "## Triển khai",
+      "## Kiểm chứng",
+      "## Trạng thái bàn giao"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09C\\TEST_RESULTS.md",
+    "bytes": 3754,
+    "headings": [
+      "# Kết quả kiểm thử TASK 09C",
+      "## Ca nghiệm thu thật: PASS",
+      "## Build và unit",
+      "## Chẩn đoán trước lượt nghiệm thu",
+      "## Giới hạn kiểm thử"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09C\\USER_ACTION_REQUIRED.md",
+    "bytes": 1884,
+    "headings": [
+      "# Sử dụng và tái tạo",
+      "## Build lại đúng chế độ",
+      "## Lặp lại instrumentation"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09D\\CHANGELOG.md",
+    "bytes": 1825,
+    "headings": [
+      "# Thay đổi TASK 09D",
+      "## Thêm",
+      "## Mở rộng",
+      "## Giữ nguyên"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09D\\DOWNLOAD_INTEGRATION.md",
+    "bytes": 2605,
+    "headings": [
+      "# Tích hợp Download Manager",
+      "## Handoff và chống trùng",
+      "## Trạng thái thực"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09D\\KNOWN_LIMITATIONS.md",
+    "bytes": 2222,
+    "headings": [
+      "# Giới hạn TASK 09D"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09D\\SOUNDCLOUD_RESOLVER.md",
+    "bytes": 3475,
+    "headings": [
+      "# SoundCloud Resolver",
+      "## Đầu vào và identity",
+      "## Extractor",
+      "## Nguồn và quyền đã kiểm tra"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09D\\TASK_09D_REPORT.md",
+    "bytes": 4505,
+    "headings": [
+      "# TASK 09D – SoundCloud URL to MP3",
+      "## Kết quả",
+      "## Đã triển khai",
+      "## Kiểm thử/hồi quy",
+      "## Bàn giao"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09D\\TEST_RESULTS.md",
+    "bytes": 3686,
+    "headings": [
+      "# Kết quả kiểm thử TASK 09D",
+      "## Live Android",
+      "## Số lượng",
+      "## Dữ liệu",
+      "## Minh chứng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09D\\USER_ACTION_REQUIRED.md",
+    "bytes": 2484,
+    "headings": [
+      "# Điều kiện tiếp tục và cách tái tạo",
+      "## Blocker cần giải quyết",
+      "## Debug build",
+      "## Thử trên giao diện"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\CHANGELOG.md",
+    "bytes": 1951,
+    "headings": [
+      "# Thay đổi TASK09E",
+      "## Hệ thống tải",
+      "## Build và UI",
+      "## Kiểm chứng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\DOWNLOAD_RECOVERY.md",
+    "bytes": 3061,
+    "headings": [
+      "# Retry và phục hồi",
+      "## Locator và input bền vững",
+      "## State và hủy",
+      "## Lỗi và dọn dẹp",
+      "## Kiểm chứng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\DOWNLOAD_SYSTEM_REVIEW.md",
+    "bytes": 2557,
+    "headings": [
+      "# Hệ thống tải cuối TASK 09E",
+      "## Cơ chế thống nhất",
+      "## Chống trùng",
+      "## Giới hạn phạm vi"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\FINAL_BUILD_CONFIGURATION.md",
+    "bytes": 2493,
+    "headings": [
+      "# Cấu hình build cuối",
+      "## Demo mặc định",
+      "# Hoặc build và cài vào emulator:",
+      "## Dự phòng không Python",
+      "# Hoặc:",
+      "## Version",
+      "## Kích thước và RAM"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\KNOWN_LIMITATIONS.md",
+    "bytes": 2281,
+    "headings": [
+      "# Giới hạn còn lại"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\METADATA_AND_ARTWORK.md",
+    "bytes": 2087,
+    "headings": [
+      "# Metadata, ảnh bìa và tên file",
+      "## Phép thử metadata"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\SOUNDCLOUD_FINAL_REVIEW.md",
+    "bytes": 3103,
+    "headings": [
+      "# SoundCloud – đối chiếu cuối TASK 09E",
+      "## Khác biệt với Windows",
+      "## Kiểm chứng TASK09E",
+      "## Phương thức chính thức",
+      "## Kết luận"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\TASK_09E_REPORT.md",
+    "bytes": 5952,
+    "headings": [
+      "# TASK 09E – Final Download System Integration",
+      "## Kết quả bàn giao",
+      "## Output thật",
+      "## Thay đổi chính",
+      "## Build, RAM và kiểm thử",
+      "## Dữ liệu",
+      "## Sự cố đã xử lý và giới hạn"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\TEST_RESULTS.md",
+    "bytes": 5243,
+    "headings": [
+      "# Kết quả kiểm thử TASK09E",
+      "## Live YouTube – hai input mới",
+      "## SoundCloud – BLOCKED",
+      "## Bộ instrumentation cuối",
+      "## Build/unit/lint",
+      "## Lượt chưa đạt đã giữ",
+      "## Bảo toàn và cleanup"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09E\\USER_ACTION_REQUIRED.md",
+    "bytes": 1749,
+    "headings": [
+      "# Bàn giao và điều kiện sử dụng"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09B\\logs\\README.md",
+    "bytes": 805,
+    "headings": [
+      "# Log đã lọc"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09B\\screenshots\\README.md",
+    "bytes": 472,
+    "headings": [
+      "# Ảnh Emulator thực"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\logs\\README.md",
+    "bytes": 1202,
+    "headings": [
+      "# Log thực và cách đọc"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09A\\screenshots\\README.md",
+    "bytes": 569,
+    "headings": [
+      "# Sáu ảnh Emulator thực"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\logs\\README.md",
+    "bytes": 996,
+    "headings": [
+      "# Đọc log"
+    ]
+  },
+  {
+    "path": "docs\\reports\\TASK_09\\screenshots\\README.md",
+    "bytes": 489,
+    "headings": [
+      "# Ảnh Emulator thực"
+    ]
+  }
+]

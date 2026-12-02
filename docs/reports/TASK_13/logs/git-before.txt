@@ -1,0 +1,56 @@
+ M app/src/androidTest/java/com/example/nghenhac/data/download/Task09ERecoveryTest.java
+ M app/src/debug/java/com/example/nghenhac/playback/soundcloud/SoundCloudPlayerActivity.java
+ M app/src/main/assets/youtube-player.html
+ M app/src/main/java/com/example/nghenhac/MainActivity.java
+ M app/src/main/java/com/example/nghenhac/data/download/DownloadDao.java
+ M app/src/main/java/com/example/nghenhac/data/download/DownloadFileStore.java
+ M app/src/main/java/com/example/nghenhac/data/download/DownloadRepository.java
+ M app/src/main/java/com/example/nghenhac/data/repository/PersonalLibrary.java
+ M app/src/main/java/com/example/nghenhac/playback/nativeaudio/AudioPlaybackService.java
+ M app/src/main/java/com/example/nghenhac/playback/nativeaudio/NativePlayback.java
+ M app/src/main/java/com/example/nghenhac/playback/nativeaudio/PlaybackSnapshot.java
+ M app/src/main/java/com/example/nghenhac/playback/nativeaudio/PlaybackState.java
+ M app/src/main/java/com/example/nghenhac/playback/nativeaudio/QueueEdit.java
+ M app/src/main/java/com/example/nghenhac/playback/soundcloud/SoundCloudDiscoveryActivity.java
+ M app/src/main/java/com/example/nghenhac/playback/youtube/YouTubePlayerActivity.java
+ M app/src/main/java/com/example/nghenhac/ui/Ui.java
+ M app/src/main/java/com/example/nghenhac/ui/download/OfflineMusicActivity.java
+ M app/src/main/java/com/example/nghenhac/ui/personal/PersonalizationActivity.java
+ M app/src/test/java/com/example/nghenhac/playback/nativeaudio/ListeningTrackerTest.java
+ D docs/reports/TASK_04B.zip
+ D docs/reports/TASK_04C.zip
+ D docs/reports/TASK_04D.zip
+ D docs/reports/TASK_04E.zip
+ D docs/reports/TASK_04F.zip
+ D docs/reports/TASK_04G.zip
+ D docs/reports/TASK_04H.zip
+ D docs/reports/TASK_04H_1.zip
+ D docs/reports/TASK_05A_UI_REDESIGN.zip
+ D docs/reports/TASK_05B.zip
+ D docs/reports/TASK_05C.zip
+ D docs/reports/TASK_06.zip
+ D docs/reports/TASK_07.zip
+ D docs/reports/TASK_07A.zip
+ D docs/reports/TASK_07B.zip
+ D docs/reports/TASK_08.zip
+ D docs/reports/TASK_09.zip
+ M tools/build-debug.ps1
+?? app/src/androidTest/java/com/example/nghenhac/Task12AActionsTest.java
+?? app/src/androidTest/java/com/example/nghenhac/Task12AFlowTest.java
+?? app/src/androidTest/java/com/example/nghenhac/Task12AOnlineSearchTest.java
+?? app/src/androidTest/java/com/example/nghenhac/Task12ARecoveryTest.java
+?? app/src/androidTest/java/com/example/nghenhac/playback/nativeaudio/Task10FeaturesTest.java
+?? app/src/androidTest/java/com/example/nghenhac/playback/nativeaudio/Task10NativeTest.java
+?? app/src/androidTest/java/com/example/nghenhac/playback/nativeaudio/Task10OfflineOnlineTest.java
+?? app/src/androidTest/java/com/example/nghenhac/playback/nativeaudio/Task10OnlineTest.java
+?? app/src/androidTest/java/com/example/nghenhac/playback/nativeaudio/Task10RestorationTest.java
+?? app/src/androidTest/java/com/example/nghenhac/playback/nativeaudio/Task10SnapshotTest.java
+?? app/src/androidTest/java/com/example/nghenhac/playback/nativeaudio/Task12OfflineOwnershipTest.java
+?? app/src/main/java/com/example/nghenhac/playback/nativeaudio/OnlinePlaybackState.java
+?? app/src/main/java/com/example/nghenhac/playback/nativeaudio/PlaybackOwnership.java
+?? app/src/test/java/com/example/nghenhac/playback/nativeaudio/PlaybackOwnershipTest.java
+?? docs/reports/TASK_10/
+?? docs/reports/TASK_11/
+?? docs/reports/TASK_12/
+?? docs/reports/TASK_12A/
+?? docs/reports/TASK_13/

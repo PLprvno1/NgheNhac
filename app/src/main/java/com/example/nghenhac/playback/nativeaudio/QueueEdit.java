@@ -104,7 +104,7 @@ final class QueueEdit {
         int currentIndex = order.indexOf(current.mediaId);
         int from = order.indexOf(id);
         int target = order.indexOf(anchor);
-        if (from <= currentIndex || target <= currentIndex) return false;
+        if (from < 0 || target < 0 || from <= currentIndex || target <= currentIndex) return false;
         order.remove(from);
         int to = order.indexOf(anchor) + (after ? 1 : 0);
         if (player.getShuffleModeEnabled()) {

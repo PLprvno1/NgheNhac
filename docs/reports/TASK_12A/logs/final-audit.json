@@ -1,0 +1,7 @@
+{
+  "required_reports": 7,
+  "utf8_readable": true,
+  "exact_configured_secret_scan": "PASS",
+  "signed_url_pattern_scan": "PASS",
+  "matrix_ids": 20
+}

@@ -1,0 +1,28 @@
+{
+  "overall_acceptance": "PARTIAL",
+  "required_reports": 11,
+  "screenshots": 14,
+  "matrix_status_counts": {
+    "PARTIAL": 10,
+    "PASS": 24,
+    "NOT_TESTED": 1
+  },
+  "secret_scan": "PASS exact configured key values + signed-locator patterns",
+  "room_integrity": "ok",
+  "all_original_primary_keys_preserved": true,
+  "snapshot_baseline_restored": true,
+  "unit_per_profile": 66,
+  "instrumentation_final_runs": {
+    "native-features-final": 5,
+    "online-regression-final": 4,
+    "restore-prepare": 1,
+    "restore-verify": 1,
+    "offline-online": 1,
+    "standard-tests": 4,
+    "online-clock-alternate": 1
+  },
+  "youtube_initial_clock_failure_retained": true,
+  "installed_profile": "demo",
+  "installed_apk_sha256": "bc58e3c33c262f864912f57a8d1a08026b7813a612d3821afb33dd49fef2f362",
+  "no_release_zip_commit_push": true
+}

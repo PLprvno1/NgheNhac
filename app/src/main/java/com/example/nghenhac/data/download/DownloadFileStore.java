@@ -115,7 +115,7 @@ final class DownloadFileStore {
     }
 
     boolean published(DownloadTask task) {
-        if (task.localUri == null) return false;
+        if (task.localUri == null || task.bytes <= 0) return false;
         Uri uri = Uri.parse(task.localUri);
         try {
             if (Build.VERSION.SDK_INT >= 29 && MediaStore.AUTHORITY.equals(uri.getAuthority())) {
@@ -125,8 +125,19 @@ final class DownloadFileStore {
                 }
             }
             try (var file = context.getContentResolver().openAssetFileDescriptor(uri, "r")) {
-                return file != null && (file.getLength() < 0 || file.getLength() == task.bytes);
+                if (file == null || file.getLength() >= 0 && file.getLength() != task.bytes) return false;
             }
+            // Size and an open descriptor alone do not prove that the output is still audio.
+            var extractor = new MediaExtractor();
+            try {
+                extractor.setDataSource(context, uri, null);
+                for (int i = 0; i < extractor.getTrackCount(); i++) {
+                    if (!MIME.equals(extractor.getTrackFormat(i).getString(MediaFormat.KEY_MIME))) continue;
+                    extractor.selectTrack(i);
+                    return extractor.getSampleTime() >= 0;
+                }
+                return false;
+            } finally { extractor.release(); }
         } catch (IOException | RuntimeException failure) { return false; }
     }
 

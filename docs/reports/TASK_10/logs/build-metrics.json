@@ -1,0 +1,12 @@
+{
+  "demo": {
+    "apk_bytes": 54750547,
+    "MiB": 52.21,
+    "python_entries": 52
+  },
+  "standard": {
+    "apk_bytes": 12619058,
+    "MiB": 12.03,
+    "python_entries": 0
+  }
+}

@@ -1,0 +1,174 @@
+--------- beginning of main
+12-01 21:32:01.586 16140 16140 I NativePlayback: playing=true
+12-01 21:32:05.069 16140 16140 I NativePlayback: playing=false
+12-01 21:32:28.055 16348 16348 I NativePlayback: snapshot restored items=1 skipped=0
+12-01 21:32:31.895 16348 16348 I NativePlayback: playing=true
+12-01 21:32:46.304 16348 16348 I NativePlayback: playing=false
+12-01 21:33:32.169 16591 16591 I NativePlayback: snapshot restored items=1 skipped=0
+12-01 21:33:36.165 16591 16591 I NativePlayback: playing=true
+12-01 21:33:46.733 16591 16591 I NativePlayback: playing=false
+12-01 21:33:46.890 16591 16591 I NativePlayback: playing=true
+12-01 21:33:50.687 16591 16591 I NativePlayback: playing=false
+12-01 21:34:20.008 16812 16812 I NativePlayback: snapshot restored items=3 skipped=0
+12-01 21:34:23.909 16812 16812 I NativePlayback: playing=true
+12-01 21:34:35.633 16812 16812 I NativePlayback: playing=false
+12-01 21:34:35.934 16812 16812 I NativePlayback: playing=true
+12-01 21:34:39.507 16812 16812 I NativePlayback: playing=false
+12-01 21:34:50.966 16812 16825 I Task12A : SEARCH source=0 count=4 loading=false status=10 kết quả · YouTube
+12-01 21:34:57.701 16812 16825 I Task12A : SEARCH_OPEN source=0 activeSource=YOUTUBE
+12-01 21:35:24.667 17169 17169 I NativePlayback: snapshot restored items=3 skipped=0
+12-01 21:35:28.520 17169 17169 I NativePlayback: playing=true
+12-01 21:35:39.202 17169 17169 I NativePlayback: playing=false
+12-01 21:35:39.347 17169 17169 I NativePlayback: playing=true
+12-01 21:35:43.391 17169 17169 I NativePlayback: playing=false
+12-01 21:35:43.519 17169 17169 I NativePlayback: playing=true
+12-01 21:35:49.495 17169 17169 I NativePlayback: playing=false
+12-01 21:36:04.259 17169 17169 I NativePlayback: playing=true
+12-01 21:36:06.160 17169 17169 I NativePlayback: playing=false
+12-01 21:36:06.585 17169 17169 I NativePlayback: playing=true
+12-01 21:36:12.092 17169 17169 I NativePlayback: playing=false
+12-01 21:36:14.159 17169 17169 I NativePlayback: playing=true
+12-01 21:36:16.209 17169 17169 I NativePlayback: playing=false
+12-01 21:36:18.924 17169 17193 I Task12A : SETTINGS action=2131296804 opened=PersonalizationActivity
+12-01 21:36:20.804 17169 17193 I Task12A : SETTINGS action=2131297114 opened=WrappedActivity
+12-01 21:36:22.709 17169 17193 I Task12A : SETTINGS action=2131296479 opened=DownloadManagerActivity
+12-01 21:36:24.519 17169 17193 I Task12A : SETTINGS action=2131296512 opened=EqualizerActivity
+12-01 21:36:26.350 17169 17193 I Task12A : SETTINGS action=2131297106 opened=VisualizerActivity
+12-01 21:36:28.574 17169 17193 I Task12A : SETTINGS action=2131296270 opened=AboutActivity
+12-01 21:36:38.961 17169 17193 I Task12A : SEARCH source=0 count=4 loading=false status=10 kết quả · YouTube
+12-01 21:36:44.707 17169 17193 I Task12A : SEARCH_OPEN source=0 activeSource=YOUTUBE
+12-01 21:37:40.519 17724 17724 I NativePlayback: snapshot restored items=1 skipped=0
+12-01 21:37:44.391 17724 17724 I NativePlayback: playing=true
+12-01 21:37:55.127 17724 17724 I NativePlayback: playing=false
+12-01 21:37:55.280 17724 17724 I NativePlayback: playing=true
+12-01 21:37:59.308 17724 17724 I NativePlayback: playing=false
+12-01 21:37:59.428 17724 17724 I NativePlayback: playing=true
+12-01 21:38:05.028 17724 17724 I NativePlayback: playing=false
+12-01 21:38:30.658 17724 17724 I NativePlayback: playing=true
+12-01 21:38:33.245 17724 17724 I NativePlayback: playing=false
+12-01 21:38:33.789 17724 17724 I NativePlayback: playing=true
+12-01 21:38:41.042 17724 17724 I NativePlayback: playing=false
+12-01 21:38:43.541 17724 17724 I NativePlayback: playing=true
+12-01 21:38:46.068 17724 17724 I NativePlayback: playing=false
+12-01 21:38:50.593 17724 17737 I Task12A : SETTINGS action=2131296804 opened=PersonalizationActivity
+12-01 21:38:53.495 17724 17737 I Task12A : SETTINGS action=2131297114 opened=WrappedActivity
+12-01 21:38:57.129 17724 17737 I Task12A : SETTINGS action=2131296607 opened=OfflineMusicActivity
+12-01 21:39:00.364 17724 17737 I Task12A : SETTINGS action=2131296479 opened=DownloadManagerActivity
+12-01 21:39:03.511 17724 17737 I Task12A : SETTINGS action=2131296512 opened=EqualizerActivity
+12-01 21:39:06.629 17724 17737 I Task12A : SETTINGS action=2131297106 opened=VisualizerActivity
+12-01 21:39:09.474 17724 17737 I Task12A : SETTINGS action=2131296270 opened=AboutActivity
+12-01 21:39:34.156 17724 17737 I Task12A : SEARCH source=1 count=11 loading=false status=11 kết quả trực tuyến · SoundCloud
+12-01 21:39:43.833 17724 17737 I Task12A : SEARCH_OPEN source=1 activeSource=SOUNDCLOUD
+12-01 21:39:55.184 17724 17737 I Task12A : SEARCH source=0 count=10 loading=false status=10 kết quả · YouTube
+12-01 21:40:02.909 17724 17737 I Task12A : SEARCH_OPEN source=0 activeSource=YOUTUBE
+12-01 21:40:36.376 18389 18389 I NativePlayback: snapshot restored items=1 skipped=0
+12-01 21:40:41.731 18389 18389 I NativePlayback: playing=true
+12-01 21:40:58.687 18389 18389 I NativePlayback: playing=false
+12-01 21:40:58.923 18389 18389 I NativePlayback: playing=true
+12-01 21:41:04.841 18389 18389 I NativePlayback: playing=false
+12-01 21:41:05.002 18389 18389 I NativePlayback: playing=true
+12-01 21:41:15.204 18389 18389 I NativePlayback: playing=false
+12-01 21:41:38.137 18389 18389 I NativePlayback: playing=true
+12-01 21:41:41.237 18389 18389 I NativePlayback: playing=false
+12-01 21:41:41.992 18389 18389 I NativePlayback: playing=true
+12-01 21:41:48.580 18389 18389 I NativePlayback: playing=false
+12-01 21:41:51.370 18389 18389 I NativePlayback: playing=true
+12-01 21:41:53.760 18389 18389 I NativePlayback: playing=false
+12-01 21:42:04.842 18389 18389 I NativePlayback: playing=true
+12-01 21:42:05.666 18389 18389 I NativePlayback: playing=false
+12-01 21:42:06.357 18389 18389 I NativePlayback: playing=true
+12-01 21:42:08.380 18389 18389 I NativePlayback: playing=false
+12-01 21:42:08.572 18389 18389 I NativePlayback: playing=true
+12-01 21:42:09.284 18389 18389 I NativePlayback: playing=false
+12-01 21:42:09.419 18389 18389 I NativePlayback: playing=true
+12-01 21:42:10.981 18389 18389 I NativePlayback: playing=false
+12-01 21:42:11.060 18389 18389 I NativePlayback: playing=true
+12-01 21:42:11.108 18389 18389 I NativePlayback: playing=false
+12-01 21:42:11.221 18389 18389 I NativePlayback: playing=true
+12-01 21:42:14.351 18389 18389 I NativePlayback: playing=false
+12-01 21:42:19.909 18389 18402 I Task12A : SETTINGS action=2131296804 opened=PersonalizationActivity
+12-01 21:42:22.657 18389 18402 I Task12A : SETTINGS action=2131297114 opened=WrappedActivity
+12-01 21:42:25.552 18389 18402 I Task12A : SETTINGS action=2131296607 opened=OfflineMusicActivity
+12-01 21:42:27.988 18389 18402 I Task12A : SETTINGS action=2131296479 opened=DownloadManagerActivity
+12-01 21:42:31.052 18389 18402 I Task12A : SETTINGS action=2131296512 opened=EqualizerActivity
+12-01 21:42:34.159 18389 18402 I Task12A : SETTINGS action=2131297106 opened=VisualizerActivity
+12-01 21:42:36.858 18389 18402 I Task12A : SETTINGS action=2131296270 opened=AboutActivity
+12-01 21:43:14.792 18819 18819 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:43:15.398 18819 18837 I Task12A : SETTINGS action=2131296804 opened=PersonalizationActivity
+12-01 21:43:18.198 18819 18819 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:43:19.171 18819 18837 I Task12A : SETTINGS action=2131297114 opened=WrappedActivity
+12-01 21:43:22.318 18819 18819 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:43:23.698 18819 18837 I Task12A : SETTINGS action=2131296607 opened=OfflineMusicActivity
+12-01 21:43:27.147 18819 18837 I Task12A : SETTINGS action=2131296479 opened=DownloadManagerActivity
+12-01 21:43:31.732 18819 18819 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:43:32.769 18819 18837 I Task12A : SETTINGS action=2131296512 opened=EqualizerActivity
+12-01 21:43:35.599 18819 18819 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:43:36.686 18819 18837 I Task12A : SETTINGS action=2131297106 opened=VisualizerActivity
+12-01 21:43:39.840 18819 18837 I Task12A : SETTINGS action=2131296270 opened=AboutActivity
+12-01 21:43:50.237 18819 18819 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:43:56.353 18819 18819 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:44:01.299 18819 18819 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:44:32.075 19169 19169 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:44:36.596 19169 19169 I NativePlayback: playing=true
+12-01 21:44:52.483 19169 19169 I NativePlayback: playing=false
+12-01 21:44:52.690 19169 19169 I NativePlayback: playing=true
+12-01 21:44:58.598 19169 19169 I NativePlayback: playing=false
+12-01 21:44:58.746 19169 19169 I NativePlayback: playing=true
+12-01 21:45:07.152 19169 19169 I NativePlayback: playing=false
+12-01 21:45:27.407 19169 19169 I NativePlayback: playing=true
+12-01 21:45:30.479 19169 19169 I NativePlayback: playing=false
+12-01 21:45:31.082 19169 19169 I NativePlayback: playing=true
+12-01 21:45:37.519 19169 19169 I NativePlayback: playing=false
+12-01 21:45:40.229 19169 19169 I NativePlayback: playing=true
+12-01 21:45:43.633 19169 19169 I NativePlayback: playing=false
+12-01 21:45:55.748 19169 19169 I NativePlayback: playing=true
+12-01 21:45:56.637 19169 19169 I NativePlayback: playing=false
+12-01 21:45:57.373 19169 19169 I NativePlayback: playing=true
+12-01 21:46:00.151 19169 19169 I NativePlayback: playing=false
+12-01 21:46:00.349 19169 19169 I NativePlayback: playing=true
+12-01 21:46:00.965 19169 19169 I NativePlayback: playing=false
+12-01 21:46:01.122 19169 19169 I NativePlayback: playing=true
+12-01 21:46:02.628 19169 19169 I NativePlayback: playing=false
+12-01 21:46:02.733 19169 19169 I NativePlayback: playing=true
+12-01 21:46:06.393 19169 19169 I NativePlayback: playing=false
+12-01 21:46:11.634 19169 19182 I Task12A : SETTINGS action=2131296804 opened=PersonalizationActivity
+12-01 21:46:14.969 19169 19182 I Task12A : SETTINGS action=2131297114 opened=WrappedActivity
+12-01 21:46:18.352 19169 19182 I Task12A : SETTINGS action=2131296607 opened=OfflineMusicActivity
+12-01 21:46:21.389 19169 19182 I Task12A : SETTINGS action=2131296479 opened=DownloadManagerActivity
+12-01 21:46:24.422 19169 19182 I Task12A : SETTINGS action=2131296512 opened=EqualizerActivity
+12-01 21:46:27.522 19169 19182 I Task12A : SETTINGS action=2131297106 opened=VisualizerActivity
+12-01 21:46:30.856 19169 19182 I Task12A : SETTINGS action=2131296270 opened=AboutActivity
+12-01 21:46:59.713 19169 19182 I Task12A : SEARCH_RECOVERY offlineError=true retryResults=10
+12-01 21:47:06.759 19169 19182 I Task12A : SEARCH source=1 count=11 loading=false status=11 kết quả trực tuyến · SoundCloud
+12-01 21:47:13.426 19169 19182 I Task12A : SEARCH_OPEN source=1 activeSource=SOUNDCLOUD
+12-01 21:47:21.305 19169 19182 I Task12A : SEARCH source=0 count=10 loading=false status=10 kết quả · YouTube
+12-01 21:47:26.976 19169 19182 I Task12A : SEARCH_OPEN source=0 activeSource=YOUTUBE
+12-01 21:47:33.028 19856 19856 I NativePlayback: snapshot restored items=2 skipped=0
+12-01 21:47:34.417 19856 19856 I NativePlayback: playing=true
+12-01 21:47:34.680 19856 19856 I NativePlayback: playing=false
+12-01 21:47:34.899 19856 19856 I NativePlayback: playing=true
+12-01 21:47:39.398 19856 19856 I NativePlayback: playing=false
+12-01 21:47:39.804 19856 19856 I NativePlayback: playing=true
+12-01 21:47:44.106 19856 19856 I NativePlayback: playing=false
+12-01 21:47:44.130 19856 19869 I Task10  : NATIVE queueDuplicates=true edits=true shuffle=true repeat=true seek=true speed=true systemMediaCommands=true background=1034->2154 screenOff=2540->3489
+12-01 21:47:48.022 19856 19869 I Task10  : RECREATE nativeIdentityPreserved=true noAutoplay=true
+12-01 21:47:50.218 19856 19856 I NativePlayback: playing=true
+12-01 21:47:50.334 19856 19856 I NativePlayback: playing=false
+12-01 21:47:50.759 19856 19856 I NativePlayback: playing=true
+12-01 21:47:50.845 19856 19869 I Task10  : SOURCE_COORD controlled allSixDirections=true parkedQueue=true staleOwnerRejected=true noAutomaticNativeResume=true explicitNativeSwitch=true
+12-01 21:47:53.194 19856 19856 I NativePlayback: playing=false
+12-01 21:47:54.920 19856 19856 I NativePlayback: playing=true
+12-01 21:47:55.315 19856 19856 I NativePlayback: playing=false
+12-01 21:48:02.284 19856 19869 I Task10  : YOUTUBE_ENGINE "{\"state\":1,\"time\":1.3262890915527343,\"duration\":162.961,\"loadedFraction\":0.12121345598026521}"
+12-01 21:48:02.996 19856 19869 I Task10  : YOUTUBE_TAP actualPlaying=true foregroundVisible=true contentTimeSeconds=1.0751420820159914
+12-01 21:48:15.816 19856 19869 I Task10  : LIVE_SOURCE YT_ready=true SC_progress=true YT_to_SC_to_YT=true nativeQueuePreserved=true staleDocumentRejected=true noNativeAutoplay=true YouTubePlaybackStatusSeeYOUTUBE_TAP
+12-01 21:48:18.196 19856 19869 W NativePlayback: Ignored invalid local snapshot
+12-01 21:48:18.257 19856 19869 I Task10  : SNAPSHOT controlled corrupt=true missing=true duplicateTrackEntries=true sensitiveArtworkRejected=true isolatedPreferences=true
+12-01 21:49:03.559 19856 19869 I Task10  : FEATURE_SMOKE themeLightDarkSystem=true lyricsOffsetIsolated=true effectsStatisticsRecommendationsWrappedDownloadsScreens=true UIOnlyNoPhysicalClaims=true
+12-01 21:49:05.173 19856 19856 I NativePlayback: playing=true
+12-01 21:49:05.258 19856 19856 I NativePlayback: playing=false
+12-01 21:49:05.819 19856 19856 I NativePlayback: playing=true
+12-01 21:49:05.851 19856 19856 I NativePlayback: playing=false
+12-01 21:49:06.318 19856 19856 I NativePlayback: playing=true
+12-01 21:49:08.590 19856 19856 I NativePlayback: playing=false
+12-01 21:49:08.618 19856 19869 I Task10  : FOCUS transient=true manualPauseDoesNotAutoresume=true permanentLoss=true sleepTimer=true equalizerStatus=READY visualizerFrames=38 physicalHeadset=NOT_TESTED

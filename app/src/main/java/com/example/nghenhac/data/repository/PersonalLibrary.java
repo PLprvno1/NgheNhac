@@ -98,6 +98,7 @@ public final class PersonalLibrary {
     }
 
     private static String description(String value) {
+        if (value == null) return null;
         String detail = value.trim();
         if (detail.length() > 500) throw new IllegalArgumentException("Playlist description");
         return detail.isEmpty() ? null : detail;

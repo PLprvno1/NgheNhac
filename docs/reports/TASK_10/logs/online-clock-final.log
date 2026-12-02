@@ -1,0 +1,21 @@
+
+com.example.nghenhac.playback.nativeaudio.Task10OnlineTest:
+Error in liveForegroundPlayersParkNativeAndOldDocumentsAreRejected(com.example.nghenhac.playback.nativeaudio.Task10OnlineTest):
+java.lang.AssertionError: Visible YouTube engine must advance content time
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.nghenhac.playback.nativeaudio.Task10OnlineTest.liveForegroundPlayersParkNativeAndOldDocumentsAreRejected(Task10OnlineTest.java:57)
+
+
+Time: 31.524
+There was 1 failure:
+1) liveForegroundPlayersParkNativeAndOldDocumentsAreRejected(com.example.nghenhac.playback.nativeaudio.Task10OnlineTest)
+java.lang.AssertionError: Visible YouTube engine must advance content time
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.nghenhac.playback.nativeaudio.Task10OnlineTest.liveForegroundPlayersParkNativeAndOldDocumentsAreRejected(Task10OnlineTest.java:57)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

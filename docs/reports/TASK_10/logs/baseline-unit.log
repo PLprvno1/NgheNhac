@@ -1,0 +1,93 @@
+
+F:\NgheNhac>if "Windows_NT" == "Windows_NT" setlocal
+
+F:\NgheNhac>set DIRNAME=F:\NgheNhac\ 
+
+F:\NgheNhac>if "F:\NgheNhac\" == "" set DIRNAME=. 
+
+F:\NgheNhac>set APP_BASE_NAME=gradlew 
+
+F:\NgheNhac>set APP_HOME=F:\NgheNhac\ 
+
+F:\NgheNhac>for %i in ("F:\NgheNhac\") do set APP_HOME=%~fi 
+
+F:\NgheNhac>set APP_HOME=F:\NgheNhac\ 
+
+F:\NgheNhac>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+F:\NgheNhac>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+F:\NgheNhac>set JAVA_HOME=C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2 
+
+F:\NgheNhac>set JAVA_EXE=C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe 
+
+F:\NgheNhac>if exist "C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe" goto execute 
+
+F:\NgheNhac>set CLASSPATH= 
+
+F:\NgheNhac>"C:\Users\holon\AppData\Local\NgheNhacBuild\jdk-17\jdk-17.0.21.1+2/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "F:\NgheNhac\\gradle\wrapper\gradle-wrapper.jar" --offline :app:testDebugUnitTest --console=plain 
+Starting a Gradle Daemon, 8 busy Daemons could not be reused, use --status for details
+Calculating task graph as no cached configuration is available for tasks: :app:testDebugUnitTest
+> Task :pythonresolver:preBuild UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :pythonresolver:preDebugBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :pythonresolver:generateDebugResources UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :pythonresolver:writeDebugAarMetadata UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :pythonresolver:processDebugNavigationResources UP-TO-DATE
+> Task :pythonresolver:javaPreCompileDebug UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :pythonresolver:extractDeepLinksDebug UP-TO-DATE
+> Task :pythonresolver:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :pythonresolver:processDebugManifest UP-TO-DATE
+> Task :pythonresolver:packageDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :pythonresolver:parseDebugLocalResources UP-TO-DATE
+> Task :pythonresolver:generateDebugRFile UP-TO-DATE
+> Task :pythonresolver:findDebugPythonCommand
+> Task :pythonresolver:compileDebugLibraryResources UP-TO-DATE
+> Task :pythonresolver:extractDebugPythonBuildPackages UP-TO-DATE
+> Task :pythonresolver:mergeDebugPythonSources UP-TO-DATE
+> Task :pythonresolver:installDebugPythonRequirements UP-TO-DATE
+> Task :pythonresolver:generateDebugPythonProxies UP-TO-DATE
+> Task :pythonresolver:compileDebugKotlin NO-SOURCE
+> Task :pythonresolver:processDebugJavaRes NO-SOURCE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :pythonresolver:compileDebugJavaWithJavac UP-TO-DATE
+> Task :pythonresolver:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :pythonresolver:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :app:compileDebugKotlin NO-SOURCE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :app:compileDebugUnitTestJavaWithJavac UP-TO-DATE
+> Task :app:testDebugUnitTest UP-TO-DATE
+
+BUILD SUCCESSFUL in 1m 7s
+45 actionable tasks: 1 executed, 44 up-to-date
+Configuration cache entry stored.
+
+F:\NgheNhac>if 0 EQU 0 goto mainEnd 
+
+F:\NgheNhac>if "Windows_NT" == "Windows_NT" endlocal

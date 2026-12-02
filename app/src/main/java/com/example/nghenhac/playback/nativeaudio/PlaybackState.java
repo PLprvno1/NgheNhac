@@ -9,10 +9,15 @@ public final class PlaybackState {
     public final boolean canSpeed, canSkip, interrupted;
     public final float speed;
     public final int errorMessage;
+    public final int engineState;
+    public final boolean ready,ended;
 
     PlaybackState(MediaItem item, long positionMs, long durationMs, boolean playing, boolean willPlay,
                   boolean buffering, boolean canSeek, boolean hasPrevious, boolean hasNext, int errorMessage,
-                  float speed, boolean canSpeed, boolean canSkip, boolean interrupted) {
+                  float speed, boolean canSpeed, boolean canSkip, boolean interrupted,int engineState) {
+        this.engineState=engineState;
+        ready=engineState==androidx.media3.common.Player.STATE_READY;
+        ended=engineState==androidx.media3.common.Player.STATE_ENDED;
         this.item = item;
         this.positionMs = positionMs;
         this.durationMs = durationMs;

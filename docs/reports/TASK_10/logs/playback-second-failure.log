@@ -1,0 +1,36 @@
+
+com.example.nghenhac.playback.nativeaudio.Task10NativeTest:
+Error in realNativeQueueUiControllerAndLifecycleRemainConsistent(com.example.nghenhac.playback.nativeaudio.Task10NativeTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.command(Task10NativeTest.java:35)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.realNativeQueueUiControllerAndLifecycleRemainConsistent(Task10NativeTest.java:60)
+.
+com.example.nghenhac.playback.nativeaudio.Task10OnlineTest:
+Process crashed while executing liveForegroundPlayersParkNativeAndOldDocumentsAreRejected(com.example.nghenhac.playback.nativeaudio.Task10OnlineTest):
+java.lang.NullPointerException: Attempt to read from field 'java.util.List com.example.nghenhac.playback.youtube.YouTubePlayerActivity$VideoSession.tracks' on a null object reference in method 'int com.example.nghenhac.playback.youtube.YouTubePlayerActivity.nextAvailable(int)'
+	at com.example.nghenhac.playback.youtube.YouTubePlayerActivity.nextAvailable(YouTubePlayerActivity.java:242)
+	at com.example.nghenhac.playback.youtube.YouTubePlayerActivity.publishSource(YouTubePlayerActivity.java:64)
+	at com.example.nghenhac.playback.youtube.YouTubePlayerActivity.loadWhenVisible(YouTubePlayerActivity.java:322)
+	at com.example.nghenhac.playback.youtube.YouTubePlayerActivity.onWindowFocusChanged(YouTubePlayerActivity.java:483)
+	at androidx.appcompat.view.WindowCallbackWrapper.onWindowFocusChanged(WindowCallbackWrapper.java:123)
+	at com.android.internal.policy.DecorView.onWindowFocusChanged(DecorView.java:1650)
+	at android.view.View.dispatchWindowFocusChanged(View.java:17306)
+	at android.view.ViewGroup.dispatchWindowFocusChanged(ViewGroup.java:1535)
+	at android.view.ViewRootImpl.dispatchFocusEvent(ViewRootImpl.java:5352)
+	at android.view.ViewRootImpl.handleWindowFocusChanged(ViewRootImpl.java:5256)
+	at android.view.ViewRootImpl.-$$Nest$mhandleWindowFocusChanged(ViewRootImpl.java:0)
+	at android.view.ViewRootImpl$ViewRootHandler.handleMessageImpl(ViewRootImpl.java:7518)
+	at android.view.ViewRootImpl$ViewRootHandler.handleMessage(ViewRootImpl.java:7421)
+	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+	at android.os.Handler.dispatchMessage(Handler.java:125)
+	at android.os.Looper.loopOnce(Looper.java:296)
+	at android.os.Looper.loop(Looper.java:397)
+	at android.app.ActivityThread.main(ActivityThread.java:9523)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+INSTRUMENTATION_RESULT: shortMsg=Process crashed.
+INSTRUMENTATION_CODE: 0

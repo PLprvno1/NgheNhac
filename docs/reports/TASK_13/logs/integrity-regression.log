@@ -1,0 +1,12 @@
+
+com.example.nghenhac.data.download.Task13IntegrityTest:..
+com.example.nghenhac.ui.download.Task13ManagedUiTest:.
+com.example.nghenhac.data.download.Task09ERecoveryTest:...
+com.example.nghenhac.data.download.Task09EFailureTest:...
+com.example.nghenhac.data.download.Task09EMetadataTest:.
+
+Time: 23.43
+
+OK (10 tests)
+
+

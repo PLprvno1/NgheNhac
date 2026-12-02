@@ -156,7 +156,7 @@ public final class OfflineMusicActivity extends AppCompatActivity {
         binding.miniNext.setOnClickListener(v -> app.playback.next());
         app.playback.state().observe(this, state -> {
             var item = state.item;
-            boolean local = QueueMedia.trackKey(item) != null;
+            boolean local = app.playback.nativeActive() && QueueMedia.trackKey(item) != null;
             binding.mini.setVisibility(local ? View.VISIBLE : View.GONE);
             if (!local) { miniId = null; return; }
             if (!Objects.equals(miniId, item.mediaId)) {
@@ -222,6 +222,7 @@ public final class OfflineMusicActivity extends AppCompatActivity {
     @Override protected void onResume() { super.onResume(); reload(); }
     @Override protected void onStop() {
         started = false;
+        generation++;
         media.stop();
         main.removeCallbacks(refreshSoon);
         app.playback.disconnect();

@@ -51,6 +51,7 @@ public final class SoundCloudPlayerActivity extends AppCompatActivity {
     private NativePlayback nativePlayback;
     private Future<?> lookup;
     private int generation;
+    private long sourceToken;
     private String template;
     private String selected;
     private String currentTrackLink;
@@ -205,7 +206,11 @@ public final class SoundCloudPlayerActivity extends AppCompatActivity {
 
     private void mount() {
         if (!resumed || widget != null || embed == null || failed) return;
-        nativePlayback.enterEmbeddedPlayback(this, this::unmount);
+        sourceToken=nativePlayback.enterEmbeddedPlayback(this,
+            com.example.nghenhac.playback.nativeaudio.PlaybackOwnership.Source.SOUNDCLOUD,this::unmount);
+        nativePlayback.publishOnline(this,sourceToken,new com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState(
+            com.example.nghenhac.playback.nativeaudio.PlaybackOwnership.Source.SOUNDCLOUD,sourceToken,selected,"","","",-1,-1,
+            com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.LOADING,false,false,false));
         status(R.string.sc_loading);
         var web = new WebView(this);
         widget = web;
@@ -233,7 +238,9 @@ public final class SoundCloudPlayerActivity extends AppCompatActivity {
                 // This WebView loads one app-owned document and blocks main-frame navigation.
                 if (view == widget && title != null && title.startsWith(MESSAGE)) {
                     try {
+                        if(nativePlayback.activeSource()==com.example.nghenhac.playback.nativeaudio.PlaybackOwnership.Source.SOUNDCLOUD){
                         render(new JSONObject(title.substring(MESSAGE.length())));
+                    }
                     } catch (JSONException ignored) {
                         // No action for a malformed or truncated title.
                     }
@@ -392,6 +399,15 @@ public final class SoundCloudPlayerActivity extends AppCompatActivity {
             record(event, index, total, position, duration, state);
         }
         if (!ready) return;
+        var observedStatus="ERROR".equals(event)?com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.ERROR:
+            "FINISH".equals(event)?com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.ENDED:
+            !verified?com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.LOADING:
+            paused?com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.PAUSED:
+            com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.PLAYING;
+        nativePlayback.publishOnline(this,sourceToken,new com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState(
+            com.example.nghenhac.playback.nativeaudio.PlaybackOwnership.Source.SOUNDCLOUD,sourceToken,currentTrackLink,
+            state.optString("title"),state.optString("artist"),null,verified?position:-1,verified?duration:-1,
+            observedStatus,verified && !preview && duration>0,index>0,index+1<total));
         String title = state.optString("title");
         if (!title.isEmpty()) metadata(title, state.optString("artist"));
         boolean limited = index == earlyFinishIndex;

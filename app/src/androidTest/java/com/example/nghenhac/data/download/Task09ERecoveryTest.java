@@ -23,7 +23,7 @@ public final class Task09ERecoveryTest {
     @Test public void interruptedResolutionAndOrphanStagingRecoverWithoutOwnerChanges()throws Exception{
         var room=androidx.room.Room.inMemoryDatabaseBuilder(app,MusicDatabase.class).build();
         File cache=new File(app.getCacheDir(),"09e-recover-"+UUID.randomUUID());assertTrue(cache.mkdirs());
-        File orphan=new File(cache,"orphan.part");assertTrue(orphan.createNewFile());
+        File orphan=new File(cache,UUID.randomUUID()+".part");assertTrue(orphan.createNewFile());
         var row=new DownloadTask();row.id=UUID.randomUUID().toString();row.sourceKey="YTDLP_YOUTUBE:aaaaaaaaaaa";row.state=DownloadTask.RESOLVING;
         room.downloads().insert(row);
         var repository=new DownloadRepository(app,room.downloads(),cache);

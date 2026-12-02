@@ -1,0 +1,93 @@
+{
+  "integrity": "ok",
+  "schema_unchanged": true,
+  "tables": {
+    "android_metadata": {
+      "before": 1,
+      "after": 1,
+      "all_original_primary_keys_preserved": null,
+      "unchanged_rows": 1
+    },
+    "local_tracks": {
+      "before": 26,
+      "after": 28,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 26
+    },
+    "favorites": {
+      "before": 0,
+      "after": 0,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 0
+    },
+    "playlists": {
+      "before": 2,
+      "after": 2,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 2
+    },
+    "playlist_tracks": {
+      "before": 22,
+      "after": 22,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 22
+    },
+    "listening_history": {
+      "before": 13,
+      "after": 15,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 10
+    },
+    "room_master_table": {
+      "before": 1,
+      "after": 1,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 1
+    },
+    "playlist_covers": {
+      "before": 1,
+      "after": 1,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 1
+    },
+    "listening_events": {
+      "before": 163,
+      "after": 189,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 163
+    },
+    "saved_links": {
+      "before": 1,
+      "after": 1,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 1
+    },
+    "download_tasks": {
+      "before": 15,
+      "after": 17,
+      "all_original_primary_keys_preserved": true,
+      "unchanged_rows": 15
+    }
+  },
+  "fixture_playlists_remaining": 0,
+  "fixture_tracks_remaining": 0,
+  "fixture_download_records_remaining": 0,
+  "new_downloads": [
+    {
+      "id": "276e0938-e463-4fe4-8396-36c2d86ab31a",
+      "state": "COMPLETED",
+      "bytes": 6223113,
+      "durationMs": 259291,
+      "localUri": "content://media/external_primary/audio/media/95",
+      "attempts": 2
+    },
+    {
+      "id": "5ba14ebb-077d-46fb-b542-36cd7686f92c",
+      "state": "COMPLETED",
+      "bytes": 5749748,
+      "durationMs": 239569,
+      "localUri": "content://media/external_primary/audio/media/96",
+      "attempts": 2
+    }
+  ]
+}

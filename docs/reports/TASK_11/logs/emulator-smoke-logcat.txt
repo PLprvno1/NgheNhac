@@ -1,0 +1,1527 @@
+﻿--------- beginning of main
+12-01 20:00:23.944   694   929 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-01 20:00:23.953   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:23.963   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:23.975   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:23.986   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:23.998   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.010   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.020   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.031   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.043   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.055   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.066   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.076   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.088   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.099   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.111   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.122   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.133   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.145   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.156   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.169   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.178   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.190   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.202   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.213   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.225   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.236   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.248   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.258   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.270   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.281   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.291   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.303   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.314   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.327   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.338   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.348   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.361   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.371   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.383   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.395   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.406   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.418   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.428   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.440   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.451   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.462   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.473   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.484   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.498   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.508   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.521   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.530   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.541   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.553   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.564   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.576   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.587   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.598   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.609   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.620   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.632   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.643   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.656   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.666   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.678   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.688   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.701   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.711   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.724   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.734   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.746   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.757   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.769   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.780   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.790   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.801   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.813   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.825   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.829  1182  1345 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-01 20:00:24.830  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-01 20:00:24.830  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:24.830  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:24.830  1182  1345 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-01 20:00:24.830  1182  1345 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-01 20:00:24.830  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-01 20:00:24.831  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:24.831  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:24.831  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-01 20:00:24.831  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-01 20:00:24.831  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:24.831  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:24.831  1182  1345 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-01 20:00:24.831  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-01 20:00:24.831  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:24.831  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:24.831  1182  1345 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-01 20:00:24.832  1182  1345 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-01 20:00:24.832  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-01 20:00:24.832  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:24.832  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:24.832  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-01 20:00:24.832  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-01 20:00:24.832  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:24.832  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:24.832  1182  1345 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-01 20:00:24.837   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.847   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.859   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.870   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.882   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.892   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.905   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.915   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.928   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.939   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.950   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.961   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.972   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.983   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:24.994   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.007   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.018   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.028   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.040   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.051   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.062   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.073   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.086   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.098   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.109   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.120   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.130   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.143   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.154   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.164   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.176   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.187   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.200   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.211   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.221   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.233   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.244   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.255   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.267   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.278   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.290   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.301   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.312   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.324   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.335   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.346   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.357   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.370   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.381   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.391   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.403   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.414   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.425   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.437   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.449   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.460   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.471   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.482   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.493   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.504   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.515   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.527   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.539   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.552   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.563   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.574   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.583   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.595   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.607   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.618   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.630   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.640   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.652   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.664   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.674   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.686   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.697   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.708   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.720   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.732   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.743   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.753   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.765   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.778   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.788   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.800   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.812   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.823   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.833   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.845   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.857   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.867   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.878   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.889   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.901   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.912   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.925   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.936   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.947   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.958   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.970   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.981   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:25.993   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.003   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.014   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.026   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.038   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.049   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.061   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.071   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.084   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.095   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.105   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.117   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.128   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.140   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.151   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.163   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.174   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.184   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.196   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.208   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.220   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.232   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.241   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.254   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.265   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.276   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.286   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.299   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.310   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.321   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.332   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.344   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.356   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.366   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.377   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.388   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.399   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.411   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.423   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.434   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.445   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.457   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.467   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.480   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.491   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.501   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.513   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.524   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.536   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.547   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.558   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.570   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.582   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.592   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.604   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.617   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.627   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.640   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.650   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.661   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.672   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.684   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.695   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.707   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.717   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.728   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.739   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.751   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.762   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.775   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.786   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.797   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.808   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.820   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.831   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.842   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.853   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.865   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.876   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.887   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.900   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.909   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.922   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.932   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.944   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.950   694   929 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-01 20:00:26.956   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.967   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.978   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:26.991   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.001   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.013   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.023   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.035   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.046   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.057   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.068   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.080   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.092   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.102   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.115   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.125   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.136   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.148   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.161   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.171   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.182   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.193   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.205   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.217   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.228   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.238   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.250   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.262   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.273   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.284   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.296   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.306   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.318   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.330   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.342   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.353   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.365   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.374   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.386   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.397   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.408   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.420   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.431   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.443   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.453   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.465   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.476   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.488   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.500   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.511   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.523   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.533   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.545   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.556   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.567   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.578   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.590   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.602   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.613   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.624   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.636   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.647   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.657   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.669   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.681   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.692   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.703   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.714   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.726   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.738   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.749   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.761   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.771   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.784   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.793   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.807   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.819   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.828   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.840   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.851   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.862   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.873   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.884   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.896   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.907   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.920   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.931   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.941   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.952   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.964   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.975   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.986   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:27.998   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.009   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.021   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.032   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.043   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.054   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.066   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.078   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.089   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.101   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.112   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.122   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.134   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.146   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.157   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.168   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.175   536   536 I adbd    : adbd service requested 'shell,v2,TERM=dumb,raw:dumpsys package com.google.android.gms'
+12-01 20:00:28.179   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.191   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.202   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.214   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.226   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.236   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.246  2788  3966 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+12-01 20:00:28.247   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.248  2788  3966 I artd    : GetBestInfo: dm (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-01 20:00:28.249  2788  3966 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+12-01 20:00:28.250  2788  3966 I artd    : GetBestInfo: dm (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-01 20:00:28.251  2788  3966 I artd    : GetBestInfo: dm (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-01 20:00:28.252  2788  3966 I artd    : GetBestInfo: dm (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-01 20:00:28.252  2788  3966 I artd    : GetBestInfo: dm (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-01 20:00:28.253  2788  3966 I artd    : GetBestInfo: dm (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-01 20:00:28.254  2788  3966 I artd    : GetBestInfo: dm (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-01 20:00:28.255  2788  3966 I artd    : GetBestInfo: dm (/data/app/~~o-j-AzEc0zBxpzZe_PxqMw==/com.google.android.gms-60hZnfFwPgdqHd2dkvxzqQ==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-01 20:00:28.256  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-PlayCloudSearch.optional_264531100000.apk has no usable artifacts
+12-01 20:00:28.258  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-MlkitBarcodeUi.optional_261136100800.apk has no usable artifacts
+12-01 20:00:28.258  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+12-01 20:00:28.258  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+12-01 20:00:28.259  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+12-01 20:00:28.259   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.260  2788  3966 I artd    : GetBestInfo: /data/user_de/10/com.google.android.gms/app_chimera/m/00000003/dl-VisionOcr.optional_264531100000.apk has no usable artifacts
+12-01 20:00:28.261  2788  3966 I artd    : GetBestInfo: /data/user_de/10/com.google.android.gms/app_chimera/m/00000000/dl-TfliteDynamiteDynamite.integ_264010405100800.apk has no usable artifacts
+12-01 20:00:28.262  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-IdentityCredentialsPlatform.optional_261136100800.apk has no usable artifacts
+12-01 20:00:28.263  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-Appsearch.optional_264531100800.apk has no usable artifacts
+12-01 20:00:28.264  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-MlkitBarcodeUi.optional_264531100800.apk has no usable artifacts
+12-01 20:00:28.265  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_261136100800.apk has no usable artifacts
+12-01 20:00:28.266  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_261136100000.apk has no usable artifacts
+12-01 20:00:28.267  2788  3966 I artd    : GetBestInfo: /data/user/10/com.google.android.gms/app_dg_cache/BCD37DA6707F74E3F78AB9C0F65BC34E65B1F2E1/the.apk has no usable artifacts
+12-01 20:00:28.268  2788  3966 I artd    : GetBestInfo: /data/user_de/10/com.google.android.gms/app_chimera/m/00000002/dl-MlkitBarcodeUi.optional_264531100800.apk has no usable artifacts
+12-01 20:00:28.269  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-VisionOcr.optional_264531100000.apk has no usable artifacts
+12-01 20:00:28.269  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-IdentityCredentialsPlatform.optional_264531100800.apk has no usable artifacts
+12-01 20:00:28.270   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.271  2788  3966 I artd    : GetBestInfo: /data/user_de/10/com.google.android.gms/app_chimera/m/00000006/dl-IdentityCredentialsPlatform.optional_264531100800.apk has no usable artifacts
+12-01 20:00:28.273  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261136100800.apk has no usable artifacts
+12-01 20:00:28.274  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_264010405100800.apk has no usable artifacts
+12-01 20:00:28.276  2788  3966 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/BCD37DA6707F74E3F78AB9C0F65BC34E65B1F2E1/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+12-01 20:00:28.277  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+12-01 20:00:28.278  2788  3966 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_261136100000.apk has no usable artifacts
+12-01 20:00:28.281   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.293   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.304   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.315   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.328   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.338   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.350   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.362   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.372   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.383   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.394   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.407   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.419   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.430   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.440   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.452   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.464   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.474   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.486   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.497   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.508   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.520   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.532   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.538   536   536 I adbd    : adbd service requested 'shell,v2,TERM=dumb,raw:monkey -p com.example.nghenhac -c android.intent.category.LAUNCHER 1'
+12-01 20:00:28.541   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.553   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.564   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.577   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.587   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.600   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.609   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.621   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.632   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.644   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.655   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.666   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.678   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.689   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.701   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.712   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.723   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.736   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.747   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.758   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.770   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.780   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.791   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.803   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.815   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.825   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.836   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.848   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.860   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.871   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.882   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.893   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.905   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.916   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.927   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.938   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.950   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.962   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.973   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.984   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:28.996   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.006   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.017   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.030   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.041   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.051   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.064   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.075   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.087   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.098   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.110   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.121   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.132   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.143   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.153   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.165   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.176   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.190   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.200   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.211   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.222   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.234   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.245   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.256   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.267   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.280   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.290   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.301   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.312   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.325   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.335   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.347   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.358   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.361 11735 11735 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 20:00:29.370   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.381   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.393   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.421 11735 11735 I AndroidRuntime: Using default boot image
+12-01 20:00:29.421 11735 11735 I AndroidRuntime: Leaving lock profiling enabled
+12-01 20:00:29.422   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.422   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.427   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.437   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.439 11735 11735 I app_process: Core platform API enforcement enabled from the hiddenapi_platform_enforcement flag and the device API level
+12-01 20:00:29.447 11735 11735 I app_process: Using generational CollectorTypeCMC GC.
+12-01 20:00:29.476   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.476   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.477   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.487   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.494   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.505   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.518   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.528   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.541   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.552   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.562   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.573   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.585   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.595   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.608   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.619   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.630   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.641   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.653   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.665   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.675   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.686   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.700   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.709   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.720   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.732   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.743   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.754   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.765   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.777   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.786 11735 11735 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-01 20:00:29.788   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.800   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.811   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.823   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.834   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.839 11735 11735 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-01 20:00:29.841 11735 11735 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/10/icu") succeeded. 
+12-01 20:00:29.841 11735 11735 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt78l.dat
+12-01 20:00:29.845 11735 11735 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-01 20:00:29.845   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.847 11735 11735 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-01 20:00:29.851 11735 11735 I app_process: Priority-to-niceness mapping: 19, 16, 13, 10, 0, -2, -4, -5, -6, -8
+12-01 20:00:29.852 11735 11735 W app_process: Unexpected CPU variant for x86: x86_64.
+12-01 20:00:29.852 11735 11735 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-01 20:00:29.857   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.867   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.880   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.890   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.903   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.913   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.924   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.936   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.947   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+--------- beginning of system
+12-01 20:00:29.957   694   961 I AdbWifiNetworkMonitor: Wi-Fi network available
+12-01 20:00:29.958   694   961 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+12-01 20:00:29.958   694   929 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-01 20:00:29.959   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.963  1442  3993 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-01 20:00:29.963  1442  3993 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-01 20:00:29.964  1442  4317 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-01 20:00:29.964  1442  4317 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-01 20:00:29.964   694   937 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 1]
+12-01 20:00:29.970   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.981   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:29.992   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.005   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.015   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.026   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.026 11735 11735 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-01 20:00:30.027 11735 11735 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-01 20:00:30.036 11735 11735 D nativeloader: Load /system/lib64/libmonkey_jni.so using ns default for caller /system/framework/monkey.jar in same partition (is_bridged=0): ok
+12-01 20:00:30.036 11735 11735 W Monkey  : args: [-p, com.example.nghenhac, -c, android.intent.category.LAUNCHER, 1]
+12-01 20:00:30.038   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.050   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.056 11735 11735 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-01 20:00:30.057 11735 11735 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-01 20:00:30.057 11735 11735 I AconfigPackage: com.android.permissioncontroller.flags is mapped to com.android.permission
+12-01 20:00:30.057 11735 11735 I AconfigPackage: com.google.android.widevine.flags is mapped to com.google.android.widevine
+12-01 20:00:30.058 11735 11735 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-01 20:00:30.059 11735 11735 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-01 20:00:30.060 11735 11735 I AconfigPackage: com.android.uprobestats.flags is mapped to com.android.uprobestats
+12-01 20:00:30.060 11735 11735 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-01 20:00:30.062   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.062 11735 11735 I AconfigPackage: com.android.crashrecovery.flags is mapped to com.android.crashrecovery
+12-01 20:00:30.063 11735 11735 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-01 20:00:30.063 11735 11735 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-01 20:00:30.063 11735 11735 I AconfigPackage: com.android.compos.flags is mapped to com.android.compos
+12-01 20:00:30.064 11735 11735 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-01 20:00:30.064 11735 11735 I AconfigPackage: com.android.art.rw.flags is mapped to com.android.art
+12-01 20:00:30.064 11735 11735 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-01 20:00:30.064 11735 11735 I AconfigPackage: android.telecom.flags is mapped to com.android.telephonycore
+12-01 20:00:30.064 11735 11735 I AconfigPackage: com.android.internal.telecom.flags is mapped to com.android.telephonycore
+12-01 20:00:30.064 11735 11735 I AconfigPackage: com.android.telephony.flags is mapped to com.android.telephonycore
+12-01 20:00:30.064 11735 11735 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-01 20:00:30.064 11735 11735 I AconfigPackage: com.android.media.metrics.flags is mapped to com.android.media
+12-01 20:00:30.064 11735 11735 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-01 20:00:30.064 11735 11735 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-01 20:00:30.065 11735 11735 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-01 20:00:30.065 11735 11735 I AconfigPackage: com.android.org.conscrypt.net.flags is mapped to com.android.conscrypt
+12-01 20:00:30.066 11735 11735 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-01 20:00:30.066 11735 11735 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-01 20:00:30.066 11735 11735 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-01 20:00:30.067 11735 11735 I AconfigPackage: com.android.nfc.module.nonexported.flags is mapped to com.android.nfcservices
+12-01 20:00:30.067 11735 11735 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-01 20:00:30.067 11735 11735 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+12-01 20:00:30.068 11735 11735 I AconfigPackage: com.android.bluetooth.beta.flags is mapped to com.android.bt
+12-01 20:00:30.068 11735 11735 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-01 20:00:30.068 11735 11735 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-01 20:00:30.069 11735 11735 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-01 20:00:30.069 11735 11735 I AconfigPackage: android.os.profiling.anomaly.flags is mapped to com.android.profiling
+12-01 20:00:30.069 11735 11735 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-01 20:00:30.069 11735 11735 I AconfigPackage: com.android.webapp.flags is mapped to com.android.webapp
+12-01 20:00:30.069 11735 11735 I AconfigPackage: com.android.rkpd.flags is mapped to com.android.rkpd
+12-01 20:00:30.070 11735 11735 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-01 20:00:30.071 11735 11735 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-01 20:00:30.071 11735 11735 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-01 20:00:30.071 11735 11735 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+12-01 20:00:30.071 11735 11735 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-01 20:00:30.071 11735 11735 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-01 20:00:30.072   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.072 11735 11735 I AconfigPackage: com.android.npumanager is mapped to com.android.npumanager
+12-01 20:00:30.073 11735 11735 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-01 20:00:30.073 11735 11735 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-01 20:00:30.073 11735 11735 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-01 20:00:30.074 11735 11735 I AconfigPackage: com.android.tethering.mainline.beta is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: com.android.tethering.flags is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: com.android.tethering.beta.test is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-01 20:00:30.074 11735 11735 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-01 20:00:30.074 11735 11735 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-01 20:00:30.083   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.094   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.106   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.116 11735 11735 W Monkey  :  arg: "-p"
+12-01 20:00:30.116 11735 11735 W Monkey  :  arg: "com.example.nghenhac"
+12-01 20:00:30.116 11735 11735 W Monkey  :  arg: "-c"
+12-01 20:00:30.116 11735 11735 W Monkey  :  arg: "android.intent.category.LAUNCHER"
+12-01 20:00:30.116 11735 11735 W Monkey  :  arg: "1"
+12-01 20:00:30.116 11735 11735 W Monkey  : data="com.example.nghenhac"
+12-01 20:00:30.116 11735 11735 W Monkey  : data="android.intent.category.LAUNCHER"
+12-01 20:00:30.117   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.130   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.140   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.146   694   877 D EventHub: No input device configuration file found for device 'Monkey touch'.
+12-01 20:00:30.154   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.162   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.164   694   877 I EventHub: usingClockIoctl=true
+12-01 20:00:30.165   694   877 I EventHub: New device: id=15, fd=593, path='/dev/input/event14', name='Monkey touch', classes=TOUCH | TOUCH_MT, configuration='', keyLayout='', keyCharacterMap='', builtinKeyboard=false, 
+12-01 20:00:30.174   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.192   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.197   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.210   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.216   694   877 I InputReader: Device reconfigured: id=15, name='Monkey touch', size 1080x2280, orientation Rotation0, mode DIRECT, display id 0
+12-01 20:00:30.217   694   877 I InputReader: Device added: id=15, eventHubId=15, name='Monkey touch', descriptor='e1fe28b90f915c7d1febbd52c1ef84b3c4cbed9f',sources=TOUCHSCREEN
+12-01 20:00:30.220   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.222   694   836 W ActivityManager: registerReceiverWithFeature: no app for null
+12-01 20:00:30.232   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.243   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.254   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.264   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.277   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.288   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.301   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.311   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.318   694   836 W ActivityTaskManager: callingPackage for (uid=2000, pid=11735) has no WPC
+12-01 20:00:30.321   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.332   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.343   694   836 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@677dd9d8 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-01 20:00:30.344   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.356   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.366   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.379   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.395   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.400   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.412   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.420   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:30.426   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.434   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.442   694   836 V ActivityTaskManager: TaskLaunchParamsModifier: phase=3 task=Task{4b1c67a #242 type=standard A=10235:com.example.nghenhac} activity=ActivityRecord{178423365 u0 com.example.nghenhac/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@218886080 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@218886080 skip-bounds-fullscreen
+12-01 20:00:30.445   694   836 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.example.nghenhac/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (com.android.shell) (BAL_ALLOW_PERMISSION) result code=0
+12-01 20:00:30.451   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.454  1042  1133 V WindowManagerShell: Transition requested (#151): android.os.BinderProxy@884632b TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=242 effectiveUid=10235 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.example.nghenhac/.MainActivity } baseActivity=ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity} topActivity=ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity} origActivity=null realActivity=ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity} realActivityIsAppLockEnabled=false numActivities=2 lastActiveTime=6311881 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@793d66c} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{4d78388 com.example.nghenhac.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isInteractive=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2280) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransitionInfo = null, displayChanges = null, requestedLocation = null, userChange = null, windowingLayerChange = null, fullscreenRequestChange = null, flags = 0, debugId = 151 }
+12-01 20:00:30.455 11735 11735 I Monkey  : Events injected: 1
+12-01 20:00:30.458   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.459  1042  1133 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-01 20:00:30.468   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.480   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.483  1442  3993 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-01 20:00:30.484 11735 11735 I Monkey  : ## Network stats: elapsed time=191ms (0ms mobile, 0ms wifi, 191ms not connected)
+12-01 20:00:30.485 11735 11735 I app_process: System.exit called, status: 0
+12-01 20:00:30.485 11735 11735 I AndroidRuntime: VM exiting with result code 0.
+12-01 20:00:30.485  1042  1133 V ShellDesktopMode: DesktopTasksController: skipping handleRequest reason=triggerTask's display doesn't support desktop mode
+12-01 20:00:30.489  1042  1133 D ShellSplitScreen: logExit: no-op, mLoggerSessionId is null
+12-01 20:00:30.495   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.504   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.514   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.527   521  1284 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x71963482b310) with descriptor: '(not cached)'
+12-01 20:00:30.527   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.537   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.548   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.561   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.571   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.582   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.587   694   877 I EventHub: Removing device Monkey touch due to epoll hang-up event.
+12-01 20:00:30.587   694   877 I EventHub: Removed device: path=/dev/input/event14 name=Monkey touch id=15 fd=593 classes=TOUCH | TOUCH_MT
+12-01 20:00:30.594   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.598   694   877 I EventHub: Removing device '/dev/input/event14' due to inotify event
+12-01 20:00:30.598   694   877 I InputReader: Device removed: id=15, eventHubId=15, name='Monkey touch', descriptor='e1fe28b90f915c7d1febbd52c1ef84b3c4cbed9f', sources=TOUCHSCREEN
+12-01 20:00:30.604   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.608   694   750 W InputReader: Ignoring invalid device id 15.
+12-01 20:00:30.615   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.627   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.640   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.650   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.661   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.673   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.680   694  2033 D CorePackageUpdate: Couldn't find a persistent state for task= 242
+12-01 20:00:30.684   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.695   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.706   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.718   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.729   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.741   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.752   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.764   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.774   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.786   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.798   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.799  1042  1133 V RecentTasksController: Notify recent tasks changed
+12-01 20:00:30.808   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.815  1195  1195 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-01 20:00:30.820   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.831   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.835  1042  1133 V RecentTasksController: generateList(getRecentTasks)
+12-01 20:00:30.836  1042  1133 V RecentTasksController: initializeDesksMap - allDeskIds: []
+12-01 20:00:30.836  1042  1133 V RecentTasksController: Task 242 is not an active desktop task
+12-01 20:00:30.837  1042  1133 V RecentTasksController: Added fullscreen task: 242
+12-01 20:00:30.837  1042  1133 V RecentTasksController: Task 241 is not an active desktop task
+12-01 20:00:30.837  1042  1133 V RecentTasksController: Added fullscreen task: 241
+12-01 20:00:30.837  1042  1133 V RecentTasksController: Task 72 is not an active desktop task
+12-01 20:00:30.837  1042  1133 V RecentTasksController: Added fullscreen task: 72
+12-01 20:00:30.837  1042  1133 V RecentTasksController: generateList - complete
+12-01 20:00:30.843   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.846  1195  1255 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=72 windowingMode=0 user=0 lastActiveTime=38925] null, [id=241 windowingMode=1 user=0 lastActiveTime=1459455] null, [id=242 windowingMode=1 user=0 lastActiveTime=6312144] null]
+12-01 20:00:30.854   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.866   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.876   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.888   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.900   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.912   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.922   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.933   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.945   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.956   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.967   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.978   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:30.990   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.002   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.012   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.025   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.036   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.048   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.058   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.070   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.081   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.092   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.103   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.114   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.127   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.137   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.150   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.160   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.171   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.182   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.194   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.206   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.216   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.228   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.240   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.251   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.262   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.273   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.285   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.297   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.307   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.318   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.330   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.343   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.352   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.365   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.375   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.387   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.397   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.410   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.421   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.431   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.443   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.454   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.466   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.477   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.490   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.500   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.511   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.523   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.534   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.545   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.556   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.567   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.578   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.590   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.601   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.608  8866  8866 V MediaStore: Examining volume emulated;0 with name external_primary and state mounted
+12-01 20:00:31.611  8866  8866 V MediaStore: Examining volume public:253,80 with name 0000-0000 and state mounted
+12-01 20:00:31.613   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.625   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.637   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.648   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.658   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.670   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.681   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.686  1579  4501 W FuseDaemon: Monitor::Inflate: Install failed 0x2015e40
+12-01 20:00:31.690   694  2033 W InputChannel-JNI: Channel already disposed.
+12-01 20:00:31.696   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.703   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.715   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.727   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.729  8866  8866 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@52fbd9f
+12-01 20:00:31.730   694   836 D CoreBackPreview: Window{3b467f9 u0 com.example.nghenhac/com.example.nghenhac.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@cf8859f, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-01 20:00:31.740   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.743  8866  8866 D VRI[MainActivity]: WindowInsets changed: 1080x2280 statusBars:[0,66,0,0] navigationBars:[0,0,0,66] mandatorySystemGestures:[0,66,0,88] 
+12-01 20:00:31.750   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.762   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.773   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.785   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.794   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.798   694  2033 D WindowManager: setClientSurface Surface(name=VRI-com.example.nghenhac/com.example.nghenhac.MainActivity#1613)/@0x68186ec for 3b467f9 com.example.nghenhac/com.example.nghenhac.MainActivity
+12-01 20:00:31.803  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Fugue No 1 in C Major, BWV 846 - Four voices [e1319e4a].mp3. Uid: 10235
+12-01 20:00:31.803  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Fugue No 1 in C Major, BWV 846 - Four voices [e1319e4a].mp3. Uid: 10235
+12-01 20:00:31.803  1579  4501 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Fugue No 1 in C Major, BWV 846 - Four voices [e1319e4a].mp3. Uid: 10235
+12-01 20:00:31.812   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.814  8866  8866 I Surface : Creating surface for consumer unnamed-8866-1 with slotExpansion=1 for 64 slots
+12-01 20:00:31.817   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.818  8866  8866 I Surface : Creating surface for consumer VRI[MainActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-01 20:00:31.831   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.848   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.858   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.862   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.877   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.887   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.898   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.908   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.915  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Bach · Prelude and Fugue BWV 846 [4da8d7a6].mp3. Uid: 10235
+12-01 20:00:31.920   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.928  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Fugue No. 2 in C minor, BWV 847 [baf29dc3].mp3. Uid: 10235
+12-01 20:00:31.932   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.946   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.954   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.970   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.973   602  2532 E MetadataRetrieverClient: failed to extract an album art
+12-01 20:00:31.973   602  2362 E MetadataRetrieverClient: failed to extract an album art
+12-01 20:00:31.974  8866  8902 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-01 20:00:31.974  8866  8904 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-01 20:00:31.979   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.988   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:31.988  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Variatio 7 a 1 ovvero 2 Clav. [540ec30f].mp3. Uid: 10235
+12-01 20:00:31.998   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.020   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.021  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/07B-Offline-Conversion [351d5b56].mp3. Uid: 10235
+12-01 20:00:32.029   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.037   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.044   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.062   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.063  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Prelude No. 2 in C minor, BWV 847 [6734a873].mp3. Uid: 10235
+12-01 20:00:32.073   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.080   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.092   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.102   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.114   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.131   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.137  1579  1587 W FuseDaemon: Reducing the number of considered missed Gc histogram windows from 473 to 100
+12-01 20:00:32.141   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.147   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.148  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/07B-Progress-Capture [c4b2260b].mp3. Uid: 10235
+12-01 20:00:32.160   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.169   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.180   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.183  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/07B-Encode-Status [1069e674].mp3. Uid: 10235
+12-01 20:00:32.194   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.199  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Prelude No. 2 in C minor, BWV 847 [3342a13a].mp3. Uid: 10235
+12-01 20:00:32.203   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.205  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Lightningtalks [8ada5b3b].mp3. Uid: 10235
+12-01 20:00:32.214  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, Well-Tempered Clavier Book 1, Fugue 2, C Minor, BWV 847, Kimiko Ishizaka [7ebcadc4].mp3. Uid: 10235
+12-01 20:00:32.215   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.224  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Hngle - KHﾔNG BUﾔNG ft. Ari _ Official Music Video [fcabe38a].mp3. Uid: 10235
+12-01 20:00:32.227   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.229  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Preulde No 1 in C Major, BWV 846 [c545860a].mp3. Uid: 10235
+12-01 20:00:32.241   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.249   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.254  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Fugue No 1 in C Major, BWV 846 - Four voices [e1319e4a].mp3. Uid: 10235
+12-01 20:00:32.259   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.271   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.283   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.289   694  2033 D ActivityManager: sync unfroze 1912 android.process.media for 7
+12-01 20:00:32.296   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.305   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.316   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.325  1912  1937 E DatabaseUtils: Writing exception to parcel
+12-01 20:00:32.325  1912  1937 E DatabaseUtils: java.lang.SecurityException: Permission Denial: reading com.android.providers.downloads.DownloadStorageProvider uri content://com.android.providers.downloads.documents/document/msf%3A54 from pid=8866, uid=10235 requires that you obtain access using ACTION_OPEN_DOCUMENT or related APIs
+12-01 20:00:32.325  1912  1937 E DatabaseUtils: 	at android.content.ContentProvider.enforceReadPermissionInner(ContentProvider.java:1057)
+12-01 20:00:32.325  1912  1937 E DatabaseUtils: 	at android.content.ContentProvider$Transport.enforceReadPermission(ContentProvider.java:852)
+12-01 20:00:32.325  1912  1937 E DatabaseUtils: 	at android.content.ContentProvider$Transport.enforceFilePermission(ContentProvider.java:842)
+12-01 20:00:32.325  1912  1937 E DatabaseUtils: 	at android.content.ContentProvider$Transport.openTypedAssetFile(ContentProvider.java:682)
+12-01 20:00:32.325  1912  1937 E DatabaseUtils: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:343)
+12-01 20:00:32.325  1912  1937 E DatabaseUtils: 	at android.os.Binder.execTransactInternal(Binder.java:1364)
+12-01 20:00:32.325  1912  1937 E DatabaseUtils: 	at android.os.Binder.execTransact(Binder.java:1323)
+12-01 20:00:32.328   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.338   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.343  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Bach · Prelude and Fugue BWV 846 [4da8d7a6].mp3. Uid: 10235
+12-01 20:00:32.349  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Fugue No. 2 in C minor, BWV 847 [baf29dc3].mp3. Uid: 10235
+12-01 20:00:32.350   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.356  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Variatio 7 a 1 ovvero 2 Clav. [540ec30f].mp3. Uid: 10235
+12-01 20:00:32.361   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.371  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/07B-Offline-Conversion [351d5b56].mp3. Uid: 10235
+12-01 20:00:32.379  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Prelude No. 2 in C minor, BWV 847 [6734a873].mp3. Uid: 10235
+12-01 20:00:32.380   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.383  8866  8897 I HWUI    : Davey! duration=908ms; Flags=1, FrameTimelineVsyncId=132278, IntendedVsync=6312898884761, Vsync=6313165551417, InputEventId=0, HandleInputStart=6313183738141, AnimationStart=6313183739389, PerformTraversalsStart=6313184730353, DrawStart=6313564939224, FrameDeadline=6312915551427, FrameStartTime=6313182043272, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=6313165551417, SyncQueued=6313737649466, SyncStart=6313755845351, IssueDrawCommandsStart=6313763089274, SwapBuffers=6313813390236, FrameCompleted=6313825206800, DequeueBufferDuration=6972, QueueBufferDuration=1291430, GpuCompleted=6313825134320, SwapBuffersCompleted=6313825206800, DisplayPresentTime=-70583797501576345, CommandSubmissionCompleted=6313813390236, 
+12-01 20:00:32.384   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.386  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/07B-Progress-Capture [c4b2260b].mp3. Uid: 10235
+12-01 20:00:32.395   694   747 I ActivityTaskManager: Displayed com.example.nghenhac/.MainActivity for user 0: +2s71ms
+12-01 20:00:32.396   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.398  1042  5893 V WindowManagerShell: onTransitionReady(transaction=2980707314880)
+12-01 20:00:32.398  1042  1133 V WindowManagerShell: onTransitionReady (#151) android.os.BinderProxy@884632b: {id=151 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-01 20:00:32.398  1042  1133 V WindowManagerShell:         {m=OPEN f=FILLS_TASK p=WCT{android.os.BinderProxy@793d66c} leash=Surface(name=ActivityRecord{178423365 u0 com.example.nghenhac/.MainActivity t242}#1611)/@0xd06a121 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=-1->0 r=-1->0:-1 bc=ff0b0d0c activity=ActivityTransitionInfo { component = ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity}, taskId = 242, appCompatTransitionInfo = null }},
+12-01 20:00:32.398  1042  1133 V WindowManagerShell:         {m=TO_BACK f=FILLS_TASK p=WCT{android.os.BinderProxy@793d66c} leash=Surface(name=ActivityRecord{32961189 u0 com.example.nghenhac/.MainActivity t242}#1597)/@0x170d946 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=0 bc=ff0b0d0c activity=ActivityTransitionInfo { component = ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity}, taskId = 242, appCompatTransitionInfo = null }},
+12-01 20:00:32.398  1042  1133 V WindowManagerShell:         {m=CHANGE f=NONE leash=Surface(name=Task=242#1596)/@0x1640707 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=0 taskParent=-1 winMode=1 userId=0}
+12-01 20:00:32.398  1042  1133 V WindowManagerShell:     ]}
+12-01 20:00:32.410   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.414  1042  1133 V WindowManagerShell: Playing animation for (#151) android.os.BinderProxy@884632b@0
+12-01 20:00:32.416  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/07B-Encode-Status [1069e674].mp3. Uid: 10235
+12-01 20:00:32.418   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.418  1042  1133 D ShellSplitScreen: startAnimation: transition=151 isSplitActive=false
+12-01 20:00:32.418  1042  1133 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-01 20:00:32.418  1042  1133 V ShellDesktopMode: DesktopMixedTransitionHandler: No pending desktop transition
+12-01 20:00:32.419  1042  1133 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=151 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=FILLS_TASK p=WCT{android.os.BinderProxy@793d66c} leash=Surface(name=ActivityRecord{178423365 u0 com.example.nghenhac/.MainActivity t242}#1611)/@0xd06a121 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=-1->0 r=-1->0:-1 bc=ff0b0d0c activity=ActivityTransitionInfo { component = ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity}, taskId = 242, appCompatTransitionInfo = null }},{m=TO_BACK f=FILLS_TASK p=WCT{android.os.BinderProxy@793d66c} leash=Surface(name=ActivityRecord{32961189 u0 com.example.nghenhac/.MainActivity t242}#1597)/@0x170d946 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=0 bc=ff0b0d0c activity=ActivityTransitionInfo { component = ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity}, taskId = 242, appCompatTransitionInfo = null }},{m=CHANGE f=NONE leash=Surface(name=Task=242#1596)/@0x1640707 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=0 taskParent=-1 winMode=1 userId=0}]}
+12-01 20:00:32.420  1042  1133 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@e072892 windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a54f263, appThread = android.app.IApplicationThread$Stub$Proxy@3978e60, debugName = overlayBackTransition, filter = {types=[] flags=0x0 notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@e072892 windowingMode=undefined isCrossDisplayMove=false}]} }}
+12-01 20:00:32.420  1042  1133 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@3290f19, appThread = android.app.IApplicationThread$Stub$Proxy@16b3bde, debugName = LauncherToDream, filter = {types=[] flags=0x0 notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false}]} }}
+12-01 20:00:32.421  1042  1133 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=false modes=[CHANGE] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=true}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@29a51bf, appThread = android.app.IApplicationThread$Stub$Proxy@957308c, debugName = QuickstepDisplayMove, filter = {types=[] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=false modes=[CHANGE] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=true}]} }}
+12-01 20:00:32.421  1042  1133 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@33283d5, appThread = android.app.IApplicationThread$Stub$Proxy@c6b37ea, debugName = QuickstepLaunchHome, filter = {types=[] flags=0x0 notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined isCrossDisplayMove=false}]} }}
+12-01 20:00:32.421  1042  1133 V WindowManagerShell:  Checking filter Pair{{types=[OPEN,TO_FRONT] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=freeform isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@46d29c0, appThread = null, debugName = DesktopWindowLimitUnminimize, filter = {types=[OPEN,TO_FRONT] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=freeform isCrossDisplayMove=false}]} }}
+12-01 20:00:32.421  1042  1133 V WindowManagerShell:  Delegate animation for (#151) to null
+12-01 20:00:32.421  1042  1133 V WindowManagerShell: start default transition animation, info = {id=151 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=FILLS_TASK p=WCT{android.os.BinderProxy@793d66c} leash=Surface(name=ActivityRecord{178423365 u0 com.example.nghenhac/.MainActivity t242}#1611)/@0xd06a121 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=-1->0 r=-1->0:-1 bc=ff0b0d0c activity=ActivityTransitionInfo { component = ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity}, taskId = 242, appCompatTransitionInfo = null }},{m=TO_BACK f=FILLS_TASK p=WCT{android.os.BinderProxy@793d66c} leash=Surface(name=ActivityRecord{32961189 u0 com.example.nghenhac/.MainActivity t242}#1597)/@0x170d946 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=0 bc=ff0b0d0c activity=ActivityTransitionInfo { component = ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity}, taskId = 242, appCompatTransitionInfo = null }},{m=CHANGE f=NONE leash=Surface(name=Task=242#1596)/@0x1640707 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=0 taskParent=-1 winMode=1 userId=0}]}
+12-01 20:00:32.426   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.426  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Prelude No. 2 in C minor, BWV 847 [3342a13a].mp3. Uid: 10235
+12-01 20:00:32.428  1042  1133 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@ce13ba0 animAttr=0x5 type=OPEN isEntrance=false
+12-01 20:00:32.431   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.432  1042  1133 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@3ae71cc animAttr=0x4 type=OPEN isEntrance=true
+12-01 20:00:32.433  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Lightningtalks [8ada5b3b].mp3. Uid: 10235
+12-01 20:00:32.435  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, Well-Tempered Clavier Book 1, Fugue 2, C Minor, BWV 847, Kimiko Ishizaka [7ebcadc4].mp3. Uid: 10235
+12-01 20:00:32.441  1042  1133 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@61f53d0
+12-01 20:00:32.447   694   747 V WindowManager: Sent Transition (#151) createdAt=12-01 20:00:30.353 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=242 effectiveUid=10235 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.example.nghenhac/.MainActivity } baseActivity=ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity} topActivity=ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity} origActivity=null realActivity=ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity} realActivityIsAppLockEnabled=false numActivities=2 lastActiveTime=6311881 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{228f383 Task{4b1c67a #242 type=standard A=10235:com.example.nghenhac}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{18f35b9 com.example.nghenhac.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isInteractive=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2280) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransitionInfo = null, displayChanges = null, requestedLocation = null, userChange = null, windowingLayerChange = null, fullscreenRequestChange = null, flags = 0, debugId = 151 }
+12-01 20:00:32.447   694   747 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] flags= 0 errorCallbackToken=null taskFragmentOrganizer=null }
+12-01 20:00:32.447   694   747 V WindowManager:     info={id=151 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-01 20:00:32.447   694   747 V WindowManager:         {m=OPEN f=FILLS_TASK p=WCT{RemoteToken{228f383 Task{4b1c67a #242 type=standard A=10235:com.example.nghenhac}}} leash=Surface(name=ActivityRecord{178423365 u0 com.example.nghenhac/.MainActivity t242}#1611)/@0x62c154e sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=-1->0 r=-1->0:-1 bc=ff0b0d0c activity=ActivityTransitionInfo { component = ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity}, taskId = 242, appCompatTransitionInfo = null }},
+12-01 20:00:32.447   694   747 V WindowManager:         {m=TO_BACK f=FILLS_TASK p=WCT{RemoteToken{228f383 Task{4b1c67a #242 type=standard A=10235:com.example.nghenhac}}} leash=Surface(name=ActivityRecord{32961189 u0 com.example.nghenhac/.MainActivity t242}#1597)/@0xcc8a849 sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=0 bc=ff0b0d0c activity=ActivityTransitionInfo { component = ComponentInfo{com.example.nghenhac/com.example.nghenhac.MainActivity}, taskId = 242, appCompatTransitionInfo = null }},
+12-01 20:00:32.447   694   747 V WindowManager:         {WCT{RemoteToken{228f383 Task{4b1c67a #242 type=standard A=10235:com.example.nghenhac}}} m=CHANGE f=NONE leash=Surface(name=Task=242#1596)/@0x5e7423d sb=Rect(0, 0 - 1080, 2280) eb=Rect(0, 0 - 1080, 2280) epz=Point(1080, 2280) d=0 taskParent=-1 winMode=1 userId=0}
+12-01 20:00:32.447   694   747 V WindowManager:     ]}
+12-01 20:00:32.448   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.449   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.451   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.451   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.453   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.464  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Hngle - KHﾔNG BUﾔNG ft. Ari _ Official Music Video [fcabe38a].mp3. Uid: 10235
+12-01 20:00:32.469  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Preulde No 1 in C Major, BWV 846 [c545860a].mp3. Uid: 10235
+12-01 20:00:32.469   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.470   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.471   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.471   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.473  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Fugue No 1 in C Major, BWV 846 - Four voices [e1319e4a].mp3. Uid: 10235
+12-01 20:00:32.477  1912  1937 E DatabaseUtils: Writing exception to parcel
+12-01 20:00:32.477  1912  1937 E DatabaseUtils: java.lang.SecurityException: Permission Denial: reading com.android.providers.downloads.DownloadStorageProvider uri content://com.android.providers.downloads.documents/document/msf%3A54 from pid=8866, uid=10235 requires that you obtain access using ACTION_OPEN_DOCUMENT or related APIs
+12-01 20:00:32.477  1912  1937 E DatabaseUtils: 	at android.content.ContentProvider.enforceReadPermissionInner(ContentProvider.java:1057)
+12-01 20:00:32.477  1912  1937 E DatabaseUtils: 	at android.content.ContentProvider$Transport.enforceReadPermission(ContentProvider.java:852)
+12-01 20:00:32.477  1912  1937 E DatabaseUtils: 	at android.content.ContentProvider$Transport.enforceFilePermission(ContentProvider.java:842)
+12-01 20:00:32.477  1912  1937 E DatabaseUtils: 	at android.content.ContentProvider$Transport.openTypedAssetFile(ContentProvider.java:682)
+12-01 20:00:32.477  1912  1937 E DatabaseUtils: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:343)
+12-01 20:00:32.477  1912  1937 E DatabaseUtils: 	at android.os.Binder.execTransactInternal(Binder.java:1364)
+12-01 20:00:32.477  1912  1937 E DatabaseUtils: 	at android.os.Binder.execTransact(Binder.java:1323)
+12-01 20:00:32.477   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.484   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.487   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.489  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/Task04B-Local-Tone.mp3. Uid: 10235
+12-01 20:00:32.490   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.490   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.490   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.494  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/05B-A.mp3. Uid: 10235
+12-01 20:00:32.497   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.500  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/05B-B.mp3. Uid: 10235
+12-01 20:00:32.500  8866  8866 I Choreographer: Skipped 45 frames!  The application may be doing too much work on its main thread.
+12-01 20:00:32.505  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/07-Signal-Test.wav. Uid: 10235
+12-01 20:00:32.505   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.505   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.505   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.509  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Bach · Prelude and Fugue BWV 846 [4da8d7a6].mp3. Uid: 10235
+12-01 20:00:32.510   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.511  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/07B-Fixture-wav.wav. Uid: 10235
+12-01 20:00:32.514  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/07B-Fixture-m4a.m4a. Uid: 10235
+12-01 20:00:32.515  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/07B-Fixture-flac.flac. Uid: 10235
+12-01 20:00:32.517  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/07B-Fixture-ogg.ogg. Uid: 10235
+12-01 20:00:32.519  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/07B-Fixture-mp3.mp3. Uid: 10235
+12-01 20:00:32.520  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/07B-Offline-Conversion.wav. Uid: 10235
+12-01 20:00:32.521  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Fugue No. 2 in C minor, BWV 847 [baf29dc3].mp3. Uid: 10235
+12-01 20:00:32.521   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.522   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.522   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.522   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.522  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Variatio 7 a 1 ovvero 2 Clav. [540ec30f].mp3. Uid: 10235
+12-01 20:00:32.525  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/07B-Offline-Conversion [351d5b56].mp3. Uid: 10235
+12-01 20:00:32.526  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Prelude No. 2 in C minor, BWV 847 [6734a873].mp3. Uid: 10235
+12-01 20:00:32.527  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Preulde No 1 in C Major, BWV 846 [c545860a].mp3. Uid: 10235
+12-01 20:00:32.529  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/07B-Progress-Capture.wav. Uid: 10235
+12-01 20:00:32.530  1579  4501 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/07B-Progress-Capture [c4b2260b].mp3. Uid: 10235
+12-01 20:00:32.531   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.533  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Hngle - KHﾔNG BUﾔNG ft. Ari _ Official Music Video [fcabe38a].mp3. Uid: 10235
+12-01 20:00:32.534   602   602 E MetadataRetrieverClient: failed to extract an album art
+12-01 20:00:32.534  1579  4501 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/07B-Encode-Status.wav. Uid: 10235
+12-01 20:00:32.534  8866  8904 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-01 20:00:32.535  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/07B-Encode-Status [1069e674].mp3. Uid: 10235
+12-01 20:00:32.536  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/Prelude No. 2 - Kimiko Ishizaka.ogg. Uid: 10235
+12-01 20:00:32.538  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, Well-Tempered Clavier Book 1, Fugue 2, C Minor, BWV 847, Kimiko Ishizaka [7ebcadc4].mp3. Uid: 10235
+12-01 20:00:32.538  1579  4501 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Prelude No. 2 in C minor, BWV 847 [3342a13a].mp3. Uid: 10235
+12-01 20:00:32.539  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Lightningtalks [8ada5b3b].mp3. Uid: 10235
+12-01 20:00:32.541  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, Well-Tempered Clavier Book 1, Fugue 2, C Minor, BWV 847, Kimiko Ishizaka [7ebcadc4].mp3. Uid: 10235
+12-01 20:00:32.543   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.545   602  2532 E MetadataRetrieverClient: failed to extract an album art
+12-01 20:00:32.545  8866  8903 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-01 20:00:32.547  1579  5066 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/Hngle - KHﾔNG BUﾔNG ft. Ari _ Official Music Video [fcabe38a].mp3. Uid: 10235
+12-01 20:00:32.549   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.549   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.549   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.549   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.550  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Preulde No 1 in C Major, BWV 846 [c545860a].mp3. Uid: 10235
+12-01 20:00:32.554   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.555   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.555   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.555   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.555   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.558  1579  5446 I MediaProvider: Open with lower FS for /storage/emulated/0/Music/NgheNhac/J.S. Bach, The Well-Tempered Clavier, Book I, Fugue No 1 in C Major, BWV 846 - Four voices [e1319e4a].mp3. Uid: 10235
+12-01 20:00:32.563   602   602 E MetadataRetrieverClient: failed to extract an album art
+12-01 20:00:32.563  8866  8902 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-01 20:00:32.570   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.571   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.571   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.571   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.571   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.577   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.588   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.588   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.588   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.588   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.589   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.591   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.592   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.600   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.610   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.610   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.611   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.611   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.621   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.621   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.621   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.621   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.633   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.637   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.637   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.637   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.644   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.654   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.654   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.654   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.656   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.656  8866  8877 I HWUI    : Davey! duration=916ms; Flags=0, FrameTimelineVsyncId=132308, IntendedVsync=6313198884749, Vsync=6313948884719, InputEventId=0, HandleInputStart=6313963597302, AnimationStart=6313963598704, PerformTraversalsStart=6313964500869, DrawStart=6314074915704, FrameDeadline=6313848884723, FrameStartTime=6313963075613, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=6313948884719, SyncQueued=6314081876411, SyncStart=6314081993049, IssueDrawCommandsStart=6314082556017, SwapBuffers=6314096328546, FrameCompleted=6314115900614, DequeueBufferDuration=2991, QueueBufferDuration=110802, GpuCompleted=6314115900614, SwapBuffersCompleted=6314099002609, DisplayPresentTime=-69700241107976191, CommandSubmissionCompleted=6314096328546, 
+12-01 20:00:32.668   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.671   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.671   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.671   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.679   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.688   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.688   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.688   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.694   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.694   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.701   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.705   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.705   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.705   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.712   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.721   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.721   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.721   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.724   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.724  8866  8897 I HWUI    : Davey! duration=971ms; Flags=0, FrameTimelineVsyncId=132308, IntendedVsync=6313198884749, Vsync=6313948884719, InputEventId=0, HandleInputStart=6313963597302, AnimationStart=6313963598704, PerformTraversalsStart=6313964500869, DrawStart=6314083897880, FrameDeadline=6313215551415, FrameStartTime=6313963075613, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=6313948884719, SyncQueued=6314115170051, SyncStart=6314116767118, IssueDrawCommandsStart=6314137652921, SwapBuffers=6314163919392, FrameCompleted=6314171866679, DequeueBufferDuration=24059, QueueBufferDuration=316610, GpuCompleted=6314171052217, SwapBuffersCompleted=6314171866679, DisplayPresentTime=0, CommandSubmissionCompleted=6314163919392, 
+12-01 20:00:32.736   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.738   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.738   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.739   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.745   694   887 I ImeTracker: com.example.nghenhac:c4b7a0fa: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+12-01 20:00:32.746   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.755   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.755   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.755   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.755   694   887 W InputChannel-JNI: Channel already disposed.
+12-01 20:00:32.758   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.767   694  2033 I ImeTracker: system_server:77ff1285: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false displayId 0
+12-01 20:00:32.770   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.770   694   750 I ImeTracker: system_server:77ff1285: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-01 20:00:32.772   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.772   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.772   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.781  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-01 20:00:32.781   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.787  8866  8866 D InsetsController: hide(ime())
+12-01 20:00:32.787   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.787   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.787   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.788  8866  8866 I ImeTracker: com.example.nghenhac:c4b7a0fa: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-01 20:00:32.791   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.792   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.793  1514  1514 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-01 20:00:32.796  1514  1514 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.example.nghenhac, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-01 20:00:32.797  1514  1514 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-01 20:00:32.803   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.805   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.806   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.806   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.815   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.822  1514  1514 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-01 20:00:32.822   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.822   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.822   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.825   694   750 W ProcessStats: Tracking association SourceState{12f44aa com.example.nghenhac/10235 BTop #6073} whose proc state 2 is better than process ProcessState{d88389b android.process.media/10113 pkg=com.android.providers.downloads (sub)} proc state 14 (1 skipped)
+12-01 20:00:32.826   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.837   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.838   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.838   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.838   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.838   694   836 W PackageConfigPersister: App-specific configuration not found for packageName: com.example.nghenhac and userId: 0
+12-01 20:00:32.850   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.854   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.854   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.854   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.860   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.871   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.873   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.873   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.873   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.882   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.888   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.888   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.888   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.893   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.893   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.905   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.905   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.905   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.905   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.917   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.922   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.922   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.922   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:32.922  1042  1133 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#151) android.os.BinderProxy@884632b@0
+12-01 20:00:32.927   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.931   694   747 V WindowManager: Finish Transition (#151): created at 12-01 20:00:30.353 collect-started=1.615ms request-sent=79.706ms started=146.501ms ready=341.471ms sent=2030.533ms commit=56.439ms finished=2577.264ms
+12-01 20:00:32.934  8866  8866 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-01 20:00:32.936  1042  1133 V WindowManagerShell: Track 0 became idle
+12-01 20:00:32.936  1042  1133 V WindowManagerShell: All active transition animations finished
+12-01 20:00:32.940   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.950   694  1014 I Surface : Creating surface for consumer unnamed-694-63 with slotExpansion=1 for 64 slots
+12-01 20:00:32.950   694  1014 I Surface : Creating surface for consumer ImageReader-648x1368f1m1-694-59 with slotExpansion=1 for 64 slots
+12-01 20:00:32.951   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.952   694  1014 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-01 20:00:32.965   694   929 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-01 20:00:32.980   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.980   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.985   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.995   694  1014 E ConsumerBase: [ImageReader-648x1368f1m1-694-59] abandonLocked: ConsumerBase is abandoned!
+12-01 20:00:32.995   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:32.995   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:33.007   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.018   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.032   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.041   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.052   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.064   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.081   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.086   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.097   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:33.097   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.109   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.120   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.132   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.143   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.155   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.166   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.177   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.188   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.200   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.212   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.223   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.233   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.246   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.256   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.267   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.279   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.290   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.302   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.313   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.324   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.336   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.348   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.358   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.370   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.381   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.392   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.405   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.408   694  1666 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-01 20:00:33.415   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.426   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.437   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.450   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.460   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.473   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.484   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.495   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.506   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.517   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.528   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.540   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.552   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.562   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.574   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.586   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.596   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.608   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.619   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.631   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.642   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.653   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.665   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.676   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.688   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.698   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.710   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.721   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.732   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.744   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.757   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.767   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.778   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.790   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.801   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.812   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.823   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.835   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.847   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.858   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.870   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.881   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.892   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.905   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.914   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.928   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.938   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.948   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.960   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.971   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.981   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:33.993   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.005   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.016   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.027   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.039   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.050   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.061   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.072   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.084   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.095   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.107   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.118   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.130   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.141   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.151   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.163   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.174   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.185   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.198   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.209   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.221   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.231   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.245   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.254   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.266   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.277   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.288   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.299   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.312   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.321   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.334   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.345   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.356   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.367   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.378   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.390   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.402   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.412   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.424   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.436   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.446   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.459   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.470   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.481   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.492   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.503   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.515   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.526   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.537   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.549   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.561   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.572   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.583   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.594   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.605   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.617   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.629   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.640   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.652   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.662   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.673   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.684   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.697   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.708   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.720   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.730   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.741   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.753   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.764   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.776   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.788   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.798   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.810   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.821   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.827  1182  1345 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-01 20:00:34.827  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-01 20:00:34.827  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:34.827  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:34.827  1182  1345 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-01 20:00:34.828  1182  1345 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-01 20:00:34.828  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-01 20:00:34.828  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:34.828  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:34.828  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-01 20:00:34.828  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-01 20:00:34.828  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:34.828  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:34.828  1182  1345 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-01 20:00:34.829  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-01 20:00:34.829  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:34.829  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:34.829  1182  1345 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-01 20:00:34.829  1182  1345 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-01 20:00:34.829  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-01 20:00:34.829  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:34.829  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:34.829  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-01 20:00:34.829  1182  1345 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-01 20:00:34.829  1182  1345 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-01 20:00:34.829  1182  1345 V SatelliteController: satelliteConfigParser is not ready
+12-01 20:00:34.829  1182  1345 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-01 20:00:34.831   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.843   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.854   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.862   521   571 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-01 20:00:34.865   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.878   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.888   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.900   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.912   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.923   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.935   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.945   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.957   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.967   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.981   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:34.990   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.002   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.013   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.025   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.036   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.047   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.060   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.070   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.081   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.092   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.104   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.116   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.127   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.138   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.150   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.162   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.174   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.184   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.195   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.206   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.219   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.228   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.240   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.251   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.264   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.274   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.286   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.298   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.308   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.320   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.330   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.343   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.353   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.364   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.377   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.387   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.398   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.410   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.422   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.433   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.443   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.455   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.467   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.478   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.490   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.502   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.513   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.523   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.534   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.546   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.557   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.568   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.580   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.591   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.602   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.615   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.625   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.636   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.649   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.649   536   536 I adbd    : adbd service requested 'shell,v2,TERM=dumb,raw:dumpsys activity activities'
+12-01 20:00:35.661   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.670   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.682   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.693   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.704   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.715   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.727   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.739   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.752   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.760   536   536 I adbd    : adbd service requested 'shell,v2,TERM=dumb:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-t' '1500''
+12-01 20:00:35.761   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.773   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written
+12-01 20:00:35.783   472  8900 D android.hardware.audio@7.1-impl.ranchu: 544 frames of silence written

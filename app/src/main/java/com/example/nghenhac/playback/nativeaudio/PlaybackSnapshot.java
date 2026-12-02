@@ -25,9 +25,10 @@ final class PlaybackSnapshot {
     private final Context context;
     private final SharedPreferences preferences;
 
-    PlaybackSnapshot(Context context) {
-        this.context = context.getApplicationContext();
-        preferences = this.context.getSharedPreferences("native_playback", Context.MODE_PRIVATE);
+    PlaybackSnapshot(Context context){this(context,"native_playback");}
+    PlaybackSnapshot(Context context,String storage){
+        this.context=context.getApplicationContext();
+        preferences=this.context.getSharedPreferences(storage,Context.MODE_PRIVATE);
     }
 
     static final class Data {
@@ -70,10 +71,11 @@ final class PlaybackSnapshot {
         try {
             JSONArray entries = new JSONArray();
             for (MediaItem item : data.items) {
+                if(!QueueMedia.isLocal(QueueMedia.uri(item)))continue;
                 var metadata = item.mediaMetadata;
                 entries.put(new JSONObject().put("id", item.mediaId).put("uri", QueueMedia.uri(item))
                         .put("title", metadata.title).put("artist", metadata.artist).put("album", metadata.albumTitle)
-                        .put("artwork", metadata.artworkUri).put("duration", metadata.durationMs));
+                        .put("artwork", safeArtwork(metadata.artworkUri==null?null:metadata.artworkUri.toString())).put("duration", metadata.durationMs));
             }
             JSONObject value = new JSONObject().put("version", 1).put("items", entries)
                     .put("selected", data.selected).put("position", data.position)
@@ -101,25 +103,32 @@ final class PlaybackSnapshot {
                 return new Data(saved, order, selected, position, shuffle, repeat, skipped);
             }
             JSONArray entries = value.getJSONArray("items");
+            if(entries.length()>5000)throw new JSONException("Queue exceeds snapshot limit");
             Map<String, Boolean> readable = new HashMap<>();
             HashSet<String> ids = new HashSet<>();
             for (int i = 0; i < entries.length(); i++) {
+                try{
                 JSONObject entry = entries.optJSONObject(i);
                 if (entry == null) { skipped++; continue; }
                 String source = entry.optString("uri");
                 long duration = entry.optLong("duration", -1);
                 MediaItem item = QueueMedia.create(entry.optString("id"), source, text(entry, "title"),
-                        text(entry, "artist"), text(entry, "album"), text(entry, "artwork"),
+                        text(entry, "artist"), text(entry, "album"), safeArtwork(text(entry, "artwork")),
                         duration < 0 ? null : duration);
                 if (item == null || !ids.add(item.mediaId) || !readable.computeIfAbsent(source, this::readable)) {
                     skipped++;
                     continue;
                 }
                 saved.add(item);
+                }catch(RuntimeException invalid){skipped++;}
             }
             JSONArray shuffled = value.optJSONArray("shuffled");
             if (shuffled != null) {
-                for (int i = 0; i < shuffled.length(); i++) order.add(shuffled.optString(i));
+                var used=new HashSet<String>();
+                for(int i=0;i<Math.min(shuffled.length(),5000);i++){
+                    String id=shuffled.optString(i);
+                    if(ids.contains(id) && used.add(id))order.add(id);
+                }
             }
             selected = text(value, "selected");
             shuffle = value.optBoolean("shuffle");
@@ -133,7 +142,7 @@ final class PlaybackSnapshot {
                     }
                 }
             }
-        } catch (JSONException | ClassCastException error) {
+        } catch (JSONException | RuntimeException error) {
             Log.w(TAG, "Ignored invalid local snapshot");
         }
         return new Data(saved, order, selected, position, shuffle, repeat, skipped);
@@ -157,6 +166,17 @@ final class PlaybackSnapshot {
             Long duration = item.mediaMetadata.durationMs;
             return duration == null ? position : Math.min(position, Math.max(0, duration - 1));
         }
+    }
+
+    private static String safeArtwork(String value){
+        if(value==null)return null;
+        try{
+            Uri uri=Uri.parse(value);
+            if("content".equals(uri.getScheme()) && uri.getQuery()==null)return value;
+            if("https".equals(uri.getScheme()) && uri.getQuery()==null && uri.getUserInfo()==null
+                    && ("i.ytimg.com".equals(uri.getHost()) || "i1.sndcdn.com".equals(uri.getHost())))return value;
+        }catch(RuntimeException invalid){Log.w(TAG,"Ignored invalid snapshot artwork");}
+        return null;
     }
 
     private static String text(JSONObject entry, String key) {

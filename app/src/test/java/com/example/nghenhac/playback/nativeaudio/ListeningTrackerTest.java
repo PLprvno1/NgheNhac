@@ -76,6 +76,16 @@ public final class ListeningTrackerTest {
         assertEquals("next", began.get(1).queueId);
     }
 
+    @Test public void repeatedScreenObservationsAndBufferingNeverCreateDuplicateEvents(){
+        observe(true);
+        for(int i=1;i<=20;i++){elapsed=i*100;observe(true);}
+        observe(false);elapsed=20000;observe(false);observe(false);
+        assertEquals(1,began.size());assertEquals(2000,last().listenedMs);
+        observe(true);elapsed=21000;tracker.checkpoint();
+        assertEquals(1,began.size());assertEquals(3000,last().listenedMs);
+        tracker.close();assertFalse(last().qualified);
+    }
+
     private void observe(boolean playing) { tracker.observe(track, "uuid", playing, false, false, false, 1f); }
     private ListeningEventEntity last() { return saved.get(saved.size() - 1); }
 }

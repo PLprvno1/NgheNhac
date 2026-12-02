@@ -39,6 +39,31 @@ import java.util.UUID;
 import org.json.JSONArray;
 
 public class YouTubePlayerActivity extends AppCompatActivity {
+    private long documentGeneration;
+    private long sourceToken;
+    private com.example.nghenhac.playback.nativeaudio.NativePlayback playback(){
+        return MusicApplication.from(this).playback;
+    }
+    private void claimSource(){
+        sourceToken=playback().enterEmbeddedPlayback(this,
+            com.example.nghenhac.playback.nativeaudio.PlaybackOwnership.Source.YOUTUBE,this::unload);
+    }
+    private void publishSource(String event){
+        var state=switch(event){
+            case "playing" -> com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.PLAYING;
+            case "paused" -> com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.PAUSED;
+            case "ready" -> com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.READY;
+            case "ended" -> com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.ENDED;
+            default -> event.startsWith("error:")?com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.ERROR:
+                com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState.Status.LOADING;
+        };
+        MusicTrack track=videoSession==null?null:videoSession.tracks.get(selected);
+        playback().publishOnline(this,sourceToken,new com.example.nghenhac.playback.nativeaudio.OnlinePlaybackState(
+            com.example.nghenhac.playback.nativeaudio.PlaybackOwnership.Source.YOUTUBE,sourceToken,videoId,
+            track==null?videoId:track.title,track==null?null:track.artistOrChannel,track==null?null:track.artwork,
+            -1,-1,state,false,videoSession!=null && nextAvailable(-1)>=0,videoSession!=null && nextAvailable(1)>=0));
+    }
+
     public static final String VIDEO_ID = "videoId";
     public static final String VIDEO_TITLE = "videoTitle";
     public static final String VIDEO_CHANNEL = "videoChannel";
@@ -293,6 +318,8 @@ public class YouTubePlayerActivity extends AppCompatActivity {
             status.setText(R.string.player_size_error);
         } else if (!loaded) {
             loaded = true;
+            long document=++documentGeneration;
+            publishSource("loading");
             findViewById(R.id.reload_player).setVisibility(View.GONE);
             status.setText(R.string.player_loading);
             JSONArray ids = new JSONArray();
@@ -300,6 +327,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
             else for (MusicTrack track : videoSession.tracks) ids.put(track.key.id);
             String html = template.replace("VIDEO_ID", videoId).replace("APP_ORIGIN", origin)
                     .replace("SESSION_IDS", ids.toString()).replace("START_INDEX", Integer.toString(selected));
+            html=html.replace("DOCUMENT_TOKEN",Long.toString(document));
             web.loadDataWithBaseURL(origin + "/", html, "text/html", "UTF-8", null);
         }
     }
@@ -312,6 +340,9 @@ public class YouTubePlayerActivity extends AppCompatActivity {
     }
 
     private void reportState(String title) {
+        String prefix="PB10:"+documentGeneration+":";
+        if(title==null || !title.startsWith(prefix))return;
+        title=title.substring(prefix.length());
         String[] parts = title.split("#", 3);
         if (parts.length != 3) return;
         String state = parts[0];
@@ -331,6 +362,9 @@ public class YouTubePlayerActivity extends AppCompatActivity {
         }
         findViewById(R.id.reload_player).setVisibility(state.startsWith("error:") ? View.VISIBLE : View.GONE);
         switch (state) {
+            case "buffering":
+                status.setText(R.string.player_loading);
+                break;
             case "ready":
                 iframeReady = true;
                 status.setText(R.string.player_ready);
@@ -365,6 +399,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
                 }
                 return;
         }
+        publishSource(state);
         Log.i("MusicPoc", "YouTube IFrame " + videoId + ": " + state);
     }
 
@@ -422,7 +457,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
         super.onResume();
         resumed = true;
         if (web != null) {
-            MusicApplication.from(this).playback.enterEmbeddedPlayback(this, this::unload);
+            claimSource();
             web.onResume();
             loadWhenVisible();
         }
@@ -444,7 +479,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
         super.onWindowFocusChanged(focused);
         if (web == null || !resumed) return;
         if (focused) {
-            MusicApplication.from(this).playback.enterEmbeddedPlayback(this, this::unload);
+            claimSource();
             loadWhenVisible();
         }
         else if (fullscreenView == null) unload();
@@ -453,6 +488,7 @@ public class YouTubePlayerActivity extends AppCompatActivity {
     private void unload() {
         if (!loaded) return;
         if (BuildConfig.DEBUG) Log.i("MusicPoc", "YouTube IFrame " + videoId + ": foreground left; unload");
+        ++documentGeneration;
         loaded = false;
         iframeReady = false;
         playing = false;

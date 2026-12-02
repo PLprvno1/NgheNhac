@@ -63,7 +63,7 @@ public class MainActivity extends AppCompatActivity {
         playback = MusicApplication.from(this).playback;
         playback.state().observe(this, current -> {
             var item = current.item;
-            boolean showMini = item != null && !keyboardVisible;
+            boolean showMini = item != null && playback.nativeActive() && !keyboardVisible;
             boolean appeared = showMini && binding.miniPlayer.getVisibility() != View.VISIBLE;
             binding.miniPlayer.setVisibility(showMini ? View.VISIBLE : View.GONE);
             landscapeNavigation(showMini);

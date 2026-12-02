@@ -1,0 +1,38 @@
+{
+  "integrity": "ok",
+  "tables": {
+    "android_metadata": {
+      "count": 1
+    },
+    "local_tracks": {
+      "count": 26
+    },
+    "favorites": {
+      "count": 0
+    },
+    "playlists": {
+      "count": 2
+    },
+    "playlist_tracks": {
+      "count": 22
+    },
+    "listening_history": {
+      "count": 13
+    },
+    "room_master_table": {
+      "count": 1
+    },
+    "playlist_covers": {
+      "count": 1
+    },
+    "listening_events": {
+      "count": 117
+    },
+    "saved_links": {
+      "count": 1
+    },
+    "download_tasks": {
+      "count": 15
+    }
+  }
+}

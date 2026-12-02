@@ -170,6 +170,9 @@ public final class SoundCloudDiscoveryActivity extends AppCompatActivity {
     public static void openPublicLink(AppCompatActivity activity, String permalink, boolean shared) {
         String link = SoundCloudLink.canonical(permalink);
         if (link == null) return;
+        Ui.openLocalFirst(activity,"YTDLP_SOUNDCLOUD:"+link,()->openOnlineOnly(activity,link,shared));
+    }
+    private static void openOnlineOnly(AppCompatActivity activity,String link,boolean shared){
         if (BuildConfig.DEBUG) {
             activity.startActivity(new Intent().setClassName(activity,
                     "com.example.nghenhac.playback.soundcloud.SoundCloudPlayerActivity")

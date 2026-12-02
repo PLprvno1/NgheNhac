@@ -1,0 +1,111 @@
+--------- beginning of main
+12-02 08:35:33.699  4179  4192 I Task13  : RECONCILE sameSizeCorruptionRejected=true identityRetained=true restoredFileCompleted=true missingFailed=true isolatedRoom=true
+12-02 08:35:33.730  4179  4192 I Task13  : STARTUP missingCompletedReconciled=true uuidStageRemoved=true unrelatedPartPreserved=true
+12-02 08:35:39.806  4179  4192 I Task13  : UI_DISMISS failedRowRemoved=true fileRetained=true noLibraryRelationsDeleted=true
+12-02 08:35:41.505  4179  4192 I Task09E : CANCEL_RACE lateSubmissionRejected=true noNetwork=true
+12-02 08:35:41.775  4179  4192 I Task09E : RECOVERY orphanRemoved=true interruptedResolverFailed=true missingFileReconciled=true isolatedRoom=true
+12-02 08:35:44.068  4179  4192 I Task09E : OFFLINE_RECOVERY stableHttpsRestoredFromPrivateSidecar=true attempts=2 signedLocatorPersisted=false noNetworkRequest=true
+12-02 08:35:45.439  4179  4192 I Task09E : FAULT_TRANSFER timeoutAndEnospc=true partialFilesRemoved=true noPublishedOutput=true controlledTransport=true
+12-02 08:35:45.584  4179  4192 I Task09E : CONVERSION_FAILURE stagedFilesRemoved=true originalInputRetained=true noPublishedOutput=true
+12-02 08:35:56.042  4179  4386 I Task09E : CONTENT_DEDUP reusedExistingFile=true newMediaStoreFile=false
+12-02 08:35:56.149  4179  4192 I Task09E : CONTENT_DEDUP_TEST differentInputs=true identicalBytes=true sharedMediaStoreFile=true libraryOneItem=true explicitDeleteRetiresAliases=true originalInputsPreserved=true
+12-02 08:35:56.149  4179  4192 I Task09E : METADATA originalMp3ByteIdentical=true title=true artist=true album=true embeddedArtworkAfterConversion=true controlledFixtureOnly=true
+12-02 08:37:26.863  4442  4442 I NativePlayback: snapshot restored items=1 skipped=0
+12-02 08:37:28.752  4442  4442 I NativePlayback: playing=true
+12-02 08:37:33.216  4442  4442 I NativePlayback: playing=false
+12-02 08:39:32.865  4822  4847 I Task13  : PROCESS_PREPARED persistentFixtureRoom=true stageBytes=4096 waitingForExternalForceStop=true
+12-02 08:39:35.511  4889  4907 I Task13  : PROCESS_RECOVERY externalForceStop=true sameJournalId=true interrupted=true stageCleaned=true ownerDatabaseUntouched=true
+12-02 08:40:55.007  5045  5045 I NativePlayback: snapshot restored items=27 skipped=0
+12-02 08:40:56.407  5045  5045 I NativePlayback: playing=true
+12-02 08:41:00.652  5045  5058 I Task13  : LIVE_DOWNLOAD new=true cancelRetry=true duplicateIgnored=true conversion=true mediaStore=true offlineNative=true background=true screenOff=true bytes=5749748 durationMs=239569
+12-02 08:41:00.678  5045  5045 I NativePlayback: playing=false
+12-02 08:41:46.505  5377  5377 I NativePlayback: snapshot restored items=28 skipped=0
+12-02 08:41:49.035  5377  5377 I NativePlayback: playing=true
+12-02 08:41:50.219  5377  5390 I Task13  : LOCAL_FIRST freshTask13Output=true profile=demo pythonStarted=false playing=true
+12-02 08:41:50.720  5377  5377 I NativePlayback: playing=false
+12-02 08:41:57.129  5377  5390 I Task09E : LOCAL_FIRST profile=demo downloadedButton=true offline=true noIFrameIdentityRequired=true nativePlayerOpened=true
+12-02 08:41:57.394  5377  5377 I NativePlayback: playing=true
+12-02 08:41:57.682  5377  5377 I NativePlayback: playing=false
+12-02 08:42:00.043  5377  5390 I Task09E : DEADLINE lateResultSuppressed=true expiredQueuedTransportSkipped=true controlledTransport=true
+12-02 08:42:00.723  5377  5390 I Task07B : Decoder progress triggered cancellation in the middle of real WAV encoding
+12-02 08:42:01.374  5377  5390 I Task07B : wav -> MP3 72769 bytes, 3030 ms, 44100 Hz, 2ch
+12-02 08:42:02.218  5377  5390 I Task07B : m4a -> MP3 73404 bytes, 3056 ms, 44100 Hz, 2ch
+12-02 08:42:02.734  5377  5390 I Task07B : flac -> MP3 72779 bytes, 3030 ms, 44100 Hz, 2ch
+12-02 08:42:03.484  5377  5390 I Task07B : ogg -> MP3 72777 bytes, 3030 ms, 44100 Hz, 2ch
+12-02 08:42:08.447  5377  5377 I NativePlayback: playing=true
+12-02 08:42:17.785  5377  5377 I NativePlayback: playing=false
+12-02 08:42:18.099  5377  5377 I NativePlayback: playing=true
+12-02 08:42:21.976  5377  5377 I NativePlayback: playing=false
+12-02 08:42:22.150  5377  5377 I NativePlayback: playing=true
+12-02 08:42:28.129  5377  5377 I NativePlayback: playing=false
+12-02 08:42:32.392  5377  5377 I NativePlayback: playing=true
+12-02 08:42:32.601  5377  5377 I NativePlayback: playing=false
+12-02 08:42:32.743  5377  5377 I NativePlayback: playing=true
+12-02 08:42:35.402  5377  5377 I NativePlayback: playing=false
+12-02 08:42:35.977  5377  5377 I NativePlayback: playing=true
+12-02 08:42:39.734  5377  5377 I NativePlayback: playing=false
+12-02 08:42:39.758  5377  5390 I Task10  : NATIVE queueDuplicates=true edits=true shuffle=true repeat=true seek=true speed=true systemMediaCommands=true background=915->2017 screenOff=2258->3182
+12-02 08:42:42.780  5377  5390 I Task10  : RECREATE nativeIdentityPreserved=true noAutoplay=true
+12-02 08:42:43.837  5377  5377 I NativePlayback: playing=true
+12-02 08:42:43.908  5377  5377 I NativePlayback: playing=false
+12-02 08:42:44.243  5377  5377 I NativePlayback: playing=true
+12-02 08:42:44.268  5377  5390 I Task10  : SOURCE_COORD controlled allSixDirections=true parkedQueue=true staleOwnerRejected=true noAutomaticNativeResume=true explicitNativeSwitch=true
+12-02 08:42:45.112  5377  5377 I NativePlayback: playing=false
+12-02 08:44:01.388  6007  6020 I Task13  : RECONCILE sameSizeCorruptionRejected=true identityRetained=true restoredFileCompleted=true missingFailed=true isolatedRoom=true
+12-02 08:44:01.418  6007  6020 I Task13  : STARTUP missingCompletedReconciled=true uuidStageRemoved=true unrelatedPartPreserved=true
+12-02 08:44:05.139  6007  6020 I Task13  : UI_DISMISS failedRowRemoved=true fileRetained=true noLibraryRelationsDeleted=true
+12-02 08:44:06.804  6007  6020 I Task09E : OFFLINE_RECOVERY stableHttpsRestoredFromPrivateSidecar=true attempts=2 signedLocatorPersisted=false noNetworkRequest=true
+12-02 08:44:07.567  6007  6020 I Task09E : FAULT_TRANSFER timeoutAndEnospc=true partialFilesRemoved=true noPublishedOutput=true controlledTransport=true
+12-02 08:44:07.767  6007  6020 I Task09E : CONVERSION_FAILURE stagedFilesRemoved=true originalInputRetained=true noPublishedOutput=true
+12-02 08:44:13.313  6007  6007 I NativePlayback: snapshot restored items=1 skipped=0
+12-02 08:44:21.408  6007  6007 I NativePlayback: playing=true
+12-02 08:44:22.290  6007  6020 I Task13  : LOCAL_FIRST freshTask13Output=true profile=standard pythonStarted=false playing=true
+12-02 08:44:22.791  6007  6007 I NativePlayback: playing=false
+12-02 08:44:32.075  6007  6020 I Task09E : LOCAL_FIRST profile=standard downloadedButton=true offline=true noIFrameIdentityRequired=true nativePlayerOpened=true
+12-02 08:44:32.671  6007  6007 I NativePlayback: playing=true
+12-02 08:44:34.051  6007  6007 I NativePlayback: playing=false
+12-02 08:44:42.845  6007  6007 I NativePlayback: playing=true
+12-02 08:44:56.341  6007  6007 I NativePlayback: playing=false
+12-02 08:44:56.705  6007  6007 I NativePlayback: playing=true
+12-02 08:45:02.770  6007  6007 I NativePlayback: playing=false
+12-02 08:45:03.050  6007  6007 I NativePlayback: playing=true
+12-02 08:45:09.060  6007  6007 I NativePlayback: playing=false
+12-02 08:46:06.805  6613  6631 I Task13  : RECONCILE sameSizeCorruptionRejected=true identityRetained=true restoredFileCompleted=true missingFailed=true isolatedRoom=true
+12-02 08:46:06.874  6613  6631 I Task13  : STARTUP missingCompletedReconciled=true uuidStageRemoved=true unrelatedPartPreserved=true
+12-02 08:46:10.770  6613  6631 I Task13  : UI_DISMISS failedRowRemoved=true fileRetained=true noLibraryRelationsDeleted=true
+12-02 08:46:15.255  6613  6613 I NativePlayback: snapshot restored items=3 skipped=0
+12-02 08:46:18.961  6613  6613 I NativePlayback: playing=true
+12-02 08:46:19.789  6613  6631 I Task13  : LOCAL_FIRST freshTask13Output=true profile=demo pythonStarted=false playing=true
+12-02 08:46:20.182  6613  6613 I NativePlayback: playing=false
+12-02 08:46:27.381  6613  6613 I NativePlayback: playing=true
+12-02 08:46:37.880  6613  6613 I NativePlayback: playing=false
+12-02 08:46:38.187  6613  6613 I NativePlayback: playing=true
+12-02 08:46:42.674  6613  6613 I NativePlayback: playing=false
+12-02 08:46:42.793  6613  6613 I NativePlayback: playing=true
+12-02 08:46:49.277  6613  6613 I NativePlayback: playing=false
+12-02 08:46:54.471  6613  6613 I NativePlayback: playing=true
+12-02 08:46:54.834  6613  6613 I NativePlayback: playing=false
+12-02 08:46:54.944  6613  6613 I NativePlayback: playing=true
+12-02 08:46:57.745  6613  6613 I NativePlayback: playing=false
+12-02 08:46:58.103  6613  6613 I NativePlayback: playing=true
+12-02 08:47:01.879  6613  6613 I NativePlayback: playing=false
+12-02 08:47:01.923  6613  6631 I Task10  : NATIVE queueDuplicates=true edits=true shuffle=true repeat=true seek=true speed=true systemMediaCommands=true background=919->2027 screenOff=2264->3141
+12-02 08:47:04.187  6613  6631 I Task10  : RECREATE nativeIdentityPreserved=true noAutoplay=true
+12-02 08:47:05.870  6613  6613 I NativePlayback: playing=true
+12-02 08:47:05.918  6613  6613 I NativePlayback: playing=false
+12-02 08:47:06.237  6613  6613 I NativePlayback: playing=true
+12-02 08:47:06.268  6613  6631 I Task10  : SOURCE_COORD controlled allSixDirections=true parkedQueue=true staleOwnerRejected=true noAutomaticNativeResume=true explicitNativeSwitch=true
+12-02 08:47:07.114  6613  6613 I NativePlayback: playing=false
+12-02 08:48:06.364  7130  7130 I NativePlayback: snapshot restored items=1 skipped=0
+12-02 08:48:10.934  7130  7130 I NativePlayback: playing=true
+12-02 08:48:21.532  7130  7130 I NativePlayback: playing=false
+12-02 08:48:21.851  7130  7130 I NativePlayback: playing=true
+12-02 08:48:26.547  7130  7130 I NativePlayback: playing=false
+12-02 08:48:26.755  7130  7130 I NativePlayback: playing=true
+12-02 08:48:32.383  7130  7130 I NativePlayback: playing=false
+12-02 08:48:42.003  7322  7322 I NativePlayback: snapshot restored items=3 skipped=0
+12-02 08:48:42.966  7322  7322 I NativePlayback: playing=true
+12-02 08:48:43.450  7322  7322 I NativePlayback: playing=false
+12-02 08:48:48.959  7322  7335 I Task10  : YOUTUBE_ENGINE "{\"state\":1,\"time\":1.340000849319458,\"duration\":162.961,\"loadedFraction\":0.12121345598026521}"
+12-02 08:48:49.147  7322  7335 I Task10  : YOUTUBE_TAP actualPlaying=true foregroundVisible=true contentTimeSeconds=1.083097839782715
+12-02 08:49:00.550  7322  7335 I Task10  : LIVE_SOURCE YT_ready=true SC_progress=true YT_to_SC_to_YT=true nativeQueuePreserved=true staleDocumentRejected=true noNativeAutoplay=true YouTubePlaybackStatusSeeYOUTUBE_TAP

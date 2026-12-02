@@ -1,0 +1,27 @@
+{
+  "taskId": "5ba14ebb-077d-46fb-b542-36cd7686f92c",
+  "sourceKey": "DIRECT:50e617b91e1657336ce75cf11a80bf0d9088cd7601d9b672655051a4c00a4066",
+  "newDownload": true,
+  "createdAt": 1796175609646,
+  "testStartedAt": 1796175607073,
+  "outputUri": "content:\/\/media\/external_primary\/audio\/media\/96",
+  "bytes": 5749748,
+  "durationMs": 239569,
+  "title": "Chopin.Nocturne.Es-Dur.opus.9.2.ogg",
+  "states": [
+    "QUEUED",
+    "CONNECTING",
+    "DOWNLOADING",
+    "CANCELLED",
+    "VALIDATING_INPUT",
+    "CONVERTING",
+    "VALIDATING_OUTPUT",
+    "SAVING",
+    "COMPLETED"
+  ],
+  "attempts": 2,
+  "offlineProgressFrom": 6,
+  "offlineProgressTo": 1057,
+  "background": true,
+  "screenOff": true
+}
