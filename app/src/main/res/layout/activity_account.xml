@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/account_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" app:title="@string/account_title"
+        app:navigationIcon="@drawable/ic_nav_back" app:navigationContentDescription="@string/back" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:paddingHorizontal="@dimen/screen_padding" android:paddingBottom="@dimen/space_24">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/hero_panel"
+                android:gravity="center_vertical" android:padding="@dimen/space_16">
+                <TextView android:id="@+id/avatar" android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/account_avatar"
+                    android:gravity="center" android:textColor="@color/ds_on_primary" android:textSize="28sp" android:textStyle="bold"
+                    android:contentDescription="@string/account_avatar_description" />
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_16" android:orientation="vertical">
+                    <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:maxLines="2" android:ellipsize="end" android:textAppearance="@style/TextAppearance.NgheNhac.Section" />
+                    <TextView android:id="@+id/email" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:maxLines="1" android:ellipsize="middle" android:textAppearance="@style/TextAppearance.NgheNhac.Body" />
+                </LinearLayout>
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/edit_name" style="@style/Widget.NgheNhac.PlayerIcon"
+                    android:contentDescription="@string/account_edit_name" app:srcCompat="@drawable/ic_account_edit" />
+            </LinearLayout>
+            <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" />
+            <LinearLayout android:id="@+id/stats" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12" android:baselineAligned="false">
+                <include android:id="@+id/stat_favorites" layout="@layout/stats_metric" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+                <Space android:layout_width="@dimen/space_8" android:layout_height="1dp" />
+                <include android:id="@+id/stat_playlists" layout="@layout/stats_metric" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+                <Space android:layout_width="@dimen/space_8" android:layout_height="1dp" />
+                <include android:id="@+id/stat_listening" layout="@layout/stats_metric" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.3" />
+            </LinearLayout>
+            <TextView style="@style/PolishSection" android:text="@string/account_shortcuts" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/open_favorites" style="@style/PolishSetting" android:text="@string/nav_favorites" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/open_playlists" style="@style/PolishSetting" android:text="@string/personal_filter_playlists" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/open_history" style="@style/PolishSetting" android:text="@string/account_history" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/open_wrapped" style="@style/PolishSetting" android:text="@string/personal_wrapped" />
+            <TextView style="@style/PolishSection" android:text="@string/account_entry" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/import_guest" style="@style/PolishSetting"
+                android:text="@string/account_import" app:icon="@drawable/ic_account_import" app:iconGravity="start" app:iconTint="@color/ds_primary" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/switch_account" style="@style/PolishSetting"
+                android:text="@string/account_switch" app:icon="@drawable/ic_account_switch" app:iconGravity="start" app:iconTint="@color/ds_primary" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/sign_out" style="@style/PolishSetting"
+                android:text="@string/account_sign_out" android:textColor="@color/ds_error" app:icon="@drawable/ic_account_logout"
+                app:iconGravity="start" app:iconTint="@color/ds_error" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/sign_in" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:minHeight="52dp"
+                android:text="@string/account_sign_in_or_create" app:icon="@drawable/ic_account_person" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

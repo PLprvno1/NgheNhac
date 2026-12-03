@@ -1,0 +1,11 @@
+20:19:29.607 24536 24555 I Task15A : hiraeth state=COMPLETED failure=null ms=17053 bytes=13851302 durationMs=346227
+20:19:29.647 24536 24555 I Task15A : format mime=audio/mpeg rate=44100 channels=2
+20:19:29.660 24536 24555 I Task15A : tags title=Hiraeth artist=Scott Buckley durationMs=346227
+20:19:29.793 24536 24555 I Task15A : attribution {"sourceKey":"SOUNDCLOUD:https:\/\/soundcloud.com\/scottbuckley\/hiraeth-cc-by","title":"Hiraeth","creator":"Scott Buckley","license":"CC BY 4.0","attribution":"'Hiraeth' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au","licenseUrl":"https:\/\/creativecommons.org\/licenses\/by\/4.0\/","canonicalPage":"https:\/\/soundcloud.com\/scottbuckley\/hiraeth-cc-by","recordingSource":"https:\/\/www.scottbuckley.com.au\/library\/hiraeth\/","recordingSha1":"ba2c95a0733a70494b87886c6b3fe3187595a6a0","provider":"ARTIST_OFFICIAL","method":"verified mapping, independent HTTPS file"}
+20:19:34.765 24536 24555 I Task15A : cancel state=CANCELLED failure=cancelled
+20:19:49.817 24536 24555 I Task15A : offline state=FAILED failure=network bytes=7945
+20:20:15.016 24536 24555 I Task15A : reconnect state=COMPLETED attempts=2
+20:20:26.301 24536 24555 I Task15A : wrong sha1 state=FAILED failure=recording
+20:20:26.352 24536 24555 I Task15A : cleanup hiraeth-cc-by
+20:20:26.371 24536 24555 I Task15A : cleanup incredulity-cc-by
+20:20:26.385 24536 24555 I Task15A : cleanup unraveling-cc-by

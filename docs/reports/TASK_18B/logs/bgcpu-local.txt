@@ -1,0 +1,3 @@
+local-screenoff-1 {"pid": "5186", "seconds": 30.0, "cpuPct": 7.26, "stateAfter": "PLAYING"}
+local-screenoff-2 {"pid": "5186", "seconds": 30.0, "cpuPct": 7.69, "stateAfter": "PLAYING"}
+local-screenoff-3 {"pid": "5186", "seconds": 30.0, "cpuPct": 7.59, "stateAfter": "PLAYING"}

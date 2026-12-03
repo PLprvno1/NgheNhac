@@ -33,6 +33,8 @@ public final class DownloadSourceResolver {
     private final java.util.concurrent.ConcurrentHashMap<String,java.util.Map<String,String>> directHeaders=new java.util.concurrent.ConcurrentHashMap<>();
     public java.util.Map<String,String> headers(String key){return directHeaders.getOrDefault(key,java.util.Collections.emptyMap());}
     private final java.util.Map<String,String> licenseSources=new java.util.HashMap<>();
+    private final java.util.Map<String,String> providers=new java.util.HashMap<>();
+    private final java.util.Map<String,String> artworks=new java.util.HashMap<>();
     private final java.util.concurrent.ConcurrentHashMap<String,Source> resolved = new java.util.concurrent.ConcurrentHashMap<>();
 
     public DownloadSourceResolver(Context context) {
@@ -47,12 +49,15 @@ public final class DownloadSourceResolver {
                 String key = item.getString("key");
                 if (!key.startsWith("YOUTUBE:") && !key.startsWith("SOUNDCLOUD:") && !key.startsWith("LICENSED:")) continue;
                 licenseSources.put(key,item.optString("licenseSource"));
+                providers.put(key,item.optString("provider"));
+                String art=item.optString("artwork");
+                if(com.example.nghenhac.playback.soundcloud.SoundCloudEmbedClient.isThumbnail(art))artworks.put(key,art);
                 entries.add(new Source(key, item.getString("title"), validate(item.getString("url")).toASCIIString(),
                         item.optString("format"), item.optString("artist"), item.optString("rights"),
                         item.optString("attribution"), item.optString("sha1")));
             }
         } catch (IOException | JSONException | IllegalArgumentException failure) {
-            entries.clear();licenseSources.clear();
+            entries.clear();licenseSources.clear();providers.clear();artworks.clear();
         }
         catalog = java.util.Collections.unmodifiableList(entries);
     }
@@ -69,6 +74,24 @@ public final class DownloadSourceResolver {
         return source;
     }
     public String licenseSource(String key){return licenseSources.getOrDefault(key,"");}
+
+    /** TASK15A: "ARTIST_OFFICIAL" (artist's own download) or "" (independent licensed archive). */
+    public String provider(String key){return providers.getOrDefault(key,"");}
+    /** Verified public SoundCloud artwork (https://iN.sndcdn.com/...) recorded with the mapping, or null. */
+    public String artwork(String key){return artworks.get(key);}
+
+    /**
+     * TASK15A download capability for a SoundCloud track: only a curated, verified mapping to an independently
+     * licensed file (artist's own download or licensed archive) with rights, licence page and pinned SHA-1.
+     * Never derived from SoundCloud streaming access (public / ALLOW / HTTP 200 is not a download right).
+     */
+    public Source soundCloudVerified(String permalink){
+        if(permalink==null)return null;
+        Source source=catalog.stream().filter(s->s.key().equals("SOUNDCLOUD:"+permalink)).findFirst().orElse(null);
+        if(source==null || source.rights().isEmpty() || !source.sha1().matches("[a-f0-9]{40}")
+                || licenseSource(source.key()).isEmpty())return null;
+        return source;
+    }
 
     public Source registerYouTubeDirect(com.example.nghenhac.data.download.resolver.YouTubeDirectDescriptor descriptor){
         var source=descriptor.source();resolved.put(source.key(),source);directHeaders.put(source.key(),descriptor.headers());albums.put(source.key(),descriptor.album());return source;

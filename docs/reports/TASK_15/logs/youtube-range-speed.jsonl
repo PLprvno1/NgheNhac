@@ -1,0 +1,2 @@
+{"video":"vxZL0Fizx-E (CC0, TASK 09C fixture)","format":"139 m4a","size_bytes":706267,"single_get":{"status":200,"bytes":524288,"seconds":42.7,"KiBps":11},"range_10MiB":{"status":206,"chunks":1,"seconds":0.2,"KiBps":4421,"complete":true}}
+{"video":"kJQP7kiw5Fk (public)","format":"139 m4a","size_bytes":1718053,"single_get":{"status":200,"bytes":262144,"seconds":21.0,"KiBps":12},"range_10MiB":{"status":206,"chunks":1,"seconds":0.2,"KiBps":8264,"complete":true}}

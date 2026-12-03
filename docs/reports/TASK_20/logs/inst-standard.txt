@@ -1,0 +1,10 @@
+
+com.example.nghenhac.account.Task19AAccountTest:...
+com.example.nghenhac.playback.soundcloud.Task18BStreamTest:..
+com.example.nghenhac.data.repository.Task15B2FavoritesTest:.
+
+Time: 7.472
+
+OK (6 tests)
+
+

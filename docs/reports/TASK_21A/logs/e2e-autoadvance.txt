@@ -1,0 +1,63 @@
+== 2026-12-03 22:07:16 truoc khi tua
+state=PLAYING(3) position=89523 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+== sau khi tua ~97%
+state=PLAYING(3) position=183484 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+screen: mWakefulness=Asleep
+mWakefulness=
+== +10s man hinh tat
+state=PLAYING(3) position=6288 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+== +20s man hinh tat
+state=PLAYING(3) position=17179 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+== +30s man hinh tat
+state=PLAYING(3) position=26198 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+== +40s man hinh tat
+state=PLAYING(3) position=36198 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+== +50s man hinh tat
+state=PLAYING(3) position=46234 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+== +60s man hinh tat
+state=PLAYING(3) position=56234 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+
+### Lan 2: Repeat = tat (lan 1 Repeat = lap mot bai do cai dat cu cua Khach -> bai phat lai tu dau, dung hanh vi)
+repeat trong snapshot: &quot;repeat&quot;:0
+== 22:09:06 sau khi tua ~97%
+state=PLAYING(3) position=183484 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+screen: mWakefulness=Asleep
+== +10s man hinh tat
+state=PLAYING(3) position=6734 active item id=6
+  track: KHÔNG BUÔNG X NẮNG CÓ MANG EM VỀ - (TienThanh FT. DEEKEY Remix) | Hot TikTok
+== +20s man hinh tat
+state=PLAYING(3) position=16369 active item id=6
+  track: KHÔNG BUÔNG X NẮNG CÓ MANG EM VỀ - (TienThanh FT. DEEKEY Remix) | Hot TikTok
+== +30s man hinh tat
+state=PLAYING(3) position=26501 active item id=6
+  track: KHÔNG BUÔNG X NẮNG CÓ MANG EM VỀ - (TienThanh FT. DEEKEY Remix) | Hot TikTok
+== +40s man hinh tat
+state=PLAYING(3) position=36254 active item id=6
+  track: KHÔNG BUÔNG X NẮNG CÓ MANG EM VỀ - (TienThanh FT. DEEKEY Remix) | Hot TikTok
+
+### Phim media khi tat man hinh
+notification media: 1
+== Previous
+state=PLAYING(3) position=0 active item id=5
+  track: Vài câu nói có khiến người thay đổi - GREY D × tlinh | R&b by Sophie Remix
+== Next x6 (den bai cuoi)
+state=PLAYING(3) position=4288 active item id=11
+  track: Từ Em Mà Ra x Em Đã Xa Anh - Nitro x Tlus Remix ( flm )
+
+### Cuoi queue (bai 12/12, Repeat tat)
+    queueTitle=null, size=0
+state=PLAYING(3) position=361743 active item id=11
+  track: Từ Em Mà Ra x Em Đã Xa Anh - Nitro x Tlus Remix ( flm )
+== +25s
+    queueTitle=null, size=0
+state=STOPPED(1) position=372883 active item id=11
+  track: Từ Em Mà Ra x Em Đã Xa Anh - Nitro x Tlus Remix ( flm )

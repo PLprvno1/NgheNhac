@@ -1,0 +1,65 @@
+Performing Streamed Install
+Success
+
+[('Chill & Thư giãn', '[52,1120][532,1307]'), ('Nhạc Việt', '[548,1120][1028,1307]'), ('EDM & Remix', '[52,1323][532,1510]'), ('Học tập & Tập trung', '[548,1323][1028,1510]'), ('Tâm trạng', '[52,1526][532,1713]'), ('Năng lượng tích cực', '[548,1526][1028,1713]')]
+tap mood_chill Chill & Thư giãn [52,1120][532,1307]
+CHILL rows 11 unique 11 artwork 11
+titles: ['1 Hour Chill Aesthetic Lofi Mix For Relaxation and Sleeping, vol 2 (Chillhop, Jazzhop)', 'Mellow Liquid Drum and Bass / Chill Mix /', 'Peaceful rainy day 🌧 calm your anxiety, relaxing music - lofi hip hop mix - aesthetic lofi']
+successful searches for Chill 2
+ Quay lại [44,77][198,231]
+ Chill & Thư giãn [209,113][635,195]
+count 11 bài SoundCloud [44,286][794,330]
+refresh Làm mới [794,242][1036,374]
+play_all Phát tất cả [44,374][534,506]
+shuffle Phát ngẫu nhiên [545,374][1036,506]
+track_title 1 Hour Chill Aesthetic Lofi Mix For Relaxation and Sleeping, vol 2 (Chillhop, Jazzhop) [270,528][750,653]
+track_subtitle lofi and chill · Chưa có thời lượng [270,653][750,697]
+track_source SoundCloud [270,697][750,741]
+track_personal Thêm vào Yêu thích [750,568][882,700]
+track_more Thao tác bài hát [882,568][1014,700]
+track_title Mellow Liquid Drum and Bass / Chill Mix / [270,785][750,910]
+track_subtitle Opti DnB · Chưa có thời lượng [270,910][750,954]
+track_source SoundCloud [270,954][750,998]
+track_personal Thêm vào Yêu thích [750,825][882,957]
+track_more Thao tác bài hát [882,825][1014,957]
+track_title Peaceful rainy day 🌧 calm your anxiety, relaxing music - lofi hip hop mix - aesthetic lofi [270,1042][750,1167]
+track_subtitle Lofi Music Universe · Chưa có thời lượng [270,1167][750,1211]
+track_source SoundCloud [270,1211][750,1255]
+track_personal Thêm vào Yêu thích [750,1082][882,1214]
+track_more Thao tác bài hát [882,1082][1014,1214]
+track_title [FREE FOR PROFIT] "Need U" - Smooth R&B Type Beat | Mellow, Chill, Love Song RnB Instrumental [270,1299][750,1424]
+track_subtitle DONT$AYGOODBYE · Chưa có thời lượng [270,1424][750,1468]
+track_source SoundCloud [270,1468][750,1512]
+track_personal Thêm vào Yêu thích [750,1339][882,1471]
+track_more Thao tác bài hát [882,1339][1014,1471]
+track_title Deep Focus Lofi Mix - lofi study /work / chill beats [270,1556][750,1681]
+track_subtitle Lofi Music Universe · Chưa có thời lượng [270,1681][750,1725]
+track_source SoundCloud [270,1725][750,1769]
+track_personal Thêm vào Yêu thích [750,1596][882,1728]
+track_more Thao tác bài hát [882,1596][1014,1728]
+track_title Metallica - The Unforgiven (Acoustic Chill remix) [270,1813][750,1938]
+track_subtitle Jorro · Chưa có thời lượng [270,1938][750,1982]
+track_source SoundCloud [270,1982][750,2026]
+track_personal Thêm vào Yêu thích [750,1853][882,1985]
+track_more Thao tác bài hát [882,1853][1014,1985]
+track_title 1 A.M Study Session 📚 - [lofi hip hop/chill beats] [270,2070][750,2195]
+track_subtitle Lofi Girl · Chưa có thời lượng [270,2195][750,2214]
+track_personal Thêm vào Yêu thích [750,2110][882,2214]
+track_more Thao tác bài hát [882,2110][1014,2214]
+tap track_more  [882,568][1014,700]
+menu ['Thêm vào playlist']
+tap track_personal  [750,568][882,700]
+favorite after tap Bỏ khỏi Yêu thích
+tap track_personal  [750,568][882,700]
+tap shuffle Phát ngẫu nhiên [545,374][1036,506]
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=14448186, actions=7339699, custom actions=[], active item id=10, error=null}
+      metadata: size=13, description=Still Rivers 🏞️ [mellow beats], Nogymx, SoundCloud
+      queueTitle=null, size=11
+tap play_all Phát tất cả [44,374][534,506]
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=0, buffered position=4736, speed=1.0, updated=14454811, actions=7340027, custom actions=[], active item id=0, error=null}
+      metadata: size=14, description=1 Hour Chill Aesthetic Lofi Mix For Relaxation and Sleeping, vol 2 (Chillhop, Jazzhop), lofi and chill, SoundCloud
+      queueTitle=null, size=11

@@ -49,6 +49,27 @@
         <item name="boxStrokeWidth">0dp</item>
         <item name="boxStrokeWidthFocused">0dp</item>
     </style>
+    <style name="Widget.NgheNhac.Chip.Choice" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/source_fill</item>
+        <item name="chipStrokeColor">@color/chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/source_ink</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="ensureMinTouchTargetSize">true</item>
+    </style>
+    <style name="TextAppearance.NgheNhac.PlayerTitle" parent="TextAppearance.NgheNhac.Screen">
+        <item name="android:textSize">24sp</item>
+        <item name="android:lineSpacingMultiplier">1.08</item>
+    </style>
+    <style name="Widget.NgheNhac.Field" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/corner_medium</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/corner_medium</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/corner_medium</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/corner_medium</item>
+        <item name="android:layout_marginTop">@dimen/space_12</item>
+        <!-- Keep the password eye toggle usable while an error is shown; the message below explains the error. -->
+        <item name="errorIconDrawable">@null</item>
+    </style>
     <style name="Widget.NgheNhac.PlayerIcon" parent="Widget.AppCompat.ImageButton">
         <item name="android:layout_width">@dimen/touch_target</item>
         <item name="android:layout_height">@dimen/touch_target</item>

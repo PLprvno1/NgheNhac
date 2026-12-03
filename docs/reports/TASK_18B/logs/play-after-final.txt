@@ -1,0 +1,2 @@
+2 {'select': [6653, 8097, 15605], 'next': [744, None, 727], 'prev': [801, None, 542]}
+after-final {"select": [6653, 8097, 15605], "next": [744, null, 727], "prev": [801, null, 542], "select_median": 8097, "next_median": 735.5, "prev_median": 671.5}

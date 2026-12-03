@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical" android:paddingHorizontal="@dimen/screen_padding">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent"
+        android:layout_height="wrap_content" app:navigationIcon="@drawable/ic_nav_back" app:navigationContentDescription="@string/back"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/count" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.NgheNhac.Caption"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/refresh" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/polish_smart_refresh"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone">
+        <com.google.android.material.button.MaterialButton android:id="@+id/play_all" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginEnd="4dp" android:text="@string/polish_smart_play_all" app:icon="@drawable/ic_play"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/shuffle" style="@style/Widget.NgheNhac.Secondary"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/polish_smart_shuffle"/>
+    </LinearLayout>
+    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progress" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:indeterminate="true" android:visibility="gone"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:accessibilityLiveRegion="polite" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:visibility="gone"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <include android:id="@+id/mini_player" layout="@layout/mini_player_bar" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginBottom="@dimen/space_4"/>
+</LinearLayout>

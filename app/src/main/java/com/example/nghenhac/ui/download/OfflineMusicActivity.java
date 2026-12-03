@@ -242,7 +242,7 @@ public final class OfflineMusicActivity extends AppCompatActivity {
         app.libraryWorker.execute(() -> {
             var result = app.repository.localTracks();
             var sources = new HashMap<String, DownloadTask>();
-            for (DownloadTask row : app.database.downloads().completed()) {
+            for (DownloadTask row : app.sharedDatabase.downloads().completed()) {
                 if (row.localUri != null) sources.put(row.localUri, row);
             }
             var metadata = new HashMap<String, LocalFileInfo>();

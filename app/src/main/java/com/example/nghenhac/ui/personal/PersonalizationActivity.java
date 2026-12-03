@@ -60,8 +60,9 @@ public final class PersonalizationActivity extends AppCompatActivity {
         empty.setVisibility(View.GONE);scan.setVisibility(View.GONE);
         Map<String,String> reasons=new HashMap<>();
         java.util.function.Consumer<MusicTrack> start=track->{
-            MusicApplication.from(this).playback.play(new ArrayList<>(snapshot),track);
-            startActivity(new Intent(this,AudioPlayerActivity.class));
+            // TASK15 FINAL: local + SoundCloud mixes use the MixedQueue path (local-first, Standard limits).
+            new androidx.lifecycle.ViewModelProvider(this).get(com.example.nghenhac.ui.library.PersonalViewModel.class)
+                    .playMixed(this,new ArrayList<>(snapshot),snapshot.indexOf(track),false);
         };
         var menu=new com.example.nghenhac.ui.player.NativeTrackMenu(this,body,start);
         var adapter=new com.example.nghenhac.ui.TrackAdapter(start,(context,track)->{
@@ -73,7 +74,7 @@ public final class PersonalizationActivity extends AppCompatActivity {
             });
         });
         adapter.setLocalDetails(track->new com.example.nghenhac.ui.TrackAdapter.LocalDetails(
-                reasons.getOrDefault(track.key.storageKey(),""),R.string.local_label));
+                reasons.getOrDefault(track.key.storageKey(),""),track.key.source==com.example.nghenhac.domain.model.MusicSource.SOUNDCLOUD?R.string.sc_source:R.string.local_label));
         menu.follow(adapter);adapter.followPlayback(this,MusicApplication.from(this).playback);list.setAdapter(adapter);
         model.data.observe(this,data->{
             var items=data.mixes().get(mix);var tracks=new ArrayList<MusicTrack>();reasons.clear();
@@ -102,8 +103,8 @@ public final class PersonalizationActivity extends AppCompatActivity {
     }
     private void play(boolean shuffle){
         if(snapshot.isEmpty())return;
-        MusicApplication.from(this).playback.playCollection(new ArrayList<>(snapshot),0,shuffle);
-        startActivity(new Intent(this,AudioPlayerActivity.class));
+        new androidx.lifecycle.ViewModelProvider(this).get(com.example.nghenhac.ui.library.PersonalViewModel.class)
+                .playMixed(this,new ArrayList<>(snapshot),-1,shuffle);
     }
     @Override protected void onStart(){super.onStart();MusicApplication.from(this).playback.connect();}
     @Override protected void onResume(){super.onResume();model.refresh();}
@@ -126,9 +127,13 @@ public final class PersonalizationActivity extends AppCompatActivity {
     }
     public static MaterialButton button(LinearLayout body,String label,Runnable action){
         var button=new MaterialButton(body.getContext(),null,com.google.android.material.R.attr.materialButtonOutlinedStyle);
-        button.setText(label);button.setMinHeight((int)(48*body.getResources().getDisplayMetrics().density));
+        button.setText(label);float dp=body.getResources().getDisplayMetrics().density;button.setMinHeight((int)(48*dp));
+        // TASK 18A: same tonal look as Widget.NgheNhac.Secondary instead of a lone outlined style.
+        var context=body.getContext();
+        button.setBackgroundTintList(context.getColorStateList(R.color.ds_raised));
+        button.setStrokeWidth(0);button.setTextColor(context.getColor(R.color.ds_ink));
         var params=body.getOrientation()==LinearLayout.HORIZONTAL?new LinearLayout.LayoutParams(0,-2,1):new LinearLayout.LayoutParams(-1,-2);
-        if(body.getOrientation()==LinearLayout.HORIZONTAL)params.setMargins(0,0,8,0);
+        if(body.getOrientation()==LinearLayout.HORIZONTAL)params.setMargins(0,0,(int)(8*dp),0);
         body.addView(button,params);button.setOnClickListener(v->action.run());return button;
     }
 }

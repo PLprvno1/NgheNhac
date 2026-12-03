@@ -1,0 +1,10 @@
+
+com.example.nghenhac.perf.Task18BPerformanceTest:....
+com.example.nghenhac.playback.soundcloud.Task18BStreamTest:..
+com.example.nghenhac.account.Task19AAccountTest:........
+
+Time: 30.039
+
+OK (14 tests)
+
+

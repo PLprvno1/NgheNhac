@@ -1,0 +1,32 @@
+<resources>
+    <string name="mood_heading">Hôm nay nghe gì?</string>
+    <plurals name="mood_tracks"><item quantity="other">%d bài SoundCloud</item></plurals>
+    <string name="mood_chill">Chill &amp; Thư giãn</string>
+    <color name="mood_chill_surface">#305B5A</color>
+    <string name="mood_viet">Nhạc Việt</string>
+    <color name="mood_viet_surface">#823E46</color>
+    <string name="mood_edm">EDM &amp; Remix</string>
+    <color name="mood_edm_surface">#5D4486</color>
+    <string name="mood_study">Học tập &amp; Tập trung</string>
+    <color name="mood_study_surface">#38547D</color>
+    <string name="mood_melancholy">Tâm trạng</string>
+    <color name="mood_melancholy_surface">#764161</color>
+    <string name="mood_energy">Năng lượng tích cực</string>
+    <color name="mood_energy_surface">#775322</color>
+    <style name="MoodTile" parent="Widget.NgheNhac.Secondary">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:minHeight">68dp</item>
+        <item name="android:layout_gravity">fill</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="iconTint">@android:color/white</item>
+        <item name="iconSize">20dp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+</resources>

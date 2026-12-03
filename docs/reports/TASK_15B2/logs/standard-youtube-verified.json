@@ -1,0 +1,22 @@
+[
+  {
+    "resource-id": "com.example.nghenhac:id/query",
+    "text": "Open Goldberg Bach",
+    "content-desc": ""
+  },
+  {
+    "resource-id": "com.example.nghenhac:id/status",
+    "text": "10 kết quả · YouTube",
+    "content-desc": ""
+  },
+  {
+    "resource-id": "com.example.nghenhac:id/track_personal",
+    "text": "",
+    "content-desc": "Lưu liên kết vào NgheNhac"
+  },
+  {
+    "resource-id": "com.example.nghenhac:id/track_personal",
+    "text": "",
+    "content-desc": "Lưu liên kết vào NgheNhac"
+  }
+]

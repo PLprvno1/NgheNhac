@@ -1,0 +1,5 @@
+tap mood_chill Chill & Thư giãn [52,1120][532,1307]
+tap refresh Làm mới [794,242][1036,374]
+['11 bài SoundCloud', 'Không cập nhật được, đang hiển thị danh sách đã lưu.']
+tap refresh Làm mới [794,242][1036,374]
+Bạn vừa làm mới. Hãy thử lại sau khoảng 10 phút.

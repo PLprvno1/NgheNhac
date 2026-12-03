@@ -1,0 +1,17 @@
+Search: Sentinel (CC-BY)
+metadata: null
+package=com.example.nghenhac
+state=PlaybackState {state=PLAYING(3), position=0, buffered position=1439, speed=1.0, updated=15751432, actions=7340027, custom actions=[], active item id=0, error=null}
+metadata: size=15, description=Sentinel (CC-BY), Scott Buckley, SoundCloud
+screen off sample one metadata: null
+package=com.example.nghenhac
+state=PlaybackState {state=PLAYING(3), position=2981, buffered position=33924, speed=1.0, updated=15754435, actions=7340027, custom actions=[], active item id=0, error=null}
+metadata: size=15, description=Sentinel (CC-BY), Scott Buckley, SoundCloud
+screen off sample two metadata: null
+package=com.example.nghenhac
+state=PlaybackState {state=PLAYING(3), position=7167, buffered position=60000, speed=1.0, updated=15758619, actions=7340027, custom actions=[], active item id=0, error=null}
+metadata: size=15, description=Sentinel (CC-BY), Scott Buckley, SoundCloud
+Full Player ["Sentinel (CC-BY)", "Scott Buckley", "00:12 / 03:23"]
+Mini Player: Sentinel (CC-BY)
+Queue: ['Sentinel (CC-BY)']
+Mini Player restored: Sentinel (CC-BY)

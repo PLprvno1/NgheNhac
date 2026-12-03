@@ -19,7 +19,7 @@ public abstract class LibraryDao {
     @Query("SELECT * FROM local_tracks WHERE imported = 1")
     public abstract List<LocalTrackEntity> imports();
 
-    @Query("SELECT * FROM local_tracks")
+    @Query("SELECT * FROM local_tracks WHERE trackKey NOT LIKE 'SOUNDCLOUD:%'")
     public abstract List<LocalTrackEntity> storedTracks();
 
     @Query("SELECT local_tracks.* FROM local_tracks JOIN favorites USING (trackKey) ORDER BY addedAt DESC")
@@ -29,6 +29,16 @@ public abstract class LibraryDao {
 
     @Query("SELECT trackKey FROM favorites")
     public abstract List<String> favoriteKeys();
+
+    // TASK 19A: profile counters of the open account (read-only, no schema change).
+    @Query("SELECT COUNT(*) FROM favorites")
+    public abstract int favoriteCount();
+
+    @Query("SELECT COUNT(*) FROM playlists")
+    public abstract int playlistCount();
+
+    @Query("SELECT COALESCE(SUM(listenedMs), 0) FROM listening_events")
+    public abstract long listenedTotal();
 
     @Query("SELECT local_tracks.* FROM local_tracks JOIN listening_history USING (trackKey) ORDER BY playedAt DESC LIMIT 10")
     public abstract LiveData<List<LocalTrackEntity>> recent();
@@ -44,10 +54,24 @@ public abstract class LibraryDao {
     @Query("DELETE FROM favorites WHERE trackKey = :key")
     abstract int removeFavorite(String key);
 
+    @Query("DELETE FROM local_tracks WHERE trackKey = :key AND trackKey LIKE 'SOUNDCLOUD:%' "
+            + "AND imported = 0 AND NOT EXISTS(SELECT 1 FROM favorites WHERE trackKey = :key) "
+            + "AND NOT EXISTS(SELECT 1 FROM playlist_tracks WHERE trackKey = :key) "
+            + "AND NOT EXISTS(SELECT 1 FROM listening_history WHERE trackKey = :key) "
+            + "AND NOT EXISTS(SELECT 1 FROM listening_events WHERE trackKey = :key)")
+    abstract void removeUnusedSoundCloudTrack(String key);
+
+    /** TASK16: batch favourite – one transaction around the existing single-track logic. */
+    @Transaction
+    public void setFavorites(List<LocalTrackEntity> tracks, boolean enabled, long now) {
+        for (LocalTrackEntity track : tracks) setFavorite(track, enabled, now);
+    }
+
     @Transaction
     public void setFavorite(LocalTrackEntity track, boolean enabled, long now) {
         if (!enabled) {
             removeFavorite(track.trackKey);
+            if (track.trackKey.startsWith("SOUNDCLOUD:")) removeUnusedSoundCloudTrack(track.trackKey);
             return;
         }
         ensureTrack(track);
@@ -88,7 +112,17 @@ public abstract class LibraryDao {
     @Upsert abstract void updateCover(PlaylistCoverEntity cover);
     @Query("DELETE FROM playlist_covers WHERE playlistId = :id") abstract void deleteCover(long id);
     @Query("DELETE FROM playlist_tracks WHERE playlistId = :id") abstract void clearEntries(long id);
-    @Query("DELETE FROM playlists WHERE id = :id") public abstract int deletePlaylist(long id);
+    @Query("DELETE FROM playlists WHERE id = :id") abstract int deletePlaylistRow(long id);
+
+    @Transaction
+    public int deletePlaylist(long id) {
+        var entries = playlistEntries(id);
+        int deleted = deletePlaylistRow(id);
+        for (var entry : entries) {
+            if (entry.trackKey.startsWith("SOUNDCLOUD:")) removeUnusedSoundCloudTrack(entry.trackKey);
+        }
+        return deleted;
+    }
 
     @Transaction
     public long createPlaylist(String name, String description, List<LocalTrackEntity> tracks, long now) {
@@ -189,9 +223,14 @@ public abstract class LibraryDao {
         var playlist = playlist(id);
         if (playlist == null) return false;
         var entries = new ArrayList<>(playlistEntries(id));
-        if (!entries.removeIf(entry -> entry.entryId.equals(entryId))) return false;
-        replaceEntries(playlist, entries, now);
-        return true;
+        for (int i = 0; i < entries.size(); i++) {
+            if (!entries.get(i).entryId.equals(entryId)) continue;
+            var entry = entries.remove(i);
+            replaceEntries(playlist, entries, now);
+            if (entry.trackKey.startsWith("SOUNDCLOUD:")) removeUnusedSoundCloudTrack(entry.trackKey);
+            return true;
+        }
+        return false;
     }
 
     private void replaceEntries(PlaylistEntity playlist, List<PlaylistTrackCrossRef> entries, long now) {
@@ -233,10 +272,20 @@ public abstract class LibraryDao {
     @Query("DELETE FROM listening_history") abstract void clearRecent();
     @Query("DELETE FROM listening_events") abstract void clearEvents();
 
+    @Query("SELECT * FROM local_tracks WHERE trackKey LIKE 'SOUNDCLOUD:%'")
+    public abstract List<LocalTrackEntity> soundCloudTracks();
+
+    @Query("DELETE FROM local_tracks WHERE trackKey LIKE 'SOUNDCLOUD:%' AND imported = 0 "
+            + "AND trackKey NOT IN (SELECT trackKey FROM favorites) "
+            + "AND trackKey NOT IN (SELECT trackKey FROM playlist_tracks) "
+            + "AND trackKey NOT IN (SELECT trackKey FROM listening_history) "
+            + "AND trackKey NOT IN (SELECT trackKey FROM listening_events)")
+    abstract void removeUnusedSoundCloudTracks();
+
     @Transaction public void removeHistory(String id, String key) {
         if (!id.startsWith("legacy:")) removeEvent(id);
         Long recent = mostRecentEvent(key);
-        if (recent == null) removeRecent(key);
+        if (recent == null) { removeRecent(key); removeUnusedSoundCloudTrack(key); }
         else {
             var row = new ListeningHistoryEntity();
             row.trackKey = key;
@@ -245,12 +294,13 @@ public abstract class LibraryDao {
         }
     }
 
-    @Transaction public void clearHistory() { clearEvents(); clearRecent(); }
+    @Transaction public void clearHistory() { clearEvents(); clearRecent(); removeUnusedSoundCloudTracks(); }
 
     @Query("SELECT e.startedAt, e.trackKey, t.title, t.artist, t.artwork, t.uri, SUM(e.listenedMs) AS listenedMs, "
             + "SUM(CASE WHEN e.qualified = 1 THEN 1 ELSE 0 END) AS plays "
             + "FROM listening_events e JOIN local_tracks t USING(trackKey) "
-            + "WHERE e.startedAt >= :from AND e.startedAt < :until AND e.listenedMs > 0 AND e.trackKey LIKE 'LOCAL:%' "
+            + "WHERE e.startedAt >= :from AND e.startedAt < :until AND e.listenedMs > 0 "
+            + "AND (e.trackKey LIKE 'LOCAL:%' OR e.trackKey LIKE 'SOUNDCLOUD:%') "
             + "GROUP BY e.startedAt, e.trackKey ORDER BY e.startedAt, e.trackKey")
     public abstract List<LibraryRows.StatsRow> statsRows(long from, long until);
 

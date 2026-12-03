@@ -2,6 +2,8 @@ import java.util.Properties
 
 plugins {
     alias(libs.plugins.android.application)
+    // TASK 19A: reads app/google-services.json (kept out of git) for Firebase Authentication only.
+    alias(libs.plugins.google.services)
 }
 
 val youtubeKey = Properties().apply {
@@ -37,6 +39,9 @@ android {
             (findProject(":pythonresolver") != null && (providers.gradleProperty("youtubeDirectResolver").orNull?.toBooleanStrict() ?: demoDownloads)).toString())
         buildConfigField("boolean", "SOUNDCLOUD_DIRECT_RESOLVER_ENABLED",
             (findProject(":pythonresolver") != null && (providers.gradleProperty("soundcloudDirectResolver").orNull?.toBooleanStrict() ?: demoDownloads)).toString())
+        // TASK15: native SoundCloud AAC HLS streaming through the embedded resolver (Demo only, opt-out flag).
+        buildConfigField("boolean", "SOUNDCLOUD_NATIVE_STREAM_ENABLED",
+            (findProject(":pythonresolver") != null && (providers.gradleProperty("soundcloudNativeStream").orNull?.toBooleanStrict() ?: demoDownloads)).toString())
         buildConfigField("boolean", "DEMO_DOWNLOAD_BUILD", demoDownloads.toString())
         versionCode = 1
         versionName = "1.0"
@@ -57,6 +62,7 @@ android {
         release {
             buildConfigField("boolean", "DEMO_DOWNLOAD_BUILD", "false")
             buildConfigField("boolean", "SOUNDCLOUD_DIRECT_RESOLVER_ENABLED", "false")
+            buildConfigField("boolean", "SOUNDCLOUD_NATIVE_STREAM_ENABLED", "false")
             buildConfigField("boolean", "YOUTUBE_DIRECT_RESOLVER_ENABLED", "false")
             buildConfigField("boolean", "PYTHON_RESOLVER_ENABLED", "false")
             buildConfigField("String", "YOUTUBE_API_KEY", "\"\"")
@@ -98,6 +104,9 @@ dependencies {
     annotationProcessor(libs.room.compiler)
     implementation(libs.media3.exoplayer)
     implementation(libs.media3.session)
+    implementation(libs.media3.exoplayer.hls)
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.auth)
     testImplementation(libs.junit)
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)

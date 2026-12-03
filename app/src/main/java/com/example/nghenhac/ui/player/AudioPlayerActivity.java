@@ -38,13 +38,16 @@ public final class AudioPlayerActivity extends AppCompatActivity {
     private LyricsRepository lyrics;
     private MenuItem trackInfo;
     private MenuItem addToPlaylist;
-    private MenuItem effectMenu, visualizerMenu, sleepMenu;
+    private MenuItem effectMenu, visualizerMenu, sleepMenu, downloadMenu;
+    private String streamPermalink;
     private boolean dragging;
     private Boolean wasPlaying;
     private List<MusicTrack> localTracks = Collections.emptyList();
     private List<MusicTrack> favorites = Collections.emptyList();
     private String localKey;
     private MusicTrack favoriteTrack;
+    private MusicTrack streamFavorite;
+    private androidx.media3.common.MediaItem favoriteItem;
 
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
@@ -65,7 +68,8 @@ public final class AudioPlayerActivity extends AppCompatActivity {
         addToPlaylist = binding.toolbar.getMenu().add(R.string.personal_add_playlist);
         addToPlaylist.setEnabled(false);
         addToPlaylist.setOnMenuItemClickListener(item -> {
-            if (favoriteTrack != null) com.example.nghenhac.ui.library.PlaylistDialogs.add(this, favoriteTrack);
+            if (favoriteTrack != null)
+                com.example.nghenhac.ui.library.PlaylistDialogs.add(this, favoriteTrack);
             return true;
         });
         var tools = MusicApplication.from(this).playbackTools;
@@ -78,6 +82,14 @@ public final class AudioPlayerActivity extends AppCompatActivity {
         effectMenu.setVisible(false);
         visualizerMenu.setVisible(false);
         sleepMenu.setVisible(false);
+        // TASK15A: download for the SoundCloud track being streamed (capability decided on tap).
+        downloadMenu = binding.toolbar.getMenu().add(R.string.sc_dl_action);
+        downloadMenu.setOnMenuItemClickListener(item -> {
+            if (streamPermalink != null)
+                com.example.nghenhac.ui.download.SoundCloudDownloadAction.start(this, streamPermalink);
+            return true;
+        });
+        downloadMenu.setVisible(false);
         binding.sleepStatus.setOnClickListener(v -> SleepTimerSheet.open(this, tools));
         tools.sleep().observe(this, timer -> {
             sleepMenu.setEnabled(timer.available);
@@ -94,6 +106,12 @@ public final class AudioPlayerActivity extends AppCompatActivity {
         library.favorites().observe(this, tracks -> {
             favorites = tracks;
             renderFavorite();
+        });
+        library.message().observe(this, message -> {
+            if (message != null) {
+                android.widget.Toast.makeText(this, message, android.widget.Toast.LENGTH_SHORT).show();
+                library.clearMessage();
+            }
         });
         binding.favorite.setOnClickListener(v -> {
             if (favoriteTrack != null) library.setFavorite(favoriteTrack, !binding.favorite.isSelected());
@@ -143,7 +161,9 @@ public final class AudioPlayerActivity extends AppCompatActivity {
         advanced.render(state);
         var item = state.item;
         String key = QueueMedia.trackKey(item);
-        if (!Objects.equals(localKey, key)) {
+        if (favoriteItem != item || !Objects.equals(localKey, key)) {
+            favoriteItem = item;
+            streamFavorite = QueueMedia.soundCloudTrack(item);
             localKey = key;
             renderFavorite();
         }
@@ -152,9 +172,12 @@ public final class AudioPlayerActivity extends AppCompatActivity {
                 ? null : metadata.artworkUri.toString(), QueueMedia.uri(item));
         binding.openLyrics.setEnabled(key != null);
         trackInfo.setEnabled(key != null);
-        effectMenu.setVisible(key != null);
+        boolean nativeItem = QueueMedia.isNative(QueueMedia.uri(item));
+        effectMenu.setVisible(nativeItem);
         visualizerMenu.setVisible(key != null);
-        sleepMenu.setVisible(key != null);
+        sleepMenu.setVisible(nativeItem);
+        streamPermalink = QueueMedia.isSoundCloudStream(QueueMedia.uri(item)) ? QueueMedia.uri(item) : null;
+        downloadMenu.setVisible(streamPermalink != null);
         Ui.text(binding.title,Ui.or(this, metadata == null ? null : metadata.title, R.string.audio_empty));
         Ui.text(binding.artist,item == null ? "" : Ui.or(this, metadata.artist, R.string.unknown_artist));
         binding.toggle.setEnabled(item != null);
@@ -219,7 +242,7 @@ public final class AudioPlayerActivity extends AppCompatActivity {
     }
 
     private void renderFavorite() {
-        favoriteTrack = null;
+        favoriteTrack = streamFavorite;
         for (MusicTrack track : localTracks) {
             if (track.key.storageKey().equals(localKey)) {
                 favoriteTrack = track;
@@ -228,10 +251,8 @@ public final class AudioPlayerActivity extends AppCompatActivity {
         }
         binding.favorite.setVisibility(favoriteTrack == null ? View.GONE : View.VISIBLE);
         addToPlaylist.setEnabled(favoriteTrack != null);
-        boolean saved = favorites.stream().anyMatch(track -> track.key.storageKey().equals(localKey));
-        binding.favorite.setSelected(saved);
-        binding.favorite.setContentDescription(getString(saved ? R.string.favorite_remove : R.string.favorite_add));
-        binding.favorite.setImageResource(saved ? R.drawable.ic_nav_heart : R.drawable.ic_favorite_outline);
+        Ui.favorite(binding.favorite, favoriteTrack != null
+                && favorites.stream().anyMatch(track -> track.key.equals(favoriteTrack.key)));
     }
 
     @Override protected void onStart() { super.onStart(); controller.connect(); }

@@ -18,9 +18,10 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.example.nghenhac.R;
 import com.example.nghenhac.app.MusicApplication;
 import com.example.nghenhac.data.database.LibraryRows;
-import com.example.nghenhac.data.local.LocalMusicProvider;
+import com.example.nghenhac.data.repository.TrackRows;
 import com.example.nghenhac.databinding.ActivityPlaylistDetailBinding;
 import com.example.nghenhac.domain.model.MusicTrack;
+import com.example.nghenhac.domain.model.MusicSource;
 import com.example.nghenhac.playback.nativeaudio.QueueMedia;
 import com.example.nghenhac.ui.Ui;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
@@ -89,11 +90,17 @@ public final class PlaylistDetailActivity extends AppCompatActivity {
             render();
         });
         app.playback.state().observe(this, value -> {
-            String next = value.playing ? QueueMedia.trackKey(value.item) : null;
+            var key = value.playing ? QueueMedia.identity(value.item) : null;
+            String next = key == null ? null : key.storageKey();
             if (!java.util.Objects.equals(playingKey, next)) {
                 playingKey = next;
                 render();
             }
+        });
+        app.playback.notices().observe(this, message -> {
+            if (message == null) return;
+            PlaylistDialogs.notice(this, message);
+            app.playback.notice(null);
         });
         app.repository.favorites().observe(this, saved -> {
             favorites = saved.stream().map(track -> track.key.storageKey()).collect(Collectors.toSet());
@@ -175,9 +182,13 @@ public final class PlaylistDetailActivity extends AppCompatActivity {
         var list = new ArrayList<PersonalRows.Row>();
         long sameKey = entries.stream().filter(e -> e.entry.trackKey.equals(playingKey)).count();
         for (var entry : displayed()) {
-            MusicTrack track = LocalMusicProvider.restored(entry.track);
+            MusicTrack track = TrackRows.restored(entry.track);
+            if (track == null) continue;
             String subtitle = Ui.or(this, track.artistOrChannel, R.string.unknown_artist);
-            if (track.durationMs != null) subtitle += " · " + Ui.time(this, track.durationMs);
+            subtitle = getString(R.string.personal_duration, subtitle,
+                    getString(track.key.source == MusicSource.SOUNDCLOUD ? R.string.sc_source : R.string.local_label));
+            subtitle = getString(R.string.personal_duration, subtitle,
+                    track.durationMs == null ? getString(R.string.unknown_duration) : Ui.time(this, track.durationMs));
             boolean disabled = unavailable.contains(entry.entry.trackKey);
             if (disabled) subtitle += " · " + getString(R.string.personal_unavailable);
             var row = new PersonalRows.Row(entry.entry.entryId, track.title, subtitle).track(track);
@@ -195,8 +206,13 @@ public final class PlaylistDetailActivity extends AppCompatActivity {
         model.run(() -> {
             var missing = new HashSet<String>();
             var seen = new HashSet<String>();
-            for (var entry : snapshot) if (seen.add(entry.entry.trackKey)
-                    && !app.repository.isReadable(LocalMusicProvider.restored(entry.track))) missing.add(entry.entry.trackKey);
+            for (var entry : snapshot) {
+                if (!seen.add(entry.entry.trackKey)) continue;
+                MusicTrack track = TrackRows.restored(entry.track);
+                if (track == null || track.key.source == MusicSource.LOCAL && !app.repository.isReadable(track)) {
+                    missing.add(entry.entry.trackKey);
+                }
+            }
             return missing;
         }, missing -> {
             if (snapshot != entries || missing == null) return;
@@ -237,13 +253,14 @@ public final class PlaylistDetailActivity extends AppCompatActivity {
         var list = displayed();
         int selected = -1;
         var tracks = new ArrayList<MusicTrack>();
-        for (int i = 0; i < list.size(); i++) {
-            var entry = list.get(i);
-            if (entry.entry.entryId.equals(entryId)) selected = i;
-            tracks.add(LocalMusicProvider.restored(entry.track));
+        for (var entry : list) {
+            MusicTrack track = TrackRows.restored(entry.track);
+            if (track == null) continue;
+            if (entry.entry.entryId.equals(entryId)) selected = tracks.size();
+            tracks.add(track);
         }
         if (entryId != null && selected == -1) return;
-        model.play(tracks, selected, shuffle, skipped -> PlaylistDialogs.skipped(this, skipped));
+        model.playMixed(this, tracks, selected, shuffle);
     }
 
     private void entryMenu(View anchor, PersonalRows.Row row) {

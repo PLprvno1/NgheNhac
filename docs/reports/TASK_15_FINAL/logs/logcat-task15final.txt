@@ -1,0 +1,5 @@
+23:18:30.452 24224 24256 I Task15Final: events=1 listenedMs=30649 qualified=1 queueId=f856a7be-0bc8-41e2-96bf-4e6463c43257
+23:18:30.452 24224 24256 I Task15Final: history metadata Sentinel (CC-BY) / Scott Buckley
+23:18:30.712 24224 24256 I Task15Final: popular=[LOCAL:content://media/external_primary/audio/media/101, LOCAL:content://media/external_primary/audio/media/100, SOUNDCLOUD:https://soundcloud.com/scottbuckley/sentinel-cc-by]
+23:18:30.720 24224 24256 I Task15Final: cleanup events=0
+23:18:30.735 24224 24256 I Task15Final: mixed demo=true items=1 widgetOnly=false

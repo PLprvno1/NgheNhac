@@ -1,0 +1,164 @@
+[
+ {
+  "permalink": "https://soundcloud.com/scottbuckley/hiraeth-cc-by",
+  "sc_status": "CANDIDATE",
+  "sc_code": null,
+  "license": "cc-by",
+  "policy": "ALLOW",
+  "sc_duration_ms": 346244,
+  "official_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/06/sb_hiraeth.mp3",
+  "bytes": 13851302,
+  "frames": 13255,
+  "mp3_duration_ms": 346253,
+  "duration_diff_ms": 9,
+  "bitrates": [
+   320
+  ],
+  "sha1": "ba2c95a0733a70494b87886c6b3fe3187595a6a0",
+  "accepted": true
+ },
+ {
+  "permalink": "https://soundcloud.com/scottbuckley/sentinel-cc-by",
+  "sc_status": "CANDIDATE",
+  "sc_code": null,
+  "license": "cc-by",
+  "policy": "ALLOW",
+  "sc_duration_ms": 203260,
+  "official_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/04/Sentinel.mp3",
+  "bytes": 8132670,
+  "frames": 7782,
+  "mp3_duration_ms": 203285,
+  "duration_diff_ms": 25,
+  "bitrates": [
+   320
+  ],
+  "sha1": "859e7fc81a20e0be4f26e480612af0f69e146725",
+  "accepted": true
+ },
+ {
+  "permalink": "https://soundcloud.com/scottbuckley/phoenix-cc-by-1",
+  "sc_status": "CANDIDATE",
+  "sc_code": null,
+  "license": "cc-by",
+  "policy": "ALLOW",
+  "sc_duration_ms": 354419,
+  "official_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2018/01/sb_phoenix.mp3",
+  "bytes": 16524168,
+  "frames": 15813,
+  "mp3_duration_ms": 413074,
+  "duration_diff_ms": 58655,
+  "bitrates": [
+   320
+  ],
+  "sha1": "d3b14c3921078b18f53b37cdf261814f7e52cedf",
+  "accepted": false
+ },
+ {
+  "permalink": "https://soundcloud.com/scottbuckley/aphelion-cc-by",
+  "sc_status": "CANDIDATE",
+  "sc_code": null,
+  "license": "all-rights-reserved",
+  "policy": "ALLOW",
+  "sc_duration_ms": 422296,
+  "official_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/04/Aphelion.mp3",
+  "bytes": 16894139,
+  "frames": 16167,
+  "mp3_duration_ms": 422322,
+  "duration_diff_ms": 26,
+  "bitrates": [
+   320
+  ],
+  "sha1": "5a2b996aa5eb00798273a84b64ef051a67fd585a",
+  "accepted": false
+ },
+ {
+  "permalink": "https://soundcloud.com/scottbuckley/incredulity-cc-by",
+  "sc_status": "CANDIDATE",
+  "sc_code": null,
+  "license": "cc-by",
+  "policy": "ALLOW",
+  "sc_duration_ms": 374192,
+  "official_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/04/Incredulity.mp3",
+  "bytes": 14969441,
+  "frames": 14325,
+  "mp3_duration_ms": 374204,
+  "duration_diff_ms": 12,
+  "bitrates": [
+   320
+  ],
+  "sha1": "15fa67f9439cf5980036dab0bc341a4c2b8fb66a",
+  "accepted": true
+ },
+ {
+  "permalink": "https://soundcloud.com/scottbuckley/convergence-cc-by",
+  "sc_status": "CANDIDATE",
+  "sc_code": null,
+  "license": "cc-by",
+  "policy": "ALLOW",
+  "sc_duration_ms": 219625,
+  "official_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/04/Convergence.mp3",
+  "bytes": 8786703,
+  "frames": 8408,
+  "mp3_duration_ms": 219638,
+  "duration_diff_ms": 13,
+  "bitrates": [
+   320
+  ],
+  "sha1": "1fe7a1d10ca1f782b302a0963517fe19178469eb",
+  "accepted": true
+ },
+ {
+  "permalink": "https://soundcloud.com/scottbuckley/starfire-cc-by",
+  "sc_status": "CANDIDATE",
+  "sc_code": null,
+  "license": "cc-by",
+  "policy": "ALLOW",
+  "sc_duration_ms": 341051,
+  "official_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/01/Starfire.mp3",
+  "bytes": 13644506,
+  "frames": 13057,
+  "mp3_duration_ms": 341081,
+  "duration_diff_ms": 30,
+  "bitrates": [
+   320
+  ],
+  "sha1": "3694b6d5c82fd026b95d0f795e94cc953a6fc162",
+  "accepted": true
+ },
+ {
+  "permalink": "https://soundcloud.com/scottbuckley/unraveling-cc-by",
+  "sc_status": "CANDIDATE",
+  "sc_code": null,
+  "license": "cc-by",
+  "policy": "ALLOW",
+  "sc_duration_ms": 444070,
+  "official_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3",
+  "bytes": 17764541,
+  "frames": 17000,
+  "mp3_duration_ms": 444082,
+  "duration_diff_ms": 12,
+  "bitrates": [
+   320
+  ],
+  "sha1": "70109f6ef85451e048f8ed20454a1039f7d4c98c",
+  "accepted": true
+ },
+ {
+  "permalink": "https://soundcloud.com/scottbuckley/in-this-moment-cc-by",
+  "sc_status": "CANDIDATE",
+  "sc_code": null,
+  "license": "all-rights-reserved",
+  "policy": "ALLOW",
+  "sc_duration_ms": 199556,
+  "official_url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/08/InThisMoment.mp3",
+  "bytes": 7984316,
+  "frames": 7640,
+  "mp3_duration_ms": 199576,
+  "duration_diff_ms": 20,
+  "bitrates": [
+   320
+  ],
+  "sha1": "ecb6db7eadc9b4ac7c349fb886abfacaa63663cc",
+  "accepted": false
+ }
+]

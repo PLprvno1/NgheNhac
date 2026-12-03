@@ -1,0 +1,21 @@
+Search: Sentinel (CC-BY)
+py : ERROR: could not get idle state.
+At line:3 char:1
++ py -3 "$env:TEMP/task15b1_ui.py" stream *> docs/reports/TASK_15B1/log ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: could not get idle state.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ERROR: could not get idle state.
+ERROR: could not get idle state.
+ERROR: could not get idle state.
+Traceback (most recent call last):
+  File "C:\Users\holon\AppData\Local\Temp/task15b1_ui.py", line 43, in <module>
+    expected=show('Full Player','verified-full-player')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp/task15b1_ui.py", line 33, in show
+    data=u.wait(audio,60)
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp\task14_ui.py", line 24, in wait
+    raise AssertionError('Timed out')
+AssertionError: Timed out

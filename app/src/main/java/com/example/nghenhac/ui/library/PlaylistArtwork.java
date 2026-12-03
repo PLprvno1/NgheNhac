@@ -37,7 +37,9 @@ final class PlaylistArtwork {
 
     static void bind(ImageView view, PlaylistEntity playlist) {
         view.setClipToOutline(true);
-        String key = playlist.id + ":" + playlist.updatedAt + ":" + playlist.coverRevision;
+        var app = MusicApplication.from(view.getContext());
+        // TASK 19A: playlist ids repeat across account databases, so the cache key carries the account scope.
+        String key = app.account.scope().id() + ":" + playlist.id + ":" + playlist.updatedAt + ":" + playlist.coverRevision;
         if (key.equals(view.getTag())) return;
         view.setTag(key);
         view.setImageResource(R.drawable.artwork_placeholder);
@@ -47,12 +49,12 @@ final class PlaylistArtwork {
             return;
         }
         var reference = new WeakReference<>(view);
-        var app = MusicApplication.from(view.getContext());
+        var personal = app.personal;
         IMAGES.execute(() -> {
             Bitmap artwork;
             try {
-                byte[] chosen = playlist.coverRevision == null ? null : app.personal.cover(playlist.id);
-                artwork = chosen == null ? collage(app, playlist.id)
+                byte[] chosen = playlist.coverRevision == null ? null : personal.cover(playlist.id);
+                artwork = chosen == null ? collage(app, personal, playlist.id)
                         : BitmapFactory.decodeByteArray(chosen, 0, chosen.length);
             } catch (RuntimeException ignored) { return; }
             if (artwork == null) return;
@@ -86,10 +88,10 @@ final class PlaylistArtwork {
         }
     }
 
-    private static Bitmap collage(MusicApplication app, long id) {
+    private static Bitmap collage(MusicApplication app, com.example.nghenhac.data.repository.PersonalLibrary personal, long id) {
         var images = new ArrayList<Bitmap>(4);
         var visited = new HashSet<String>();
-        for (var track : app.personal.coverTracks(id)) {
+        for (var track : personal.coverTracks(id)) {
             if (!visited.add(track.sourceUri)) continue;
             byte[] bytes = LocalMusicProvider.embeddedArtwork(app, Uri.parse(track.sourceUri));
             if (bytes == null) continue;

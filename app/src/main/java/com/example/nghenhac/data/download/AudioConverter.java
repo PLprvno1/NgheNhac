@@ -40,14 +40,24 @@ final class AudioConverter {
             String mime = format.getString(MediaFormat.KEY_MIME);
             long duration = format.containsKey(MediaFormat.KEY_DURATION) ? format.getLong(MediaFormat.KEY_DURATION) : -1;
             source.selectTrack(index);
+            long started = SystemClock.elapsedRealtime();
             byte[] artwork=tags(input, task);
-            try (var file = new FileOutputStream(output); var sink = new PcmSink(file)) {
-                writeTags(file, task, artwork);
+            long tagged = SystemClock.elapsedRealtime();
+            try (var file = new FileOutputStream(output);
+                 var buffered = new java.io.BufferedOutputStream(file, 256 * 1024);
+                 var sink = new PcmSink(buffered)) {
+                writeTags(buffered, task, artwork);
                 if ("audio/raw".equals(mime)) raw(source, format, sink, cancelled, progress, duration);
                 else decode(source, format, mime, sink, cancelled, progress, duration);
                 AudioDownloadClient.check(cancelled);
                 sink.finish();
+                buffered.flush();
                 file.getFD().sync();
+                if (com.example.nghenhac.BuildConfig.DEBUG) {
+                    android.util.Log.i("AudioConverter", "profile mime=" + mime + " audioMs=" + duration / 1000
+                            + " tagsMs=" + (tagged - started) + " totalMs=" + (SystemClock.elapsedRealtime() - started)
+                            + " encodeMs=" + sink.encodeNanos / 1_000_000 + " pcmMs=" + sink.pcmNanos / 1_000_000);
+                }
             }
         } catch (IllegalArgumentException | IllegalStateException failure) {
             throw new AudioDownloadClient.Failure("decode");
@@ -92,30 +102,39 @@ final class AudioConverter {
             boolean inputEnded = false, outputEnded = false;
             var info = new MediaCodec.BufferInfo();
             long lastOutput = SystemClock.elapsedRealtime();
+            // Feed every free input buffer and drain every ready output without waiting; block briefly only
+            // when a whole round made no progress (the old loop slept up to 2×10 ms per AAC frame).
             while (!outputEnded) {
                 AudioDownloadClient.check(cancel);
-                if (!inputEnded) {
-                    int next = codec.dequeueInputBuffer(CODEC_WAIT_US);
-                    if (next >= 0) {
-                        var input = codec.getInputBuffer(next);
-                        if (input == null) throw new AudioDownloadClient.Failure("decode");
-                        input.clear();
-                        int length = source.readSampleData(input, 0);
-                        if (length < 0) {
-                            codec.queueInputBuffer(next, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM);
-                            inputEnded = true;
-                        } else {
-                            if (length > input.capacity()) throw new AudioDownloadClient.Failure("decode");
-                            if ((source.getSampleFlags() & MediaExtractor.SAMPLE_FLAG_ENCRYPTED) != 0)
-                                throw new AudioDownloadClient.Failure("decode");
-                            codec.queueInputBuffer(next, 0, length, source.getSampleTime(), 0);
-                            source.advance();
-                        }
+                boolean progressed = false;
+                while (!inputEnded) {
+                    int next = codec.dequeueInputBuffer(0);
+                    if (next < 0) break;
+                    progressed = true;
+                    var input = codec.getInputBuffer(next);
+                    if (input == null) throw new AudioDownloadClient.Failure("decode");
+                    input.clear();
+                    int length = source.readSampleData(input, 0);
+                    if (length < 0) {
+                        codec.queueInputBuffer(next, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM);
+                        inputEnded = true;
+                    } else {
+                        if (length > input.capacity()) throw new AudioDownloadClient.Failure("decode");
+                        if ((source.getSampleFlags() & MediaExtractor.SAMPLE_FLAG_ENCRYPTED) != 0)
+                            throw new AudioDownloadClient.Failure("decode");
+                        codec.queueInputBuffer(next, 0, length, source.getSampleTime(), 0);
+                        source.advance();
                     }
                 }
-                int next = codec.dequeueOutputBuffer(info, CODEC_WAIT_US);
-                if (next == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) sink.format(codec.getOutputFormat());
-                else if (next >= 0) {
+                while (!outputEnded) {
+                    int next = codec.dequeueOutputBuffer(info, progressed ? 0 : CODEC_WAIT_US);
+                    if (next == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
+                        sink.format(codec.getOutputFormat());
+                        progressed = true;
+                        continue;
+                    }
+                    if (next < 0) break; // TRY_AGAIN_LATER (or the deprecated buffers-changed signal)
+                    progressed = true;
                     try {
                         var pcm = codec.getOutputBuffer(next);
                         if (pcm != null && info.size > 0 && (info.flags & MediaCodec.BUFFER_FLAG_CODEC_CONFIG) == 0) {
@@ -142,6 +161,7 @@ final class AudioConverter {
         private Mp3Encoder encoder;
         private int channels, rate, encoding, width;
         private long samples;
+        long encodeNanos, pcmNanos;
 
         PcmSink(OutputStream out) { this.out = out; }
 
@@ -168,16 +188,74 @@ final class AudioConverter {
             encoding = nextEncoding;
             width = nextWidth;
             encoder = new Mp3Encoder(rate, channels);
+            for (int i = 0; i < PIPELINE_BLOCKS; i++) free.add(new short[encoder.blockSize()]);
+            worker = new Thread(this::encodeLoop, "mp3-encoder");
+            worker.start();
+        }
+
+        // Decode (MediaCodec) and LAME encoding run in parallel: the decoder thread fills blocks, one encoder
+        // thread consumes them in order and is the only writer of `out` until finish() joins it.
+        private static final int PIPELINE_BLOCKS = 6;
+        private static final short[] END = new short[0];
+        private record Chunk(short[] block, int size) {}
+        private final java.util.concurrent.ArrayBlockingQueue<short[]> free = new java.util.concurrent.ArrayBlockingQueue<>(PIPELINE_BLOCKS);
+        private final java.util.concurrent.ArrayBlockingQueue<Chunk> filled = new java.util.concurrent.ArrayBlockingQueue<>(PIPELINE_BLOCKS + 1);
+        private Thread worker;
+        private volatile IOException failure;
+        private volatile boolean aborted;
+
+        private void encodeLoop() {
+            try {
+                for (;;) {
+                    Chunk chunk = filled.take();
+                    if (chunk.block() == END || aborted) return;
+                    long t = System.nanoTime();
+                    encoder.write(chunk.block(), chunk.size(), out);
+                    encodeNanos += System.nanoTime() - t;
+                    free.put(chunk.block());
+                }
+            } catch (IOException error) {
+                failure = error;
+            } catch (InterruptedException stopped) {
+                Thread.currentThread().interrupt();
+            } catch (RuntimeException error) {
+                failure = new AudioDownloadClient.Failure("encoder");
+            }
+        }
+
+        private void rethrow() throws IOException {
+            IOException error = failure;
+            if (error != null) throw error;
+        }
+
+        private short[] takeFree(BooleanSupplier cancelled) throws IOException {
+            try {
+                for (;;) {
+                    rethrow();
+                    AudioDownloadClient.check(cancelled);
+                    short[] block = free.poll(50, java.util.concurrent.TimeUnit.MILLISECONDS);
+                    if (block != null) return block;
+                    Thread thread = worker;
+                    if (thread == null || !thread.isAlive()) { rethrow(); throw new AudioDownloadClient.Failure("encoder"); }
+                }
+            } catch (InterruptedException stopped) {
+                Thread.currentThread().interrupt();
+                throw new AudioDownloadClient.Failure("cancelled");
+            }
         }
 
         void write(ByteBuffer pcm, BooleanSupplier cancelled) throws IOException {
             if (pcm.remaining() % (channels * width) != 0) throw new AudioDownloadClient.Failure("pcm");
             pcm.order(ByteOrder.LITTLE_ENDIAN);
-            var block = encoder.samples();
             while (pcm.hasRemaining()) {
                 AudioDownloadClient.check(cancelled);
+                var block = takeFree(cancelled);
                 int size = Math.min(block.length, pcm.remaining() / width);
-                for (int i = 0; i < size; i++) {
+                long t0 = System.nanoTime();
+                if (encoding == AudioFormat.ENCODING_PCM_16BIT) {
+                    pcm.asShortBuffer().get(block, 0, size);
+                    pcm.position(pcm.position() + size * 2);
+                } else for (int i = 0; i < size; i++) {
                     block[i] = switch (encoding) {
                         case AudioFormat.ENCODING_PCM_8BIT -> (short) (((pcm.get() & 255) - 128) << 8);
                         case AudioFormat.ENCODING_PCM_16BIT -> pcm.getShort();
@@ -186,17 +264,49 @@ final class AudioConverter {
                         default -> { pcm.get(); yield pcm.getShort(); }
                     };
                 }
-                encoder.write(size, out);
+                pcmNanos += System.nanoTime() - t0;
+                if (!filled.offer(new Chunk(block, size))) throw new AudioDownloadClient.Failure("encoder"); // capacity > pool
                 samples += size;
             }
         }
 
+        /** Drains the pipeline in order, then flushes LAME on this thread (after join → happens-before). */
         void finish() throws IOException {
             if (encoder == null || samples == 0) throw new AudioDownloadClient.Failure("format");
+            stopWorker(false);
+            rethrow();
             encoder.finish(out);
         }
 
-        @Override public void close() { if (encoder != null) encoder.close(); }
+        /** Ends the encoder thread and always waits for it (it may be inside a native encode call). */
+        private void stopWorker(boolean abort) throws IOException {
+            Thread thread = worker;
+            if (thread == null) return;
+            worker = null;
+            if (abort) aborted = true;
+            // Capacity is pool + 1, and every pool block is either free, queued or being encoded: END always fits.
+            filled.offer(new Chunk(END, 0));
+            boolean interrupted = false;
+            for (;;) {
+                try { thread.join(); break; }
+                catch (InterruptedException stopped) {
+                    interrupted = true;
+                    aborted = true;
+                    thread.interrupt(); // Wakes take(); a running native encode finishes first.
+                }
+            }
+            if (interrupted) {
+                Thread.currentThread().interrupt();
+                throw new AudioDownloadClient.Failure("cancelled");
+            }
+        }
+
+        @Override public void close() {
+            // Never release the native encoder while the encoder thread could still use it.
+            try { stopWorker(true); }
+            catch (IOException ignored) { /* already failing or cancelled */ }
+            if (encoder != null) encoder.close();
+        }
     }
 
     private static byte[] tags(File input, DownloadTask task) throws IOException {

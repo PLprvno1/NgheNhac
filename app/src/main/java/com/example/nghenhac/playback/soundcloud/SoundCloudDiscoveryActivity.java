@@ -168,9 +168,45 @@ public final class SoundCloudDiscoveryActivity extends AppCompatActivity {
     }
 
     public static void openPublicLink(AppCompatActivity activity, String permalink, boolean shared) {
-        String link = SoundCloudLink.canonical(permalink);
-        if (link == null) return;
-        Ui.openLocalFirst(activity,"YTDLP_SOUNDCLOUD:"+link,()->openOnlineOnly(activity,link,shared));
+        openPublicLink(activity, permalink, shared, null, 0);
+    }
+
+    /**
+     * TASK15 hybrid order: downloaded file (local-first) → native AAC HLS stream (queue of supported tracks)
+     * → foreground Widget only when native is unavailable in this build or the user chooses it after a refusal.
+     */
+    public static void openPublicLink(AppCompatActivity activity, String permalink, boolean shared,
+                                      List<SoundCloudNativeLauncher.Entry> queue, int start) {
+        String canonical = SoundCloudLink.canonical(permalink);
+        if (canonical == null) return;
+        Ui.cancelTrackOpening(activity);
+        var identity = SoundCloudIdentity.key(canonical);
+        if (identity == null) { openOnlineOnly(activity, canonical, shared); return; } // playlist / set: Widget
+        String link = identity.id;
+        // TASK15A/15B.1: a downloaded file of THIS identity (verified source, then uploader original) plays first.
+        String[] keys = SoundCloudIdentity.downloadKeys(identity);
+        Ui.openLocalFirst(activity,keys[0],()->Ui.openLocalFirst(activity,keys[1],
+                ()->openOnline(activity,link,shared,queue,start)));
+    }
+
+    private static void openOnline(AppCompatActivity activity, String link, boolean shared,
+                                   List<SoundCloudNativeLauncher.Entry> queue, int start) {
+        var network = activity.getSystemService(android.net.ConnectivityManager.class);
+        if (network != null && network.getActiveNetwork() == null) {
+            android.widget.Toast.makeText(activity, R.string.soundcloud_stream_network,
+                    android.widget.Toast.LENGTH_LONG).show();
+            return;
+        }
+        Runnable widget = () -> openOnlineOnly(activity, link, shared);
+        if (SoundCloudStream.trackPermalink(link) != null) {
+            List<SoundCloudNativeLauncher.Entry> entries = queue != null ? queue
+                    : List.of(new SoundCloudNativeLauncher.Entry(link, null, null, null));
+            int index = queue != null ? start : 0;
+            if (index >= 0 && index < entries.size()
+                    && link.equals(SoundCloudIdentity.permalink(entries.get(index).permalink()))
+                    && SoundCloudNativeLauncher.play(activity, entries, index, widget)) return;
+        }
+        widget.run();
     }
     private static void openOnlineOnly(AppCompatActivity activity,String link,boolean shared){
         if (BuildConfig.DEBUG) {

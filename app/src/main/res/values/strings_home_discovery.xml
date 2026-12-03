@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TASK 21A: Home "Khám phá hôm nay" (SoundCloud search results by topic, not a chart). -->
+<resources>
+    <string name="home_discover_today">Khám phá hôm nay</string>
+    <string name="home_discover_caption">Bài hát SoundCloud theo chủ đề: %1$s. Danh sách đổi mỗi ngày.</string>
+    <string name="home_discover_caption_empty">Bài hát SoundCloud theo chủ đề, đổi mỗi ngày.</string>
+    <string name="home_discover_loading">Đang tìm bài hát để khám phá…</string>
+    <string name="home_discover_empty">Chưa tải được gợi ý. Kiểm tra kết nối mạng rồi bấm Làm mới.</string>
+    <string name="home_discover_stale">Không cập nhật được, đang hiển thị danh sách đã lưu.</string>
+    <string name="home_discover_wait">Bạn vừa làm mới. Hãy thử lại sau khoảng 10 phút.</string>
+    <string name="home_discover_limit">Hôm nay đã làm mới đủ số lần. Danh sách mới sẽ có vào ngày mai.</string>
+</resources>

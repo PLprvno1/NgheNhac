@@ -5,7 +5,7 @@
         <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/create" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/personal_create" app:srcCompat="@android:drawable/ic_input_add" />
         <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/order" style="@style/Widget.NgheNhac.PlayerIcon" android:contentDescription="@string/personal_sort" app:srcCompat="@drawable/ic_sort" />
     </LinearLayout>
-    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.NgheNhac.Search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:hint="@string/personal_library_search" app:endIconMode="clear_text">
+    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.NgheNhac.Search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:hint="@string/personal_library_search" app:startIconDrawable="@drawable/ic_nav_search" app:endIconMode="clear_text">
         <com.google.android.material.textfield.TextInputEditText android:id="@+id/library_query" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:maxLines="1" />
     </com.google.android.material.textfield.TextInputLayout>
     <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
@@ -14,4 +14,5 @@
     <com.google.android.material.button.MaterialButton android:id="@+id/grant_audio" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/grant_audio" style="@style/Widget.NgheNhac.Secondary" />
     <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/mini_panel" android:padding="@dimen/space_16" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:visibility="gone" />
     <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="@dimen/space_8" />
+    <include layout="@layout/bar_track_selection" />
 </LinearLayout>

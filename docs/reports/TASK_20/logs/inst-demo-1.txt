@@ -1,0 +1,67 @@
+
+com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest:.
+Error in focusManualPauseSleepAndSignalUseTheExistingPlayer(com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest):
+java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:570)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.start(Task10FeaturesTest.java:26)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.focusManualPauseSleepAndSignalUseTheExistingPlayer(Task10FeaturesTest.java:29)
+
+com.example.nghenhac.playback.nativeaudio.Task10NativeTest:
+Error in realNativeQueueUiControllerAndLifecycleRemainConsistent(com.example.nghenhac.playback.nativeaudio.Task10NativeTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.realNativeQueueUiControllerAndLifecycleRemainConsistent(Task10NativeTest.java:46)
+
+Error in ownershipTransitionsParkQueueAndRejectStaleCallbacks(com.example.nghenhac.playback.nativeaudio.Task10NativeTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.ownershipTransitionsParkQueueAndRejectStaleCallbacks(Task10NativeTest.java:105)
+
+com.example.nghenhac.ui.library.Task15B3PlaylistTest:
+com.example.nghenhac.ui.library.Task15B3PlaylistTest:..
+com.example.nghenhac.ui.library.Task16LibraryTest:....
+com.example.nghenhac.data.download.Task07BConversionTest:
+com.example.nghenhac.data.download.Task07BConversionTest:.
+com.example.nghenhac.data.repository.Task15B2FavoritesTest:.
+com.example.nghenhac.data.database.Task08PersonalizationTest:..
+com.example.nghenhac.ui.Task18AUiTest:....
+com.example.nghenhac.ui.library.Task15FinalTest:
+com.example.nghenhac.ui.library.Task15FinalTest:..
+com.example.nghenhac.playback.nativeaudio.Task15B1IdentityTest:.....
+
+Time: 37.591
+There were 3 failures:
+1) focusManualPauseSleepAndSignalUseTheExistingPlayer(com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest)
+java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:570)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.start(Task10FeaturesTest.java:26)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.focusManualPauseSleepAndSignalUseTheExistingPlayer(Task10FeaturesTest.java:29)
+2) realNativeQueueUiControllerAndLifecycleRemainConsistent(com.example.nghenhac.playback.nativeaudio.Task10NativeTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.realNativeQueueUiControllerAndLifecycleRemainConsistent(Task10NativeTest.java:46)
+3) ownershipTransitionsParkQueueAndRejectStaleCallbacks(com.example.nghenhac.playback.nativeaudio.Task10NativeTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.ownershipTransitionsParkQueueAndRejectStaleCallbacks(Task10NativeTest.java:105)
+
+FAILURES!!!
+Tests run: 31,  Failures: 3
+
+

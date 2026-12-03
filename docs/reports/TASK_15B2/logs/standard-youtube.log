@@ -1,0 +1,13 @@
+py : Traceback (most recent call last):
+At line:22 char:1
++ py -3 "$env:TEMP/task15b2_youtube.py" *> "$d/standard-youtube.log"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\Temp/task15b2_youtube.py", line 21, in <module>
+    button=u.wait(ready,40)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp\task14_ui.py", line 24, in wait
+    raise AssertionError('Timed out')
+AssertionError: Timed out

@@ -1,0 +1,9 @@
+
+com.example.nghenhac.playback.nativeaudio.Task12OfflineOwnershipTest:.
+com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest:.
+
+Time: 3.433
+
+OK (2 tests)
+
+

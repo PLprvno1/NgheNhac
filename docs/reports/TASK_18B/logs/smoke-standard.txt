@@ -1,0 +1,3 @@
+start com.example.nghenhac/.MainActivity 2002
+standard local play PASS ('PLAYING', 'Hiraeth, Scott Buckley, www.scottbuckley.com.au/library')
+crash lines for app: 0

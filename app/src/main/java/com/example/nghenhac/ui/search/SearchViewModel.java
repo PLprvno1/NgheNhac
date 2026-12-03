@@ -292,6 +292,8 @@ public final class SearchViewModel extends AndroidViewModel {
                                   CancellationSignal signal, long started) throws SoundCloudSearchClient.Failure {
         var client = app.soundCloudSearch;
         var page = client.page(query, token, refresh, signal);
+        // TASK 18B: results are on screen, so a tap is likely; warm the stream resolver meanwhile (no playback).
+        if (!page.rows().isEmpty()) com.example.nghenhac.playback.soundcloud.SoundCloudStream.get(app).prewarm();
         State result = soundCloudResults(base, page.rows(), page.nextToken());
         main.post(() -> {
             if (active == signal) publish(Source.SOUNDCLOUD, token, result, started);

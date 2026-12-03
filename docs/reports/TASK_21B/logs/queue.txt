@@ -1,0 +1,5 @@
+selected= 6b01cfe5-75f3-49b7-8bb2-83a8721d4056 repeat= 0 shuffle= False queue size= 18
+fields ['id', 'uri', 'title', 'artist', 'album', 'artwork', 'duration', 'origin', 'scTrackId', 'fallbackFields']
+duration= 342469
+queue order ['Mashup V-pop 30 ca khúc(Beat) - Hà Duy Anh', 'Có Chăng Chỉ Là Giấc Mơ - Hari Won', 'Đêm Bơ Vơ - Hiền Thục', 'Từ giọng hát em - Phương Linh', 'Nói Xa Là Xa - Hiền Thục', 'Hai Thế Giới - Will', 'Rất Muốn - Ái Phương', 'Vội Vàng - Quốc Thiên', 'Tram Khuc / Sadness Lullaby - Hà Trần (Album Bản Nguyên)', 'Giấc Mơ Tuyết Trắng - Thủy Tiên', 'Đời đá vàng - Quang Dũng', 'Năm Tháng Vội Vã - Hiền Thục', "Cho Ta Gần Hơn (I'm In Love) - Chi Pu", 'Chỉ Cần Anh Giả Vờ - Chi Dân', 'Nghìn năm vẫn chưa quên (Duy Quang)', 'Riêng Tư - Hồ Quang Hiếu', 'Một Lần Và Mãi Mãi (Mỹ Tâm)', 'Mong Manh Tình Về - Quốc Thiên']
+matches display order True

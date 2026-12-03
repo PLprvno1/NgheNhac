@@ -1,0 +1,3 @@
+sc-screenoff-1 {"pid": "26989", "seconds": 30.0, "cpuPct": 19.04, "stateAfter": "PLAYING"}
+sc-screenoff-2 {"pid": "26989", "seconds": 30.0, "cpuPct": 17.44, "stateAfter": "PLAYING"}
+sc-screenoff-3 {"pid": "26989", "seconds": 30.0, "cpuPct": 17.31, "stateAfter": "PLAYING"}

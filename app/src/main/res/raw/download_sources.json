@@ -41,5 +41,83 @@
     "attribution": "Open Goldberg Variations · Free Music Archive",
     "licenseSource": "https://freemusicarchive.org/music/Kimiko_Ishizaka/The_Open_Goldberg_Variations/KIMIKO_ISHIZAKA_-_Goldberg_Variations_BWV_988_-_08_-_Variatio_7_a_1_ovvero_2_Clav__44k-24b/",
     "sha1": "352be7f09ad707dac16e3a4412b020901825cea0"
+  },
+  {
+    "key": "SOUNDCLOUD:https://soundcloud.com/scottbuckley/hiraeth-cc-by",
+    "title": "Hiraeth",
+    "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/06/sb_hiraeth.mp3",
+    "format": "MP3",
+    "artist": "Scott Buckley",
+    "rights": "CC BY 4.0",
+    "attribution": "'Hiraeth' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "licenseSource": "https://www.scottbuckley.com.au/library/hiraeth/",
+    "provider": "ARTIST_OFFICIAL",
+    "artwork": "https://i1.sndcdn.com/artworks-tGMzyGSzRbPNr8kd-SzyXmQ-t500x500.jpg",
+    "sha1": "ba2c95a0733a70494b87886c6b3fe3187595a6a0"
+  },
+  {
+    "key": "SOUNDCLOUD:https://soundcloud.com/scottbuckley/sentinel-cc-by",
+    "title": "Sentinel",
+    "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/04/Sentinel.mp3",
+    "format": "MP3",
+    "artist": "Scott Buckley",
+    "rights": "CC BY 4.0",
+    "attribution": "'Sentinel' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "licenseSource": "https://www.scottbuckley.com.au/library/sentinel/",
+    "provider": "ARTIST_OFFICIAL",
+    "artwork": "https://i1.sndcdn.com/artworks-l8QQL1XAwUQhZWtL-FNEFtg-t500x500.jpg",
+    "sha1": "859e7fc81a20e0be4f26e480612af0f69e146725"
+  },
+  {
+    "key": "SOUNDCLOUD:https://soundcloud.com/scottbuckley/incredulity-cc-by",
+    "title": "Incredulity",
+    "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/04/Incredulity.mp3",
+    "format": "MP3",
+    "artist": "Scott Buckley",
+    "rights": "CC BY 4.0",
+    "attribution": "'Incredulity' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "licenseSource": "https://www.scottbuckley.com.au/library/incredulity/",
+    "provider": "ARTIST_OFFICIAL",
+    "artwork": "https://i1.sndcdn.com/artworks-gkXOku6gQ4dnwbCQ-A6jaVw-t500x500.png",
+    "sha1": "15fa67f9439cf5980036dab0bc341a4c2b8fb66a"
+  },
+  {
+    "key": "SOUNDCLOUD:https://soundcloud.com/scottbuckley/convergence-cc-by",
+    "title": "Convergence",
+    "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/04/Convergence.mp3",
+    "format": "MP3",
+    "artist": "Scott Buckley",
+    "rights": "CC BY 4.0",
+    "attribution": "'Convergence' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "licenseSource": "https://www.scottbuckley.com.au/library/convergence/",
+    "provider": "ARTIST_OFFICIAL",
+    "artwork": "https://i1.sndcdn.com/artworks-dnFx2zzqLwbHy1gC-v075yQ-t500x500.png",
+    "sha1": "1fe7a1d10ca1f782b302a0963517fe19178469eb"
+  },
+  {
+    "key": "SOUNDCLOUD:https://soundcloud.com/scottbuckley/starfire-cc-by",
+    "title": "Starfire",
+    "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/01/Starfire.mp3",
+    "format": "MP3",
+    "artist": "Scott Buckley",
+    "rights": "CC BY 4.0",
+    "attribution": "'Starfire' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "licenseSource": "https://www.scottbuckley.com.au/library/starfire/",
+    "provider": "ARTIST_OFFICIAL",
+    "artwork": "https://i1.sndcdn.com/artworks-nQS1R8sqF1R2a5sH-C4xUiQ-t500x500.png",
+    "sha1": "3694b6d5c82fd026b95d0f795e94cc953a6fc162"
+  },
+  {
+    "key": "SOUNDCLOUD:https://soundcloud.com/scottbuckley/unraveling-cc-by",
+    "title": "Unraveling",
+    "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3",
+    "format": "MP3",
+    "artist": "Scott Buckley",
+    "rights": "CC BY 4.0",
+    "attribution": "'Unraveling' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "licenseSource": "https://www.scottbuckley.com.au/library/unraveling/",
+    "provider": "ARTIST_OFFICIAL",
+    "artwork": "https://i1.sndcdn.com/artworks-l9DaNt1hxokB3zam-Lyjgpw-t500x500.png",
+    "sha1": "70109f6ef85451e048f8ed20454a1039f7d4c98c"
   }
 ]

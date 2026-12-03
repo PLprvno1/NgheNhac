@@ -1,0 +1,13 @@
+### Lam moi thu cong (22:15:00, da bat lai Wi-Fi/du lieu)
+discovery_caption | Bài hát SoundCloud theo chủ đề: Chill, Tập luyện,  |  | [44,1486][1036,1574]
+discovery_status | Không cập nhật được, đang hiển thị danh sách đã lư |  | [44,1728][1036,1812]
+-- (lan mo nay tu tai lai vi cache cu da bi lui 1 ngay; failedAt dang chan 30 phut -> hien cache cu)
+-- sau Lam moi lan 1:
+discovery_caption | Bài hát SoundCloud theo chủ đề: Acoustic, Nhạc buồ |  | [44,1486][1036,1574]
+track_title | The Chainsmokers & Coldplay - Something Just Like  |  | [270,1750][750,1812]
+-- sau Lam moi lan 2 (ngay sau do):
+discovery_caption | Bài hát SoundCloud theo chủ đề: Acoustic, Nhạc buồ |  | [44,1486][1036,1574]
+discovery_status | Bạn vừa làm mới. Hãy thử lại sau khoảng 10 phút. |  | [44,1728][1036,1812]
+name="round" value="1"
+name="manualCount" value="1"
+name="day" value="20790"

@@ -1,0 +1,18 @@
+{
+ "user_version": 3,
+ "integrity": "ok",
+ "counts": {
+  "android_metadata": 1,
+  "download_tasks": 4,
+  "favorites": 0,
+  "listening_events": 6,
+  "listening_history": 2,
+  "local_tracks": 2,
+  "playlist_covers": 0,
+  "playlist_tracks": 0,
+  "playlists": 0,
+  "room_master_table": 1,
+  "saved_links": 1,
+  "sqlite_sequence": 1
+ }
+}

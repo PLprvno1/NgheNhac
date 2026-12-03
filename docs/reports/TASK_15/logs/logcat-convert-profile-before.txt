@@ -1,0 +1,5 @@
+18:57:52.014 24890 24906 I Task15Speed: single_get bytes=122880 ms=11110 KiBps=10
+18:58:11.603 24890 25102 I AudioConverter: profile mime=audio/mp4a-latm audioMs=281611 tagsMs=26 totalMs=18834 encodeMs=4261 pcmMs=4451
+18:58:11.717 24890 24906 I Task15Speed: resolve_ms=4286 states={CONNECTING=104, DOWNLOADING=513, CONVERTING=820, VALIDATING_OUTPUT=19595, COMPLETED=19697} bytes=6759787 final=COMPLETED failure=null
+18:58:11.718 24890 24906 I Task15Speed: download_stage_ms=307 KiBps=21502
+18:58:11.736 24890 24906 I Task15Speed: cleanup deleted=true

@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mini_player" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@drawable/mini_panel" android:visibility="gone">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:paddingHorizontal="@dimen/space_8" android:paddingVertical="@dimen/space_4">
+            <ImageView android:id="@+id/mini_artwork" android:layout_width="@dimen/mini_artwork"
+                android:layout_height="@dimen/mini_artwork" android:importantForAccessibility="no"
+                android:background="@drawable/artwork_mask" android:scaleType="centerCrop"/>
+            <LinearLayout android:id="@+id/mini_details" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:minHeight="@dimen/touch_target" android:gravity="center_vertical"
+                android:orientation="vertical" android:layout_marginHorizontal="@dimen/space_8"
+                android:background="?attr/selectableItemBackground" android:contentDescription="@string/now_playing">
+                <TextView android:id="@+id/mini_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:ellipsize="end" android:maxLines="1" android:textAppearance="@style/TextAppearance.NgheNhac.Track" />
+                <TextView android:id="@+id/mini_artist" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:ellipsize="end" android:maxLines="1" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/mini_toggle" android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target" android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/play" app:srcCompat="@drawable/ic_play" app:tint="@color/ds_accent" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/mini_favorite" style="@style/Widget.NgheNhac.PlayerIcon" android:visibility="gone" android:contentDescription="@string/favorite_add" app:srcCompat="@drawable/ic_favorite_outline" />
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/mini_next" android:layout_width="@dimen/touch_target"
+                android:layout_height="@dimen/touch_target" android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/next" app:srcCompat="@drawable/ic_next" app:tint="@color/ds_ink" />
+        </LinearLayout>
+        <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/mini_progress"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:max="1000"
+            android:layout_marginHorizontal="@dimen/space_8" android:layout_marginBottom="@dimen/space_4"
+            app:trackThickness="2dp" android:importantForAccessibility="no" />
+    </LinearLayout>

@@ -1,0 +1,34 @@
+--------- beginning of main
+12-02 18:09:06.075 23603 23603 I NativePlayback: snapshot restored items=1 skipped=0
+12-02 18:09:18.275 23603 23670 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/hiraeth-cc-by, hls_aac_160k, expiresAt=1796217303000}
+12-02 18:09:20.427 23603 23603 I NativePlayback: playing=true
+12-02 18:09:27.395 23603 23633 I Task15Test: advance5s=5004 duration=346244
+12-02 18:09:27.402 23603 23603 I NativePlayback: playing=false
+12-02 18:09:27.670 23603 23603 I NativePlayback: playing=true
+12-02 18:09:27.906 23603 23633 I Task15Test: seek ok {uri=https://soundcloud.com/scottbuckley/hiraeth-cc-by pos=300003 dur=346244 playing=true buffering=false error=0 next=true}
+12-02 18:09:27.917 23603 23603 I NativePlayback: playing=false
+12-02 18:09:32.180 23603 24027 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/aphelion-cc-by, hls_aac_160k, expiresAt=1796217393000}
+12-02 18:09:33.736 23603 23603 I NativePlayback: playing=true
+12-02 18:09:34.952 23603 23633 I Task15Test: next ok {uri=https://soundcloud.com/scottbuckley/aphelion-cc-by pos=1035 dur=422296 playing=true buffering=false error=0 next=false}
+12-02 18:09:34.954 23603 23603 I NativePlayback: playing=false
+12-02 18:09:35.441 23603 23603 I NativePlayback: playing=true
+12-02 18:09:41.982 23603 23603 I NativePlayback: playing=false
+12-02 18:09:49.660 23603 24219 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/phoenix-cc-by-1, hls_aac_160k, expiresAt=1796217342000}
+12-02 18:09:50.177 23603 23603 I NativePlayback: playing=true
+12-02 18:09:53.353 23603 23633 I Task15Test: stale guarded {uri=https://soundcloud.com/scottbuckley/phoenix-cc-by-1 pos=9 dur=354419 playing=true buffering=false error=0 next=false}
+12-02 18:09:53.356 23603 23603 I NativePlayback: playing=false
+12-02 18:09:54.629 23603 24373 I SoundCloudStream: resolver refused https://soundcloud.com/edsheeran/shape-of-you code=PREVIEW_ONLY
+12-02 18:09:54.647 23603 23603 W NativePlayback: Playback error ERROR_CODE_IO_UNSPECIFIED
+12-02 18:09:54.647 23603 23603 I SoundCloudStream: stream error code=PREVIEW_ONLY http=0 playWhenReady=true
+12-02 18:09:55.058 23603 23603 I NativePlayback: playing=true
+12-02 18:09:55.133 23603 23633 I Task15Test: preview skipped {uri=https://soundcloud.com/scottbuckley/hiraeth-cc-by pos=7 dur=346244 playing=true buffering=false error=0 next=false}
+12-02 18:09:55.137 23603 23603 I NativePlayback: playing=false
+12-02 18:09:58.232 23603 23633 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/hiraeth-cc-by, hls_aac_160k, expiresAt=1796217343000}
+12-02 18:09:59.025 23603 23603 W NativePlayback: Playback error ERROR_CODE_IO_BAD_HTTP_STATUS
+12-02 18:09:59.026 23603 23603 I SoundCloudStream: stream error code=ERROR_CODE_IO_BAD_HTTP_STATUS http=403 playWhenReady=true
+12-02 18:09:59.526 23603 23603 I SoundCloudStream: re-prepare attempt=1 positionMs=0
+12-02 18:10:04.189 23603 24476 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/hiraeth-cc-by, hls_aac_160k, expiresAt=1796217349000}
+12-02 18:10:04.597 23603 23603 I NativePlayback: playing=true
+12-02 18:10:06.282 23603 23633 I Task15Test: 403 recovered {uri=https://soundcloud.com/scottbuckley/hiraeth-cc-by pos=1422 dur=346244 playing=true buffering=false error=0 next=false}
+12-02 18:10:06.285 23603 23603 I NativePlayback: playing=false
+12-02 18:10:10.002 23603 24586 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/starfire-cc-by, hls_aac_160k, expiresAt=1796217349000}

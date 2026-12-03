@@ -7,7 +7,7 @@
         </LinearLayout>
         <ImageView android:layout_width="48dp" android:layout_height="48dp" android:importantForAccessibility="no" android:src="@drawable/ic_nav_heart" app:tint="@color/ds_accent" />
     </LinearLayout>
-    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.NgheNhac.Search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:hint="@string/personal_favorite_search" app:endIconMode="clear_text">
+    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.NgheNhac.Search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:hint="@string/personal_favorite_search" app:startIconDrawable="@drawable/ic_nav_search" app:endIconMode="clear_text">
         <com.google.android.material.textfield.TextInputEditText android:id="@+id/favorite_query" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:maxLines="1" />
     </com.google.android.material.textfield.TextInputLayout>
     <LinearLayout android:id="@+id/favorite_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">

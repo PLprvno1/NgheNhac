@@ -29,7 +29,9 @@ public final class LyricsRepository {
 
     public LyricsRepository(Context context) {
         this.context = context.getApplicationContext();
-        folder = new File(this.context.getFilesDir(), "lyrics");
+        // TASK 19A: lyrics and offsets are personal; Guest keeps the original "lyrics" folder.
+        folder = new File(this.context.getFilesDir(), com.example.nghenhac.app.MusicApplication.from(this.context)
+                .account.scope().folder("lyrics"));
     }
 
     public void execute(Operation operation, Result result) {

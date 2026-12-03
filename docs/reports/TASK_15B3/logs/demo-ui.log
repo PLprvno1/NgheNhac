@@ -1,0 +1,40 @@
+Playlist created TASK15B3-UI-b788547-Search track: Sentinel (CC-BY)
+Playlist created TASK15B3-UI-b788547-Favorites track: Sentinel (CC-BY)
+py : Traceback (most recent call last):
+At line:18 char:1
++ py -3 "$env:TEMP/task15b3_ui.py" *> docs/reports/TASK_15B3/logs/demo- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_ui.py", line 87, in <module>
+    u.click(find_playlist(stem+'-Search'))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_ui.py", line 51, in find_playlist
+    return read(name,'name')
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_ui.py", line 27, in read
+    return u.wait(find,42)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp\task14_ui.py", line 24, in wait
+    raise AssertionError('Timed out')
+AssertionError: Timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_ui.py", line 92, in <module>
+    if playlists or favorite:clean()
+                             ^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_ui.py", line 66, in clean
+    u.click(find_playlist(name));u.click(overflow())
+            ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_ui.py", line 51, in find_playlist
+    return read(name,'name')
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_ui.py", line 27, in read
+    return u.wait(find,42)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp\task14_ui.py", line 24, in wait
+    raise AssertionError('Timed out')
+AssertionError: Timed out

@@ -1,0 +1,12 @@
+Search: Hiraeth (CC-BY)
+Offline session: metadata: null
+package=com.example.nghenhac
+state=PlaybackState {state=PLAYING(3), position=0, buffered position=26148, speed=1.0, updated=15672301, actions=7340027, custom actions=[], active item id=1, error=null}
+metadata: size=12, description=Hiraeth, Scott Buckley, www.scottbuckley.com.au/library
+Local-first Full Player ["Hiraeth", "Scott Buckley", "00:00 / 05:46"]
+Snapshot selected local URI, origin SOUNDCLOUD:https://soundcloud.com/scottbuckley/hiraeth-cc-by artwork present True
+
+metadata: null
+package=com.example.nghenhac
+state=PlaybackState {state=PAUSED(2), position=28, buffered position=52375, speed=0.0, updated=15672634, actions=7340029, custom actions=[], active item id=1, error=null}
+metadata: size=12, description=Hiraeth, Scott Buckley, www.scottbuckley.com.au/library

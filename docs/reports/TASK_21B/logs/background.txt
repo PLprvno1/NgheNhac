@@ -1,0 +1,145 @@
+Thu Dec  3 22:32:29 +07 2026
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=0, buffered position=10007, speed=1.0, updated=14005571, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=4040, buffered position=60000, speed=1.0, updated=14009761, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:33:55 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=88673, buffered position=140016, speed=1.0, updated=14095154, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:34:08 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=99324, buffered position=150000, speed=1.0, updated=14106047, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:34:20 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=108873, buffered position=160008, speed=1.0, updated=14117006, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:34:33 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=123895, buffered position=180001, speed=1.0, updated=14133799, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:34:46 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=134542, buffered position=190008, speed=1.0, updated=14144545, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:34:58 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=146799, buffered position=200016, speed=1.0, updated=14157334, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:35:11 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=159442, buffered position=210001, speed=1.0, updated=14170203, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:35:24 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=171701, buffered position=230016, speed=1.0, updated=14185109, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:35:37 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=183149, buffered position=240001, speed=1.0, updated=14197510, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:35:50 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=196228, buffered position=250009, speed=1.0, updated=14210831, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:36:04 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=209172, buffered position=260017, speed=1.0, updated=14224090, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:36:17 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=219197, buffered position=270001, speed=1.0, updated=14234674, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:36:30 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=233410, buffered position=290017, speed=1.0, updated=14250328, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:36:42 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=243333, buffered position=300001, speed=1.0, updated=14260249, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:36:54 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=256217, buffered position=310009, speed=1.0, updated=14273134, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:37:07 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=268707, buffered position=320017, speed=1.0, updated=14286173, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:37:20 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=279624, buffered position=330001, speed=1.0, updated=14297207, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:37:33 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=289448, buffered position=340009, speed=1.0, updated=14307212, actions=7340027, custom actions=[], active item id=2, error=null}
+      metadata: size=15, description=Đêm Bơ Vơ - Hiền Thục, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18
+Thu Dec  3 22:38:24 +07 2026
+  mWakefulness=Asleep
+    metadata: null
+    queueTitle=null, size=0
+      state=PlaybackState {state=PLAYING(3), position=22, buffered position=50015, speed=1.0, updated=14361933, actions=7340027, custom actions=[], active item id=3, error=null}
+      metadata: size=14, description=Từ giọng hát em - Phương Linh, All Vpop ✪ Nhạc Việt Nam mới nhất, SoundCloud
+      queueTitle=null, size=18

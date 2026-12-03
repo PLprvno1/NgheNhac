@@ -1,0 +1,19 @@
+{
+ "events": [
+  "06631f9a-e9d4-4223-8c48-85ad2ef276c9"
+ ],
+ "history_delete": [],
+ "history_restore": {
+  "LOCAL:content://media/external_primary/audio/media/182": 1796225712808
+ },
+ "tracks_drop": [
+  "LOCAL:content://media/external_primary/audio/media/145"
+ ],
+ "playlists": [
+  [
+   25,
+   "TASK16 E2E"
+  ]
+ ],
+ "favorites_new": []
+}

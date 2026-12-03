@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TASK15: native SoundCloud AAC HLS streaming -->
+    <string name="soundcloud_stream_preparing">Đang chuẩn bị luồng SoundCloud…</string>
+    <string name="soundcloud_stream_preview">SoundCloud chỉ cho nghe thử 30 giây bài này. Đã bỏ qua phát nền.</string>
+    <string name="soundcloud_stream_blocked">Bài SoundCloud này bị chặn tại khu vực hiện tại.</string>
+    <string name="soundcloud_stream_unavailable">Không có luồng SoundCloud phát nền được cho bài này.</string>
+    <string name="soundcloud_stream_retry_exhausted">Không khôi phục được luồng SoundCloud. Kiểm tra mạng rồi nhấn Phát.</string>
+    <string name="soundcloud_stream_failed_title">Không phát nền được bài SoundCloud</string>
+    <string name="soundcloud_stream_network">Mất kết nối hoặc SoundCloud phản hồi chậm. Hãy thử lại.</string>
+    <string name="soundcloud_stream_rate_limited">SoundCloud tạm giới hạn yêu cầu. Hãy thử lại sau ít phút.</string>
+    <string name="soundcloud_stream_access_denied">SoundCloud từ chối cấp luồng cho bài này lúc này.</string>
+    <string name="soundcloud_stream_open_widget">Mở trình phát SoundCloud (cần giữ màn hình)</string>
+    <string name="soundcloud_stream_retry">Thử lại</string>
+</resources>

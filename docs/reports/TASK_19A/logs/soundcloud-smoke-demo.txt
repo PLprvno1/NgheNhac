@@ -1,0 +1,5 @@
+# TASK 19A SoundCloud native smoke (Demo, Guest) 2026-12-03T19:06:30+07:00
+Search 'Scott Buckley' -> 8 ket qua SoundCloud; tap 'Beyond These Walls (CC-BY)'
+    topResumedActivity=ActivityRecord{159444997 u0 com.example.nghenhac/.ui.player.AudioPlayerActivity t557}
+      state=PlaybackState {state=PLAYING(3), position=17624, buffered position=70008, speed=1.0, updated=1649393, actions=7340027, custom actions=[], active item id=1, error=null}
+      metadata: size=15, description=Beyond These Walls (CC-BY), Scott Buckley, SoundCloud

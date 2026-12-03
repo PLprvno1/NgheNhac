@@ -36,6 +36,7 @@ public final class SettingsActivity extends AppCompatActivity {
         });
         binding.dynamicColor.setChecked(Appearance.dynamicColor(this));
         binding.dynamicColor.setOnCheckedChangeListener((v,on)->Appearance.setDynamicColor(this,on));
+        binding.account.setOnClickListener(v->startActivity(new android.content.Intent(this,com.example.nghenhac.ui.account.AccountActivity.class)));
         binding.personalization.setOnClickListener(v->com.example.nghenhac.ui.personal.PersonalizationActivity.open(this,-1));
         binding.wrapped.setOnClickListener(v->com.example.nghenhac.ui.personal.WrappedActivity.open(this));
         binding.library.setOnClickListener(v->com.example.nghenhac.ui.download.OfflineMusicActivity.open(this,null,true));

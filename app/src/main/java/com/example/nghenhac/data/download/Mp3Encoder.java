@@ -37,6 +37,15 @@ final class Mp3Encoder implements AutoCloseable {
         writeResult(encode(handle, samples, count / channels, buffer), out);
     }
 
+    /** Encode from a caller-owned block (same size contract as {@link #samples()}), for the encoder thread. */
+    void write(short[] block, int count, OutputStream out) throws IOException {
+        if (block == null || block.length < samples.length || count <= 0 || count > samples.length || count % channels != 0)
+            throw new AudioDownloadClient.Failure("pcm");
+        writeResult(encode(handle, block, count / channels, buffer), out);
+    }
+
+    int blockSize() { return samples.length; }
+
     void finish(OutputStream out) throws IOException { writeResult(flush(handle, buffer), out); }
 
     private void writeResult(int length, OutputStream out) throws IOException {

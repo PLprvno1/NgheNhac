@@ -1,0 +1,179 @@
+pid=29866
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+29866 u0_a230      10 -10  39G 504M 250M S 12.0   2.1   3:22.56 com.example.nghenhac
+  Native Heap   123504   123448        0        0   127640   145600   132590     6888
+           Java Heap:    33828                          54600
+         Native Heap:   123448                         127640
+           TOTAL PSS:   340086            TOTAL RSS:   505000      TOTAL SWAP (KB):        0
+  PARTIAL_WAKE_LOCK                 'ExoPlayer:WakeLockManager' ACQ=-18s733ms (uid=10230 isFrozen=false isAttributedUidCached=false pid=29866 powerGroupId=0)
+  12-02 18:18:21.706 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:18:23.856 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:18:23.861 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:18:24.278 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:18:24.412 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:18:24.544 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:18:26.861 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:18:26.869 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:18:35.425 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:18:35.685 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:18:35.730 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:18:35.859 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:18:35.860 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:18:35.901 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:18:35.995 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:18:36.172 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:19:25.802 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:19:25.839 - 10230 (com.example.nghenhac) - ACQ ExoPlayer:WakeLockManager (partial)
+  12-02 18:19:25.842 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:19:25.871 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:19:26.135 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:19:26.200 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:19:26.221 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:19:26.312 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:19:26.334 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:19:26.387 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:19:26.404 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:19:26.404 - 10230 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:19:26.447 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:19:26.469 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:19:26.480 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:19:26.569 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:19:26.708 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:19:59.850 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:20:00.073 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:22:04.677 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:22:04.934 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:22:49.900 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:22:50.156 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:22:50.319 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:22:50.575 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:28:18.712 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:28:18.968 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:29:04.099 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:29:04.355 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:09.058 - 10230 (com.example.nghenhac) - REL ExoPlayer:WakeLockManager
+  12-02 18:32:09.065 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:09.322 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:10.548 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:32:10.554 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:32:11.041 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:32:13.632 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:32:14.192 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:32:14.192 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:32:23.531 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:32:23.554 - 10230 (com.example.nghenhac) - ACQ ExoPlayer:WakeLockManager (partial)
+  12-02 18:32:23.588 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:23.852 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:23.928 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:32:23.930 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:32:24.231 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:24.389 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:24.396 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:24.405 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:32:24.406 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:32:24.421 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:32:24.421 - 10230 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:32:24.443 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:24.492 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:24.649 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:24.659 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:24.700 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:33.316 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:32:33.888 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:32:35.484 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:32:35.826 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:32:43.372 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:43.383 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:32:43.438 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:43.633 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:43.696 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:43.893 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:43.955 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:44.113 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:44.184 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:44.233 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:44.240 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:44.312 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:44.371 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:32:44.374 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:44.516 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:44.572 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:44.633 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:32:46.384 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:34:48.084 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:34:48.506 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:34:49.658 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:34:50.073 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:34:51.550 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:34:51.572 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:34:55.813 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:34:56.249 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:34:57.726 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:34:58.017 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:35:10.312 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:10.334 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:10.495 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:10.569 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:10.593 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:10.594 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:35:10.594 - 10230 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:35:10.606 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:10.633 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:10.688 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:10.752 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:10.865 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:10.888 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:10.945 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:13.576 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:35:16.055 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:35:16.377 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:16.379 - 10230 (com.example.nghenhac) - REL AudioMix
+  12-02 18:35:16.379 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:35:16.457 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:35:16.487 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:35:16.487 - 10230 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:35:16.592 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:16.635 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:16.665 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:16.849 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:16.862 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:35:16.923 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:19.464 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:35:22.467 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:22.476 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:35:22.506 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:35:22.725 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:22.764 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:35:55.740 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:35:56.472 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:36:01.416 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:36:01.698 - 10230 (com.example.nghenhac) - REL ExoPlayer:WakeLockManager
+  12-02 18:36:01.843 - 10230 (com.example.nghenhac) - REL AudioMix
+  12-02 18:36:01.844 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:36:02.052 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:36:02.315 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:36:02.340 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:36:04.710 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:36:05.574 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:36:05.575 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:36:05.576 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:36:06.048 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:36:07.319 - 10230 (com.example.nghenhac) - ACQ *launch* (partial)
+  12-02 18:36:07.620 - 10230 (com.example.nghenhac) - ACQ ExoPlayer:WakeLockManager (partial)
+  12-02 18:36:07.662 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:36:07.698 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:36:07.713 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:36:07.713 - 10230 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:36:07.843 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:36:07.909 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:36:07.925 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:36:08.028 - 10230 (com.example.nghenhac) - REL *launch*
+  12-02 18:36:08.101 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:36:08.165 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:36:10.706 - 1041 (com.example.nghenhac) - REL AudioMix
+  12-02 18:36:12.350 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:36:12.356 - 1041 (com.example.nghenhac) - ACQ AudioMix (partial)
+  12-02 18:36:12.388 - 10230 (com.example.nghenhac) - ACQ NotificationManagerService:post:com.example.nghenhac (partial)
+  12-02 18:36:12.605 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:36:12.644 - 10230 (com.example.nghenhac) - REL NotificationManagerService:post:com.example.nghenhac
+  12-02 18:36:15.357 - 1041 (com.example.nghenhac) - REL AudioMix

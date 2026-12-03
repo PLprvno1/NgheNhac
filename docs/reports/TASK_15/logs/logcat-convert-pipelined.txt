@@ -1,0 +1,12 @@
+19:02:37.014 28215 28231 I Task15Speed: single_get bytes=122880 ms=11329 KiBps=10
+19:02:47.731 28215 28427 I AudioConverter: profile mime=audio/mp4a-latm audioMs=281611 tagsMs=25 totalMs=9689 encodeMs=3726 pcmMs=110
+19:02:47.842 28215 28231 I Task15Speed: resolve_ms=4232 states={CONNECTING=104, DOWNLOADING=718, CONVERTING=1026, VALIDATING_OUTPUT=10719, COMPLETED=10821} bytes=6759787 final=COMPLETED failure=null
+19:02:47.843 28215 28231 I Task15Speed: download_stage_ms=308 KiBps=21432
+19:02:47.877 28215 28231 I Task15Speed: mp3 size=6759787 durationMs=281652 sha256=5c10ae40174181fddba06dc84d85195638cbc1bfa0d6c2be6eae5935d3b3393a
+19:02:47.894 28215 28231 I Task15Speed: cleanup deleted=true
+19:03:06.423 28610 28626 I Task15Speed: single_get bytes=122880 ms=11338 KiBps=10
+19:03:17.528 28610 28817 I AudioConverter: profile mime=audio/mp4a-latm audioMs=281611 tagsMs=24 totalMs=9539 encodeMs=3712 pcmMs=113
+19:03:17.668 28610 28626 I Task15Speed: resolve_ms=3661 states={CONNECTING=105, DOWNLOADING=924, CONVERTING=1539, VALIDATING_OUTPUT=11137, COMPLETED=11239} bytes=6759787 final=COMPLETED failure=null
+19:03:17.669 28610 28626 I Task15Speed: download_stage_ms=615 KiBps=10733
+19:03:17.706 28610 28626 I Task15Speed: mp3 size=6759787 durationMs=281652 sha256=5c10ae40174181fddba06dc84d85195638cbc1bfa0d6c2be6eae5935d3b3393a
+19:03:17.727 28610 28626 I Task15Speed: cleanup deleted=true

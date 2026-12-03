@@ -1,0 +1,2054 @@
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ExampleInstrumentedTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.ExampleInstrumentedTest:
+INSTRUMENTATION_STATUS: test=useAppContext
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ExampleInstrumentedTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=useAppContext
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task04QueueTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task04QueueTest:
+INSTRUMENTATION_STATUS: test=editsShuffleRepeatAndTransitions
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task04QueueTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=editsShuffleRepeatAndTransitions
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task05CPlaybackTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task05CPlaybackTest:
+INSTRUMENTATION_STATUS: test=actualSpeedRelativeSeekAndAudioFocus
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task05CPlaybackTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Enable task05cFixtures on the emulator with the TASK 05B synthetic fixtures
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.Task05CPlaybackTest.loadFixtures(Task05CPlaybackTest.java:54)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task05CPlaybackTest:
+INSTRUMENTATION_STATUS: test=actualSpeedRelativeSeekAndAudioFocus
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task05CPlaybackTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=lyricsAtSpeedRepeatEndAndRotate
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task05CPlaybackTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Enable task05cFixtures on the emulator with the TASK 05B synthetic fixtures
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.Task05CPlaybackTest.loadFixtures(Task05CPlaybackTest.java:54)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=lyricsAtSpeedRepeatEndAndRotate
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task06MigrationTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task06MigrationTest:
+INSTRUMENTATION_STATUS: test=migrationKeepsLegacyRowsOrderAndForeignKeys
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task06MigrationTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=migrationKeepsLegacyRowsOrderAndForeignKeys
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task12AActionsTest:
+INSTRUMENTATION_STATUS: test=wrappedUsesRealHistoryAllPagesPeriodAndReplay
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=wrappedUsesRealHistoryAllPagesPeriodAndReplay
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=smartMixHasRealTracksRefreshPlayShuffleAndSaveDialog
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=smartMixHasRealTracksRefreshPlayShuffleAndSaveDialog
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=historyActualRowStartsPlayback
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=historyActualRowStartsPlayback
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=homeShortcutsAndPlayerButtons
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=androidx.test.espresso.PerformException: Error performing 'scroll to' on view 'Animations or transitions are enabled on the target device.
+For more info check: https://developer.android.com/training/testing/espresso/setup#set-up-environment
+
+view.getId() is <2131296763/com.example.nghenhac:id/open_queue>'.
+	at androidx.test.espresso.PerformException$Builder.build(PerformException.java:86)
+	at androidx.test.espresso.base.PerformExceptionHandler.handleSafely(PerformExceptionHandler.java:56)
+	at androidx.test.espresso.base.PerformExceptionHandler.handleSafely(PerformExceptionHandler.java:31)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:158)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:120)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:385)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:212)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:140)
+	at com.example.nghenhac.Task12AActionsTest.homeShortcutsAndPlayerButtons(Task12AActionsTest.java:67)
+	... 32 trimmed
+Caused by: java.lang.RuntimeException: Scrolling to view was attempted, but the view is not displayed
+	at androidx.test.espresso.action.ScrollToAction.perform(ScrollToAction.java:102)
+	at androidx.test.espresso.ViewInteraction$SingleExecutionViewAction.perform(ViewInteraction.java:429)
+	at androidx.test.espresso.ViewInteraction.doPerform(ViewInteraction.java:297)
+	at androidx.test.espresso.ViewInteraction.-$$Nest$mdoPerform(ViewInteraction.java:0)
+	at androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:193)
+	at androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:182)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at android.os.Handler.handleCallback(Handler.java:1080)
+	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+	at android.os.Handler.dispatchMessage(Handler.java:126)
+	at android.os.Looper.loopOnce(Looper.java:285)
+	at android.os.Looper.loop(Looper.java:390)
+	at android.app.ActivityThread.main(ActivityThread.java:9884)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:906)
+
+INSTRUMENTATION_STATUS: stream=
+Error in homeShortcutsAndPlayerButtons(com.example.nghenhac.Task12AActionsTest):
+androidx.test.espresso.PerformException: Error performing 'scroll to' on view 'Animations or transitions are enabled on the target device.
+For more info check: https://developer.android.com/training/testing/espresso/setup#set-up-environment
+
+view.getId() is <2131296763/com.example.nghenhac:id/open_queue>'.
+	at androidx.test.espresso.PerformException$Builder.build(PerformException.java:86)
+	at androidx.test.espresso.base.PerformExceptionHandler.handleSafely(PerformExceptionHandler.java:56)
+	at androidx.test.espresso.base.PerformExceptionHandler.handleSafely(PerformExceptionHandler.java:31)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:158)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:120)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:385)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:212)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:140)
+	at com.example.nghenhac.Task12AActionsTest.homeShortcutsAndPlayerButtons(Task12AActionsTest.java:67)
+	... 32 trimmed
+Caused by: java.lang.RuntimeException: Scrolling to view was attempted, but the view is not displayed
+	at androidx.test.espresso.action.ScrollToAction.perform(ScrollToAction.java:102)
+	at androidx.test.espresso.ViewInteraction$SingleExecutionViewAction.perform(ViewInteraction.java:429)
+	at androidx.test.espresso.ViewInteraction.doPerform(ViewInteraction.java:297)
+	at androidx.test.espresso.ViewInteraction.-$$Nest$mdoPerform(ViewInteraction.java:0)
+	at androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:193)
+	at androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:182)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at android.os.Handler.handleCallback(Handler.java:1080)
+	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+	at android.os.Handler.dispatchMessage(Handler.java:126)
+	at android.os.Looper.loopOnce(Looper.java:285)
+	at android.os.Looper.loop(Looper.java:390)
+	at android.app.ActivityThread.main(ActivityThread.java:9884)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:906)
+
+INSTRUMENTATION_STATUS: test=homeShortcutsAndPlayerButtons
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=settingsActionsNavigateAndReturn
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AActionsTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=settingsActionsNavigateAndReturn
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AFlowTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task12AFlowTest:
+INSTRUMENTATION_STATUS: test=localSearchFavoritePlaylistReopenAndPlayback
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AFlowTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=localSearchFavoritePlaylistReopenAndPlayback
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AFlowTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=offlineReloadGenerationInvalidatesStoppedWork
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AFlowTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=offlineReloadGenerationInvalidatesStoppedWork
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AOnlineSearchTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task12AOnlineSearchTest:
+INSTRUMENTATION_STATUS: test=youtubeOfflineErrorThenRetry
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AOnlineSearchTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=youtubeOfflineErrorThenRetry
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AOnlineSearchTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=soundcloudSearchLive
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AOnlineSearchTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=soundcloudSearchLive
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AOnlineSearchTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=youtubeSearchLive
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12AOnlineSearchTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=youtubeSearchLive
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12ARecoveryTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task12ARecoveryTest:
+INSTRUMENTATION_STATUS: test=missingFileCannotReplaceCurrentSession
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12ARecoveryTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=missingFileCannotReplaceCurrentSession
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12ARecoveryTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=emptyFavoriteMixAndLocalNoResultsAreExplicit
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task12ARecoveryTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=emptyFavoriteMixAndLocalNoResultsAreExplicit
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task14FixtureFlowTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.Task14FixtureFlowTest:
+INSTRUMENTATION_STATUS: test=accentedSearchSourceSwitchArtworkAndLocalFlow
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.Task14FixtureFlowTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: accented query finds both recordings
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.nghenhac.Task12AFlowTest.waitFor(Task12AFlowTest.java:63)
+	at com.example.nghenhac.Task14FixtureFlowTest.accentedSearchSourceSwitchArtworkAndLocalFlow(Task14FixtureFlowTest.java:46)
+
+INSTRUMENTATION_STATUS: stream=
+Error in accentedSearchSourceSwitchArtworkAndLocalFlow(com.example.nghenhac.Task14FixtureFlowTest):
+java.lang.AssertionError: accented query finds both recordings
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.nghenhac.Task12AFlowTest.waitFor(Task12AFlowTest.java:63)
+	at com.example.nghenhac.Task14FixtureFlowTest.accentedSearchSourceSwitchArtworkAndLocalFlow(Task14FixtureFlowTest.java:46)
+
+INSTRUMENTATION_STATUS: test=accentedSearchSourceSwitchArtworkAndLocalFlow
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.YouTubeLiveSmokeTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.YouTubeLiveSmokeTest:
+INSTRUMENTATION_STATUS: test=searchAndPlayFromResults
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.YouTubeLiveSmokeTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Enable liveYoutube to use the LAB key
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.YouTubeLiveSmokeTest.searchAndPlayFromResults(YouTubeLiveSmokeTest.java:52)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.YouTubeLiveSmokeTest:
+INSTRUMENTATION_STATUS: test=searchAndPlayFromResults
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.database.Task07StatsTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.database.Task07StatsTest:
+INSTRUMENTATION_STATUS: test=checkpointsQualifiedPlaysLegacyAndClearUseTheRealRoomQuery
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.database.Task07StatsTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=checkpointsQualifiedPlaysLegacyAndClearUseTheRealRoomQuery
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.database.Task08PersonalizationTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.database.Task08PersonalizationTest:
+INSTRUMENTATION_STATUS: test=realRoomCheckpointLegacyAndDeletionFeedBothPersonalizationAndWrapped
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.database.Task08PersonalizationTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=realRoomCheckpointLegacyAndDeletionFeedBothPersonalizationAndWrapped
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.database.Task08PersonalizationTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=missingAndroidContentIsRejectedAtRepositoryBoundary
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.database.Task08PersonalizationTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=missingAndroidContentIsRejectedAtRepositoryBoundary
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07AAudioToolsTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task07AAudioToolsTest:
+INSTRUMENTATION_STATUS: test=downloadedTrackUsesTheCurrentSessionToolsAndNaturalBoundary
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07AAudioToolsTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task07AAudioToolsTest.downloadedTrackUsesTheCurrentSessionToolsAndNaturalBoundary(Task07AAudioToolsTest.java:31)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task07AAudioToolsTest:
+INSTRUMENTATION_STATUS: test=downloadedTrackUsesTheCurrentSessionToolsAndNaturalBoundary
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07AMediaTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task07AMediaTest:
+INSTRUMENTATION_STATUS: test=interruptedTaskRecoversWithoutRetryAndDeletesItsStage
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07AMediaTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.example.nghenhac.data.download.Task07AMediaTest.interruptedTaskRecoversWithoutRetryAndDeletesItsStage(Task07AMediaTest.java:53)
+
+INSTRUMENTATION_STATUS: stream=
+Error in interruptedTaskRecoversWithoutRetryAndDeletesItsStage(com.example.nghenhac.data.download.Task07AMediaTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.example.nghenhac.data.download.Task07AMediaTest.interruptedTaskRecoversWithoutRetryAndDeletesItsStage(Task07AMediaTest.java:53)
+
+INSTRUMENTATION_STATUS: test=interruptedTaskRecoversWithoutRetryAndDeletesItsStage
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07AMediaTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=validatesRealPublishedMp3AndRejectsRenamedWav
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07AMediaTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task07AMediaTest.validatesRealPublishedMp3AndRejectsRenamedWav(Task07AMediaTest.java:62)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=validatesRealPublishedMp3AndRejectsRenamedWav
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07AMigrationTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task07AMigrationTest:
+INSTRUMENTATION_STATUS: test=versionTwoPreservesEveryLibraryTable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07AMigrationTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=versionTwoPreservesEveryLibraryTable
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07BCapabilityTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task07BCapabilityTest:
+INSTRUMENTATION_STATUS: test=switchingActualVideoIdsDoesNotReuseThePriorCapability
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07BCapabilityTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task07BCapabilityTest.switchingActualVideoIdsDoesNotReuseThePriorCapability(Task07BCapabilityTest.java:32)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task07BCapabilityTest:
+INSTRUMENTATION_STATUS: test=switchingActualVideoIdsDoesNotReuseThePriorCapability
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07BConversionTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task07BConversionTest:
+INSTRUMENTATION_STATUS: test=cancelDuringEncodingPreservesSource
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07BConversionTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task07BConversionTest.cancelDuringEncodingPreservesSource(Task07BConversionTest.java:71)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task07BConversionTest:
+INSTRUMENTATION_STATUS: test=cancelDuringEncodingPreservesSource
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07BConversionTest
+INSTRUMENTATION_STATUS: current=29
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=incompleteOrInvalidInputCannotComplete
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07BConversionTest
+INSTRUMENTATION_STATUS: current=29
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=incompleteOrInvalidInputCannotComplete
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07BConversionTest
+INSTRUMENTATION_STATUS: current=30
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=nativeEncoderConsumesWavAacFlacAndVorbis
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task07BConversionTest
+INSTRUMENTATION_STATUS: current=30
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task07BConversionTest.nativeEncoderConsumesWavAacFlacAndVorbis(Task07BConversionTest.java:30)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=nativeEncoderConsumesWavAacFlacAndVorbis
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ADownloadTest
+INSTRUMENTATION_STATUS: current=31
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09ADownloadTest:
+INSTRUMENTATION_STATUS: test=missingPublishedFileReconcilesOnlyTheIsolatedJournal
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ADownloadTest
+INSTRUMENTATION_STATUS: current=31
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected null, but was:<com.example.nghenhac.data.download.DownloadTask@173421e>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotNull(Assert.java:756)
+	at org.junit.Assert.assertNull(Assert.java:738)
+	at org.junit.Assert.assertNull(Assert.java:748)
+	at com.example.nghenhac.data.download.Task09ADownloadTest.missingPublishedFileReconcilesOnlyTheIsolatedJournal(Task09ADownloadTest.java:43)
+
+INSTRUMENTATION_STATUS: stream=
+Error in missingPublishedFileReconcilesOnlyTheIsolatedJournal(com.example.nghenhac.data.download.Task09ADownloadTest):
+java.lang.AssertionError: expected null, but was:<com.example.nghenhac.data.download.DownloadTask@173421e>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotNull(Assert.java:756)
+	at org.junit.Assert.assertNull(Assert.java:738)
+	at org.junit.Assert.assertNull(Assert.java:748)
+	at com.example.nghenhac.data.download.Task09ADownloadTest.missingPublishedFileReconcilesOnlyTheIsolatedJournal(Task09ADownloadTest.java:43)
+
+INSTRUMENTATION_STATUS: test=missingPublishedFileReconcilesOnlyTheIsolatedJournal
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ADownloadTest
+INSTRUMENTATION_STATUS: current=32
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=downloadedRecordingPositionAdvancesWhileOfflineAtLauncher
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ADownloadTest
+INSTRUMENTATION_STATUS: current=32
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09ADownloadTest.enabled(Task09ADownloadTest.java:31)
+	at com.example.nghenhac.data.download.Task09ADownloadTest.downloadedRecordingPositionAdvancesWhileOfflineAtLauncher(Task09ADownloadTest.java:71)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=downloadedRecordingPositionAdvancesWhileOfflineAtLauncher
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ADownloadTest
+INSTRUMENTATION_STATUS: current=33
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=actualCccMp3IsPublishedWithAttributionAndNoMediaLocatorInRoom
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ADownloadTest
+INSTRUMENTATION_STATUS: current=33
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09ADownloadTest.enabled(Task09ADownloadTest.java:31)
+	at com.example.nghenhac.data.download.Task09ADownloadTest.actualCccMp3IsPublishedWithAttributionAndNoMediaLocatorInRoom(Task09ADownloadTest.java:48)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=actualCccMp3IsPublishedWithAttributionAndNoMediaLocatorInRoom
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09AMappingTest
+INSTRUMENTATION_STATUS: current=34
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09AMappingTest:
+INSTRUMENTATION_STATUS: test=bothExistingVerifiedMappingsStillResolveToPublishedNativeMp3
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09AMappingTest
+INSTRUMENTATION_STATUS: current=34
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.data.download.Task09AMappingTest.bothExistingVerifiedMappingsStillResolveToPublishedNativeMp3(Task09AMappingTest.java:23)
+
+INSTRUMENTATION_STATUS: stream=
+Error in bothExistingVerifiedMappingsStillResolveToPublishedNativeMp3(com.example.nghenhac.data.download.Task09AMappingTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.data.download.Task09AMappingTest.bothExistingVerifiedMappingsStillResolveToPublishedNativeMp3(Task09AMappingTest.java:23)
+
+INSTRUMENTATION_STATUS: test=bothExistingVerifiedMappingsStillResolveToPublishedNativeMp3
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09BYouTubeDownloadTest
+INSTRUMENTATION_STATUS: current=35
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09BYouTubeDownloadTest:
+INSTRUMENTATION_STATUS: test=downloadedVideoOpensNativeWhenIframeCannotLoadOffline
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09BYouTubeDownloadTest
+INSTRUMENTATION_STATUS: current=35
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09BYouTubeDownloadTest.downloadedVideoOpensNativeWhenIframeCannotLoadOffline(Task09BYouTubeDownloadTest.java:78)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09BYouTubeDownloadTest:
+INSTRUMENTATION_STATUS: test=downloadedVideoOpensNativeWhenIframeCannotLoadOffline
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09BYouTubeDownloadTest
+INSTRUMENTATION_STATUS: current=36
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=currentYouTubeUrlCreatesFresh192kMp3AndPlaysOffline
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09BYouTubeDownloadTest
+INSTRUMENTATION_STATUS: current=36
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09BYouTubeDownloadTest.currentYouTubeUrlCreatesFresh192kMp3AndPlaysOffline(Task09BYouTubeDownloadTest.java:102)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=currentYouTubeUrlCreatesFresh192kMp3AndPlaysOffline
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09CYouTubeDirectTest
+INSTRUMENTATION_STATUS: current=37
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09CYouTubeDirectTest:
+INSTRUMENTATION_STATUS: test=directUrlProducesNewMp3OnAndroid
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09CYouTubeDirectTest
+INSTRUMENTATION_STATUS: current=37
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09CYouTubeDirectTest.directUrlProducesNewMp3OnAndroid(Task09CYouTubeDirectTest.java:93)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09CYouTubeDirectTest:
+INSTRUMENTATION_STATUS: test=directUrlProducesNewMp3OnAndroid
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09CYouTubeDirectTest
+INSTRUMENTATION_STATUS: current=38
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=actualPlayerClickInvokesAndroidYoutubeExtractorWithoutMapping
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09CYouTubeDirectTest
+INSTRUMENTATION_STATUS: current=38
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09CYouTubeDirectTest.actualPlayerClickInvokesAndroidYoutubeExtractorWithoutMapping(Task09CYouTubeDirectTest.java:52)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=actualPlayerClickInvokesAndroidYoutubeExtractorWithoutMapping
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09DSoundCloudTest
+INSTRUMENTATION_STATUS: current=39
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09DSoundCloudTest:
+INSTRUMENTATION_STATUS: test=youtubeDirectAndExistingLocalMp3Regression
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09DSoundCloudTest
+INSTRUMENTATION_STATUS: current=39
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.enabled(Task09DSoundCloudTest.java:29)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.youtubeDirectAndExistingLocalMp3Regression(Task09DSoundCloudTest.java:157)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09DSoundCloudTest:
+INSTRUMENTATION_STATUS: test=youtubeDirectAndExistingLocalMp3Regression
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09DSoundCloudTest
+INSTRUMENTATION_STATUS: current=40
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=playlistCurrentTrackIsRecheckedAndOldSelectionInvalidated
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09DSoundCloudTest
+INSTRUMENTATION_STATUS: current=40
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.enabled(Task09DSoundCloudTest.java:29)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.playlistCurrentTrackIsRecheckedAndOldSelectionInvalidated(Task09DSoundCloudTest.java:129)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=playlistCurrentTrackIsRecheckedAndOldSelectionInvalidated
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09DSoundCloudTest
+INSTRUMENTATION_STATUS: current=41
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=soundCloudOriginalDownloadOnAndroid
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09DSoundCloudTest
+INSTRUMENTATION_STATUS: current=41
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.enabled(Task09DSoundCloudTest.java:29)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.soundCloudOriginalDownloadOnAndroid(Task09DSoundCloudTest.java:60)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=soundCloudOriginalDownloadOnAndroid
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09DSoundCloudTest
+INSTRUMENTATION_STATUS: current=42
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=downloadManagerShowsExistingJobsWithoutDuplicates
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09DSoundCloudTest
+INSTRUMENTATION_STATUS: current=42
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.enabled(Task09DSoundCloudTest.java:29)
+	at com.example.nghenhac.data.download.Task09DSoundCloudTest.downloadManagerShowsExistingJobsWithoutDuplicates(Task09DSoundCloudTest.java:171)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=downloadManagerShowsExistingJobsWithoutDuplicates
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EFailureTest
+INSTRUMENTATION_STATUS: current=43
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09EFailureTest:
+INSTRUMENTATION_STATUS: test=offlineFailureAndStableHttpsRetrySurviveLostRamState
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EFailureTest
+INSTRUMENTATION_STATUS: current=43
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=offlineFailureAndStableHttpsRetrySurviveLostRamState
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EFailureTest
+INSTRUMENTATION_STATUS: current=44
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=transferTimeoutAndEnospcRollbackTheirPartialFiles
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EFailureTest
+INSTRUMENTATION_STATUS: current=44
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=transferTimeoutAndEnospcRollbackTheirPartialFiles
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EFailureTest
+INSTRUMENTATION_STATUS: current=45
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=conversionFailureRetainsInputAndCleansStaging
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EFailureTest
+INSTRUMENTATION_STATUS: current=45
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=conversionFailureRetainsInputAndCleansStaging
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EFinalSourceTest
+INSTRUMENTATION_STATUS: current=46
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09EFinalSourceTest:
+INSTRUMENTATION_STATUS: test=finalDefaultBridgeStillResolvesTheNewLicensedVideo
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EFinalSourceTest
+INSTRUMENTATION_STATUS: current=46
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09EFinalSourceTest.finalDefaultBridgeStillResolvesTheNewLicensedVideo(Task09EFinalSourceTest.java:17)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09EFinalSourceTest:
+INSTRUMENTATION_STATUS: test=finalDefaultBridgeStillResolvesTheNewLicensedVideo
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ELiveDownloadTest
+INSTRUMENTATION_STATUS: current=47
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09ELiveDownloadTest:
+INSTRUMENTATION_STATUS: test=newYoutubeDownloadCancelRefreshExpiredCacheDedupAndOffline
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ELiveDownloadTest
+INSTRUMENTATION_STATUS: current=47
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09ELiveDownloadTest.newYoutubeDownloadCancelRefreshExpiredCacheDedupAndOffline(Task09ELiveDownloadTest.java:43)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09ELiveDownloadTest:
+INSTRUMENTATION_STATUS: test=newYoutubeDownloadCancelRefreshExpiredCacheDedupAndOffline
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ELocalFirstTest
+INSTRUMENTATION_STATUS: current=48
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09ELocalFirstTest:
+INSTRUMENTATION_STATUS: test=downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ELocalFirstTest
+INSTRUMENTATION_STATUS: current=48
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.data.download.Task09ELocalFirstTest.downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame(Task09ELocalFirstTest.java:27)
+
+INSTRUMENTATION_STATUS: stream=
+Error in downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame(com.example.nghenhac.data.download.Task09ELocalFirstTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.data.download.Task09ELocalFirstTest.downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame(Task09ELocalFirstTest.java:27)
+
+INSTRUMENTATION_STATUS: test=downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EMetadataTest
+INSTRUMENTATION_STATUS: current=49
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09EMetadataTest:
+INSTRUMENTATION_STATUS: test=embeddedArtworkSurvivesConversionAndOriginalMp3RemainsByteIdentical
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EMetadataTest
+INSTRUMENTATION_STATUS: current=49
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=embeddedArtworkSurvivesConversionAndOriginalMp3RemainsByteIdentical
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ERecoveryTest
+INSTRUMENTATION_STATUS: current=50
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09ERecoveryTest:
+INSTRUMENTATION_STATUS: test=cancelledRefreshNonceCannotStartALateServiceSubmission
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ERecoveryTest
+INSTRUMENTATION_STATUS: current=50
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=cancelledRefreshNonceCannotStartALateServiceSubmission
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ERecoveryTest
+INSTRUMENTATION_STATUS: current=51
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=storageTimeoutAndImmediateCancellationHaveDistinctSafeErrors
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ERecoveryTest
+INSTRUMENTATION_STATUS: current=51
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=storageTimeoutAndImmediateCancellationHaveDistinctSafeErrors
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ERecoveryTest
+INSTRUMENTATION_STATUS: current=52
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=interruptedResolutionAndOrphanStagingRecoverWithoutOwnerChanges
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ERecoveryTest
+INSTRUMENTATION_STATUS: current=52
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=interruptedResolutionAndOrphanStagingRecoverWithoutOwnerChanges
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ERuntimeTest
+INSTRUMENTATION_STATUS: current=53
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09ERuntimeTest:
+INSTRUMENTATION_STATUS: test=pythonIsLazyAndDebugProfileWorks
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09ERuntimeTest
+INSTRUMENTATION_STATUS: current=53
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.example.nghenhac.data.download.Task09ERuntimeTest.pythonIsLazyAndDebugProfileWorks(Task09ERuntimeTest.java:22)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pythonIsLazyAndDebugProfileWorks(com.example.nghenhac.data.download.Task09ERuntimeTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.example.nghenhac.data.download.Task09ERuntimeTest.pythonIsLazyAndDebugProfileWorks(Task09ERuntimeTest.java:22)
+
+INSTRUMENTATION_STATUS: test=pythonIsLazyAndDebugProfileWorks
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EStandardPlaybackTest
+INSTRUMENTATION_STATUS: current=54
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09EStandardPlaybackTest:
+INSTRUMENTATION_STATUS: test=fallbackProfileStillPlaysDownloadedMp3AndShowsMiniPlayer
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task09EStandardPlaybackTest
+INSTRUMENTATION_STATUS: current=54
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.Task09EStandardPlaybackTest.fallbackProfileStillPlaysDownloadedMp3AndShowsMiniPlayer(Task09EStandardPlaybackTest.java:18)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task09EStandardPlaybackTest:
+INSTRUMENTATION_STATUS: test=fallbackProfileStillPlaysDownloadedMp3AndShowsMiniPlayer
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13IntegrityTest
+INSTRUMENTATION_STATUS: current=55
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task13IntegrityTest:
+INSTRUMENTATION_STATUS: test=sameSizeCorruptionAndRepairRetainIdentity
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13IntegrityTest
+INSTRUMENTATION_STATUS: current=55
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=sameSizeCorruptionAndRepairRetainIdentity
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13IntegrityTest
+INSTRUMENTATION_STATUS: current=56
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=startupCleansOnlyOwnedNamesAndChecksCompleted
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13IntegrityTest
+INSTRUMENTATION_STATUS: current=56
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=startupCleansOnlyOwnedNamesAndChecksCompleted
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13ProcessTest
+INSTRUMENTATION_STATUS: current=57
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task13ProcessTest:
+INSTRUMENTATION_STATUS: test=verifyAfterRealProcessDeath
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13ProcessTest
+INSTRUMENTATION_STATUS: current=57
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.ComparisonFailure: expected:<[DOWNLOADING]> but was:<[FAILED]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.example.nghenhac.data.download.Task13ProcessTest.verifyAfterRealProcessDeath(Task13ProcessTest.java:21)
+
+INSTRUMENTATION_STATUS: stream=
+Error in verifyAfterRealProcessDeath(com.example.nghenhac.data.download.Task13ProcessTest):
+org.junit.ComparisonFailure: expected:<[DOWNLOADING]> but was:<[FAILED]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.example.nghenhac.data.download.Task13ProcessTest.verifyAfterRealProcessDeath(Task13ProcessTest.java:21)
+
+INSTRUMENTATION_STATUS: test=verifyAfterRealProcessDeath
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13ProcessTest
+INSTRUMENTATION_STATUS: current=58
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=prepareInterruptedDownload
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task13ProcessTest
+INSTRUMENTATION_STATUS: current=58
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Host must force-stop after ready marker
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.example.nghenhac.data.download.Task13ProcessTest.prepareInterruptedDownload(Task13ProcessTest.java:16)
+
+INSTRUMENTATION_STATUS: stream=
+Error in prepareInterruptedDownload(com.example.nghenhac.data.download.Task13ProcessTest):
+java.lang.AssertionError: Host must force-stop after ready marker
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.example.nghenhac.data.download.Task13ProcessTest.prepareInterruptedDownload(Task13ProcessTest.java:16)
+
+INSTRUMENTATION_STATUS: test=prepareInterruptedDownload
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task15YouTubeDownloadSpeedTest
+INSTRUMENTATION_STATUS: current=59
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task15YouTubeDownloadSpeedTest:
+INSTRUMENTATION_STATUS: test=rangedYouTubeDownloadAndConversionTiming
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task15YouTubeDownloadSpeedTest
+INSTRUMENTATION_STATUS: current=59
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e youtubeSpeed true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.data.download.Task15YouTubeDownloadSpeedTest.rangedYouTubeDownloadAndConversionTiming(Task15YouTubeDownloadSpeedTest.java:60)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task15YouTubeDownloadSpeedTest:
+INSTRUMENTATION_STATUS: test=rangedYouTubeDownloadAndConversionTiming
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=60
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.resolver.Task09AResolverTest:
+INSTRUMENTATION_STATUS: test=deadlineDropsLateDescriptorAndTypedFailureIsReported
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=60
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=deadlineDropsLateDescriptorAndTypedFailureIsReported
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=61
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=lateExtractionCannotPassToDownloadAfterCancellation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=61
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=lateExtractionCannotPassToDownloadAfterCancellation
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=62
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=androidPythonAndYtdlpReallyRunOrNormalBuildStaysDisabled
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=62
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.example.nghenhac.data.download.resolver.Task09AResolverTest.androidPythonAndYtdlpReallyRunOrNormalBuildStaysDisabled(Task09AResolverTest.java:87)
+
+INSTRUMENTATION_STATUS: stream=
+Error in androidPythonAndYtdlpReallyRunOrNormalBuildStaysDisabled(com.example.nghenhac.data.download.resolver.Task09AResolverTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.example.nghenhac.data.download.resolver.Task09AResolverTest.androidPythonAndYtdlpReallyRunOrNormalBuildStaysDisabled(Task09AResolverTest.java:87)
+
+INSTRUMENTATION_STATUS: test=androidPythonAndYtdlpReallyRunOrNormalBuildStaysDisabled
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=63
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=cancellationBeforeStartNeverCallsTransport
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=63
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=cancellationBeforeStartNeverCallsTransport
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=64
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=descriptorRejectsForeignIdentityHeadersAndMissingFields
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=64
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=descriptorRejectsForeignIdentityHeadersAndMissingFields
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=65
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=livePageResolvesOnAndroidWhenExplicitlyEnabled
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09AResolverTest
+INSTRUMENTATION_STATUS: current=65
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.data.download.resolver.Task09AResolverTest.livePageResolvesOnAndroidWhenExplicitlyEnabled(Task09AResolverTest.java:71)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=livePageResolvesOnAndroidWhenExplicitlyEnabled
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09DSoundCloudGuardsTest
+INSTRUMENTATION_STATUS: current=66
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.resolver.Task09DSoundCloudGuardsTest:
+INSTRUMENTATION_STATUS: test=descriptorRequiresCurrentIdentityPermissionAndAllowlistedHeaders
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09DSoundCloudGuardsTest
+INSTRUMENTATION_STATUS: current=66
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=descriptorRequiresCurrentIdentityPermissionAndAllowlistedHeaders
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09DSoundCloudGuardsTest
+INSTRUMENTATION_STATUS: current=67
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=changingSelectionDropsLateResolverResult
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09DSoundCloudGuardsTest
+INSTRUMENTATION_STATUS: current=67
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=changingSelectionDropsLateResolverResult
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09EDeadlineTest
+INSTRUMENTATION_STATUS: current=68
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.resolver.Task09EDeadlineTest:
+INSTRUMENTATION_STATUS: test=deadlineWinsOverALatePythonResponse
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09EDeadlineTest
+INSTRUMENTATION_STATUS: current=68
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=deadlineWinsOverALatePythonResponse
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09EDeadlineTest
+INSTRUMENTATION_STATUS: current=69
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=expiredQueuedRequestNeverStartsItsTransport
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.resolver.Task09EDeadlineTest
+INSTRUMENTATION_STATUS: current=69
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=expiredQueuedRequestNeverStartsItsTransport
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.repository.Task14LocalIndexTest
+INSTRUMENTATION_STATUS: current=70
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.repository.Task14LocalIndexTest:
+INSTRUMENTATION_STATUS: test=matchesTextWithoutMergingDifferentVersions
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.repository.Task14LocalIndexTest
+INSTRUMENTATION_STATUS: current=70
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=matchesTextWithoutMergingDifferentVersions
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.soundcloud.Task14SoundCloudTest
+INSTRUMENTATION_STATUS: current=71
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.soundcloud.Task14SoundCloudTest:
+INSTRUMENTATION_STATUS: test=controlledPaginationDedupExpiryAndBoundedEnrichment
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.soundcloud.Task14SoundCloudTest
+INSTRUMENTATION_STATUS: current=71
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=controlledPaginationDedupExpiryAndBoundedEnrichment
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.youtube.Task14YouTubeCacheTest
+INSTRUMENTATION_STATUS: current=72
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.youtube.Task14YouTubeCacheTest:
+INSTRUMENTATION_STATUS: test=keysRefreshExpiryAndFailureIsolation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.youtube.Task14YouTubeCacheTest
+INSTRUMENTATION_STATUS: current=72
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=keysRefreshExpiryAndFailureIsolation
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=73
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.Task15SoundCloudStreamTest:
+INSTRUMENTATION_STATUS: test=fullTrackPlaysNativelyWithDurationAndSeek
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=73
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e liveSoundCloud true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.playback.Task15SoundCloudStreamTest.requireLive(Task15SoundCloudStreamTest.java:55)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.Task15SoundCloudStreamTest:
+INSTRUMENTATION_STATUS: test=fullTrackPlaysNativelyWithDurationAndSeek
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=74
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=snapshotStoresPermalinksButNoSignedUrl
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=74
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e liveSoundCloud true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.playback.Task15SoundCloudStreamTest.requireLive(Task15SoundCloudStreamTest.java:55)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=snapshotStoresPermalinksButNoSignedUrl
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=75
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=rapidQueueReplacementKeepsNewestSelection
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=75
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e liveSoundCloud true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.playback.Task15SoundCloudStreamTest.requireLive(Task15SoundCloudStreamTest.java:55)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=rapidQueueReplacementKeepsNewestSelection
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=76
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=previewOnlyTrackIsSkippedNotPlayed
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=76
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e liveSoundCloud true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.playback.Task15SoundCloudStreamTest.requireLive(Task15SoundCloudStreamTest.java:55)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=previewOnlyTrackIsSkippedNotPlayed
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=77
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=sleepTimerEndOfItemStopsStreamWithoutAutoNext
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=77
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e liveSoundCloud true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.playback.Task15SoundCloudStreamTest.requireLive(Task15SoundCloudStreamTest.java:55)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=sleepTimerEndOfItemStopsStreamWithoutAutoNext
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=78
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=expiredOrDeniedLocatorIsReResolved
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=78
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e liveSoundCloud true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.playback.Task15SoundCloudStreamTest.requireLive(Task15SoundCloudStreamTest.java:55)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=expiredOrDeniedLocatorIsReResolved
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=79
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=startLongBackgroundQueue
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=79
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e liveSoundCloud true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.playback.Task15SoundCloudStreamTest.requireLive(Task15SoundCloudStreamTest.java:55)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=startLongBackgroundQueue
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=80
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=embeddedOwnerPausesNativeStream
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=80
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e liveSoundCloud true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.playback.Task15SoundCloudStreamTest.requireLive(Task15SoundCloudStreamTest.java:55)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=embeddedOwnerPausesNativeStream
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=81
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=cancelledPreflightNeverCallsBack
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.Task15SoundCloudStreamTest
+INSTRUMENTATION_STATUS: current=81
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: Pass -e liveSoundCloud true
+	at org.junit.Assume.assumeTrue(Assume.java:68)
+	at com.example.nghenhac.playback.Task15SoundCloudStreamTest.requireLive(Task15SoundCloudStreamTest.java:55)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=cancelledPreflightNeverCallsBack
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task07AudioToolsTest
+INSTRUMENTATION_STATUS: current=82
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task07AudioToolsTest:
+INSTRUMENTATION_STATUS: test=wallTimeAndNaturalMediaBoundaryUseTheExistingService
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task07AudioToolsTest
+INSTRUMENTATION_STATUS: current=82
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.playback.nativeaudio.Task07AudioToolsTest.readFixtures(Task07AudioToolsTest.java:44)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task07AudioToolsTest:
+INSTRUMENTATION_STATUS: test=wallTimeAndNaturalMediaBoundaryUseTheExistingService
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task07AudioToolsTest
+INSTRUMENTATION_STATUS: current=83
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=usePlatformEffectAndMeasurePlaybackSamples
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task07AudioToolsTest
+INSTRUMENTATION_STATUS: current=83
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.playback.nativeaudio.Task07AudioToolsTest.readFixtures(Task07AudioToolsTest.java:44)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=usePlatformEffectAndMeasurePlaybackSamples
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest
+INSTRUMENTATION_STATUS: current=84
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest:
+INSTRUMENTATION_STATUS: test=featureScreensAndThemesRemainUsable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest
+INSTRUMENTATION_STATUS: current=84
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=featureScreensAndThemesRemainUsable
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest
+INSTRUMENTATION_STATUS: current=85
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=focusManualPauseSleepAndSignalUseTheExistingPlayer
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest
+INSTRUMENTATION_STATUS: current=85
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:556)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.start(Task10FeaturesTest.java:26)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.focusManualPauseSleepAndSignalUseTheExistingPlayer(Task10FeaturesTest.java:29)
+
+INSTRUMENTATION_STATUS: stream=
+Error in focusManualPauseSleepAndSignalUseTheExistingPlayer(com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest):
+java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:556)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.start(Task10FeaturesTest.java:26)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.focusManualPauseSleepAndSignalUseTheExistingPlayer(Task10FeaturesTest.java:29)
+
+INSTRUMENTATION_STATUS: test=focusManualPauseSleepAndSignalUseTheExistingPlayer
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10NativeTest
+INSTRUMENTATION_STATUS: current=86
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task10NativeTest:
+INSTRUMENTATION_STATUS: test=realNativeQueueUiControllerAndLifecycleRemainConsistent
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10NativeTest
+INSTRUMENTATION_STATUS: current=86
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.realNativeQueueUiControllerAndLifecycleRemainConsistent(Task10NativeTest.java:46)
+
+INSTRUMENTATION_STATUS: stream=
+Error in realNativeQueueUiControllerAndLifecycleRemainConsistent(com.example.nghenhac.playback.nativeaudio.Task10NativeTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.realNativeQueueUiControllerAndLifecycleRemainConsistent(Task10NativeTest.java:46)
+
+INSTRUMENTATION_STATUS: test=realNativeQueueUiControllerAndLifecycleRemainConsistent
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10NativeTest
+INSTRUMENTATION_STATUS: current=87
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=ownershipTransitionsParkQueueAndRejectStaleCallbacks
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10NativeTest
+INSTRUMENTATION_STATUS: current=87
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.ownershipTransitionsParkQueueAndRejectStaleCallbacks(Task10NativeTest.java:105)
+
+INSTRUMENTATION_STATUS: stream=
+Error in ownershipTransitionsParkQueueAndRejectStaleCallbacks(com.example.nghenhac.playback.nativeaudio.Task10NativeTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.ownershipTransitionsParkQueueAndRejectStaleCallbacks(Task10NativeTest.java:105)
+
+INSTRUMENTATION_STATUS: test=ownershipTransitionsParkQueueAndRejectStaleCallbacks
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10OfflineOnlineTest
+INSTRUMENTATION_STATUS: current=88
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task10OfflineOnlineTest:
+INSTRUMENTATION_STATUS: test=onlineUnavailableDoesNotHangOrResumeParkedAudio
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10OfflineOnlineTest
+INSTRUMENTATION_STATUS: current=88
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.playback.nativeaudio.Task10OfflineOnlineTest.onlineUnavailableDoesNotHangOrResumeParkedAudio(Task10OfflineOnlineTest.java:24)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task10OfflineOnlineTest:
+INSTRUMENTATION_STATUS: test=onlineUnavailableDoesNotHangOrResumeParkedAudio
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10OnlineTest
+INSTRUMENTATION_STATUS: current=89
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task10OnlineTest:
+INSTRUMENTATION_STATUS: test=liveForegroundPlayersParkNativeAndOldDocumentsAreRejected
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10OnlineTest
+INSTRUMENTATION_STATUS: current=89
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.playback.nativeaudio.Task10OnlineTest.liveForegroundPlayersParkNativeAndOldDocumentsAreRejected(Task10OnlineTest.java:30)
+
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task10OnlineTest:
+INSTRUMENTATION_STATUS: test=liveForegroundPlayersParkNativeAndOldDocumentsAreRejected
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10RestorationTest
+INSTRUMENTATION_STATUS: current=90
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task10RestorationTest:
+INSTRUMENTATION_STATUS: test=preparePausedSnapshotBeforeExternalProcessStop
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10RestorationTest
+INSTRUMENTATION_STATUS: current=90
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:556)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.preparePausedSnapshotBeforeExternalProcessStop(Task10RestorationTest.java:24)
+
+INSTRUMENTATION_STATUS: stream=
+Error in preparePausedSnapshotBeforeExternalProcessStop(com.example.nghenhac.playback.nativeaudio.Task10RestorationTest):
+java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:556)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.preparePausedSnapshotBeforeExternalProcessStop(Task10RestorationTest.java:24)
+
+INSTRUMENTATION_STATUS: test=preparePausedSnapshotBeforeExternalProcessStop
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10RestorationTest
+INSTRUMENTATION_STATUS: current=91
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=verifyAfterProcessStopRestoresPausedQueueAndOrder
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10RestorationTest
+INSTRUMENTATION_STATUS: current=91
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.nio.file.NoSuchFileException: /data/user/0/com.example.nghenhac/cache/task10-restore-expected.json
+	at sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:220)
+	at java.nio.file.Files.newByteChannel(Files.java:371)
+	at java.nio.file.Files.newByteChannel(Files.java:422)
+	at java.nio.file.Files.readAllBytes(Files.java:3214)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.verifyAfterProcessStopRestoresPausedQueueAndOrder(Task10RestorationTest.java:39)
+
+INSTRUMENTATION_STATUS: stream=
+Error in verifyAfterProcessStopRestoresPausedQueueAndOrder(com.example.nghenhac.playback.nativeaudio.Task10RestorationTest):
+java.nio.file.NoSuchFileException: /data/user/0/com.example.nghenhac/cache/task10-restore-expected.json
+	at sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:220)
+	at java.nio.file.Files.newByteChannel(Files.java:371)
+	at java.nio.file.Files.newByteChannel(Files.java:422)
+	at java.nio.file.Files.readAllBytes(Files.java:3214)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.verifyAfterProcessStopRestoresPausedQueueAndOrder(Task10RestorationTest.java:39)
+
+INSTRUMENTATION_STATUS: test=verifyAfterProcessStopRestoresPausedQueueAndOrder
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest
+INSTRUMENTATION_STATUS: current=92
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest:
+INSTRUMENTATION_STATUS: test=corruptMissingDuplicateAndSensitiveSnapshotEntriesAreSafe
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest
+INSTRUMENTATION_STATUS: current=92
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=corruptMissingDuplicateAndSensitiveSnapshotEntriesAreSafe
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task12OfflineOwnershipTest
+INSTRUMENTATION_STATUS: current=93
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task12OfflineOwnershipTest:
+INSTRUMENTATION_STATUS: test=offlineMiniDoesNotExposeParkedNativeQueue
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task12OfflineOwnershipTest
+INSTRUMENTATION_STATUS: current=93
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=offlineMiniDoesNotExposeParkedNativeQueue
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.Task09UiTest
+INSTRUMENTATION_STATUS: current=94
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.ui.Task09UiTest:
+INSTRUMENTATION_STATUS: test=dragHandleSeparatesTapDragAndAccessibilityClick
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.Task09UiTest
+INSTRUMENTATION_STATUS: current=94
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=dragHandleSeparatesTapDragAndAccessibilityClick
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.Task09UiTest
+INSTRUMENTATION_STATUS: current=95
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=artworkDecodeBoundsMemoryAndRejectsCorruptData
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.Task09UiTest
+INSTRUMENTATION_STATUS: current=95
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=artworkDecodeBoundsMemoryAndRejectsCorruptData
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.Task09UiTest
+INSTRUMENTATION_STATUS: current=96
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=localSearchAcceptsVietnameseAccentsWithoutOnlineRequests
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.Task09UiTest
+INSTRUMENTATION_STATUS: current=96
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <false>, expected: is <true>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeTrue(Assume.java:50)
+	at com.example.nghenhac.ui.Task09UiTest.localSearchAcceptsVietnameseAccentsWithoutOnlineRequests(Task09UiTest.java:43)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=localSearchAcceptsVietnameseAccentsWithoutOnlineRequests
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.download.Task13LiveTest
+INSTRUMENTATION_STATUS: current=97
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.ui.download.Task13LiveTest:
+INSTRUMENTATION_STATUS: test=newPermittedHttpsDownloadCancelRetryAndOfflinePlayback
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.download.Task13LiveTest
+INSTRUMENTATION_STATUS: current=97
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=newPermittedHttpsDownloadCancelRetryAndOfflinePlayback
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.download.Task13ManagedUiTest
+INSTRUMENTATION_STATUS: current=98
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.ui.download.Task13ManagedUiTest:
+INSTRUMENTATION_STATUS: test=dismissFailedRowKeepsItsFile
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.download.Task13ManagedUiTest
+INSTRUMENTATION_STATUS: current=98
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=dismissFailedRowKeepsItsFile
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.download.Task13OfflineTest
+INSTRUMENTATION_STATUS: current=99
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.ui.download.Task13OfflineTest:
+INSTRUMENTATION_STATUS: test=newTask13FileUsesLocalFirstWithoutNetworkOrPython
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.download.Task13OfflineTest
+INSTRUMENTATION_STATUS: current=99
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.example.nghenhac.ui.download.Task13OfflineTest.newTask13FileUsesLocalFirstWithoutNetworkOrPython(Task13OfflineTest.java:11)
+
+INSTRUMENTATION_STATUS: stream=
+Error in newTask13FileUsesLocalFirstWithoutNetworkOrPython(com.example.nghenhac.ui.download.Task13OfflineTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.example.nghenhac.ui.download.Task13OfflineTest.newTask13FileUsesLocalFirstWithoutNetworkOrPython(Task13OfflineTest.java:11)
+
+INSTRUMENTATION_STATUS: test=newTask13FileUsesLocalFirstWithoutNetworkOrPython
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.search.Task14SearchCancellationTest
+INSTRUMENTATION_STATUS: current=100
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.ui.search.Task14SearchCancellationTest:
+INSTRUMENTATION_STATUS: test=editingAndSourceSwitchCancelScheduledRequests
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.search.Task14SearchCancellationTest
+INSTRUMENTATION_STATUS: current=100
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=100
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=editingAndSourceSwitchCancelScheduledRequests
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 299.033
+There were 16 failures:
+1) homeShortcutsAndPlayerButtons(com.example.nghenhac.Task12AActionsTest)
+androidx.test.espresso.PerformException: Error performing 'scroll to' on view 'Animations or transitions are enabled on the target device.
+For more info check: https://developer.android.com/training/testing/espresso/setup#set-up-environment
+
+view.getId() is <2131296763/com.example.nghenhac:id/open_queue>'.
+	at androidx.test.espresso.PerformException$Builder.build(PerformException.java:86)
+	at androidx.test.espresso.base.PerformExceptionHandler.handleSafely(PerformExceptionHandler.java:56)
+	at androidx.test.espresso.base.PerformExceptionHandler.handleSafely(PerformExceptionHandler.java:31)
+	at androidx.test.espresso.base.DefaultFailureHandler$TypedFailureHandler.handle(DefaultFailureHandler.java:158)
+	at androidx.test.espresso.base.DefaultFailureHandler.handle(DefaultFailureHandler.java:120)
+	at androidx.test.espresso.ViewInteraction.waitForAndHandleInteractionResults(ViewInteraction.java:385)
+	at androidx.test.espresso.ViewInteraction.desugaredPerform(ViewInteraction.java:212)
+	at androidx.test.espresso.ViewInteraction.perform(ViewInteraction.java:140)
+	at com.example.nghenhac.Task12AActionsTest.homeShortcutsAndPlayerButtons(Task12AActionsTest.java:67)
+	... 32 trimmed
+Caused by: java.lang.RuntimeException: Scrolling to view was attempted, but the view is not displayed
+	at androidx.test.espresso.action.ScrollToAction.perform(ScrollToAction.java:102)
+	at androidx.test.espresso.ViewInteraction$SingleExecutionViewAction.perform(ViewInteraction.java:429)
+	at androidx.test.espresso.ViewInteraction.doPerform(ViewInteraction.java:297)
+	at androidx.test.espresso.ViewInteraction.-$$Nest$mdoPerform(ViewInteraction.java:0)
+	at androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:193)
+	at androidx.test.espresso.ViewInteraction$1.call(ViewInteraction.java:182)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at android.os.Handler.handleCallback(Handler.java:1080)
+	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+	at android.os.Handler.dispatchMessage(Handler.java:126)
+	at android.os.Looper.loopOnce(Looper.java:285)
+	at android.os.Looper.loop(Looper.java:390)
+	at android.app.ActivityThread.main(ActivityThread.java:9884)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:906)
+2) accentedSearchSourceSwitchArtworkAndLocalFlow(com.example.nghenhac.Task14FixtureFlowTest)
+java.lang.AssertionError: accented query finds both recordings
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.nghenhac.Task12AFlowTest.waitFor(Task12AFlowTest.java:63)
+	at com.example.nghenhac.Task14FixtureFlowTest.accentedSearchSourceSwitchArtworkAndLocalFlow(Task14FixtureFlowTest.java:46)
+3) interruptedTaskRecoversWithoutRetryAndDeletesItsStage(com.example.nghenhac.data.download.Task07AMediaTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.example.nghenhac.data.download.Task07AMediaTest.interruptedTaskRecoversWithoutRetryAndDeletesItsStage(Task07AMediaTest.java:53)
+4) missingPublishedFileReconcilesOnlyTheIsolatedJournal(com.example.nghenhac.data.download.Task09ADownloadTest)
+java.lang.AssertionError: expected null, but was:<com.example.nghenhac.data.download.DownloadTask@173421e>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotNull(Assert.java:756)
+	at org.junit.Assert.assertNull(Assert.java:738)
+	at org.junit.Assert.assertNull(Assert.java:748)
+	at com.example.nghenhac.data.download.Task09ADownloadTest.missingPublishedFileReconcilesOnlyTheIsolatedJournal(Task09ADownloadTest.java:43)
+5) bothExistingVerifiedMappingsStillResolveToPublishedNativeMp3(com.example.nghenhac.data.download.Task09AMappingTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.data.download.Task09AMappingTest.bothExistingVerifiedMappingsStillResolveToPublishedNativeMp3(Task09AMappingTest.java:23)
+6) downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame(com.example.nghenhac.data.download.Task09ELocalFirstTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.data.download.Task09ELocalFirstTest.downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame(Task09ELocalFirstTest.java:27)
+7) pythonIsLazyAndDebugProfileWorks(com.example.nghenhac.data.download.Task09ERuntimeTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.example.nghenhac.data.download.Task09ERuntimeTest.pythonIsLazyAndDebugProfileWorks(Task09ERuntimeTest.java:22)
+8) verifyAfterRealProcessDeath(com.example.nghenhac.data.download.Task13ProcessTest)
+org.junit.ComparisonFailure: expected:<[DOWNLOADING]> but was:<[FAILED]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.example.nghenhac.data.download.Task13ProcessTest.verifyAfterRealProcessDeath(Task13ProcessTest.java:21)
+9) prepareInterruptedDownload(com.example.nghenhac.data.download.Task13ProcessTest)
+java.lang.AssertionError: Host must force-stop after ready marker
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.example.nghenhac.data.download.Task13ProcessTest.prepareInterruptedDownload(Task13ProcessTest.java:16)
+10) androidPythonAndYtdlpReallyRunOrNormalBuildStaysDisabled(com.example.nghenhac.data.download.resolver.Task09AResolverTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.example.nghenhac.data.download.resolver.Task09AResolverTest.androidPythonAndYtdlpReallyRunOrNormalBuildStaysDisabled(Task09AResolverTest.java:87)
+11) focusManualPauseSleepAndSignalUseTheExistingPlayer(com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest)
+java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:556)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.start(Task10FeaturesTest.java:26)
+	at com.example.nghenhac.playback.nativeaudio.Task10FeaturesTest.focusManualPauseSleepAndSignalUseTheExistingPlayer(Task10FeaturesTest.java:29)
+12) realNativeQueueUiControllerAndLifecycleRemainConsistent(com.example.nghenhac.playback.nativeaudio.Task10NativeTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.realNativeQueueUiControllerAndLifecycleRemainConsistent(Task10NativeTest.java:46)
+13) ownershipTransitionsParkQueueAndRejectStaleCallbacks(com.example.nghenhac.playback.nativeaudio.Task10NativeTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.track(Task10NativeTest.java:32)
+	at com.example.nghenhac.playback.nativeaudio.Task10NativeTest.ownershipTransitionsParkQueueAndRejectStaleCallbacks(Task10NativeTest.java:105)
+14) preparePausedSnapshotBeforeExternalProcessStop(com.example.nghenhac.playback.nativeaudio.Task10RestorationTest)
+java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:556)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.preparePausedSnapshotBeforeExternalProcessStop(Task10RestorationTest.java:24)
+15) verifyAfterProcessStopRestoresPausedQueueAndOrder(com.example.nghenhac.playback.nativeaudio.Task10RestorationTest)
+java.nio.file.NoSuchFileException: /data/user/0/com.example.nghenhac/cache/task10-restore-expected.json
+	at sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:220)
+	at java.nio.file.Files.newByteChannel(Files.java:371)
+	at java.nio.file.Files.newByteChannel(Files.java:422)
+	at java.nio.file.Files.readAllBytes(Files.java:3214)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.verifyAfterProcessStopRestoresPausedQueueAndOrder(Task10RestorationTest.java:39)
+16) newTask13FileUsesLocalFirstWithoutNetworkOrPython(com.example.nghenhac.ui.download.Task13OfflineTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.example.nghenhac.ui.download.Task13OfflineTest.newTask13FileUsesLocalFirstWithoutNetworkOrPython(Task13OfflineTest.java:11)
+
+FAILURES!!!
+Tests run: 100,  Failures: 16
+
+
+INSTRUMENTATION_CODE: -1

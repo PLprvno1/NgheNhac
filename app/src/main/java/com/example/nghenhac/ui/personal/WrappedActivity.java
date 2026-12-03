@@ -134,8 +134,8 @@ public final class WrappedActivity extends AppCompatActivity {
             if(page==5){
                 button(story,getString(R.string.polish_wrapped_play_playlist),()->{
                     var list=tracks();if(list.isEmpty())return;
-                    MusicApplication.from(this).playback.playCollection(list,0,false);
-                    startActivity(new Intent(this,com.example.nghenhac.ui.player.AudioPlayerActivity.class));
+                    new androidx.lifecycle.ViewModelProvider(this).get(com.example.nghenhac.ui.library.PersonalViewModel.class)
+                            .playMixed(this,list,-1,false);
                 });
                 button(story,getString(R.string.polish_wrapped_save_playlist),()->{var list=tracks();if(!list.isEmpty())PlaylistDialogs.edit(this,null,list,id->PlaylistDialogs.open(this,id));});
             }
@@ -153,7 +153,7 @@ public final class WrappedActivity extends AppCompatActivity {
     }
     private List<MusicTrack> tracks(){
         var list=new ArrayList<MusicTrack>();for(var rank:stats.tracks)
-            for(var track:model.data.getValue().library())if(rank.id.equals(track.key.storageKey()))list.add(track);
+            for(var track:model.data.getValue().candidates())if(rank.id.equals(track.key.storageKey()))list.add(track);
         return list;
     }
     private void preview(){

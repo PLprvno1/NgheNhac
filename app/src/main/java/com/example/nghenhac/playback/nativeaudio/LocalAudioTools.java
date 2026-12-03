@@ -49,7 +49,7 @@ final class LocalAudioTools {
     }
 
     void sync() {
-        boolean local = QueueMedia.trackKey(player.getCurrentMediaItem()) != null && !playback.isEmbeddedPlaybackActive();
+        boolean local = QueueMedia.isNative(QueueMedia.uri(player.getCurrentMediaItem())) && !playback.isEmbeddedPlaybackActive();
         if (localAvailable != local) {
             localAvailable = local;
             if (!local && (timer.timed() || timer.item() != null)) {

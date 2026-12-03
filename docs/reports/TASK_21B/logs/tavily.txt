@@ -1,0 +1,9 @@
+--------- beginning of main
+12-03 22:31:28.854 30321 31583 I TavilySearch: GET /usage HTTP 200 free plan verified
+12-03 22:31:29.301 30321 31583 I TavilySearch: POST /search HTTP 200 credits=1 raw=20
+12-03 22:31:29.709 30321 31583 I TavilySearch: POST /search HTTP 200 credits=1 raw=20
+12-03 22:31:30.073 30321 31583 I TavilySearch: POST /search HTTP 200 credits=1 raw=20
+12-03 22:31:56.669 30321 31966 I TavilySearch: POST /search HTTP 200 credits=1 raw=20
+12-03 22:39:14.286  6707  7278 I TavilySearch: GET /usage HTTP 200 free plan verified
+12-03 22:39:16.685  6707  7278 I TavilySearch: POST /search HTTP 200 credits=1 raw=19
+12-03 22:39:20.409  6707  7278 I TavilySearch: POST /search HTTP 200 credits=1 raw=20

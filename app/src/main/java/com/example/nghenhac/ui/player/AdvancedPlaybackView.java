@@ -66,12 +66,7 @@ final class AdvancedPlaybackView {
             Chip chip = new Chip(host);
             chip.setId(View.generateViewId());
             chip.setText(label(value));
-            chip.setCheckable(true);
-            chip.setCheckedIconVisible(false);
-            chip.setChipBackgroundColor(host.getColorStateList(R.color.source_fill));
-            chip.setChipStrokeColor(host.getColorStateList(R.color.ds_line));
-            chip.setTextColor(host.getColorStateList(R.color.source_ink));
-            chip.setEnsureMinTouchTargetSize(true);
+            com.example.nghenhac.ui.Ui.styleChoice(chip);
             chip.setOnClickListener(v -> playback.setSpeed(mediaId, value));
             chip.setMinHeight(host.getResources().getDimensionPixelSize(R.dimen.touch_target));
             chips.put(value, chip);

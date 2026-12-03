@@ -1,0 +1,1 @@
+library {"runs": [{"frames": 154, "janky": 8, "p50": 18, "p90": 20, "p95": 21, "p99": 21, "jankPct": 5.2}, {"frames": 147, "janky": 7, "p50": 18, "p90": 20, "p95": 20, "p99": 21, "jankPct": 4.8}, {"frames": 148, "janky": 7, "p50": 18, "p90": 20, "p95": 21, "p99": 21, "jankPct": 4.7}], "median": {"frames": 148, "jankPct": 4.8, "p50": 18, "p90": 20, "p95": 21, "p99": 21}}

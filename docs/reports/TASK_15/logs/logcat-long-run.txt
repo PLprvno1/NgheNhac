@@ -1,0 +1,25 @@
+--------- beginning of main
+12-02 18:22:04.160 29866 32562 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/incredulity-cc-by, hls_aac_160k, expiresAt=1796218097000}
+12-02 18:28:18.407 29866  6070 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/phoenix-cc-by-1, hls_aac_160k, expiresAt=1796218451000}
+12-02 18:32:09.053 29866 29866 I NativePlayback: playing=false
+12-02 18:32:23.515 29866  8692 I SoundCloudStream: resolved Resolved{https://soundcloud.com/dat-tran-387371976/the-best-of-l-quy-n-ph-ng-ph, hls_aac_160k, expiresAt=1796223373000}
+12-02 18:32:23.523 29866 29866 I SoundCloudStream: native queue started items=8 start=0
+12-02 18:32:24.424 29866 29866 I NativePlayback: playing=true
+12-02 18:32:43.359 29866 29866 I NativePlayback: playing=false
+12-02 18:32:43.409 29866 29866 I NativePlayback: playing=true
+12-02 18:32:43.877 29866 29866 I NativePlayback: playing=false
+12-02 18:32:43.930 29866 29866 I NativePlayback: playing=true
+12-02 18:32:44.093 29866 29866 I NativePlayback: playing=false
+12-02 18:32:44.172 29866 29866 I NativePlayback: playing=true
+12-02 18:32:44.277 29866 29866 I NativePlayback: playing=false
+12-02 18:32:44.358 29866 29866 I NativePlayback: playing=true
+12-02 18:35:10.299 29866 29866 I NativePlayback: playing=false
+12-02 18:35:10.586 29866 29866 I NativePlayback: playing=true
+12-02 18:35:16.337 29866 29866 I NativePlayback: playing=false
+12-02 18:35:16.652 29866 29866 I NativePlayback: playing=true
+12-02 18:35:22.458 29866 29866 I NativePlayback: playing=false
+12-02 18:35:22.495 29866 29866 I NativePlayback: playing=true
+12-02 18:36:01.698 29866 29866 I NativePlayback: playing=false
+12-02 18:36:07.863 29866 29866 I NativePlayback: playing=true
+12-02 18:36:12.341 29866 29866 I NativePlayback: playing=false
+12-02 18:36:12.373 29866 29866 I NativePlayback: playing=true

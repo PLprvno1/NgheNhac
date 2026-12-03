@@ -1,0 +1,391 @@
+{
+    "$schema" : "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+    "version" : "2.1.0",
+    "runs" : [
+        {
+            "tool": {
+                "driver": {
+                    "name": "Android Lint",
+                    "fullName": "Android Lint (in gradle)",
+                    "version": "9.3.3",
+                    "semanticVersion": "9.3.3",
+                    "organization": "Google",
+                    "informationUri": "https://developer.android.com/studio/write/lint",
+                    "fullDescription": {
+                        "text": "Static analysis originally for Android source code but now performing general analysis"
+                    },
+                    "language": "en-US",
+                    "rules": [
+                        {
+                            "id": "GradleDependency",
+                            "shortDescription": {
+                                "text": "Obsolete Gradle Dependency"
+                            },
+                            "fullDescription": {
+                                "text": "This detector looks for usages of libraries where the version you are using is not the current stable release. Using older versions is fine, and there are cases where you deliberately want to stick with an older version. However, you may simply not be aware that a more recent version is available, and that is what this lint check helps find."
+                            },
+                            "defaultConfiguration": {
+                                "level": "warning",
+                                "rank": 70
+                            },
+                            "properties": {
+                                "tags": [
+                                    "Correctness"
+                                ]
+                            }
+                        },
+                        {
+                            "id": "InconsistentLayout",
+                            "shortDescription": {
+                                "text": "Inconsistent Layouts"
+                            },
+                            "fullDescription": {
+                                "text": "This check ensures that a layout resource which is defined in multiple resource folders, specifies the same set of widgets.\n\nThis finds cases where you have accidentally forgotten to add a widget to all variations of the layout, which could result in a runtime crash for some resource configurations when a findViewById() fails.\n\nThere are cases where this is intentional. For example, you may have a dedicated large tablet layout which adds some extra widgets that are not present in the phone version of the layout. As long as the code accessing the layout resource is careful to handle this properly, it is valid. In that case, you can suppress this lint check for the given extra or missing views, or the whole layout",
+                                "markdown": "This check ensures that a layout resource which is defined in multiple resource folders, specifies the same set of widgets.\n\nThis finds cases where you have accidentally forgotten to add a widget to all variations of the layout, which could result in a runtime crash for some resource configurations when a `findViewById()` fails.\n\nThere **are** cases where this is intentional. For example, you may have a dedicated large tablet layout which adds some extra widgets that are not present in the phone version of the layout. As long as the code accessing the layout resource is careful to handle this properly, it is valid. In that case, you can suppress this lint check for the given extra or missing views, or the whole layout"
+                            },
+                            "defaultConfiguration": {
+                                "level": "warning",
+                                "rank": 50
+                            },
+                            "properties": {
+                                "tags": [
+                                    "Correctness"
+                                ]
+                            }
+                        },
+                        {
+                            "id": "MergeRootFrame",
+                            "shortDescription": {
+                                "text": "FrameLayout can be replaced with <merge> tag",
+                                "markdown": "FrameLayout can be replaced with `<merge>` tag"
+                            },
+                            "fullDescription": {
+                                "text": "If a <FrameLayout> is the root of a layout and does not provide background or padding etc, it can often be replaced with a <merge> tag which is slightly more efficient. Note that this depends on context, so make sure you understand how the <merge> tag works before proceeding.",
+                                "markdown": "If a `<FrameLayout>` is the root of a layout and does not provide background or padding etc, it can often be replaced with a `<merge>` tag which is slightly more efficient. Note that this depends on context, so make sure you understand how the `<merge>` tag works before proceeding."
+                            },
+                            "defaultConfiguration": {
+                                "level": "warning",
+                                "rank": 70
+                            },
+                            "properties": {
+                                "tags": [
+                                    "Performance"
+                                ]
+                            }
+                        },
+                        {
+                            "id": "NestedWeights",
+                            "shortDescription": {
+                                "text": "Nested layout weights"
+                            },
+                            "fullDescription": {
+                                "text": "Layout weights require a widget to be measured twice. When a LinearLayout with non-zero weights is nested inside another LinearLayout with non-zero weights, then the number of measurements increase exponentially.",
+                                "markdown": "Layout weights require a widget to be measured twice. When a `LinearLayout` with non-zero weights is nested inside another `LinearLayout` with non-zero weights, then the number of measurements increase exponentially."
+                            },
+                            "defaultConfiguration": {
+                                "level": "warning",
+                                "rank": 80
+                            },
+                            "properties": {
+                                "tags": [
+                                    "Performance"
+                                ]
+                            }
+                        },
+                        {
+                            "id": "SetJavaScriptEnabled",
+                            "shortDescription": {
+                                "text": "Using setJavaScriptEnabled",
+                                "markdown": "Using `setJavaScriptEnabled`"
+                            },
+                            "fullDescription": {
+                                "text": "Your code should not invoke setJavaScriptEnabled if you are not sure that your app really requires JavaScript support.",
+                                "markdown": "Your code should not invoke `setJavaScriptEnabled` if you are not sure that your app really requires JavaScript support."
+                            },
+                            "defaultConfiguration": {
+                                "level": "warning",
+                                "rank": 50
+                            },
+                            "properties": {
+                                "tags": [
+                                    "Security"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            "originalUriBaseIds": {
+                "%SRCROOT%": {
+                    "uri": "file:///D:/Android/NgheNhac/"
+                }
+            },
+            "results": [
+                {
+                    "ruleId": "InconsistentLayout",
+                    "ruleIndex": 1,
+                    "message": {
+                        "text": "The id \"land_split\" in layout \"activity_main\" is missing from the following layout configurations: layout (present in layout-land)"
+                    },
+                    "locations": [
+                        {
+                            "message": {
+                                "text": "Occurrence in layout-land"
+                            },
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/main/res/layout-land/activity_main.xml"
+                                },
+                                "region": {
+                                    "startLine": 19,
+                                    "startColumn": 49,
+                                    "endLine": 19,
+                                    "endColumn": 77,
+                                    "charOffset": 4822,
+                                    "charLength": 28,
+                                    "snippet": {
+                                        "text": "android:id=\"@+id/land_split\""
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 17,
+                                    "endLine": 21,
+                                    "snippet": {
+                                        "text": "    </LinearLayout>\r\n    <com.google.android.material.bottomnavigation.BottomNavigationView android:id=\"@+id/bottom_nav\" android:layout_width=\"0dp\" android:layout_height=\"64dp\" app:labelVisibilityMode=\"unlabeled\" android:background=\"@color/ds_canvas\" app:itemIconTint=\"@color/nav_ink\" app:itemTextColor=\"@color/nav_ink\" app:itemActiveIndicatorStyle=\"@style/Widget.NgheNhac.NavIndicator\" app:itemPaddingTop=\"4dp\" app:itemPaddingBottom=\"4dp\" app:menu=\"@menu/bottom_nav\" app:layout_constraintEnd_toEndOf=\"parent\" app:layout_constraintBottom_toBottomOf=\"parent\" app:layout_constraintStart_toEndOf=\"@id/land_split\" />\r\n    <androidx.constraintlayout.widget.Guideline android:id=\"@+id/land_split\" android:layout_width=\"wrap_content\" android:layout_height=\"wrap_content\" android:orientation=\"vertical\" app:layout_constraintGuide_percent=\"0.58\" />\r\n</androidx.constraintlayout.widget.ConstraintLayout>\r\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "6678fa128d15ae3f"
+                    }
+                },
+                {
+                    "ruleId": "GradleDependency",
+                    "ruleIndex": 0,
+                    "message": {
+                        "text": "A newer version of androidx.fragment:fragment than 1.8.9 is available: 1.9.1"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "gradle/libs.versions.toml"
+                                },
+                                "region": {
+                                    "startLine": 11,
+                                    "startColumn": 12,
+                                    "endLine": 11,
+                                    "endColumn": 19,
+                                    "charOffset": 210,
+                                    "charLength": 7,
+                                    "snippet": {
+                                        "text": "\"1.8.9\""
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 9,
+                                    "endLine": 14,
+                                    "snippet": {
+                                        "text": "constraintlayout = \"2.2.2\"\nlifecycle = \"2.10.0\"\nfragment = \"1.8.9\"\nrecyclerview = \"1.4.0\"\nroom = \"2.8.4\"\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "fixes": [
+                        {
+                            "description": {
+                                "text": "Change to 1.9.1"
+                            },
+                            "artifactChanges": [
+                                {
+                                    "artifactLocation": {
+                                        "uriBaseId": "%SRCROOT%",
+                                        "uri": "gradle/libs.versions.toml"
+                                    },
+                                    "replacements": [
+                                        {
+                                            "deletedRegion": {
+                                                "startLine": 11,
+                                                "startColumn": 13,
+                                                "charOffset": 211,
+                                                "endLine": 11,
+                                                "endColumn": 18,
+                                                "charLength": 5
+                                            },
+                                            "insertedContent": {
+                                                "text": "1.9.1\n"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "25f8e8ea1775ffc5"
+                    }
+                },
+                {
+                    "ruleId": "SetJavaScriptEnabled",
+                    "ruleIndex": 4,
+                    "message": {
+                        "text": "Using setJavaScriptEnabled can introduce XSS vulnerabilities into your application, review carefully",
+                        "markdown": "Using `setJavaScriptEnabled` can introduce XSS vulnerabilities into your application, review carefully"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/debug/java/com/example/nghenhac/playback/soundcloud/SoundCloudPlayerActivity.java"
+                                },
+                                "region": {
+                                    "startLine": 218,
+                                    "startColumn": 9,
+                                    "endLine": 218,
+                                    "endColumn": 44,
+                                    "charOffset": 10069,
+                                    "charLength": 35,
+                                    "snippet": {
+                                        "text": "settings.setJavaScriptEnabled(true)"
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 216,
+                                    "endLine": 221,
+                                    "snippet": {
+                                        "text": "        widget = web;\n        var settings = web.getSettings();\n        settings.setJavaScriptEnabled(true);\n        settings.setDomStorageEnabled(true);\n        settings.setAllowFileAccess(false);\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "63a8788bf058aecf"
+                    }
+                },
+                {
+                    "ruleId": "SetJavaScriptEnabled",
+                    "ruleIndex": 4,
+                    "message": {
+                        "text": "Using setJavaScriptEnabled can introduce XSS vulnerabilities into your application, review carefully",
+                        "markdown": "Using `setJavaScriptEnabled` can introduce XSS vulnerabilities into your application, review carefully"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/main/java/com/example/nghenhac/playback/youtube/YouTubePlayerActivity.java"
+                                },
+                                "region": {
+                                    "startLine": 262,
+                                    "startColumn": 9,
+                                    "endLine": 262,
+                                    "endColumn": 53,
+                                    "charOffset": 12687,
+                                    "charLength": 44,
+                                    "snippet": {
+                                        "text": "web.getSettings().setJavaScriptEnabled(true)"
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 260,
+                                    "endLine": 265,
+                                    "snippet": {
+                                        "text": "\n    private void configurePlayer() {\n        web.getSettings().setJavaScriptEnabled(true);\n        web.getSettings().setDomStorageEnabled(true);\n        web.getSettings().setAllowFileAccess(false);\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "64cf973c99450e24"
+                    }
+                },
+                {
+                    "ruleId": "MergeRootFrame",
+                    "ruleIndex": 2,
+                    "message": {
+                        "text": "This <FrameLayout> can be replaced with a <merge> tag",
+                        "markdown": "This `<FrameLayout>` can be replaced with a `<merge>` tag"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/main/res/layout/youtube_attribution.xml"
+                                },
+                                "region": {
+                                    "startLine": 2,
+                                    "startColumn": 1,
+                                    "endLine": 8,
+                                    "endColumn": 15,
+                                    "charOffset": 40,
+                                    "charLength": 595,
+                                    "snippet": {
+                                        "text": "<FrameLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\r\n    android:layout_width=\"100dp\" android:layout_height=\"@dimen/touch_target\"\r\n    android:contentDescription=\"@string/youtube_results_brand\" android:focusable=\"true\" android:visibility=\"gone\">\r\n    <ImageView android:layout_width=\"match_parent\" android:layout_height=\"32dp\" android:layout_gravity=\"center\"\r\n        android:src=\"@drawable/youtube_logo\" android:scaleType=\"fitCenter\" android:padding=\"2dp\"\r\n        android:background=\"@drawable/youtube_brand_surface\" android:importantForAccessibility=\"no\"/>\r\n</FrameLayout>"
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 1,
+                                    "endLine": 9,
+                                    "snippet": {
+                                        "text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<FrameLayout xmlns:android=\"http://schemas.android.com/apk/res/android\"\r\n    android:layout_width=\"100dp\" android:layout_height=\"@dimen/touch_target\"\r\n    android:contentDescription=\"@string/youtube_results_brand\" android:focusable=\"true\" android:visibility=\"gone\">\r\n    <ImageView android:layout_width=\"match_parent\" android:layout_height=\"32dp\" android:layout_gravity=\"center\"\r\n        android:src=\"@drawable/youtube_logo\" android:scaleType=\"fitCenter\" android:padding=\"2dp\"\r\n        android:background=\"@drawable/youtube_brand_surface\" android:importantForAccessibility=\"no\"/>\r\n</FrameLayout>\r\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "0205395bf8508abb"
+                    }
+                },
+                {
+                    "ruleId": "NestedWeights",
+                    "ruleIndex": 3,
+                    "message": {
+                        "text": "Nested weights are bad for performance"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/main/res/layout-land/activity_youtube_player.xml"
+                                },
+                                "region": {
+                                    "startLine": 9,
+                                    "startColumn": 76,
+                                    "endLine": 9,
+                                    "endColumn": 101,
+                                    "charOffset": 730,
+                                    "charLength": 25,
+                                    "snippet": {
+                                        "text": "android:layout_weight=\"2\""
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 7,
+                                    "endLine": 12,
+                                    "snippet": {
+                                        "text": "        android:layout_width=\"match_parent\" android:layout_height=\"wrap_content\" app:title=\"@string/youtube_video_header\" />\r\n    <LinearLayout android:layout_width=\"match_parent\" android:layout_height=\"0dp\" android:layout_weight=\"1\">\r\n        <WebView android:id=\"@+id/video_player\" android:layout_width=\"0dp\" android:layout_weight=\"2\"\r\n            android:layout_height=\"match_parent\" android:layout_marginStart=\"@dimen/space_12\" />\r\n        <ScrollView android:layout_width=\"0dp\" android:layout_weight=\"1\" android:layout_height=\"match_parent\">\r\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "9f696d1eb1dd68de"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+tap mood_viet Nhạc Việt [548,1120][1028,1307]
+mCurrentFocus=Window{c359f7e u10 com.example.nghenhac/com.example.nghenhac.ui.home.MoodActivity} [('', 'Nhạc Việt'), ('count', '18 bài SoundCloud')]
+tap mood_chill Chill & Thư giãn [52,1120][532,1307]
+mCurrentFocus=Window{f162b65 u10 com.example.nghenhac/com.example.nghenhac.ui.home.MoodActivity} [('', 'Chill & Thư giãn'), ('count', '11 bài SoundCloud')]
+tap mood_edm EDM & Remix [52,1323][532,1510]
+mCurrentFocus=Window{9fff4bf u10 com.example.nghenhac/com.example.nghenhac.ui.home.MoodActivity} [('', 'EDM & Remix'), ('status', 'Không kết nối được dịch vụ tìm kiếm SoundCloud.')]
+tap mood_study Học tập & Tập trung [548,1323][1028,1510]
+mCurrentFocus=Window{50ac5be u10 com.example.nghenhac/com.example.nghenhac.ui.home.MoodActivity} [('', 'Học tập & Tập trung'), ('status', 'Không kết nối được dịch vụ tìm kiếm SoundCloud.')]
+tap mood_melancholy Tâm trạng [52,1526][532,1713]
+mCurrentFocus=Window{cbaf970 u10 com.example.nghenhac/com.example.nghenhac.ui.home.MoodActivity} [('', 'Tâm trạng'), ('status', 'Không kết nối được dịch vụ tìm kiếm SoundCloud.')]
+tap mood_energy Năng lượng tích cực [548,1526][1028,1713]
+mCurrentFocus=Window{e02c069 u10 com.example.nghenhac/com.example.nghenhac.ui.home.MoodActivity} [('', 'Năng lượng tích cực'), ('status', 'Không kết nối được dịch vụ tìm kiếm SoundCloud.')]
+tap filter_offline Offline [258,480][459,612]
+Offline filter False False True
+tap filter_all Tất cả [44,480][236,612]
+successful searches while offline 0

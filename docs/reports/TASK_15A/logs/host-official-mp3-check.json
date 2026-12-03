@@ -1,0 +1,77 @@
+[
+ {
+  "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/06/sb_hiraeth.mp3",
+  "final_url_same": true,
+  "status": 200,
+  "type": "audio/mpeg",
+  "bytes": 13851302,
+  "sha1": "ba2c95a0733a70494b87886c6b3fe3187595a6a0",
+  "id3": true,
+  "frames": 13255,
+  "duration_s": 346.25,
+  "bitrates_kbps": [
+   320
+  ],
+  "seconds_to_fetch": 14.9
+ },
+ {
+  "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/04/Sentinel.mp3",
+  "final_url_same": true,
+  "status": 200,
+  "type": "audio/mpeg",
+  "bytes": 8132670,
+  "sha1": "859e7fc81a20e0be4f26e480612af0f69e146725",
+  "id3": true,
+  "frames": 7782,
+  "duration_s": 203.28,
+  "bitrates_kbps": [
+   320
+  ],
+  "seconds_to_fetch": 3.0
+ },
+ {
+  "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2018/01/sb_phoenix.mp3",
+  "final_url_same": true,
+  "status": 200,
+  "type": "audio/mpeg",
+  "bytes": 16524168,
+  "sha1": "d3b14c3921078b18f53b37cdf261814f7e52cedf",
+  "id3": true,
+  "frames": 15813,
+  "duration_s": 413.07,
+  "bitrates_kbps": [
+   320
+  ],
+  "seconds_to_fetch": 11.8
+ },
+ {
+  "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/04/Aphelion.mp3",
+  "final_url_same": true,
+  "status": 200,
+  "type": "audio/mpeg",
+  "bytes": 16894139,
+  "sha1": "5a2b996aa5eb00798273a84b64ef051a67fd585a",
+  "id3": true,
+  "frames": 16167,
+  "duration_s": 422.32,
+  "bitrates_kbps": [
+   320
+  ],
+  "seconds_to_fetch": 13.8
+ },
+ {
+  "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/04/Incredulity.mp3",
+  "final_url_same": true,
+  "status": 200,
+  "type": "audio/mpeg",
+  "bytes": 14969441,
+  "sha1": "15fa67f9439cf5980036dab0bc341a4c2b8fb66a",
+  "id3": true,
+  "frames": 14325,
+  "duration_s": 374.2,
+  "bitrates_kbps": [
+   320
+  ],
+  "seconds_to_fetch": 18.0
+ }
+]

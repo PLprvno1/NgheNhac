@@ -1,0 +1,2 @@
+      state=PlaybackState {state=PLAYING(3), position=2752, buffered position=52375, speed=1.0, updated=22343157, actions=7340027, custom actions=[], 
+      metadata: size=6, description=Hiraeth, Scott Buckley, www.scottbuckley.com.au/library

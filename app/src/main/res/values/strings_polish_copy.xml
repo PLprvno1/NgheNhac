@@ -1,5 +1,5 @@
 <resources>
-    <string name="polish_smart_device_badge" formatted="false">"Playlist thông minh · Nhạc thiết bị"</string>
+    <string name="polish_smart_device_badge" formatted="false">"Playlist thông minh · Nhạc thiết bị và SoundCloud"</string>
     <string name="polish_smart_description" formatted="false">"Dựa trên lịch sử nghe thực tế và yêu thích. Danh sách phát giữ thứ tự tại lúc bạn nhấn phát."</string>
     <string name="polish_smart_play_all" formatted="false">"Phát tất cả"</string>
     <string name="polish_smart_shuffle" formatted="false">"Phát ngẫu nhiên"</string>
@@ -25,7 +25,7 @@
     <string name="polish_wrapped_separator" formatted="false">" · "</string>
     <string name="polish_wrapped_date_separator" formatted="false">" – "</string>
     <string name="polish_wrapped_recorded_from" formatted="false">"\nGhi nhận từ "</string>
-    <string name="polish_wrapped_device_label" formatted="false">"\nNhạc thiết bị\n\n"</string>
+    <string name="polish_wrapped_device_label" formatted="false">"\nNhạc thiết bị và SoundCloud\n\n"</string>
     <string name="polish_wrapped_empty" formatted="false">"Chưa có đủ dữ liệu nghe nhạc."</string>
     <string name="polish_wrapped_library_cta" formatted="false">"Khám phá thư viện"</string>
     <string name="polish_wrapped_summary_heading" formatted="false">"Những phút cùng âm nhạc\n"</string>

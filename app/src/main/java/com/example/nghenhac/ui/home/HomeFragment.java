@@ -35,6 +35,8 @@ import java.util.stream.Collectors;
 public final class HomeFragment extends Fragment {
     private FragmentHomeBinding binding;
     private TrackAdapter recent;
+    private TrackAdapter discovery;
+    private DiscoveryViewModel discoveryModel;
     private OnlineCards<MusicTrack> featured;
     private HomeViewModel model;
     private com.example.nghenhac.ui.personal.PersonalizationModel recommendations;
@@ -57,9 +59,15 @@ public final class HomeFragment extends Fragment {
         binding.homeFilter.setOnCheckedStateChangeListener((group,ids)->{
             offline=ids.contains(R.id.filter_offline);
             recommendations.prefs().edit().putBoolean("home_offline",offline).apply();
-            if(offline)model.clear();else if(YouTubePrivacy.accepted(activity))model.load(false);
+            if(offline)model.clear();else{if(YouTubePrivacy.accepted(activity))model.load(false);discoveryModel.start();}
             renderOffline();
         });
+        binding.moodChill.setOnClickListener(v -> MoodActivity.open(activity, MusicMood.CHILL));
+        binding.moodViet.setOnClickListener(v -> MoodActivity.open(activity, MusicMood.VIET));
+        binding.moodEdm.setOnClickListener(v -> MoodActivity.open(activity, MusicMood.EDM));
+        binding.moodStudy.setOnClickListener(v -> MoodActivity.open(activity, MusicMood.STUDY));
+        binding.moodMelancholy.setOnClickListener(v -> MoodActivity.open(activity, MusicMood.MELANCHOLY));
+        binding.moodEnergy.setOnClickListener(v -> MoodActivity.open(activity, MusicMood.ENERGY));
         binding.dailyMix.setOnClickListener(v->com.example.nghenhac.ui.personal.PersonalizationActivity.open(activity,0));
         binding.quickFavorites.setOnClickListener(v->activity.navigateTo(R.id.nav_favorites));
         binding.quickDownloads.setOnClickListener(v->com.example.nghenhac.ui.download.OfflineMusicActivity.open(activity,null,false));
@@ -104,7 +112,9 @@ public final class HomeFragment extends Fragment {
         model.state().observe(getViewLifecycleOwner(), this::renderFeatured);
 
         var contextMenu = new NativeTrackMenu(this, track -> playback.play(recent.tracks(), track));
-        recent = new TrackAdapter(track -> playback.play(recent.tracks(), track), contextMenu);
+        // TASK15 FINAL: recent rows can be SoundCloud; MixedQueue keeps local-first and profile limits.
+        recent = new TrackAdapter(track -> new ViewModelProvider(activity).get(PersonalViewModel.class)
+                .playMixed(activity, recent.tracks(), recent.tracks().indexOf(track), false), contextMenu);
         contextMenu.follow(recent);
         binding.tracks.setLayoutManager(Ui.staticRows(activity));
         binding.tracks.setAdapter(recent);
@@ -129,6 +139,21 @@ public final class HomeFragment extends Fragment {
             }
             collections.submit(items, false);
         });
+        // TASK 21A: "Khám phá hôm nay". A tap queues the whole list from the tapped row (MixedQueue: local-first,
+        // native SoundCloud when available, Standard keeps its Widget limits); the queue ends with the list.
+        discoveryModel = new ViewModelProvider(activity).get(DiscoveryViewModel.class);
+        var discoveryMenu = new NativeTrackMenu(this, track -> personal.playMixed(activity, discovery.tracks(),
+                discovery.tracks().indexOf(track), false));
+        discovery = new TrackAdapter(track -> personal.playMixed(activity, discovery.tracks(),
+                discovery.tracks().indexOf(track), false), discoveryMenu);
+        discoveryMenu.follow(discovery);
+        binding.discoveryTracks.setLayoutManager(Ui.staticRows(activity));
+        binding.discoveryTracks.setAdapter(discovery);
+        discovery.followPlayback(getViewLifecycleOwner(), playback);
+        binding.discoveryPlayAll.setOnClickListener(v -> personal.playMixed(activity, discovery.tracks(), -1, false));
+        binding.discoveryShuffle.setOnClickListener(v -> personal.playMixed(activity, discovery.tracks(), -1, true));
+        binding.discoveryRefresh.setOnClickListener(v -> discoveryModel.refresh());
+        discoveryModel.state().observe(getViewLifecycleOwner(), this::renderDiscovery);
         binding.continuePlay.setOnClickListener(v -> playback.resumeItem(continueId));
         playback.state().observe(getViewLifecycleOwner(), state -> {
             var item = state.item;
@@ -162,9 +187,26 @@ public final class HomeFragment extends Fragment {
         if (show) binding.continueProgress.setProgress((int) (1000.0 * state.positionMs / state.durationMs));
     }
 
+    private void renderDiscovery(DiscoveryViewModel.State state) {
+        if (binding == null || state == null) return;
+        boolean has = !state.rows.isEmpty();
+        var labels = new java.util.ArrayList<String>();
+        for (Topics topic : state.topics) labels.add(getString(topic.label));
+        binding.discoveryCaption.setText(labels.isEmpty() ? getString(R.string.home_discover_caption_empty)
+                : getString(R.string.home_discover_caption, String.join(", ", labels)));
+        binding.discoveryProgress.setVisibility(state.loading ? View.VISIBLE : View.GONE);
+        binding.discoveryActions.setVisibility(has ? View.VISIBLE : View.GONE);
+        binding.discoveryRefresh.setEnabled(!state.loading);
+        int message = state.message != 0 ? state.message : !has && state.loading ? R.string.home_discover_loading : 0;
+        binding.discoveryStatus.setVisibility(message == 0 ? View.GONE : View.VISIBLE);
+        if (message != 0) binding.discoveryStatus.setText(message);
+        discovery.submit(DailyDiscovery.tracks(state.rows), false);
+    }
+
     @Override public void onResume() {
         super.onResume();
         recommendations.refresh();
+        if (!offline) discoveryModel.start();
         if (!offline && YouTubePrivacy.accepted(requireContext())) model.load(false);
         else model.clear();
         renderOffline();
@@ -216,6 +258,8 @@ public final class HomeFragment extends Fragment {
         int show=offline?View.GONE:View.VISIBLE;
         binding.onlineSpotlight.setVisibility(show);binding.onlineHeading.setVisibility(show);
         binding.openSoundcloud.setVisibility(show);binding.topicSections.setVisibility(show);
+        binding.discoveryPanel.setVisibility(show);
+        binding.moodGrid.setVisibility(show);
         if(offline){
             binding.featuredVideos.setVisibility(View.GONE);binding.featuredProgress.setVisibility(View.GONE);
             binding.featuredStatus.setVisibility(View.GONE);binding.featuredAction.setVisibility(View.GONE);
@@ -233,10 +277,12 @@ public final class HomeFragment extends Fragment {
 
     @Override public void onDestroyView() {
         binding.tracks.setAdapter(null);
+        binding.discoveryTracks.setAdapter(null);
         binding.homePlaylists.setAdapter(null);
         binding.featuredVideos.setAdapter(null);
         binding = null;
         recent = null;
+        discovery = null;
         featured = null;
         spotlightId = null;
         continueId = null;

@@ -1,0 +1,5 @@
+18:53:41.116 22158 22177 I Task15Speed: single_get bytes=106496 ms=10452 KiBps=9
+18:53:42.003 22158 22360 I Task09C : MEDIA_HTTP status=206 ranged=true
+18:54:00.495 22158 22177 I Task15Speed: resolve_ms=4163 states={CONNECTING=105, DOWNLOADING=925, CONVERTING=1234, SAVING=19270, COMPLETED=19372} bytes=6759787 final=COMPLETED failure=null
+18:54:00.496 22158 22177 I Task15Speed: download_stage_ms=309 KiBps=21363
+18:54:00.518 22158 22177 I Task15Speed: cleanup deleted=true

@@ -1,0 +1,28 @@
+{
+  "demo": {
+    "unit": {
+      "tests": 85,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "lint": "0 errors, 11 warnings",
+    "sha256": "2f0a71154bcd7e8cf935771cf8a2a45e159f2045749306491d75507bf07c53f7"
+  },
+  "standard": {
+    "unit": {
+      "tests": 85,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "lint": "0 errors, 11 warnings",
+    "sha256": "846611d3dd3f86e87b38aad4f189b69c496ddfbc36001388de80826cb7649dcd"
+  },
+  "installedSha256": "2f0a71154bcd7e8cf935771cf8a2a45e159f2045749306491d75507bf07c53f7",
+  "AVD": "Pixel_4",
+  "api": "37",
+  "launch": "Starting: Intent { cmp=com.example.nghenhac/.MainActivity }\r\nStatus: ok\r\nLaunchState: COLD\r\nActivity: com.example.nghenhac/.MainActivity\r\nTotalTime: 2604\r\nWaitTime: 2611\r\nComplete",
+  "wifi": "1",
+  "mobileData": "1"
+}

@@ -20,6 +20,10 @@ public final class EmbeddedPythonBridge {
     public static String soundcloudResolve(Context context,String requestJson){
         return runtime(context).getModule("soundcloud_resolver").callAttr("resolve",requestJson).toString();
     }
+    /** TASK15: short-lived public AAC HLS locator for native playback (never a download). */
+    public static String soundcloudStream(Context context,String requestJson){
+        return runtime(context).getModule("soundcloud_stream").callAttr("resolve_stream",requestJson).toString();
+    }
     public static String resolve(Context context, String requestJson) {
         return runtime(context).getModule("audio_resolver").callAttr("resolve", requestJson).toString();
     }

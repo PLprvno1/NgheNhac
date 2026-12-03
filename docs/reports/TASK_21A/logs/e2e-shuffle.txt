@@ -1,0 +1,15 @@
+### Home -> Phat ngau nhien (2026-12-03 22:11:33)
+state=PLAYING(3) position=9990 active item id=8
+items 12 shuffle True repeat 0 selected index 8 shuffled order ['1176022f-964a-4227-b729-3d45568749d5', '7b8a719e-e8c9-44ed-99ce-8ba0507c7aef', 'e3bc23e7-e1a3-4756-a045-deba77dfd55b', '6489a3df-daf7-4acb-bb4b-0c2dbce12132', '10101a58-440d-4747-a118-65084f75420e', 'f5f38e81-7047-455e-8565-97c297678f93', '1505345a-d6f1-4192-b210-e92b37d76018', '35abc350-dc6f-4f2d-a89a-217a900edff0', '26bf3a54-e890-49e9-88a7-ae02e4499290', '306dfd8e-16de-46a1-a0de-a70a6cbcf921', '3529ca0f-ccb3-442c-9d61-2135c7a82502', 'e08c58cb-5783-46d8-a1b8-4f377f0fa1e7']
+== Next
+state=PLAYING(3) position=0 active item id=4
+== Next
+state=PLAYING(3) position=0 active item id=1
+
+### Repeat lap tat ca
+tap repeat -> repeat:2
+== Next x11 (qua het 12 bai xao tron)
+state=ERROR(7) position=0 active item id=1
+-> ERROR(7) "Source error" o bai id=1 sau chuoi 11 lan Next lien tiep moi 1,5 s: nhieu lan HTTP 403 khi tai stream,
+   1 bai PREVIEW_ONLY duoc bo qua dung chinh sach. Lan 403 cuoi khong co dong "re-prepare" trong log.
+== Bam Play (phim media) -> PLAYING(3) id=1, phat binh thuong (queue khong mat, Repeat = lap tat ca van giu).

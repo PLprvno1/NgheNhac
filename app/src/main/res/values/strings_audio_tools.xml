@@ -39,7 +39,7 @@
     <string name="sleep_cancelled_item">Đã hủy hẹn giờ cuối bài khi chuyển mục</string>
     <string name="listening_stats">Thống kê nghe nhạc</string>
     <string name="stats_heading">Hoạt động nghe nhạc</string>
-    <string name="stats_scope">Nhạc thiết bị · dữ liệu theo ngày bắt đầu lượt nghe</string>
+    <string name="stats_scope">Nhạc thiết bị và SoundCloud · dữ liệu theo ngày bắt đầu lượt nghe</string>
     <string name="stats_7_days">7 ngày</string>
     <string name="stats_30_days">30 ngày</string>
     <string name="stats_all_time">Tất cả</string>

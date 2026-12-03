@@ -241,8 +241,13 @@ public final class QueueActivity extends AppCompatActivity {
             var row = song.binding;
             var metadata = item.mediaMetadata;
             boolean current = entry.section == R.string.queue_section_current;
-            row.queueBadge.setText(current ? R.string.queue_current : isUpcoming(position)
-                    ? R.string.queue_upcoming : entry.section);
+            // TASK 18A: the section heading already says "Đang phát"/"Phát tiếp theo"; repeat the
+            // badge only for sections whose rows need the extra hint.
+            boolean redundant = current || isUpcoming(position);
+            row.queueBadge.setVisibility(redundant ? View.GONE : View.VISIBLE);
+            if (!redundant) row.queueBadge.setText(entry.section);
+            androidx.core.view.ViewCompat.setStateDescription(row.details, current ? getString(R.string.queue_current)
+                    : redundant ? getString(R.string.queue_upcoming) : null);
             row.queueItemTitle.setText(Ui.or(QueueActivity.this, metadata.title, R.string.track_missing_title));
             row.queueItemTitle.setTextColor(getColor(current ? R.color.ds_primary : R.color.ds_ink));
             row.queueNowIcon.setVisibility(current ? View.VISIBLE : View.GONE);

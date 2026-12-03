@@ -1,0 +1,2 @@
+byte-compare bad=0; file thua ngoai backup: []; khac biet danh sach files/: 28 dong
+files/: khong doi

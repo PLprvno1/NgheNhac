@@ -1,0 +1,55 @@
+﻿
+com.example.nghenhac.playback.nativeaudio.Task10SnapshotTest:.
+com.example.nghenhac.playback.nativeaudio.Task10RestorationTest:
+Error in preparePausedSnapshotBeforeExternalProcessStop(com.example.nghenhac.playback.nativeaudio.Task10RestorationTest):
+java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:570)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.preparePausedSnapshotBeforeExternalProcessStop(Task10RestorationTest.java:24)
+
+Error in verifyAfterProcessStopRestoresPausedQueueAndOrder(com.example.nghenhac.playback.nativeaudio.Task10RestorationTest):
+java.nio.file.NoSuchFileException: /data/user/0/com.example.nghenhac/cache/task10-restore-expected.json
+	at sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:220)
+	at java.nio.file.Files.newByteChannel(Files.java:371)
+	at java.nio.file.Files.newByteChannel(Files.java:422)
+	at java.nio.file.Files.readAllBytes(Files.java:3214)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.verifyAfterProcessStopRestoresPausedQueueAndOrder(Task10RestorationTest.java:39)
+
+com.example.nghenhac.playback.nativeaudio.Task12OfflineOwnershipTest:.
+com.example.nghenhac.data.repository.Task15B2FavoritesTest:.
+com.example.nghenhac.data.database.Task08PersonalizationTest:..
+com.example.nghenhac.data.database.Task07StatsTest:.
+com.example.nghenhac.data.download.Task09ELocalFirstTest:
+Error in downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame(com.example.nghenhac.data.download.Task09ELocalFirstTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.data.download.Task09ELocalFirstTest.downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame(Task09ELocalFirstTest.java:27)
+
+
+Time: 6.342
+There were 3 failures:
+1) preparePausedSnapshotBeforeExternalProcessStop(com.example.nghenhac.playback.nativeaudio.Task10RestorationTest)
+java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.example.nghenhac.data.download.DownloadTask.state' on a null object reference in method 'com.example.nghenhac.domain.model.MusicTrack com.example.nghenhac.data.download.DownloadRepository.asLocal(com.example.nghenhac.data.download.DownloadTask)'
+	at com.example.nghenhac.data.download.DownloadRepository.asLocal(DownloadRepository.java:570)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.preparePausedSnapshotBeforeExternalProcessStop(Task10RestorationTest.java:24)
+2) verifyAfterProcessStopRestoresPausedQueueAndOrder(com.example.nghenhac.playback.nativeaudio.Task10RestorationTest)
+java.nio.file.NoSuchFileException: /data/user/0/com.example.nghenhac/cache/task10-restore-expected.json
+	at sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:220)
+	at java.nio.file.Files.newByteChannel(Files.java:371)
+	at java.nio.file.Files.newByteChannel(Files.java:422)
+	at java.nio.file.Files.readAllBytes(Files.java:3214)
+	at com.example.nghenhac.playback.nativeaudio.Task10RestorationTest.verifyAfterProcessStopRestoresPausedQueueAndOrder(Task10RestorationTest.java:39)
+3) downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame(com.example.nghenhac.data.download.Task09ELocalFirstTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertNotNull(Assert.java:713)
+	at org.junit.Assert.assertNotNull(Assert.java:723)
+	at com.example.nghenhac.data.download.Task09ELocalFirstTest.downloadedVideoOpensNativePlayerOfflineWithoutRequiringResolverOrIFrame(Task09ELocalFirstTest.java:27)
+
+FAILURES!!!
+Tests run: 9,  Failures: 3
+
+

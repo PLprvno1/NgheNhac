@@ -12,6 +12,8 @@ import androidx.recyclerview.widget.ListAdapter;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.nghenhac.R;
+import com.example.nghenhac.domain.model.MusicTrack;
+import com.example.nghenhac.domain.model.TrackKey;
 import com.example.nghenhac.ui.Ui;
 
 import java.util.function.Consumer;
@@ -41,6 +43,12 @@ public final class OnlineCards<T> extends ListAdapter<OnlineCards.Card<T>, Onlin
     private final Consumer<T> click;
     private final boolean horizontal;
     private Consumer<T> bookmarkAction;
+    private Consumer<T> downloadAction;
+    private java.util.function.Predicate<T> downloadable;
+    private java.util.function.Function<T, MusicTrack> favoriteTrack;
+    private java.util.function.BiConsumer<MusicTrack, Boolean> favoriteAction;
+    private java.util.Set<TrackKey> favoriteKeys = java.util.Set.of();
+    private java.util.function.BiConsumer<View, T> moreAction;
 
     public OnlineCards(boolean horizontal, Consumer<T> click) {
         super(new DiffUtil.ItemCallback<Card<T>>() {
@@ -73,8 +81,24 @@ public final class OnlineCards<T> extends ListAdapter<OnlineCards.Card<T>, Onlin
         if (holder.bookmark != null) {
             boolean enabled = bookmarkAction != null;
             holder.bookmark.setVisibility(enabled ? View.VISIBLE : View.GONE);
-            holder.arrow.setVisibility(enabled ? View.GONE : View.VISIBLE);
+            holder.arrow.setVisibility(enabled || moreAction != null ? View.GONE : View.VISIBLE);
             holder.bookmark.setOnClickListener(enabled ? v -> bookmarkAction.accept(card.item()) : null);
+        }
+        if (holder.more != null) {
+            holder.more.setVisibility(moreAction == null ? View.GONE : View.VISIBLE);
+            holder.more.setOnClickListener(moreAction == null ? null : v -> moreAction.accept(v, card.item()));
+        }
+        if (holder.download != null) {
+            boolean enabled = downloadAction != null && (downloadable == null || downloadable.test(card.item()));
+            holder.download.setVisibility(enabled ? View.VISIBLE : View.GONE);
+            holder.download.setOnClickListener(enabled ? v -> downloadAction.accept(card.item()) : null);
+        }
+        if (holder.favorite != null) {
+            MusicTrack track = favoriteTrack == null ? null : favoriteTrack.apply(card.item());
+            holder.favorite.setVisibility(track == null ? View.GONE : View.VISIBLE);
+            Ui.favorite(holder.favorite, track != null && favoriteKeys.contains(track.key));
+            holder.favorite.setOnClickListener(track == null ? null : v ->
+                    favoriteAction.accept(track, !favoriteKeys.contains(track.key)));
         }
     }
 
@@ -83,12 +107,36 @@ public final class OnlineCards<T> extends ListAdapter<OnlineCards.Card<T>, Onlin
     }
 
     public void setBookmarkAction(Consumer<T> action) { bookmarkAction = action; }
+    public void setMoreAction(java.util.function.BiConsumer<View, T> action) { moreAction = action; }
+
+    public void setFavoriteAction(java.util.function.Function<T, MusicTrack> track,
+                                  java.util.function.BiConsumer<MusicTrack, Boolean> action) {
+        favoriteTrack = track;
+        favoriteAction = action;
+    }
+
+    public void updateFavorites(java.util.List<MusicTrack> tracks) {
+        var previous = favoriteKeys;
+        favoriteKeys = tracks.stream().map(track -> track.key).collect(java.util.stream.Collectors.toSet());
+        if (favoriteTrack == null || previous.equals(favoriteKeys)) return;
+        for (int i = 0; i < getItemCount(); i++) {
+            MusicTrack track = favoriteTrack.apply(getItem(i).item());
+            if (track != null && previous.contains(track.key) != favoriteKeys.contains(track.key)) notifyItemChanged(i);
+        }
+    }
+
+    /** TASK15A: per-row download entry (capability is decided on tap, the predicate only hides ineligible rows). */
+    public void setDownloadAction(Consumer<T> action, java.util.function.Predicate<T> eligible) {
+        downloadAction = action;
+        downloadable = eligible;
+    }
 
     static final class Holder extends RecyclerView.ViewHolder {
         final TextView title;
         final TextView subtitle;
         final ImageView artwork;
-        final View bookmark, arrow;
+        final View bookmark, arrow, download, more;
+        final ImageView favorite;
 
         Holder(View row) {
             super(row);
@@ -97,6 +145,9 @@ public final class OnlineCards<T> extends ListAdapter<OnlineCards.Card<T>, Onlin
             artwork = row.findViewById(R.id.online_artwork);
             bookmark = row.findViewById(R.id.online_bookmark);
             arrow = row.findViewById(R.id.online_open);
+            download = row.findViewById(R.id.online_download);
+            favorite = row.findViewById(R.id.online_favorite);
+            more = row.findViewById(R.id.online_more);
         }
     }
 }

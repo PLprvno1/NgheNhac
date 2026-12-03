@@ -1,0 +1,9 @@
+Performing Streamed Install
+Success
+
+tap mood_viet Nhạc Việt [548,1120][1028,1307]
+tap track_title Đêm Bơ Vơ - Hiền Thục [270,1054][750,1113]
+mCurrentFocus=Window{a702ec u10 com.example.nghenhac/com.example.nghenhac.playback.soundcloud.SoundCloudPlayerActivity}
+['    topResumedActivity=ActivityRecord{165191422 u10 com.example.nghenhac/.playback.soundcloud.SoundCloudPlayerActivity t1000003}']
+mCurrentFocus=Window{a702ec u10 com.example.nghenhac/com.example.nghenhac.playback.soundcloud.SoundCloudPlayerActivity}
+[('android.widget.TextView', 'sc_artist', 'All Vpop ✪ Nhạc Việt Nam mới nhất'), ('android.widget.TextView', 'sc_status', 'Sẵn sàng'), ('android.webkit.WebView', '', ''), ('android.webkit.WebView', '', 'SC04F:{"event":"STATE","sequence":4,"title":"Đêm Bơ Vơ - Hiền Thục","artist":"All Vpop ✪ Nhạc Việt Nam mới nhất","permalink":"https://soundcloud.com/u')]

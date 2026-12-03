@@ -4,9 +4,12 @@
         android:layout_height="wrap_content" app:title="@string/offline_music" app:navigationIcon="@drawable/ic_nav_back" app:navigationContentDescription="@string/back"/>
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/screen_padding"
         android:orientation="vertical">
-        <EditText android:id="@+id/query" android:layout_width="match_parent" android:layout_height="@dimen/touch_target"
-            android:hint="@string/download_offline_query" android:singleLine="true" android:inputType="text"
-            android:autofillHints="" android:importantForAutofill="no" />
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.NgheNhac.Search" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="@string/download_offline_query"
+            app:startIconDrawable="@drawable/ic_nav_search" app:endIconMode="clear_text">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/query" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:maxLines="1" android:inputType="text" android:importantForAutofill="no" />
+        </com.google.android.material.textfield.TextInputLayout>
         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/space_12"
             android:layout_marginTop="@dimen/space_8" android:background="@drawable/mini_panel" android:orientation="vertical">
             <TextView android:layout_width="match_parent" android:layout_height="wrap_content"

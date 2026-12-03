@@ -1,0 +1,2 @@
+      state=PlaybackState {state=PLAYING(3), position=38872, buffered position=87379, speed=1.0, updated=20955674, actions=7340027, custom a
+      metadata: size=4, description=Chopin.Nocturne.Es-Dur.opus.9.2.ogg, null, null

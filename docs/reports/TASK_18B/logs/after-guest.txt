@@ -1,0 +1,1 @@
+after-guest {"cold": [1980, 2037, 1884], "warm": [127, 128, 122], "activity": "com.example.nghenhac/.MainActivity", "cold_median": 1980, "warm_median": 127}

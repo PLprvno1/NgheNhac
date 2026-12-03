@@ -1,0 +1,19 @@
+### So sanh voi backup b21 (truoc task), app da dung
+-- Prefs/DB cua tai khoan Firebase (scope __u_ / nghenhac_u_):
+  giong tung byte: nghenhac_u_<uid>.db
+  giong tung byte: nghenhac_u_<uid>.db-shm
+  giong tung byte: nghenhac_u_<uid>.db-wal
+  giong tung byte: guest_import__u_<uid>.xml
+  giong tung byte: native_playback__u_<uid>.xml
+  giong tung byte: personalization__u_<uid>.xml
+  giong tung byte: search_history__u_<uid>.xml
+-- File khac/moi (ngoai pham vi tai khoan):
+  khac: prefs/account_session.xml
+  moi: prefs/com.google.firebase.auth.api.Store.<id>.xml (agent khong ghi vao file nay; co y khong chep vao backup de tranh sao chep token)
+  moi: prefs/com.google.firebase.auth.api.crypto.<id>.xml (agent khong ghi vao file nay; co y khong chep vao backup de tranh sao chep token)
+  moi: prefs/home_discovery.xml
+  khac: prefs/native_playback.xml
+  khac: prefs/personalization.xml
+  khac: db/nghenhac.db
+  khac: db/nghenhac.db-shm
+  khac: db/nghenhac.db-wal

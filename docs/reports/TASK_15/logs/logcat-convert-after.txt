@@ -1,0 +1,6 @@
+18:59:43.928 26179 26194 I Task15Speed: single_get bytes=122880 ms=11109 KiBps=10
+18:59:59.067 26179 26385 I AudioConverter: profile mime=audio/mp4a-latm audioMs=281611 tagsMs=35 totalMs=13834 encodeMs=3821 pcmMs=116
+18:59:59.253 26179 26194 I Task15Speed: resolve_ms=4334 states={CONNECTING=105, DOWNLOADING=925, CONVERTING=1336, SAVING=15217, COMPLETED=15320} bytes=6759787 final=COMPLETED failure=null
+18:59:59.253 26179 26194 I Task15Speed: download_stage_ms=411 KiBps=16061
+18:59:59.289 26179 26194 I Task15Speed: mp3 size=6759787 durationMs=281652 sha256=5c10ae40174181fddba06dc84d85195638cbc1bfa0d6c2be6eae5935d3b3393a
+18:59:59.304 26179 26194 I Task15Speed: cleanup deleted=true

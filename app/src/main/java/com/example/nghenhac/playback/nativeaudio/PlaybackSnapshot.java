@@ -71,11 +71,17 @@ final class PlaybackSnapshot {
         try {
             JSONArray entries = new JSONArray();
             for (MediaItem item : data.items) {
-                if(!QueueMedia.isLocal(QueueMedia.uri(item)))continue;
+                // Local content URIs and SoundCloud permalinks only: never a signed/expiring stream URL.
+                if(!QueueMedia.isNative(QueueMedia.uri(item)))continue;
                 var metadata = item.mediaMetadata;
+                var downloadOrigin = QueueMedia.downloadOrigin(item);
                 entries.put(new JSONObject().put("id", item.mediaId).put("uri", QueueMedia.uri(item))
                         .put("title", metadata.title).put("artist", metadata.artist).put("album", metadata.albumTitle)
-                        .put("artwork", safeArtwork(metadata.artworkUri==null?null:metadata.artworkUri.toString())).put("duration", metadata.durationMs));
+                        .put("artwork", safeArtwork(metadata.artworkUri==null?null:metadata.artworkUri.toString())).put("duration", metadata.durationMs)
+                        // TASK15B.1 (additive, version stays 1): provenance + SoundCloud track id, never a stream URL.
+                        .put("origin", QueueMedia.metadataOrigin(item)).put("scTrackId", QueueMedia.soundCloudTrackId(item))
+                        .put("fallbackFields", QueueMedia.fallbackFields(item))
+                        .put("downloadOrigin", downloadOrigin == null ? null : downloadOrigin.storageKey()));
             }
             JSONObject value = new JSONObject().put("version", 1).put("items", entries)
                     .put("selected", data.selected).put("position", data.position)
@@ -114,7 +120,9 @@ final class PlaybackSnapshot {
                 long duration = entry.optLong("duration", -1);
                 MediaItem item = QueueMedia.create(entry.optString("id"), source, text(entry, "title"),
                         text(entry, "artist"), text(entry, "album"), safeArtwork(text(entry, "artwork")),
-                        duration < 0 ? null : duration);
+                        duration < 0 ? null : duration, text(entry, "origin"), text(entry, "scTrackId"),
+                        entry.isNull("fallbackFields") ? null : entry.optInt("fallbackFields"),
+                        text(entry, "downloadOrigin"));
                 if (item == null || !ids.add(item.mediaId) || !readable.computeIfAbsent(source, this::readable)) {
                     skipped++;
                     continue;
@@ -149,6 +157,8 @@ final class PlaybackSnapshot {
     }
 
     private boolean readable(String source) {
+        // A stream permalink is re-resolved lazily at playback time; no network access during restore.
+        if (QueueMedia.isSoundCloudStream(source)) return true;
         try (var descriptor = context.getContentResolver().openAssetFileDescriptor(Uri.parse(source), "r")) {
             return descriptor != null;
         } catch (IOException | RuntimeException error) {
@@ -158,6 +168,10 @@ final class PlaybackSnapshot {
 
     private long clampPosition(MediaItem item, long position) {
         if (position == 0) return 0;
+        if (QueueMedia.isSoundCloudStream(QueueMedia.uri(item))) {
+            Long duration = item.mediaMetadata.durationMs;
+            return duration == null ? position : Math.min(position, Math.max(0, duration - 1));
+        }
         try (var retriever = new MediaMetadataRetriever()) {
             retriever.setDataSource(context, Uri.parse(QueueMedia.uri(item)));
             long duration = Long.parseLong(retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION));
@@ -168,13 +182,16 @@ final class PlaybackSnapshot {
         }
     }
 
-    private static String safeArtwork(String value){
+    private String safeArtwork(String value){
         if(value==null)return null;
         try{
             Uri uri=Uri.parse(value);
             if("content".equals(uri.getScheme()) && uri.getQuery()==null)return value;
             if("https".equals(uri.getScheme()) && uri.getQuery()==null && uri.getUserInfo()==null
                     && ("i.ytimg.com".equals(uri.getHost()) || "i1.sndcdn.com".equals(uri.getHost())))return value;
+            // TASK15B.1: every SoundCloud artwork host (i1..i9.sndcdn.com) and a download's app-private cover.
+            if(com.example.nghenhac.playback.soundcloud.SoundCloudEmbedClient.isThumbnail(value))return value;
+            if(com.example.nghenhac.data.download.DownloadArtwork.owns(context,value))return value;
         }catch(RuntimeException invalid){Log.w(TAG,"Ignored invalid snapshot artwork");}
         return null;
     }

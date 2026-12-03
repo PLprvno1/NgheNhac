@@ -1,0 +1,6 @@
+21:20:25.055 32349 32349 I TrackIdentity: enriched SOUNDCLOUD:https://soundcloud.com/scottbuckley/hiraeth-cc-by origin=resolver
+21:20:29.083 32349 32389 I Task15B1: enriched title=Hiraeth (CC-BY) artist=Scott Buckley durationMeta=346244 art=true id=SOUNDCLOUD:https://soundcloud.com/scottbuckley/hiraeth-cc-by trackId=838919956 origin=resolver mediaIdSame=true
+21:20:32.085 32349 32389 I Task15B1: continuity position 1003->1003->3629
+21:20:32.128 32349 32349 I TrackIdentity: enriched SOUNDCLOUD:https://soundcloud.com/scottbuckley/hiraeth-cc-by origin=resolver
+21:20:36.628 32349 32349 I TrackIdentity: enriched SOUNDCLOUD:https://soundcloud.com/scottbuckley/sentinel-cc-by origin=resolver
+21:20:41.780 32349 32389 I Task15B1: quick switch current=Sentinel (CC-BY) id=SOUNDCLOUD:https://soundcloud.com/scottbuckley/sentinel-cc-by

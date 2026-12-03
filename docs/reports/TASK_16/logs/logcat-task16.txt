@@ -1,0 +1,7 @@
+23:45:30.129 13399 13433 I Task16  : ARTIST groups=5 names=[Minor Chill Music, OSAD Official, Scott Buckley, Sơn Tùng M-TP Official, ]
+23:45:30.129 13399 13433 I Task16  : ALBUM groups=2 names=[www.scottbuckley.com.au/library, ]
+23:45:30.129 13399 13433 I Task16  : FOLDER groups=1 names=[Music/NgheNhac]
+23:45:30.129 13399 13433 I Task16  : tracks=5 withFolder=5
+23:47:50.427 15515 15515 I Task16  : list height=1444 children=5 count=5 pending=false focus=true state=RESUMED
+23:47:50.651 15515 15537 I Task16  : multi-select favourites added=2
+23:47:51.266 15515 15537 I Task16  : group play all queue=5 group=5

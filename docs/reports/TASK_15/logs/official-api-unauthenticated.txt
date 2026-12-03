@@ -1,0 +1,5 @@
+Official API probe without OAuth token (2026-12-02):
+GET https://api.soundcloud.com/resolve?url=<hiraeth permalink> -> 429 {"error":"Rate Limit Exceeded"}
+GET https://api.soundcloud.com/tracks/soundcloud:tracks:838919956/streams -> 429
+GET https://api.soundcloud.com/tracks/soundcloud:tracks:838919956 -> 429
+No credentials were used. Not retried.

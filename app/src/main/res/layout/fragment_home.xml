@@ -4,8 +4,8 @@
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Display" android:text="@string/home_welcome" />
         <com.google.android.material.button.MaterialButton android:id="@+id/quick_search" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/discovery_search_hint" style="@style/Widget.NgheNhac.Secondary" app:icon="@drawable/ic_nav_search" android:gravity="start|center_vertical" android:minHeight="@dimen/touch_target" />
         <com.google.android.material.chip.ChipGroup android:id="@+id/home_filter" android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="true" app:selectionRequired="true">
-            <com.google.android.material.chip.Chip android:id="@+id/filter_all" style="@style/Widget.Material3.Chip.Filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_filter_all" android:checked="true" />
-            <com.google.android.material.chip.Chip android:id="@+id/filter_offline" style="@style/Widget.Material3.Chip.Filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_filter_offline" />
+            <com.google.android.material.chip.Chip android:id="@+id/filter_all" style="@style/Widget.NgheNhac.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_filter_all" android:checked="true" />
+            <com.google.android.material.chip.Chip android:id="@+id/filter_offline" style="@style/Widget.NgheNhac.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_filter_offline" />
         </com.google.android.material.chip.ChipGroup>
         <LinearLayout android:id="@+id/quick_grid" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
@@ -29,14 +29,41 @@
             </LinearLayout>
             <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/continue_progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:max="1000" />
         </LinearLayout>
+        <GridLayout android:id="@+id/mood_grid" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:columnCount="2" android:orientation="horizontal" android:layout_marginTop="@dimen/space_16">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_columnSpan="2"
+                android:text="@string/mood_heading" android:textAppearance="@style/TextAppearance.NgheNhac.Section"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/mood_chill" style="@style/MoodTile" android:text="@string/mood_chill" app:icon="@drawable/ic_sleep_moon" app:backgroundTint="@color/mood_chill_surface"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/mood_viet" style="@style/MoodTile" android:text="@string/mood_viet" app:icon="@drawable/ic_nav_music" app:backgroundTint="@color/mood_viet_surface"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/mood_edm" style="@style/MoodTile" android:text="@string/mood_edm" app:icon="@drawable/ic_shuffle" app:backgroundTint="@color/mood_edm_surface"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/mood_study" style="@style/MoodTile" android:text="@string/mood_study" app:icon="@drawable/ic_bookmark" app:backgroundTint="@color/mood_study_surface"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/mood_melancholy" style="@style/MoodTile" android:text="@string/mood_melancholy" app:icon="@drawable/ic_nav_heart" app:backgroundTint="@color/mood_melancholy_surface"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/mood_energy" style="@style/MoodTile" android:text="@string/mood_energy" app:icon="@drawable/ic_energy" app:backgroundTint="@color/mood_energy_surface"/>
+        </GridLayout>
+        <LinearLayout android:id="@+id/discovery_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="@dimen/space_24">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:id="@+id/discovery_heading" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/home_discover_today" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/discovery_refresh" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/polish_smart_refresh" />
+            </LinearLayout>
+            <TextView android:id="@+id/discovery_caption" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" />
+            <LinearLayout android:id="@+id/discovery_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="@dimen/space_8">
+                <com.google.android.material.button.MaterialButton android:id="@+id/discovery_play_all" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginEnd="4dp" android:minHeight="@dimen/touch_target" android:text="@string/polish_smart_play_all" app:icon="@drawable/ic_play" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/discovery_shuffle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:minHeight="@dimen/touch_target" android:text="@string/polish_smart_shuffle" style="@style/Widget.NgheNhac.Secondary" />
+            </LinearLayout>
+            <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/discovery_progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:indeterminate="true" android:visibility="gone" />
+            <TextView android:id="@+id/discovery_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:paddingVertical="@dimen/space_8" android:visibility="gone" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/discovery_tracks" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" tools:listitem="@layout/row_track" tools:itemCount="3" />
+        </LinearLayout>
         <LinearLayout android:id="@+id/personal_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="@dimen/space_16">
             <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/personal_for_you" android:textAppearance="@style/TextAppearance.NgheNhac.Section" />
             <TextView android:id="@+id/personal_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Caption" />
             <com.google.android.material.button.MaterialButton android:id="@+id/smart_playlists" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/polish_smart_all" style="@style/Widget.NgheNhac.Secondary" />
             <com.google.android.material.button.MaterialButton android:id="@+id/home_scan" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/download_scan" android:visibility="gone" />
         </LinearLayout>
-        <TextView android:id="@+id/recent_heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/recent_title" android:layout_marginTop="@dimen/space_24" />
-        <com.google.android.material.button.MaterialButton android:id="@+id/recent_all" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/personal_view_all" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_24" android:gravity="center_vertical">
+            <TextView android:id="@+id/recent_heading" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Section" android:text="@string/recent_title" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/recent_all" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/touch_target" android:text="@string/personal_view_all" />
+        </LinearLayout>
         <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/TextAppearance.NgheNhac.Body" android:text="@string/recent_empty" android:paddingVertical="@dimen/space_12" />
         <androidx.recyclerview.widget.RecyclerView android:id="@+id/tracks" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" tools:listitem="@layout/row_track" tools:itemCount="2" />
         <LinearLayout android:id="@+id/home_playlists_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="@dimen/space_16" android:visibility="gone">

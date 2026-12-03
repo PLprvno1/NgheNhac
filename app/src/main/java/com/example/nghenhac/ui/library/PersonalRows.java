@@ -28,6 +28,7 @@ public final class PersonalRows extends RecyclerView.Adapter<RecyclerView.ViewHo
         PlaylistEntity playlist;
         boolean heading, unavailable, selected, favorite;
         Boolean checkbox;
+        int icon, iconTint;
 
         public Row(String id, String title, String detail) {
             this.id = id;
@@ -36,6 +37,8 @@ public final class PersonalRows extends RecyclerView.Adapter<RecyclerView.ViewHo
         }
 
         public Row track(MusicTrack value) { track = value; return this; }
+        /** Shortcut rows (Downloads, Favorites…) show their own symbol, matching the Home quick tiles. */
+        public Row icon(int drawable, int tint) { icon = drawable; iconTint = tint; return this; }
         public Row playlist(PlaylistEntity value) { playlist = value; return this; }
         public long playlistId() { return playlist.id; }
     }
@@ -63,6 +66,8 @@ public final class PersonalRows extends RecyclerView.Adapter<RecyclerView.ViewHo
                 return previousDrag == reorder && a.title.equals(b.title) && Objects.equals(a.detail, b.detail)
                         && a.selected == b.selected && a.favorite == b.favorite
                         && a.unavailable == b.unavailable && Objects.equals(a.checkbox, b.checkbox)
+                        && Objects.equals(a.track == null ? null : a.track.artwork,
+                            b.track == null ? null : b.track.artwork)
                         && Objects.equals(a.playlist == null ? null : a.playlist.updatedAt,
                             b.playlist == null ? null : b.playlist.updatedAt);
             }
@@ -111,8 +116,24 @@ public final class PersonalRows extends RecyclerView.Adapter<RecyclerView.ViewHo
                 ? context.getString(R.string.personal_duration, model.title, context.getString(R.string.nav_favorites)) : null);
         row.detail.setText(model.detail);
         row.detail.setVisibility(model.detail == null || model.detail.isEmpty() ? View.GONE : View.VISIBLE);
-        if (model.playlist != null) PlaylistArtwork.bind(row.artwork, model.playlist);
-        else Ui.cover(row.artwork, model.track == null ? null : model.track.artwork,
+        if (model.icon != 0) {
+            int pad = Math.round(14 * context.getResources().getDisplayMetrics().density);
+            row.artwork.setScaleType(android.widget.ImageView.ScaleType.FIT_CENTER);
+            row.artwork.setPadding(pad, pad, pad, pad);
+            row.artwork.setTag(null); // drop any cover load still pending for a recycled row
+            row.artwork.setImageResource(model.icon);
+            row.artwork.setImageTintList(context.getColorStateList(model.iconTint));
+            row.artwork.setBackgroundResource(R.drawable.mini_panel);
+            row.artwork.setBackgroundTintList(context.getColorStateList(R.color.ds_raised));
+        } else {
+            row.artwork.setScaleType(android.widget.ImageView.ScaleType.CENTER_CROP);
+            row.artwork.setPadding(0, 0, 0, 0);
+            row.artwork.setImageTintList(null);
+            row.artwork.setBackgroundResource(R.drawable.artwork_mask);
+            row.artwork.setBackgroundTintList(null);
+        }
+        if (model.icon == 0 && model.playlist != null) PlaylistArtwork.bind(row.artwork, model.playlist);
+        else if (model.icon == 0) Ui.cover(row.artwork, model.track == null ? null : model.track.artwork,
                 model.track == null ? null : model.track.sourceUri);
         row.checked.setVisibility(model.checkbox == null ? View.GONE : View.VISIBLE);
         row.checked.setChecked(Boolean.TRUE.equals(model.checkbox));

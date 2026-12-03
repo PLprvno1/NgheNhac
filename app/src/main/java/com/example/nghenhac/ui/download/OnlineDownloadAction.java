@@ -63,8 +63,10 @@ public final class OnlineDownloadAction {
         request++;selectionGeneration++;identityCheck++;resolving=false;
         key = nextKey;
         task = null;
+        source = null; // directSoundCloud() depends on the current selection's source only
         if(onlineIdentity()){
-            source=directSoundCloud() || directYouTube()?null:app.downloads.resolver.resolve(nextKey);
+            // TASK15A: a verified licensed mapping wins over the SoundCloud original (login-gated) resolver.
+            source=directYouTube()?null:directSoundCloud()?verifiedSoundCloud(nextKey):app.downloads.resolver.resolve(nextKey);
             render(DownloadSourceResolver.Capability.CHECKING);check();return;
         }
         source = nextKey == null ? null : app.downloads.resolver.resolve(nextKey);
@@ -176,7 +178,11 @@ public final class OnlineDownloadAction {
     }
     private boolean directSoundCloud(){
         return com.example.nghenhac.BuildConfig.DEBUG && com.example.nghenhac.BuildConfig.SOUNDCLOUD_DIRECT_RESOLVER_ENABLED
-            && key!=null && key.startsWith("SOUNDCLOUD:");
+            && key!=null && key.startsWith("SOUNDCLOUD:") && source==null;
+    }
+    private DownloadSourceResolver.Source verifiedSoundCloud(String sourceKey){
+        return sourceKey==null || !sourceKey.startsWith("SOUNDCLOUD:")?null
+            :app.downloads.resolver.soundCloudVerified(sourceKey.substring("SOUNDCLOUD:".length()));
     }
     private void soundcloudAction(){
         if(capability==DownloadSourceResolver.Capability.CHECKING)return;

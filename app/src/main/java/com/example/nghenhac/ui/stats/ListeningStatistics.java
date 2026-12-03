@@ -79,7 +79,7 @@ public final class ListeningStatistics {
         Calendar day = Calendar.getInstance(range.zone);
         for (var row : rows) {
             if (row.startedAt < range.from || row.startedAt >= range.until || row.listenedMs <= 0
-                    || row.trackKey == null || !row.trackKey.startsWith("LOCAL:")) continue;
+                    || !com.example.nghenhac.ui.personal.RecommendationEngine.supported(row.trackKey)) continue;
             day.setTimeInMillis(row.startedAt);
             midnight(day);
             long date = day.getTimeInMillis();

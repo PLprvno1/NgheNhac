@@ -1,0 +1,9 @@
+19:47:24.142 29839 29860 I Task15A : hiraeth state=COMPLETED failure=null ms=12739 bytes=13851302 durationMs=346227
+19:47:24.175 29839 29860 I Task15A : format mime=audio/mpeg rate=44100 channels=2
+19:47:24.192 29839 29860 I Task15A : tags title=Hiraeth artist=Scott Buckley durationMs=346227
+19:47:28.898 29839 29860 I Task15A : cancel state=CANCELLED failure=cancelled
+19:47:41.024 29839 29860 I Task15A : offline state=FAILED failure=network bytes=7945
+19:47:55.666 29839 29860 I Task15A : reconnect state=COMPLETED attempts=2
+19:48:01.223 29839 29860 I Task15A : wrong sha1 state=FAILED failure=recording
+19:48:18.995 29839 29860 I Task15A : while streaming download=COMPLETED playing=true position 5->5477
+19:48:19.032 29839 29860 I Task15A : missing state=FAILED failure=missing

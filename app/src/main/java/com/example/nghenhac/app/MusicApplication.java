@@ -21,14 +21,21 @@ import java.util.concurrent.Executors;
 public final class MusicApplication extends Application {
     public final ExecutorService libraryWorker = Executors.newSingleThreadExecutor();
     public final ExecutorService snapshotWorker = Executors.newSingleThreadExecutor();
-    public MusicRepository repository;
-    public PersonalLibrary personal;
+    // TASK 19A: per-account components are swapped together by AccountSession (volatile: read by worker threads).
+    public volatile MusicRepository repository;
+    public volatile PersonalLibrary personal;
     public YouTubeMusicProvider youtube;
     public final com.example.nghenhac.data.soundcloud.SoundCloudSearchClient soundCloudSearch =
             new com.example.nghenhac.data.soundcloud.SoundCloudSearchClient();
-    public SearchHistory searchHistory;
+    public volatile SearchHistory searchHistory;
     public NativePlayback playback;
-    public MusicDatabase database;
+    /** Personal database of the open account scope (Guest: the original nghenhac.db). */
+    public volatile MusicDatabase database;
+    /** The original nghenhac.db: Guest data plus device-level shared state (downloads, SAF imports). */
+    public MusicDatabase sharedDatabase;
+    public com.example.nghenhac.account.AccountSession account;
+    private LocalMusicProvider localMusic;
+    private final java.util.Map<String, MusicDatabase> accountDatabases = new java.util.concurrent.ConcurrentHashMap<>();
     public DownloadRepository downloads;
     public final PlaybackTools playbackTools = new PlaybackTools();
 
@@ -36,16 +43,36 @@ public final class MusicApplication extends Application {
         super.onCreate();
         androidx.appcompat.app.AppCompatDelegate.setDefaultNightMode(
                 com.example.nghenhac.ui.settings.Appearance.mode(this));
-        database = Room.databaseBuilder(this, MusicDatabase.class, "nghenhac.db")
-                .addMigrations(MusicDatabase.MIGRATION_1_2, MusicDatabase.MIGRATION_2_3).build();
-        downloads = new DownloadRepository(this, database.downloads());
+        sharedDatabase = open("nghenhac.db");
+        downloads = new DownloadRepository(this, sharedDatabase.downloads());
         youtube = new YouTubeMusicProvider(this);
-        searchHistory = new SearchHistory(this);
-        repository = new MusicRepository(youtube, new LocalMusicProvider(this),
-                database.library(), downloads::localTracks);
-        personal = new PersonalLibrary(database.library());
-        libraryWorker.execute(personal::pruneLinks);
+        localMusic = new LocalMusicProvider(this);
+        account = new com.example.nghenhac.account.AccountSession(this, this::openScope,
+                com.example.nghenhac.account.FirebaseAccounts::signedInUid);
+        openScope(account.scope());
+        com.example.nghenhac.account.AccountGate.install(this);
         playback = new NativePlayback(this);
+    }
+
+    private MusicDatabase open(String name) {
+        return Room.databaseBuilder(this, MusicDatabase.class, name)
+                .addMigrations(MusicDatabase.MIGRATION_1_2, MusicDatabase.MIGRATION_2_3).build();
+    }
+
+    /**
+     * TASK 19A: open one account scope. Account databases are created on first use with the same v3 schema and are
+     * kept open afterwards (never closed under a worker that may still hold the previous reference).
+     */
+    private void openScope(com.example.nghenhac.account.AccountScope scope) {
+        MusicDatabase next = scope.guest() ? sharedDatabase
+                : accountDatabases.computeIfAbsent(scope.databaseName(), this::open);
+        database = next;
+        repository = new MusicRepository(youtube, localMusic, next.library(), sharedDatabase.library(),
+                downloads::localTracks);
+        personal = new PersonalLibrary(next.library());
+        searchHistory = new SearchHistory(this, scope.prefs("search_history"));
+        PersonalLibrary links = personal;
+        libraryWorker.execute(links::pruneLinks);
     }
 
     @Override public void onTrimMemory(int level){

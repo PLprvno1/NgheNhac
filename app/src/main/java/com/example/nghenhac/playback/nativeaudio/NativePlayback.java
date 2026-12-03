@@ -153,9 +153,41 @@ public final class NativePlayback {
         playItems(items, initialIndex);
     }
 
+    /** TASK15: replace the queue with prepared native items (e.g. SoundCloud stream items) and play. */
+    public boolean playNativeItems(List<MediaItem> items, int start) {
+        return playNativeItems(items, start, null);
+    }
+
+    public boolean playNativeItems(List<MediaItem> items, int start, Boolean shuffled) {
+        if (items == null || start < 0 || start >= items.size()) return false;
+        for (MediaItem item : items) if (!QueueMedia.isNative(QueueMedia.uri(item))) return false;
+        // Callers such as the SoundCloud link activity hold no controller; borrow one until the command ran.
+        boolean temporary = clients == 0;
+        if (temporary) connect();
+        boolean accepted = playItems(items, start, shuffled);
+        if (temporary) {
+            Runnable release = new Runnable() {
+                private boolean done;
+                @Override public void run() {
+                    if (done) return;
+                    done = true;
+                    disconnect();
+                }
+            };
+            if (accepted) withController(player -> handler.post(release));
+            handler.postDelayed(release, 20_000);
+        }
+        return accepted;
+    }
+
     boolean playItems(List<MediaItem> items, int start) {
+        return playItems(items, start, null);
+    }
+
+    private boolean playItems(List<MediaItem> items, int start, Boolean shuffled) {
         selectNativeSource();
         return withController(player -> {
+            if (shuffled != null) player.setShuffleModeEnabled(shuffled);
             player.setMediaItems(items, start, C.TIME_UNSET);
             player.prepare();
             player.play();
@@ -204,7 +236,7 @@ public final class NativePlayback {
     public void seek(long position) { withController(player -> player.seekTo(position)); }
 
     public void skipBy(String mediaId, int deltaMs) {
-        if (!isCurrent(mediaId) || !QueueMedia.isLocal(QueueMedia.uri(controller.getCurrentMediaItem()))) return;
+        if (!isCurrent(mediaId) || !QueueMedia.isNative(QueueMedia.uri(controller.getCurrentMediaItem()))) return;
         Bundle args = itemCommand(QueueEdit.SKIP_BY, mediaId);
         args.putInt(QueueEdit.DELTA, deltaMs);
         send(controller, args, null);
@@ -212,7 +244,7 @@ public final class NativePlayback {
 
     public void setSpeed(String mediaId, float speed) {
         if (isCurrent(mediaId) && PlaybackControls.SPEEDS.contains(speed)
-                && QueueMedia.isLocal(QueueMedia.uri(controller.getCurrentMediaItem()))
+                && QueueMedia.isNative(QueueMedia.uri(controller.getCurrentMediaItem()))
                 && controller.isCommandAvailable(Player.COMMAND_SET_SPEED_AND_PITCH)) {
             controller.setPlaybackParameters(new PlaybackParameters(speed, 1f));
         }
@@ -367,7 +399,7 @@ public final class NativePlayback {
         int status = controller.getPlaybackState();
         MediaItem item = controller.getCurrentMediaItem();
         boolean present = item != null;
-        boolean localControls = ready && !isEmbeddedPlaybackActive() && QueueMedia.isLocal(QueueMedia.uri(item));
+        boolean localControls = ready && !isEmbeddedPlaybackActive() && QueueMedia.isNative(QueueMedia.uri(item));
         boolean seek = localControls && controller.isCurrentMediaItemSeekable();
         state.setValue(new PlaybackState(item, controller.getCurrentPosition(),
                 controller.getDuration(), localControls && controller.isPlaying(),

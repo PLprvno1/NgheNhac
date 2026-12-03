@@ -19,6 +19,10 @@ import com.example.nghenhac.ui.library.LibraryText;
 import com.example.nghenhac.ui.library.PersonalViewModel;
 import com.example.nghenhac.ui.library.PlaylistDialogs;
 import com.example.nghenhac.domain.model.MusicTrack;
+import com.example.nghenhac.domain.model.MusicSource;
+import com.example.nghenhac.playback.soundcloud.SoundCloudDiscoveryActivity;
+import com.example.nghenhac.playback.soundcloud.SoundCloudNativeLauncher;
+import com.example.nghenhac.ui.Ui;
 import com.example.nghenhac.ui.player.NativeTrackMenu;
 
 public final class FavoritesFragment extends Fragment {
@@ -38,12 +42,21 @@ public final class FavoritesFragment extends Fragment {
         var host = (AppCompatActivity) requireActivity();
         var personal = new ViewModelProvider(host).get(PersonalViewModel.class);
         order = host.getSharedPreferences("favorite_filters", 0).getInt("order", 0);
-        var menu = new NativeTrackMenu(this, track -> playback.play(adapter.tracks(), track));
-        adapter = new TrackAdapter(track -> playback.play(adapter.tracks(), track), menu);
+        java.util.function.Consumer<MusicTrack> play = track -> {
+            if (track.key.source == MusicSource.SOUNDCLOUD) {
+                var entry = new SoundCloudNativeLauncher.Entry(track.key.id, track.title, track.artistOrChannel, track.artwork);
+                SoundCloudDiscoveryActivity.openPublicLink(host, track.key.id, false, java.util.List.of(entry), 0);
+            } else {
+                Ui.cancelTrackOpening(host);
+                playback.play(adapter.tracks(), track);
+            }
+        };
+        var menu = new NativeTrackMenu(this, play);
+        adapter = new TrackAdapter(play, menu);
         menu.follow(adapter);
         LibraryText.watch(binding.favoriteQuery, text -> { query = text; render(); });
-        binding.playAll.setOnClickListener(v -> personal.play(adapter.tracks(), -1, false, n -> PlaylistDialogs.skipped(host, n)));
-        binding.shufflePlay.setOnClickListener(v -> personal.play(adapter.tracks(), -1, true, n -> PlaylistDialogs.skipped(host, n)));
+        binding.playAll.setOnClickListener(v -> personal.playMixed(host, adapter.tracks(), -1, false));
+        binding.shufflePlay.setOnClickListener(v -> personal.playMixed(host, adapter.tracks(), -1, true));
         binding.order.setOnClickListener(anchor -> {
             var popup = new PopupMenu(host, anchor);
             int[] choices = {R.string.personal_sort_new, R.string.personal_sort_old, R.string.personal_sort_title,

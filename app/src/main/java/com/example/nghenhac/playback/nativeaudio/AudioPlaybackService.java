@@ -19,8 +19,14 @@ import androidx.media3.common.PlaybackParameters;
 import androidx.media3.common.Player;
 import androidx.media3.common.audio.AudioProcessor;
 import androidx.media3.common.util.UnstableApi;
+import android.net.Uri;
+import androidx.media3.datasource.DataSource;
+import androidx.media3.datasource.DataSpec;
 import androidx.media3.datasource.DefaultDataSource;
 import androidx.media3.datasource.DefaultHttpDataSource;
+import androidx.media3.datasource.HttpDataSource;
+import androidx.media3.datasource.ResolvingDataSource;
+import androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy;
 import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.exoplayer.DefaultRenderersFactory;
 import androidx.media3.exoplayer.audio.AudioSink;
@@ -38,18 +44,23 @@ import com.example.nghenhac.app.MusicApplication;
 import com.example.nghenhac.data.local.LocalMusicProvider;
 import com.example.nghenhac.data.database.ListeningEventEntity;
 import com.example.nghenhac.domain.model.MusicTrack;
+import com.example.nghenhac.playback.soundcloud.SoundCloudStream;
 import com.example.nghenhac.ui.player.AudioPlayerActivity;
 import com.google.common.util.concurrent.Futures;
 import com.google.common.util.concurrent.ListenableFuture;
 import com.google.common.util.concurrent.SettableFuture;
 
+import java.io.IOException;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 
 @OptIn(markerClass = UnstableApi.class)
 public class AudioPlaybackService extends MediaSessionService {
     private static final int SNAPSHOT_INTERVAL_MS = 5000;
+    /** Bounded automatic re-resolve/re-prepare attempts per stream item before surfacing the error. */
+    static final int MAX_STREAM_RECOVERY = 3;
     private final Handler main = new Handler(Looper.getMainLooper());
     private final Runnable saveSoon = this::captureSnapshot;
     private final Runnable saveProgress = this::saveProgress;
@@ -67,19 +78,15 @@ public class AudioPlaybackService extends MediaSessionService {
     private boolean restored;
     private boolean destroyed;
     private boolean streamingPoc;
+    private SoundCloudStream streams;
+    private final HashMap<String, Integer> streamRecovery = new HashMap<>();
+    private int wakeMode = C.WAKE_MODE_LOCAL;
 
     @Override public void onCreate() {
         super.onCreate();
         app = MusicApplication.from(this);
         app.libraryWorker.execute(app.repository::closeInterruptedListening);
-        listening = new ListeningTracker(new ListeningTracker.Store() {
-            @Override public void begin(MusicTrack track, ListeningEventEntity event) {
-                app.libraryWorker.execute(() -> app.repository.beginListening(track, event));
-            }
-            @Override public void update(ListeningEventEntity event) {
-                app.libraryWorker.execute(() -> app.repository.checkpointListening(event));
-            }
-        }, SystemClock::elapsedRealtime, System::currentTimeMillis);
+        listening = tracker(app.repository);
         var pcmSignal = new PlaybackPcmSignal(main);
         var renderers = new DefaultRenderersFactory(this) {
             @Override protected AudioSink buildAudioSink(android.content.Context context, boolean floatOutput,
@@ -90,13 +97,24 @@ public class AudioPlaybackService extends MediaSessionService {
             }
         };
         var builder = new ExoPlayer.Builder(this, renderers);
+        streams = SoundCloudStream.get(this);
+        DataSource.Factory upstream;
         if (BuildConfig.DEBUG) {
-            var http = new DefaultHttpDataSource.Factory().setUserAgent(QueueMedia.FIXTURE_USER_AGENT);
-            builder.setMediaSourceFactory(new DefaultMediaSourceFactory(new DefaultDataSource.Factory(this, http)));
+            var http = new DefaultHttpDataSource.Factory().setUserAgent(QueueMedia.FIXTURE_USER_AGENT)
+                    .setConnectTimeoutMs(15_000).setReadTimeoutMs(20_000);
+            upstream = new DefaultDataSource.Factory(this, http);
+        } else {
+            upstream = new DefaultDataSource.Factory(this);
         }
+        // TASK15: a SoundCloud permalink is swapped for its short-lived AAC HLS playlist only at load time,
+        // on the loader thread of the item being prepared (stale items are cancelled by Media3 itself).
+        var resolving = new ResolvingDataSource.Factory(upstream, this::resolveStream);
+        builder.setMediaSourceFactory(new DefaultMediaSourceFactory(resolving)
+                .setLoadErrorHandlingPolicy(new StreamLoadPolicy()));
         player = builder.build();
         edits = new QueueEdit(player);
-        snapshots = new PlaybackSnapshot(this);
+        snapshots = snapshotStore(app.account.scope(), app.account.ready());
+        app.account.addListener(accountSwitch);
         player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA)
                 .setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(), true);
         player.setHandleAudioBecomingNoisy(true);
@@ -132,6 +150,8 @@ public class AudioPlaybackService extends MediaSessionService {
                 }
                 main.removeCallbacks(saveProgress);
                 if (playing) main.postDelayed(saveProgress, SNAPSHOT_INTERVAL_MS);
+                MediaItem current = player.getCurrentMediaItem();
+                if (playing && current != null) streamRecovery.remove(current.mediaId);
             }
 
             @Override public void onMediaItemTransition(MediaItem item, int reason) {
@@ -140,6 +160,11 @@ public class AudioPlaybackService extends MediaSessionService {
 
             @Override public void onEvents(Player source, Player.Events events) {
                 if(destroyed)return;
+                if (events.containsAny(Player.EVENT_MEDIA_ITEM_TRANSITION, Player.EVENT_TIMELINE_CHANGED))
+                    updateWakeMode();
+                if (events.containsAny(Player.EVENT_MEDIA_ITEM_TRANSITION, Player.EVENT_TIMELINE_CHANGED,
+                        Player.EVENT_PLAY_WHEN_READY_CHANGED, Player.EVENT_SHUFFLE_MODE_ENABLED_CHANGED))
+                    prefetchUpcomingMetadata();
                 boolean atEnd = pausedByEnd;
                 pausedByEnd = false;
                 if (events.containsAny(Player.EVENT_IS_PLAYING_CHANGED, Player.EVENT_MEDIA_ITEM_TRANSITION,
@@ -150,11 +175,11 @@ public class AudioPlaybackService extends MediaSessionService {
                 }
                 if (events.containsAny(Player.EVENT_IS_PLAYING_CHANGED, Player.EVENT_MEDIA_ITEM_TRANSITION,
                         Player.EVENT_PLAYBACK_STATE_CHANGED, Player.EVENT_POSITION_DISCONTINUITY,
-                        Player.EVENT_PLAYBACK_PARAMETERS_CHANGED)) {
+                        Player.EVENT_PLAYBACK_PARAMETERS_CHANGED, Player.EVENT_MEDIA_METADATA_CHANGED)) {
                     MediaItem item = player.getCurrentMediaItem();
                     int reason = transition;
                     transition = -1;
-                    listening.observe(localTrack(item), item == null ? null : item.mediaId, player.isPlaying(),
+                    listening.observe(historyTrack(item), item == null ? null : item.mediaId, player.isPlaying(),
                             reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO
                                     || reason == Player.MEDIA_ITEM_TRANSITION_REASON_REPEAT,
                             reason == Player.MEDIA_ITEM_TRANSITION_REASON_REPEAT,
@@ -182,6 +207,7 @@ public class AudioPlaybackService extends MediaSessionService {
 
             @Override public void onPlayerError(@NonNull PlaybackException error) {
                 Log.w("NativePlayback", "Playback error " + error.getErrorCodeName());
+                if (recoverStream(error)) return;
                 player.pause();
             }
         });
@@ -190,11 +216,76 @@ public class AudioPlaybackService extends MediaSessionService {
                 PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         session = new MediaSession.Builder(this, player).setSessionActivity(open)
                 .setCallback(new QueueCallback()).build();
+        loadSnapshot(app.account.ready());
+    }
+
+    /**
+     * TASK 19A: a tracker is bound to the repository of the account that was open when it was created, so an event
+     * that started for account A is checkpointed and finished in A's database even if the write runs after a switch.
+     */
+    private ListeningTracker tracker(com.example.nghenhac.data.repository.MusicRepository repository) {
+        return new ListeningTracker(new ListeningTracker.Store() {
+            @Override public void begin(MusicTrack track, ListeningEventEntity event) {
+                app.libraryWorker.execute(() -> repository.beginListening(track, event));
+            }
+            @Override public void update(ListeningEventEntity event) {
+                app.libraryWorker.execute(() -> repository.checkpointListening(event));
+            }
+        }, SystemClock::elapsedRealtime, System::currentTimeMillis);
+    }
+
+    /** Restore the open account's queue (paused). Without a chosen account nothing personal is loaded. */
+    /**
+     * Queue store of the open space. After sign-out no space is open: there is no store, so clearing the player
+     * can never overwrite the Guest queue (the signed-out state also uses the Guest scope id).
+     */
+    @androidx.annotation.Nullable
+    private PlaybackSnapshot snapshotStore(com.example.nghenhac.account.AccountScope scope, boolean ready) {
+        return ready ? new PlaybackSnapshot(this, scope.prefs("native_playback")) : null;
+    }
+
+    private void loadSnapshot(boolean ready) {
+        PlaybackSnapshot store = snapshots;
+        long generation = app.account.generation();
+        if (!ready || store == null) {
+            main.post(() -> restore(new PlaybackSnapshot.Data(java.util.Collections.emptyList(),
+                    java.util.Collections.emptyList(), null, 0, false, Player.REPEAT_MODE_OFF, 0)));
+            return;
+        }
         app.snapshotWorker.execute(() -> {
-            PlaybackSnapshot.Data data = snapshots.read();
-            main.post(() -> restore(data));
+            PlaybackSnapshot.Data data = store.read();
+            main.post(() -> { if (app.account.current(generation)) restore(data); });
         });
     }
+
+    /**
+     * TASK 19A account switch on the single ExoPlayer/MediaSession: pause, finish the listening event in the old
+     * account, save the old queue, clear the player; then bind tracker/snapshot to the new account and restore its
+     * queue paused (never auto-play).
+     */
+    private final com.example.nghenhac.account.AccountSession.Listener accountSwitch =
+            new com.example.nghenhac.account.AccountSession.Listener() {
+        @Override public void beforeSwitch(@NonNull com.example.nghenhac.account.AccountScope from) {
+            if (destroyed || player == null) return;
+            player.pause();
+            main.removeCallbacks(saveProgress);
+            main.removeCallbacks(saveSoon);
+            listening.close();
+            captureSnapshot();
+            restored = false;
+            streamRecovery.clear();
+            player.stop();
+            player.clearMediaItems();
+        }
+
+        @Override public void afterSwitch(@NonNull com.example.nghenhac.account.AccountScope to, boolean ready) {
+            if (destroyed || player == null) return;
+            listening = tracker(app.repository);
+            snapshots = snapshotStore(to, ready);
+            app.libraryWorker.execute(app.repository::closeInterruptedListening);
+            loadSnapshot(ready);
+        }
+    };
 
     private final class QueueCallback implements MediaSession.Callback {
         @NonNull @Override public MediaSession.ConnectionResult onConnect(@NonNull MediaSession session,
@@ -244,7 +335,8 @@ public class AudioPlaybackService extends MediaSessionService {
             if (fixtures != streamingPoc) {
                 if (fixtures) captureSnapshot();
                 streamingPoc = fixtures;
-                player.setWakeMode(fixtures ? C.WAKE_MODE_NETWORK : C.WAKE_MODE_LOCAL);
+                wakeMode = fixtures ? C.WAKE_MODE_NETWORK : C.WAKE_MODE_LOCAL;
+                player.setWakeMode(wakeMode);
             }
             if (player.getShuffleModeEnabled()) anchorAfterReplacement = items.get(startIndex).mediaId;
             player.setPlaybackParameters(PlaybackParameters.DEFAULT);
@@ -259,7 +351,7 @@ public class AudioPlaybackService extends MediaSessionService {
             var ids = new HashSet<String>();
             return items.stream().allMatch(item -> item.localConfiguration != null
                     && (fixtures ? QueueMedia.isStreamingFixture(QueueMedia.uri(item))
-                                 : QueueMedia.isLocal(QueueMedia.uri(item)))
+                                 : QueueMedia.isNative(QueueMedia.uri(item)))
                     && ids.add(item.mediaId));
         }
 
@@ -298,6 +390,155 @@ public class AudioPlaybackService extends MediaSessionService {
         }
     }
 
+    private DataSpec resolveStream(DataSpec spec) throws IOException {
+        String uri = spec.uri.toString();
+        if (!QueueMedia.isSoundCloudStream(uri)) return spec;
+        var resolved = streams.resolveBlocking(uri, false);
+        var track = resolved.track();
+        main.post(() -> enrichStream(uri, track));
+        return spec.withUri(Uri.parse(resolved.url()));
+    }
+
+    /**
+     * TASK15B.1: apply resolver metadata to every queued item of this permalink still present (matched by URI on the
+     * main thread, so a stale result for a removed item changes nothing). Only missing/fallback fields change; the
+     * MediaItem's local configuration is untouched, so a playing item keeps playing.
+     */
+    private void enrichStream(String uri, SoundCloudStream.Track track) {
+        if (destroyed || player == null || streamingPoc || track == null) return;
+        for (int i = 0; i < player.getMediaItemCount(); i++) {
+            MediaItem item = player.getMediaItemAt(i);
+            if (!uri.equals(QueueMedia.uri(item))) continue;
+            MediaItem next = QueueMedia.enriched(item, track.title(), track.artist(), track.artwork(), track.durationMs(), track.id());
+            if (next != null) {
+                player.replaceMediaItem(i, next);
+                Log.i("TrackIdentity", "enriched " + QueueMedia.identity(next) + " origin=" + QueueMedia.metadataOrigin(next));
+            }
+        }
+    }
+
+    /** TASK15B.1: at most this many upcoming SoundCloud items get their metadata resolved ahead of playback. */
+    static final int METADATA_PREFETCH = 2;
+    private final java.util.List<Runnable> prefetches = new java.util.ArrayList<>();
+    private final java.util.Set<String> prefetchTargets = new HashSet<>();
+
+    /**
+     * Resolve the next {@link #METADATA_PREFETCH} SoundCloud items that still lack duration, so Queue/Mini/Full Player
+     * show real title, artwork and duration before they play. Previous prefetches are cancelled on every queue change
+     * (stale guard); results apply through {@link #enrichStream}, which matches by URI on the main thread.
+     */
+    private void prefetchUpcomingMetadata() {
+        // Only while the user is playing: a restored, idle queue never starts Python or touches the network.
+        if (destroyed || player == null || streamingPoc || !SoundCloudStream.available() || !player.getPlayWhenReady()) return;
+        var wanted = new java.util.LinkedHashSet<String>();
+        var timeline = player.getCurrentTimeline();
+        int index = player.getCurrentMediaItemIndex();
+        for (int step = 0; step < timeline.getWindowCount() && index != C.INDEX_UNSET && wanted.size() < METADATA_PREFETCH; step++) {
+            index = timeline.getNextWindowIndex(index, Player.REPEAT_MODE_OFF, player.getShuffleModeEnabled());
+            if (index == C.INDEX_UNSET) break;
+            MediaItem next = player.getMediaItemAt(index);
+            String uri = QueueMedia.uri(next);
+            if (QueueMedia.isSoundCloudStream(uri) && next.mediaMetadata.durationMs == null) wanted.add(uri);
+        }
+        if (wanted.equals(prefetchTargets)) return;
+        for (Runnable cancel : prefetches) cancel.run();
+        prefetches.clear();
+        prefetchTargets.clear();
+        prefetchTargets.addAll(wanted);
+        for (String uri : wanted) {
+            prefetches.add(streams.preflight(uri, resolved -> enrichStream(uri, resolved.track()),
+                    code -> Log.i("TrackIdentity", "metadata prefetch skipped code=" + code)));
+        }
+    }
+
+    private void updateWakeMode() {
+        if (streamingPoc || player == null) return;
+        int mode = QueueMedia.isSoundCloudStream(QueueMedia.uri(player.getCurrentMediaItem()))
+                ? C.WAKE_MODE_NETWORK : C.WAKE_MODE_LOCAL;
+        if (mode != wakeMode) {
+            wakeMode = mode;
+            player.setWakeMode(mode);
+        }
+    }
+
+    static SoundCloudStream.StreamException streamError(Throwable error) {
+        for (Throwable cause = error; cause != null; cause = cause.getCause()) {
+            if (cause instanceof SoundCloudStream.StreamException) return (SoundCloudStream.StreamException) cause;
+        }
+        return null;
+    }
+
+    static int httpStatus(Throwable error) {
+        for (Throwable cause = error; cause != null; cause = cause.getCause()) {
+            if (cause instanceof HttpDataSource.InvalidResponseCodeException) {
+                return ((HttpDataSource.InvalidResponseCodeException) cause).responseCode;
+            }
+        }
+        return 0;
+    }
+
+    /**
+     * TASK15 stream recovery: drop the cached locator, then re-prepare at the same position (bounded). Unplayable
+     * SoundCloud items (blocked/preview/removed) are skipped while the user intends to play. Never switches to an
+     * embedded/hidden player and never reports PLAYING by itself.
+     */
+    private boolean recoverStream(PlaybackException error) {
+        MediaItem item = player.getCurrentMediaItem();
+        String uri = QueueMedia.uri(item);
+        if (item == null || !QueueMedia.isSoundCloudStream(uri)) return false;
+        streams.invalidate(uri);
+        var stream = streamError(error);
+        int status = httpStatus(error);
+        Log.i("SoundCloudStream", "stream error code=" + (stream == null ? error.getErrorCodeName() : stream.code)
+                + " http=" + status + " playWhenReady=" + player.getPlayWhenReady());
+        if (stream != null && stream.permanent()) {
+            app.playback.notice("PREVIEW_ONLY".equals(stream.code) ? R.string.soundcloud_stream_preview
+                    : "BLOCKED".equals(stream.code) ? R.string.soundcloud_stream_blocked
+                    : R.string.soundcloud_stream_unavailable);
+            if (player.getPlayWhenReady() && player.hasNextMediaItem()) {
+                player.seekToNextMediaItem();
+                player.prepare();
+                return true;
+            }
+            return false;
+        }
+        if (!player.getPlayWhenReady()) return false;
+        int attempts = streamRecovery.merge(item.mediaId, 1, Integer::sum);
+        if (attempts > MAX_STREAM_RECOVERY) {
+            streamRecovery.remove(item.mediaId);
+            app.playback.notice(R.string.soundcloud_stream_retry_exhausted);
+            return false;
+        }
+        boolean network = error.errorCode == PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_FAILED
+                || error.errorCode == PlaybackException.ERROR_CODE_IO_NETWORK_CONNECTION_TIMEOUT
+                || stream != null && stream.code.startsWith("NETWORK");
+        long delay = stream != null && "RATE_LIMITED".equals(stream.code) ? 10_000L
+                : network ? 3_000L * attempts : 500L;
+        String id = item.mediaId;
+        main.postDelayed(() -> {
+            if (destroyed || player == null) return;
+            MediaItem current = player.getCurrentMediaItem();
+            if (current != null && id.equals(current.mediaId) && player.getPlayerError() != null
+                    && player.getPlayWhenReady()) {
+                Log.i("SoundCloudStream", "re-prepare attempt=" + attempts + " positionMs=" + player.getCurrentPosition());
+                player.prepare();
+            }
+        }, delay);
+        return true;
+    }
+
+    /** Fail fast on permanent resolver refusals and on expired/denied signed URLs so recovery can re-resolve. */
+    private static final class StreamLoadPolicy extends DefaultLoadErrorHandlingPolicy {
+        StreamLoadPolicy() { super(6); }
+        @Override public long getRetryDelayMsFor(@NonNull LoadErrorInfo info) {
+            var stream = streamError(info.exception);
+            if (stream != null) return stream.permanent() || info.errorCount > 1 ? C.TIME_UNSET : 2_000L;
+            int status = httpStatus(info.exception);
+            if (status == 401 || status == 403 || status == 410) return C.TIME_UNSET;
+            return super.getRetryDelayMsFor(info);
+        }
+    }
+
     private void restore(PlaybackSnapshot.Data data) {
         if (destroyed || player == null) return;
         player.setPlaybackParameters(PlaybackParameters.DEFAULT);
@@ -306,7 +547,9 @@ public class AudioPlaybackService extends MediaSessionService {
             QueueEdit.applyOrder(player, data.shuffled);
             player.setShuffleModeEnabled(data.shuffle);
             player.setRepeatMode(data.repeat);
-            player.prepare();
+            // A restored stream item stays IDLE until the user plays it (play prepares an IDLE player), so service
+            // start never resolves a SoundCloud locator, starts Python or touches the network on its own.
+            if (!QueueMedia.isSoundCloudStream(QueueMedia.uri(player.getCurrentMediaItem()))) player.prepare();
         } else {
             player.setShuffleModeEnabled(data.shuffle);
             player.setRepeatMode(data.repeat);
@@ -335,7 +578,28 @@ public class AudioPlaybackService extends MediaSessionService {
     private void captureSnapshot() {
         if (!restored || player == null || streamingPoc) return;
         PlaybackSnapshot.Data data = PlaybackSnapshot.capture(player);
-        app.snapshotWorker.execute(() -> snapshots.write(data));
+        PlaybackSnapshot store = snapshots; // TASK 19A: the account that owns this queue, not the one open later
+        if (store == null) return;
+        app.snapshotWorker.execute(() -> store.write(data));
+    }
+
+    /**
+     * TASK15 FINAL: the listened track for history/statistics. LOCAL content as before; a SoundCloud native stream by
+     * its permalink identity (a downloaded file keeps its own LOCAL identity, nothing is matched by title). While a
+     * stream still shows the permalink-slug fallback it returns null, so no event starts until real metadata arrives
+     * (the item keeps its mediaId, so the session is not counted twice).
+     */
+    private MusicTrack historyTrack(MediaItem item) {
+        String uri = QueueMedia.uri(item);
+        if (!QueueMedia.isSoundCloudStream(uri)) return localTrack(item);
+        if (QueueMedia.ORIGIN_FALLBACK.equals(QueueMedia.metadataOrigin(item))) return null;
+        var metadata = item.mediaMetadata;
+        return com.example.nghenhac.playback.soundcloud.SoundCloudIdentity.track(uri,
+                metadata.title == null ? null : metadata.title.toString(),
+                metadata.artist == null ? null : metadata.artist.toString(),
+                metadata.artworkUri == null ? null : metadata.artworkUri.toString(),
+                // TASK 21A: box explicitly; "long : Long" unboxed a null durationMs (NPE) for tracks without a duration.
+                player.getDuration() > 0 ? Long.valueOf(player.getDuration()) : metadata.durationMs);
     }
 
     private MusicTrack localTrack(MediaItem item) {
@@ -354,6 +618,7 @@ public class AudioPlaybackService extends MediaSessionService {
 
     @Override public void onDestroy() {
         destroyed=true;
+        app.account.removeListener(accountSwitch);
         main.removeCallbacksAndMessages(null);
         tools.close();
         listening.close();

@@ -299,7 +299,8 @@ public final class DownloadRepository {
             AudioDownloadClient.check(token::isCancelled);
             if(source.key().startsWith("DIRECT:"))saveStableSource(task,source);
             if(source.key().startsWith("YTDLP_YOUTUBE:") || source.key().startsWith("YTDLP_SOUNDCLOUD:"))saveDirectAttribution(task,source);
-            if(source.key().startsWith("CCC:") || (source.key().startsWith("YOUTUBE:") && resolver.resolve(source.key())!=null))
+            if(source.key().startsWith("CCC:") || ((source.key().startsWith("YOUTUBE:") || source.key().startsWith("SOUNDCLOUD:"))
+                    && resolver.resolve(source.key())!=null))
                 saveAttribution(task,source);
             if (source.local()) {
                 state(task, DownloadTask.VALIDATING_INPUT);
@@ -332,6 +333,10 @@ public final class DownloadRepository {
             task.bytes = output.length();
             task.total = task.bytes;
             AudioDownloadClient.check(token::isCancelled);
+            // TASK15A: the original MP3 stays byte-identical; keep its verified cover beside it before COMPLETED is
+            // published, so a completed row always has its metadata (best effort: a missing cover never fails audio).
+            String artwork=resolver.artwork(source.key());
+            if(artwork!=null)DownloadArtwork.fetch(context,task.id,artwork,token::isCancelled);
             synchronized(publication){
                 AudioDownloadClient.check(token::isCancelled);
                 DownloadTask same=findIdentical(output,task.id,token);
@@ -368,6 +373,7 @@ public final class DownloadRepository {
             if (stage.isFile()) stage.delete();
             if (encoded.isFile()) encoded.delete();
             if (failure != null && !token.committed) {
+                DownloadArtwork.delete(context, task.id);
                 if (DownloadTask.CONVERTING.equals(task.state)) { task.bytes = 0; task.total = -1; }
                 if (files.delete(task.localUri)) task.localUri = null;
                 task.trackKey = null;
@@ -444,9 +450,17 @@ public final class DownloadRepository {
             throw new AudioDownloadClient.Failure("storage");
         try {
             boolean youtube=source.key().startsWith("YOUTUBE:");
+            boolean soundcloud=source.key().startsWith("SOUNDCLOUD:");
             var json=new org.json.JSONObject().put("sourceKey",source.key()).put("title",source.title())
                 .put("creator",source.artist()).put("license",source.rights()).put("attribution",source.attribution())
-                .put("licenseUrl",youtube?"https://creativecommons.org/publicdomain/zero/1.0/":"https://creativecommons.org/licenses/by/4.0/");
+                .put("licenseUrl",source.rights().startsWith("CC0")?"https://creativecommons.org/publicdomain/zero/1.0/":"https://creativecommons.org/licenses/by/4.0/");
+            if(soundcloud){
+                // Identity is the SoundCloud permalink; the audio is the independently licensed file, never SoundCloud CDN.
+                json.put("canonicalPage",source.key().substring("SOUNDCLOUD:".length()))
+                    .put("recordingSource",resolver.licenseSource(source.key())).put("recordingSha1",source.sha1())
+                    .put("provider",resolver.provider(source.key()).isEmpty()?"LICENSED_ARCHIVE":resolver.provider(source.key()))
+                    .put("method","verified mapping, independent HTTPS file");
+            }
             if(youtube){
                 var identity=com.example.nghenhac.data.download.resolver.YouTubeDownloadRequest.fromSourceKey(source.key(),0);
                 json.put("canonicalPage",identity.canonicalPage()).put("recordingSource",resolver.licenseSource(source.key()))
@@ -554,7 +568,22 @@ public final class DownloadRepository {
 
     public MusicTrack asLocal(DownloadTask task) {
         if (!DownloadTask.COMPLETED.equals(task.state) || !files.published(task)) return null;
-        return LocalMusicProvider.track(Uri.parse(task.localUri), task.title, task.artist, task.album, task.durationMs);
+        MusicTrack track = LocalMusicProvider.track(Uri.parse(task.localUri), task.title, task.artist, task.album, task.durationMs);
+        String artwork = DownloadArtwork.uri(context, task.id);
+        var origin = com.example.nghenhac.playback.soundcloud.SoundCloudIdentity.fromDownloadSource(task.sourceKey);
+        return artwork == null && origin == null ? track : new MusicTrack(track.key, track.title,
+                track.artistOrChannel, track.album, artwork, track.durationMs, track.sourceUri,
+                track.availability, origin);
+    }
+
+    /** Read-only lookup for building a mixed playback queue off the main thread. */
+    public MusicTrack downloadedSoundCloud(com.example.nghenhac.domain.model.TrackKey key) {
+        for (String source : com.example.nghenhac.playback.soundcloud.SoundCloudIdentity.downloadKeys(key)) {
+            DownloadTask task = dao.bySource(source);
+            MusicTrack track = task == null ? null : asLocal(task);
+            if (track != null) return track;
+        }
+        return null;
     }
 
     public List<MusicTrack> localTracks() {
@@ -577,7 +606,7 @@ public final class DownloadRepository {
                         && files.delete(current.localUri)) {
                     for(DownloadTask alias:dao.completed()){
                         if(java.util.Objects.equals(current.localUri,alias.localUri)){
-                            dao.delete(alias.id);directAddresses.remove(alias.sourceKey);
+                            dao.delete(alias.id);directAddresses.remove(alias.sourceKey);DownloadArtwork.delete(context,alias.id);
                         }
                     }
                     done = true;

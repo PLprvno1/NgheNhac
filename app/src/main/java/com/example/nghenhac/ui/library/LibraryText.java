@@ -10,16 +10,36 @@ import java.text.Normalizer;
 import java.util.Comparator;
 import java.util.Locale;
 import java.util.function.Consumer;
-import java.util.regex.Pattern;
 
 public final class LibraryText {
-    private static final Pattern MARK = Pattern.compile("\\p{M}+");
     private LibraryText() {}
 
+    /**
+     * Lower-case, "đ"→"d", accents removed (NFD, then every \p{M} mark dropped). TASK 18B: same result as the former
+     * regex version, without the regex and with an ASCII fast path (NFD of ASCII is ASCII and has no marks).
+     */
     public static String normalize(String value) {
         if (value == null) return "";
         String text = value.trim().toLowerCase(Locale.ROOT).replace('đ', 'd');
-        return MARK.matcher(Normalizer.normalize(text, Normalizer.Form.NFD)).replaceAll("");
+        boolean ascii = true;
+        for (int i = 0; i < text.length() && ascii; i++) ascii = text.charAt(i) < 0x80;
+        if (ascii) return text;
+        String nfd = Normalizer.normalize(text, Normalizer.Form.NFD);
+        var out = new StringBuilder(nfd.length());
+        for (int i = 0; i < nfd.length(); ) {
+            int code = nfd.codePointAt(i);
+            int type = Character.getType(code);
+            if (type != Character.NON_SPACING_MARK && type != Character.COMBINING_SPACING_MARK
+                    && type != Character.ENCLOSING_MARK) out.appendCodePoint(code);
+            i += Character.charCount(code);
+        }
+        return out.toString();
+    }
+
+    /** Per-use memo (one sort or one grouping, on one thread): each distinct text is normalised once. */
+    public static java.util.function.Function<String, String> memo() {
+        var cache = new java.util.HashMap<String, String>();
+        return value -> value == null ? "" : cache.computeIfAbsent(value, LibraryText::normalize);
     }
 
     static boolean matches(String term, String... fields) {

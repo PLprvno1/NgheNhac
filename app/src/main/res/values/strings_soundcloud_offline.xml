@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TASK15A: tải SoundCloud từ nguồn được cấp phép và nghe offline -->
+    <string name="sc_dl_action">Tải xuống</string>
+    <string name="sc_dl_checking">Đang kiểm tra nguồn tải…</string>
+    <string name="sc_dl_available_artist">Tải được từ nguồn có giấy phép</string>
+    <string name="sc_dl_already_title">Đã tải trước đó</string>
+    <string name="sc_dl_already_message">Bài này đã có trong Nhạc ngoại tuyến. Mở để nghe không cần Internet?</string>
+    <string name="sc_dl_open_offline">Mở bài đã tải</string>
+    <string name="sc_dl_in_progress">Bài này đang được tải. Mở Trình quản lý tải để xem tiến trình.</string>
+    <string name="sc_dl_blocked_title">Nguồn không cấp quyền tải</string>
+    <string name="sc_dl_no_verified_source">Bài này chưa có nguồn tải được xác minh. Nghe trực tuyến trên SoundCloud không đồng nghĩa với quyền lưu bài về máy.</string>
+    <string name="sc_dl_playlist">Chỉ tải được từng bài, không tải cả playlist hoặc album.</string>
+    <string name="sc_dl_failed_retry">Lần tải trước bị lỗi. Bạn có thể thử tải lại.</string>
+    <string name="sc_dl_artist_source">Tải từ %1$s · nguồn chính thức của nghệ sĩ, không phải máy chủ SoundCloud</string>
+    <string name="sc_dl_archive_source">Tải từ %1$s · kho nhạc có giấy phép, không phải máy chủ SoundCloud</string>
+    <string name="sc_dl_attribution_line">%1$s\n%2$s · %3$s</string>
+    <string name="sc_dl_check_failed">Không kiểm tra được nguồn tải. Kiểm tra mạng rồi thử lại.</string>
+</resources>

@@ -1,0 +1,16 @@
+py : Traceback (most recent call last):
+At line:37 char:1
++ py -3 $p stream *> docs/reports/TASK_15B1/logs/stream-ui-recheck.log
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\Temp/task15b1_ui.py", line 39, in <module>
+    row=search('Scott Buckley Sentinel')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp/task15b1_ui.py", line 17, in search
+    u.click(u.wait(lambda:u.get('nav_search')))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp\task14_ui.py", line 24, in wait
+    raise AssertionError('Timed out')
+AssertionError: Timed out

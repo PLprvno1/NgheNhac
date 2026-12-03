@@ -70,7 +70,7 @@ final class QueueEdit {
     }
 
     private boolean insert(MediaItem item, boolean next) {
-        if (!QueueMedia.isLocal(QueueMedia.uri(item)) || item.localConfiguration == null
+        if (!QueueMedia.isNative(QueueMedia.uri(item)) || item.localConfiguration == null
                 || indexOf(item.mediaId) >= 0) return false;
         var current = player.getCurrentMediaItem();
         if (current == null) {

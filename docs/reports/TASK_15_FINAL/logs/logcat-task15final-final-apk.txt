@@ -1,0 +1,5 @@
+23:30:27.700  2310  2370 I Task15Final: events=1 listenedMs=30614 qualified=1 queueId=4b6a3d4d-a228-4372-8899-7a781a9618bb
+23:30:27.701  2310  2370 I Task15Final: history metadata Sentinel (CC-BY) / Scott Buckley
+23:30:27.964  2310  2370 I Task15Final: popular=[LOCAL:content://media/external_primary/audio/media/101, LOCAL:content://media/external_primary/audio/media/100, LOCAL:content://media/external_primary/audio/media/182, LOCAL:content://media/external_primary/audio/media/136, SOUNDCLOUD:https://soundcloud.com/scottbuckley/convergence-cc-by, SOUNDCLOUD:https://soundcloud.com/scottbuckley/sentinel-cc-by]
+23:30:27.979  2310  2370 I Task15Final: cleanup events=0
+23:30:27.993  2310  2370 I Task15Final: mixed demo=true items=1 widgetOnly=false

@@ -1,0 +1,21 @@
+Search playlist survives process restart
+Fixture deleted TASK15B3-UI-b788547-Search
+Fixture deleted TASK15B3-UI-b788547-Favorites
+py : Traceback (most recent call last):
+At line:3 char:1
++ py -3 "$env:TEMP/task15b3_full.py" *> docs/reports/TASK_15B3/logs/dem ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_full.py", line 82, in <module>
+    tap('nav_favorites')
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_full.py", line 13, in tap
+    def tap(id):u.click(get(id))
+                        ^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp/task15b3_full.py", line 12, in get
+    return u.wait(lambda:u.get(id),24)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\holon\AppData\Local\Temp\task14_ui.py", line 24, in wait
+    raise AssertionError('Timed out')
+AssertionError: Timed out

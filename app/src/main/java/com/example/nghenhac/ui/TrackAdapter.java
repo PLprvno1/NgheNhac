@@ -47,7 +47,8 @@ public final class TrackAdapter extends RecyclerView.Adapter<TrackAdapter.Holder
 
     public void followPlayback(LifecycleOwner owner, NativePlayback playback) {
         playback.state().observe(owner, state -> {
-            String next = state.playing ? QueueMedia.trackKey(state.item) : null;
+            var identity = state.playing ? QueueMedia.identity(state.item) : null;
+            String next = identity == null ? null : identity.storageKey();
             if (java.util.Objects.equals(playingKey, next)) return;
             String previous = playingKey;
             playingKey = next;
@@ -82,6 +83,11 @@ public final class TrackAdapter extends RecyclerView.Adapter<TrackAdapter.Holder
 
     public void setBookmarks(Consumer<MusicTrack> action) { bookmark = action; }
 
+    // TASK16: optional multi-select (long-press to start, tap to toggle while active). Off unless a screen opts in.
+    private com.example.nghenhac.ui.library.TrackSelection selection;
+    public void setSelection(com.example.nghenhac.ui.library.TrackSelection value) { selection = value; }
+    public void selectionChanged() { notifyItemRangeChanged(0, getItemCount()); }
+
     public void updateFavorites(List<MusicTrack> value, java.util.function.BiConsumer<MusicTrack, Boolean> action) {
         var previous = saved;
         var next = new java.util.HashSet<com.example.nghenhac.domain.model.TrackKey>();
@@ -91,7 +97,7 @@ public final class TrackAdapter extends RecyclerView.Adapter<TrackAdapter.Holder
         saved = next;
         for (int i = 0; i < tracks.size(); i++) {
             var key = tracks.get(i).key;
-            if (key.source == MusicSource.LOCAL && (first || previous.contains(key) != next.contains(key))) notifyItemChanged(i,STATUS);
+            if (key.source != MusicSource.YOUTUBE && (first || previous.contains(key) != next.contains(key))) notifyItemChanged(i,STATUS);
         }
     }
 
@@ -104,6 +110,7 @@ public final class TrackAdapter extends RecyclerView.Adapter<TrackAdapter.Holder
         var row = holder.binding;
         var context = row.getRoot().getContext();
         boolean local = track.key.source == MusicSource.LOCAL;
+        boolean soundCloud = track.key.source == MusicSource.SOUNDCLOUD;
         String artist = Ui.or(context, track.artistOrChannel, local ? R.string.unknown_artist : R.string.unknown_channel);
         String duration = track.durationMs == null ? context.getString(R.string.unknown_duration)
                 : Ui.time(context, track.durationMs);
@@ -111,7 +118,7 @@ public final class TrackAdapter extends RecyclerView.Adapter<TrackAdapter.Holder
         LocalDetails detail = local && localDetails != null ? localDetails.apply(track) : null;
         if (fixture) {
             row.trackSubtitle.setText(context.getString(R.string.fixture_row, track.title, artist));
-        } else if (local) {
+        } else if (local || soundCloud) {
             row.trackSubtitle.setText(detail == null ? context.getString(R.string.local_row_info, artist, duration) : detail.subtitle());
         } else {
             int availability;
@@ -127,9 +134,10 @@ public final class TrackAdapter extends RecyclerView.Adapter<TrackAdapter.Holder
         }
         Ui.cover(row.artwork, track.artwork, local ? track.sourceUri : null);
         row.artwork.setScaleType(android.widget.ImageView.ScaleType.CENTER_CROP);
-        row.trackSource.setText(fixture ? R.string.fixture_label : local ? R.string.local_label : R.string.youtube_label);
+        row.trackSource.setText(fixture ? R.string.fixture_label : local ? R.string.local_label
+                : soundCloud ? R.string.sc_source : R.string.youtube_label);
         if (detail != null) row.trackSource.setText(detail.origin());
-        boolean playing = local && track.key.storageKey().equals(playingKey);
+        boolean playing = (local || soundCloud) && track.key.storageKey().equals(playingKey);
         if (playing) row.trackSource.setText(R.string.now_playing);
         row.trackSource.setTextColor(androidx.core.content.ContextCompat.getColor(context,
                 playing ? R.color.ds_success : R.color.ds_muted));
@@ -137,7 +145,7 @@ public final class TrackAdapter extends RecyclerView.Adapter<TrackAdapter.Holder
         boolean clickable = !fixture && track.availability != MusicTrack.Availability.UNAVAILABLE;
         row.getRoot().setOnClickListener(clickable ? v -> onTrack.accept(track) : null);
         row.getRoot().setClickable(clickable);
-        boolean showHeart = local && !fixture && favorite != null;
+        boolean showHeart = (local || soundCloud) && !fixture && favorite != null;
         boolean showBookmark = !local && !fixture && bookmark != null && track.key.source == MusicSource.YOUTUBE;
         row.trackPersonal.setVisibility(showHeart || showBookmark ? android.view.View.VISIBLE : android.view.View.GONE);
         boolean liked = showHeart && saved.contains(track.key);
@@ -152,9 +160,9 @@ public final class TrackAdapter extends RecyclerView.Adapter<TrackAdapter.Holder
                 else {Ui.pulse(v);favorite.accept(track, !saved.contains(track.key));}
             });
         } else row.trackPersonal.setOnClickListener(null);
-        row.trackOpen.setVisibility(clickable && !showBookmark && !(onMenu != null && local)
+        row.trackOpen.setVisibility(clickable && !showBookmark && !(onMenu != null && (local || soundCloud))
                 ? android.view.View.VISIBLE : android.view.View.GONE);
-        if (onMenu != null && local) {
+        if (onMenu != null && (local || soundCloud)) {
             row.getRoot().setOnCreateContextMenuListener((menu, v, info) -> onMenu.create(menu, track));
             row.trackMore.setVisibility(android.view.View.VISIBLE);
             row.trackMore.setOnClickListener(v -> row.getRoot().showContextMenu());
@@ -164,6 +172,30 @@ public final class TrackAdapter extends RecyclerView.Adapter<TrackAdapter.Holder
             row.trackMore.setVisibility(android.view.View.GONE);
             row.trackMore.setOnClickListener(null);
         }
+        bindSelection(row, track, local, clickable);
+    }
+
+    private void bindSelection(RowTrackBinding row, MusicTrack track, boolean local, boolean clickable) {
+        var context = row.getRoot().getContext();
+        boolean selectable = selection != null && local && clickable && !fixture;
+        boolean chosen = selectable && selection.active() && selection.contains(track);
+        row.getRoot().setCardBackgroundColor(chosen ? androidx.core.graphics.ColorUtils.setAlphaComponent(
+                androidx.core.content.ContextCompat.getColor(context, R.color.ds_primary), 48) : android.graphics.Color.TRANSPARENT);
+        row.getRoot().setCheckable(selectable && selection.active());
+        row.getRoot().setChecked(chosen);
+        if (chosen) {
+            row.trackSource.setText(context.getString(R.string.library_selected_row, context.getString(R.string.local_label)));
+            row.trackSource.setTextColor(androidx.core.content.ContextCompat.getColor(context, R.color.ds_primary));
+        }
+        if (!selectable) { row.getRoot().setOnLongClickListener(null); return; }
+        row.getRoot().setOnClickListener(v -> {
+            if (selection.active()) selection.toggle(track); // the selection listener rebinds rows
+            else onTrack.accept(track);
+        });
+        row.getRoot().setOnLongClickListener(v -> {
+            if (selection.active()) selection.toggle(track); else selection.start(track);
+            return true; // the row's "more" button still opens the track menu
+        });
     }
 
     @Override public void onBindViewHolder(@NonNull Holder holder,int position,@NonNull List<Object> payloads){

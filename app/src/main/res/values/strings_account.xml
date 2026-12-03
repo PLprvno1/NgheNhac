@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="account_login_subtitle">Nghe nhạc với thư viện, playlist và gợi ý của riêng bạn.</string>
+    <string name="account_email">Email</string>
+    <string name="account_password">Mật khẩu</string>
+    <string name="account_password_confirm">Xác nhận mật khẩu</string>
+    <string name="account_display_name">Tên hiển thị</string>
+    <string name="account_sign_in">Đăng nhập</string>
+    <string name="account_forgot">Quên mật khẩu?</string>
+    <string name="account_create">Tạo tài khoản</string>
+    <string name="account_guest">Sử dụng không cần đăng nhập</string>
+    <string name="account_guest_hint">Chế độ Khách lưu dữ liệu ngay trên máy này và không cần mạng.</string>
+    <string name="account_register_title">Tạo tài khoản</string>
+    <string name="account_register_action">Đăng ký</string>
+    <string name="account_have_account">Đã có tài khoản? Đăng nhập</string>
+    <string name="account_reset_title">Đặt lại mật khẩu</string>
+    <string name="account_reset_message">Nhập email đã đăng ký. Firebase sẽ gửi liên kết đặt lại mật khẩu tới email này.</string>
+    <string name="account_reset_send">Gửi email</string>
+    <string name="account_reset_sent">Nếu email này đã đăng ký, liên kết đặt lại mật khẩu đã được gửi.</string>
+
+    <string name="account_error_required">Vui lòng nhập thông tin này</string>
+    <string name="account_error_email">Email không hợp lệ</string>
+    <string name="account_error_password_short">Mật khẩu cần ít nhất 6 ký tự</string>
+    <string name="account_error_password_match">Mật khẩu xác nhận không khớp</string>
+    <string name="account_error_name">Tên hiển thị từ 2 đến 40 ký tự</string>
+    <string name="account_error_credentials">Email hoặc mật khẩu không đúng.</string>
+    <string name="account_error_exists">Email này đã có tài khoản. Hãy đăng nhập hoặc dùng Quên mật khẩu.</string>
+    <string name="account_error_weak_password">Mật khẩu quá yếu. Hãy dùng ít nhất 6 ký tự, nên có chữ và số.</string>
+    <string name="account_error_network">Không có kết nối mạng. Bạn vẫn có thể dùng chế độ Khách.</string>
+    <string name="account_error_too_many">Thử quá nhiều lần. Vui lòng đợi một lúc rồi thử lại.</string>
+    <string name="account_error_unavailable">Dịch vụ tài khoản chưa sẵn sàng trên bản cài này. Bạn vẫn có thể dùng chế độ Khách.</string>
+    <string name="account_error_session">Phiên đăng nhập đã hết. Vui lòng đăng nhập lại.</string>
+    <string name="account_error_generic">Không thực hiện được. Vui lòng thử lại.</string>
+
+    <string name="account_title">Tài khoản của tôi</string>
+    <string name="account_entry">Tài khoản</string>
+    <string name="account_guest_name">Khách</string>
+    <string name="account_guest_status">Bạn đang dùng chế độ Khách. Dữ liệu chỉ lưu trên máy này.</string>
+    <string name="account_signed_in_status">Dữ liệu cá nhân của tài khoản này được lưu riêng trên máy.</string>
+    <string name="account_stat_favorites">Yêu thích</string>
+    <string name="account_stat_playlists">Playlist</string>
+    <string name="account_stat_listening">Thời gian nghe</string>
+    <string name="account_edit_name">Đổi tên hiển thị</string>
+    <string name="account_name_saved">Đã cập nhật tên hiển thị</string>
+    <string name="account_shortcuts">Lối tắt</string>
+    <string name="account_history">Lịch sử nghe</string>
+    <string name="account_import">Nhập dữ liệu Khách</string>
+    <string name="account_import_message">Sao chép Yêu thích, Playlist, Liên kết đã lưu và Lịch sử nghe từ chế độ Khách vào tài khoản này?\n\nDữ liệu Khách được giữ nguyên. Mục đã có sẽ không bị nhân đôi; playlist trùng tên được nhập với hậu tố \"(Khách)\".</string>
+    <string name="account_import_action">Nhập</string>
+    <string name="account_import_done" tools:ignore="PluralsCandidate">Đã nhập: %1$d yêu thích, %2$d playlist, %3$d liên kết, %4$d lượt nghe.</string>
+    <string name="account_import_nothing">Không có dữ liệu Khách mới để nhập.</string>
+    <string name="account_switch">Chuyển tài khoản</string>
+    <string name="account_sign_out">Đăng xuất</string>
+    <string name="account_sign_out_message">Đăng xuất khỏi tài khoản này? Nhạc đang phát sẽ tạm dừng; dữ liệu của tài khoản vẫn được giữ trên máy.</string>
+    <string name="account_switch_message">Chuyển sang tài khoản khác? Nhạc đang phát sẽ tạm dừng và hàng đợi của tài khoản này được lưu lại.</string>
+    <string name="account_sign_in_or_create">Đăng nhập hoặc tạo tài khoản</string>
+    <string name="account_leave_guest_message">Rời chế độ Khách để đăng nhập? Dữ liệu Khách vẫn được giữ trên máy.</string>
+    <string name="account_avatar_description">Ảnh đại diện mặc định</string>
+    <string name="account_guest_suffix">(Khách)</string>
+    <string name="account_name_save">Lưu</string>
+    <string name="account_minutes">%1$d phút</string>
+    <string name="account_hours">%1$s giờ</string>
+    <string name="account_continue">Tiếp tục</string>
+</resources>

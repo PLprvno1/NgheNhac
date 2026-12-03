@@ -80,16 +80,23 @@ public final class Ui {
         var chip = new com.google.android.material.chip.Chip(context);
         chip.setId(View.generateViewId());
         chip.setText(label);
-        chip.setCheckable(true);
-        chip.setCheckedIconVisible(false);
-        chip.setChipBackgroundColor(context.getColorStateList(R.color.source_fill));
-        chip.setChipStrokeColor(context.getColorStateList(R.color.ds_line));
-        chip.setTextColor(context.getColorStateList(R.color.source_ink));
-        chip.setEnsureMinTouchTargetSize(true);
+        styleChoice(chip);
         group.addView(chip);
         if (selected) group.check(chip.getId());
         chip.setOnClickListener(v -> action.run());
         return chip;
+    }
+
+    /** Single choice-chip look shared by Home, Search, Library and player sheets (TASK 18A). */
+    public static void styleChoice(com.google.android.material.chip.Chip chip) {
+        var context = chip.getContext();
+        chip.setCheckable(true);
+        chip.setCheckedIconVisible(false);
+        chip.setChipBackgroundColor(context.getColorStateList(R.color.source_fill));
+        chip.setChipStrokeColor(context.getColorStateList(R.color.chip_stroke));
+        chip.setChipStrokeWidth(context.getResources().getDisplayMetrics().density);
+        chip.setTextColor(context.getColorStateList(R.color.source_ink));
+        chip.setEnsureMinTouchTargetSize(true);
     }
 
     public static void applySystemInsets(View view) {
@@ -136,7 +143,19 @@ public final class Ui {
     }
 
     private static final java.util.WeakHashMap<AppCompatActivity,Object> openings=new java.util.WeakHashMap<>();
+    public static void favorite(ImageView button, boolean saved) {
+        button.setSelected(saved);
+        button.setContentDescription(button.getContext().getString(saved ? R.string.favorite_remove : R.string.favorite_add));
+        button.setImageResource(saved ? R.drawable.ic_nav_heart : R.drawable.ic_favorite_outline);
+    }
+
+    public static void cancelTrackOpening(AppCompatActivity activity) {
+        openings.remove(activity);
+        com.example.nghenhac.playback.soundcloud.SoundCloudNativeLauncher.cancel(activity);
+    }
+
     public static void openLocalFirst(AppCompatActivity activity,String directKey,Runnable online){
+        cancelTrackOpening(activity);
         Object token=new Object();openings.put(activity,token);
         var app=com.example.nghenhac.app.MusicApplication.from(activity);
         app.downloads.resolve(directKey,row->{
@@ -263,6 +282,12 @@ public final class Ui {
     }
 
     private static Bitmap readCover(Context context, String artwork, String localAudio) {
+        // TASK15A: cover saved beside a completed download (app-private, verified at download time).
+        byte[] saved = com.example.nghenhac.data.download.DownloadArtwork.read(context, artwork);
+        if (saved != null) {
+            Bitmap decoded = decodeThumbnail(saved);
+            if (decoded != null) return decoded;
+        }
         if (isYouTubeArtwork(artwork)
                     || com.example.nghenhac.playback.soundcloud.SoundCloudEmbedClient.isThumbnail(artwork)) {
             try {
@@ -288,7 +313,7 @@ public final class Ui {
             }
         }
         try {
-            if (localAudio != null) {
+            if (localAudio != null && "content".equals(Uri.parse(localAudio).getScheme())) {
                 byte[] picture = LocalMusicProvider.embeddedArtwork(context, Uri.parse(localAudio));
                 if (picture == null) return null;
                 return decodeThumbnail(picture);

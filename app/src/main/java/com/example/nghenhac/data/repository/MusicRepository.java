@@ -33,6 +33,8 @@ public final class MusicRepository {
     private final YouTubeMusicProvider youtube;
     private final LocalMusicProvider local;
     private final LibraryDao dao;
+    /** TASK 19A: device-level rows (SAF imports) live in the shared Guest database for every account. */
+    private final LibraryDao shared;
     private final java.util.function.Supplier<List<MusicTrack>> downloaded;
     private final java.util.concurrent.atomic.AtomicLong localRevision = new java.util.concurrent.atomic.AtomicLong();
     private volatile SearchIndexSnapshot searchIndex;
@@ -45,9 +47,15 @@ public final class MusicRepository {
 
     public MusicRepository(YouTubeMusicProvider youtube, LocalMusicProvider local, LibraryDao dao,
                            java.util.function.Supplier<List<MusicTrack>> downloaded) {
+        this(youtube, local, dao, dao, downloaded);
+    }
+
+    public MusicRepository(YouTubeMusicProvider youtube, LocalMusicProvider local, LibraryDao dao, LibraryDao shared,
+                           java.util.function.Supplier<List<MusicTrack>> downloaded) {
         this.youtube = youtube;
         this.local = local;
         this.dao = dao;
+        this.shared = shared;
         this.downloaded = downloaded;
     }
 
@@ -85,7 +93,8 @@ public final class MusicRepository {
             var scanned = tracks.get(track.key);
             if (scanned != null) tracks.put(track.key, preferStored(track, scanned));
         }
-        for (LocalTrackEntity row : stored) {
+        List<LocalTrackEntity> imports = shared == dao ? stored : shared.imports();
+        for (LocalTrackEntity row : imports) {
             if (signal != null) signal.throwIfCanceled();
             if (!row.imported) continue;
             Uri uri = Uri.parse(row.uri);
@@ -113,7 +122,7 @@ public final class MusicRepository {
         return new MusicTrack(stored.key, known(stored.title, fallback.title),
                 known(stored.artistOrChannel, fallback.artistOrChannel), known(stored.album, fallback.album),
                 known(stored.artwork, fallback.artwork), stored.durationMs != null && stored.durationMs > 0
-                ? stored.durationMs : fallback.durationMs, stored.sourceUri, stored.availability);
+                ? stored.durationMs : fallback.durationMs, stored.sourceUri, stored.availability, fallback.originKey);
     }
 
     private static String known(String value, String fallback) {
@@ -121,13 +130,13 @@ public final class MusicRepository {
     }
 
     public void importTrack(Uri uri) throws IOException {
-        dao.importTrack(LocalMusicProvider.stored(local.importDocument(uri), true));
+        shared.importTrack(LocalMusicProvider.stored(local.importDocument(uri), true));
         invalidateLocalSearch();
     }
 
     public int importFolder(Uri tree) throws IOException {
         try {
-            return local.readTree(tree, track -> dao.importTrack(LocalMusicProvider.stored(track, true)));
+            return local.readTree(tree, track -> shared.importTrack(LocalMusicProvider.stored(track, true)));
         } finally {
             invalidateLocalSearch();
         }
@@ -136,13 +145,21 @@ public final class MusicRepository {
     public void invalidateLocalSearch() { localRevision.incrementAndGet(); }
 
     public void setFavorite(MusicTrack track, boolean enabled) {
-        dao.setFavorite(LocalMusicProvider.stored(track, false), enabled, System.currentTimeMillis());
+        dao.setFavorite(TrackRows.stored(track), enabled, System.currentTimeMillis());
     }
 
     public boolean favoriteNow(String key) { return dao.favoriteNow(key); }
 
+    /** TASK16: batch favourite in ONE Room transaction (reuses the single-track DAO logic). */
+    public void setFavorites(List<MusicTrack> tracks, boolean enabled) {
+        dao.setFavorites(tracks.stream().map(TrackRows::stored).collect(Collectors.toList()), enabled, System.currentTimeMillis());
+    }
+
+    /** TASK16: MediaStore folder/date-added for device tracks (background thread). */
+    public Map<String, com.example.nghenhac.data.local.LibraryFacts> libraryFacts() { return local.facts(); }
+
     public void beginListening(MusicTrack track, ListeningEventEntity event) {
-        dao.startListeningEvent(LocalMusicProvider.stored(track, false), event);
+        dao.startListeningEvent(TrackRows.stored(track), event);
     }
 
     public void checkpointListening(ListeningEventEntity event) {
@@ -157,7 +174,13 @@ public final class MusicRepository {
     }
 
     public LiveData<List<MusicTrack>> favorites() {
-        return Transformations.map(dao.favorites(), MusicRepository::restoreTracks);
+        return Transformations.map(dao.favorites(), rows -> rows.stream().map(TrackRows::restored)
+                .filter(Objects::nonNull).collect(Collectors.toList()));
+    }
+
+    /** TASK15 FINAL: SoundCloud tracks known from favorites, playlists or history (never device-library rows). */
+    public List<MusicTrack> soundCloudTracks() {
+        return dao.soundCloudTracks().stream().map(TrackRows::restored).filter(Objects::nonNull).collect(Collectors.toList());
     }
 
     public LiveData<List<MusicTrack>> recent() {
@@ -169,7 +192,7 @@ public final class MusicRepository {
     }
 
     private static List<MusicTrack> restoreTracks(List<LocalTrackEntity> rows) {
-        return rows.stream().map(LocalMusicProvider::restored).collect(Collectors.toList());
+        return rows.stream().map(TrackRows::restored).filter(Objects::nonNull).collect(Collectors.toList());
     }
 
 }

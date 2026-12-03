@@ -1,0 +1,14 @@
+--------- beginning of main
+12-02 22:27:01.476 19198 19302 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/sentinel-cc-by, hls_aac_160k, expiresAt=1796232623000}
+12-02 22:27:05.558 19198 19307 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/sentinel-cc-by, hls_aac_160k, expiresAt=1796232627000}
+12-02 22:27:08.988 19198 19215 I Task15B3: automatic background transition LOCAL -> SOUNDCLOUD positionMs=1004
+12-02 22:27:10.696 19198 19215 I Task15B3: Play All and Shuffle mixed queue size=2 Next/Previous passed
+12-02 22:27:11.724 19198 19690 I SoundCloudStream: resolver refused https://soundcloud.com/edsheeran/shape-of-you code=PREVIEW_ONLY
+12-02 22:27:11.745 19198 19198 I SoundCloudStream: stream error code=PREVIEW_ONLY http=0 playWhenReady=true
+12-02 22:27:12.056 19198 19215 I Task15B3: preview/unavailable entry skipped to local fixture
+12-02 22:27:15.603 19198 19215 I Task15B3: offline local-first origin exact=true distinct queue entries=2 native=true
+12-02 22:27:20.447 19198 19776 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/hiraeth-cc-by, hls_aac_160k, expiresAt=1796232785000}
+12-02 22:27:23.398 19198 19215 I Task15B1: enriched title=Hiraeth (CC-BY) artist=Scott Buckley durationMeta=346244 art=true id=SOUNDCLOUD:https://soundcloud.com/scottbuckley/hiraeth-cc-by trackId=838919956 origin=resolver mediaIdSame=true
+12-02 22:27:26.420 19198 19215 I Task15B1: continuity position 1020->1020->3361
+12-02 22:27:30.769 19198 19915 I SoundCloudStream: resolved Resolved{https://soundcloud.com/scottbuckley/sentinel-cc-by, hls_aac_160k, expiresAt=1796232652000}
+12-02 22:27:35.342 19198 19215 I Task15B1: quick switch current=Sentinel (CC-BY) id=SOUNDCLOUD:https://soundcloud.com/scottbuckley/sentinel-cc-by

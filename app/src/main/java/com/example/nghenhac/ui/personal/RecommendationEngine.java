@@ -8,13 +8,17 @@ public final class RecommendationEngine {
     public enum Mix { DAILY, POPULAR, REDISCOVER, NEW, FAVORITES }
     public record Item(MusicTrack track, double score, String reason) {}
     public record Signal(long plays, long time, long latest) {}
+    /** TASK15 FINAL: LOCAL files and SoundCloud permalink identities; YouTube/IFrame and unknown keys never. */
+    public static boolean supported(String key) {
+        return key != null && (key.startsWith("LOCAL:") || key.startsWith("SOUNDCLOUD:"));
+    }
     public static String artist(String name) {
         return name == null ? "" : name.replaceAll("[\\p{Z}\\s]+", " ").trim().toLowerCase(Locale.ROOT);
     }
     public static Map<String, Signal> signals(List<StatsRow> rows) {
         var result = new HashMap<String, Signal>();
         for (var row : rows) {
-            if (row.listenedMs <= 0 || row.trackKey == null || !row.trackKey.startsWith("LOCAL:")) continue;
+            if (row.listenedMs <= 0 || !supported(row.trackKey)) continue;
             var old = result.getOrDefault(row.trackKey, new Signal(0,0,0));
             result.put(row.trackKey, new Signal(old.plays + row.plays, old.time + row.listenedMs,
                     Math.max(old.latest, row.startedAt)));
@@ -31,7 +35,7 @@ public final class RecommendationEngine {
         var recent = signals(month);
         var lifetime = signals(all);
         var artists = new HashMap<String,Long>();
-        for (var row : month) if (row.listenedMs>0 && row.trackKey!=null && row.trackKey.startsWith("LOCAL:") && row.plays > 0 && !artist(row.artist).isEmpty())
+        for (var row : month) if (row.listenedMs>0 && supported(row.trackKey) && row.plays > 0 && !artist(row.artist).isEmpty())
             artists.merge(artist(row.artist), row.plays, Long::sum);
         long maxPlays=0,maxTime=0,maxArtist=0;
         for (var value : recent.values()) { maxPlays=Math.max(maxPlays,value.plays); maxTime=Math.max(maxTime,value.time); }
@@ -40,7 +44,7 @@ public final class RecommendationEngine {
         var keys = new HashSet<String>();
         for (MusicTrack track : available) {
             String key=track.key.storageKey();
-            if (!key.startsWith("LOCAL:") || excluded.contains(key) || !keys.add(key)) continue;
+            if (!supported(key) || excluded.contains(key) || !keys.add(key)) continue;
             var signal=recent.getOrDefault(key,new Signal(0,0,0));
             var history=lifetime.get(key);
             boolean liked=favorites.contains(key);

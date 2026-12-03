@@ -63,7 +63,15 @@ public final class PlaylistDialogs {
     }
 
     public static void add(AppCompatActivity host, MusicTrack track) {
-        if (!track.capabilities.nativeQueue) return;
+        add(host, List.of(track));
+    }
+
+    /** TASK16: one sheet for one or many tracks; a playlist counts as "already in" only if it holds all of them. */
+    public static void add(AppCompatActivity host, List<MusicTrack> source) {
+        var tracks = new ArrayList<MusicTrack>();
+        for (MusicTrack item : source)
+            if (item.capabilities.nativeQueue || item.key.source == com.example.nghenhac.domain.model.MusicSource.SOUNDCLOUD) tracks.add(item);
+        if (tracks.isEmpty()) return;
         var app = MusicApplication.from(host);
         var model = new ViewModelProvider(host).get(PersonalViewModel.class);
         var binding = SheetAddPlaylistBinding.inflate(host.getLayoutInflater());
@@ -75,21 +83,21 @@ public final class PlaylistDialogs {
             Long id = row.playlist.id;
             if (!selected.add(id)) selected.remove(id);
             List<LibraryRows.PlaylistSummary> items = playlists.getValue();
-            if (items != null) renderChoices(host, model, binding, adapterFrom(binding), items, selected, track);
+            if (items != null) renderChoices(host, model, binding, adapterFrom(binding), items, selected, tracks);
         }, null);
         binding.playlists.setLayoutManager(new LinearLayoutManager(host));
         binding.playlists.setAdapter(adapter);
         binding.save.setEnabled(false);
         binding.create.setOnClickListener(v -> {
             dialog.dismiss();
-            edit(host, null, List.of(track), id -> open(host, id));
+            edit(host, null, tracks, id -> open(host, id));
         });
         Observer<List<LibraryRows.PlaylistSummary>> observer = rows ->
-                renderChoices(host, model, binding, adapter, rows, selected, track);
+                renderChoices(host, model, binding, adapter, rows, selected, tracks);
         binding.save.setOnClickListener(v -> {
             v.setEnabled(false);
             var targets = new ArrayList<>(selected);
-            model.run(() -> app.personal.add(targets, List.of(track)), count -> {
+            model.run(() -> app.personal.add(targets, tracks), count -> {
                 if (!dialog.isShowing()) return;
                 if (count == null) { v.setEnabled(true); notice(host, R.string.personal_error); return; }
                 notice(host, count > 0 ? R.string.personal_added : R.string.personal_already_in);
@@ -107,9 +115,17 @@ public final class PlaylistDialogs {
 
     private static void renderChoices(AppCompatActivity host, PersonalViewModel model, SheetAddPlaylistBinding binding,
                                       PersonalRows adapter, List<LibraryRows.PlaylistSummary> choices,
-                                      HashSet<Long> selected, MusicTrack track) {
+                                      HashSet<Long> selected, List<MusicTrack> tracks) {
         var app = MusicApplication.from(host);
-        model.run(() -> app.personal.membership(track.key.storageKey()), membership -> {
+        model.run(() -> {
+            // Playlists containing every selected track (intersection); one track = the old behaviour.
+            java.util.Set<Long> all = null;
+            for (MusicTrack item : tracks) {
+                var ids = new HashSet<>(app.personal.membership(item.key.storageKey()));
+                if (all == null) all = ids; else all.retainAll(ids);
+            }
+            return all == null ? java.util.Set.<Long>of() : all;
+        }, membership -> {
             if (membership == null || !binding.getRoot().isAttachedToWindow()) return;
             selected.removeAll(membership);
             var rows = new ArrayList<PersonalRows.Row>();

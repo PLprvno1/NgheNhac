@@ -1,9 +1,7 @@
 package com.example.nghenhac;
 
 import android.content.Intent;
-import android.app.ActivityOptions;
 import android.os.Bundle;
-import android.text.TextUtils;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
@@ -23,7 +21,6 @@ import com.example.nghenhac.app.MusicApplication;
 import com.example.nghenhac.data.youtube.YouTubePrivacy;
 import com.example.nghenhac.databinding.ActivityMainBinding;
 import com.example.nghenhac.playback.nativeaudio.NativePlayback;
-import com.example.nghenhac.playback.nativeaudio.QueueMedia;
 import com.example.nghenhac.ui.Ui;
 import com.example.nghenhac.ui.discovery.Topics;
 import com.example.nghenhac.ui.favorites.FavoritesFragment;
@@ -31,7 +28,6 @@ import com.example.nghenhac.ui.home.HomeFragment;
 import com.example.nghenhac.ui.home.HomeViewModel;
 import com.example.nghenhac.ui.library.LibraryFragment;
 import com.example.nghenhac.ui.library.LibraryViewModel;
-import com.example.nghenhac.ui.player.AudioPlayerActivity;
 import com.example.nghenhac.ui.player.QueueActivity;
 import com.example.nghenhac.ui.search.SearchFragment;
 import com.example.nghenhac.ui.search.SearchViewModel;
@@ -39,6 +35,8 @@ import com.example.nghenhac.ui.settings.SettingsActivity;
 
 public class MainActivity extends AppCompatActivity {
     public static final String OPEN_LIBRARY = "openLibrary";
+    /** TASK 19A: Account page shortcut to the Favorites tab. */
+    public static final String OPEN_FAVORITES = "openFavorites";
     private ActivityMainBinding binding;
     private NativePlayback playback;
     private LibraryViewModel library;
@@ -47,12 +45,13 @@ public class MainActivity extends AppCompatActivity {
     private int tab = R.id.nav_home;
     private boolean audioErrorShown;
     private boolean keyboardVisible;
-    private String miniMediaId;
-    private String miniAudioUri, miniArtworkUri;
+    private com.example.nghenhac.ui.player.MiniPlayerBar mini;
 
     @Override protected void onCreate(Bundle state) {
         setTheme(R.style.Theme_NgheNhac);
         super.onCreate(state);
+        // TASK 19A: AccountGate already sent the user to sign-in; do not touch any data space here.
+        if (!com.example.nghenhac.account.AccountGate.allowed(this)) return;
         EdgeToEdge.enable(this);
         binding = ActivityMainBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
@@ -61,42 +60,8 @@ public class MainActivity extends AppCompatActivity {
         library = new ViewModelProvider(this).get(LibraryViewModel.class);
         localMedia = new com.example.nghenhac.data.local.LocalMediaObserver(this, library::refresh);
         playback = MusicApplication.from(this).playback;
+        mini = new com.example.nghenhac.ui.player.MiniPlayerBar(this, binding.miniPlayer, this::landscapeNavigation);
         playback.state().observe(this, current -> {
-            var item = current.item;
-            boolean showMini = item != null && playback.nativeActive() && !keyboardVisible;
-            boolean appeared = showMini && binding.miniPlayer.getVisibility() != View.VISIBLE;
-            binding.miniPlayer.setVisibility(showMini ? View.VISIBLE : View.GONE);
-            landscapeNavigation(showMini);
-            if (item != null) {
-                String title = Ui.or(this, item.mediaMetadata.title, R.string.track_missing_title);
-                String artist = Ui.or(this, item.mediaMetadata.artist, R.string.unknown_artist);
-                if (!TextUtils.equals(binding.miniTitle.getText(), title)
-                        || !TextUtils.equals(binding.miniArtist.getText(), artist)) {
-                    binding.miniTitle.setText(title);
-                    binding.miniArtist.setText(artist);
-                    binding.miniDetails.setContentDescription(getString(R.string.mini_open, title, artist));
-                }
-                binding.miniToggle.setContentDescription(getString(current.willPlay ? R.string.pause : R.string.play));
-                binding.miniToggle.setImageResource(current.willPlay ? R.drawable.ic_pause : R.drawable.ic_play);
-                binding.miniNext.setVisibility(current.hasNext ? View.VISIBLE : View.GONE);
-                binding.miniProgress.setProgress(current.durationMs <= 0 ? 0 : (int) Math.min(
-                        1000, 1000.0 * current.positionMs / current.durationMs));
-                String artwork = item.mediaMetadata.artworkUri == null ? null : item.mediaMetadata.artworkUri.toString();
-                String audio = QueueMedia.uri(item);
-                if (miniMediaId == null || !TextUtils.equals(miniAudioUri, audio)
-                        || !TextUtils.equals(miniArtworkUri, artwork)) {
-                    miniAudioUri = audio;
-                    miniArtworkUri = artwork;
-                    Ui.cover(binding.miniArtwork, artwork, audio);
-                }
-                miniMediaId = item.mediaId;
-                if (appeared && Ui.motionsEnabled()) {
-                    binding.miniPlayer.setAlpha(0f);
-                    binding.miniPlayer.animate().alpha(1f).setDuration(180).start();
-                }
-            } else {
-                miniMediaId = null;
-            }
             if (current.error && !audioErrorShown) {
                 Toast.makeText(this, current.errorMessage, Toast.LENGTH_SHORT).show();
             }
@@ -114,25 +79,13 @@ public class MainActivity extends AppCompatActivity {
                 library.clearMessage();
             }
         });
-        binding.miniDetails.setOnClickListener(v -> {
-            Intent intent = new Intent(this, AudioPlayerActivity.class);
-            View artwork = binding.miniArtwork;
-            if (Ui.motionsEnabled() && artwork.isLaidOut()) {
-                startActivity(intent, ActivityOptions.makeScaleUpAnimation(artwork, 0, 0,
-                        artwork.getWidth(), artwork.getHeight()).toBundle());
-            } else {
-                startActivity(intent);
-            }
-        });
-        binding.miniPlayer.setOnClickListener(v -> binding.miniDetails.performClick());
-        binding.miniToggle.setOnClickListener(v -> playback.toggle());
-        binding.miniNext.setOnClickListener(v -> playback.next());
         back = new OnBackPressedCallback(false) {
             @Override public void handleOnBackPressed() { navigateTo(R.id.nav_home); }
         };
         getOnBackPressedDispatcher().addCallback(this, back);
         int initial = state == null ? (getIntent().getBooleanExtra(OPEN_LIBRARY, false)
-                ? R.id.nav_library : R.id.nav_home) : state.getInt("tab", R.id.nav_home);
+                ? R.id.nav_library : getIntent().getBooleanExtra(OPEN_FAVORITES, false) ? R.id.nav_favorites
+                : R.id.nav_home) : state.getInt("tab", R.id.nav_home);
         binding.bottomNav.setSelectedItemId(initial);
         showTab(initial, false);
         binding.bottomNav.setOnItemSelectedListener(item -> {
@@ -148,8 +101,7 @@ public class MainActivity extends AppCompatActivity {
         if (keyboardVisible == visible) return;
         keyboardVisible = visible;
         binding.bottomNav.setVisibility(visible ? View.GONE : View.VISIBLE);
-        binding.miniPlayer.setVisibility(!visible && miniMediaId != null ? View.VISIBLE : View.GONE);
-        landscapeNavigation(!visible && miniMediaId!=null);
+        if (mini != null) mini.setHidden(visible);
         if (getSupportFragmentManager().getPrimaryNavigationFragment() instanceof SearchFragment) {
             ((SearchFragment) getSupportFragmentManager().getPrimaryNavigationFragment()).setKeyboardVisible(visible);
         }
@@ -182,6 +134,7 @@ public class MainActivity extends AppCompatActivity {
     @Override protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         if (intent.getBooleanExtra(OPEN_LIBRARY, false)) navigateTo(R.id.nav_library);
+        if (intent.getBooleanExtra(OPEN_FAVORITES, false)) navigateTo(R.id.nav_favorites);
         handleDeveloperIntent(intent);
     }
 
@@ -235,6 +188,8 @@ public class MainActivity extends AppCompatActivity {
         int id = item.getItemId();
         if (id == R.id.action_settings) {
             startActivity(new Intent(this, SettingsActivity.class));
+        } else if (id == R.id.action_account) {
+            startActivity(new Intent(this, com.example.nghenhac.ui.account.AccountActivity.class));
         } else if (id == R.id.action_queue) {
             startActivity(new Intent(this, QueueActivity.class));
         } else if (id == R.id.action_refresh) {

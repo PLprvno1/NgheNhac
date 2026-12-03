@@ -1,0 +1,100 @@
+{
+ "page": "https://soundcloud.com/scottbuckley/hiraeth-cc-by",
+ "resolve_ms": 4563,
+ "id": "838919956",
+ "title": "Hiraeth (CC-BY)",
+ "duration": 346.244,
+ "license": "cc-by",
+ "formats": [
+  {
+   "format_id": "hls_aac_96k",
+   "protocol": "m3u8_native",
+   "ext": "m4a",
+   "acodec": "mp4a.40.2",
+   "abr": 96,
+   "has_drm": null
+  },
+  {
+   "format_id": "hls_aac_160k",
+   "protocol": "m3u8_native",
+   "ext": "m4a",
+   "acodec": "mp4a.40.2",
+   "abr": 160,
+   "has_drm": null
+  }
+ ],
+ "chosen": "hls_aac_160k",
+ "chosen_url": "https://playback.media-streaming.soundcloud.cloud/L4gXTN3uYGJY/aac_160k/83df4cc1-a8df-4ff...(query 716 chars)",
+ "manifest": {
+  "status": 200,
+  "content_type": "application/vnd.apple.mpegurl",
+  "segments": 35,
+  "total_s": 346.2,
+  "encrypted": false,
+  "map": true,
+  "endlist": true
+ },
+ "init": {
+  "status": 200,
+  "content_type": "audio/mp4",
+  "bytes": 884,
+  "head": "0000001c6674797069736f35"
+ },
+ "seg0": {
+  "status": 200,
+  "content_type": "audio/mp4",
+  "bytes": 202283,
+  "head": "00000018737479706d736468"
+ },
+ "url_expires_in_s": 7543
+}
+{
+ "page": "https://soundcloud.com/the80m/the-following",
+ "resolve_ms": 5202,
+ "id": "343609555",
+ "title": "The Following",
+ "duration": 397.175,
+ "license": "all-rights-reserved",
+ "formats": [
+  {
+   "format_id": "hls_aac_96k",
+   "protocol": "m3u8_native",
+   "ext": "m4a",
+   "acodec": "mp4a.40.2",
+   "abr": 96,
+   "has_drm": null
+  },
+  {
+   "format_id": "hls_aac_160k",
+   "protocol": "m3u8_native",
+   "ext": "m4a",
+   "acodec": "mp4a.40.2",
+   "abr": 160,
+   "has_drm": null
+  }
+ ],
+ "chosen": "hls_aac_160k",
+ "chosen_url": "https://playback.media-streaming.soundcloud.cloud/BYeg6iJhZee8/aac_160k/d3b1d913-bca3-4cb...(query 716 chars)",
+ "manifest": {
+  "status": 200,
+  "content_type": "application/vnd.apple.mpegurl",
+  "segments": 40,
+  "total_s": 397.2,
+  "encrypted": false,
+  "map": true,
+  "endlist": true
+ },
+ "init": {
+  "status": 200,
+  "content_type": "audio/mp4",
+  "bytes": 954,
+  "head": "0000001c6674797069736f35"
+ },
+ "seg0": {
+  "status": 200,
+  "content_type": "audio/mp4",
+  "bytes": 202357,
+  "head": "00000018737479706d736468"
+ },
+ "url_expires_in_s": 7595
+}

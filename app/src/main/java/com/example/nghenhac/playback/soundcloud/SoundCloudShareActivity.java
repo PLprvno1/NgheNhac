@@ -12,6 +12,8 @@ import com.example.nghenhac.R;
 public final class SoundCloudShareActivity extends Activity {
     @Override protected void onCreate(Bundle saved) {
         super.onCreate(saved);
+        // TASK 19A: a shared link waits for the sign-in choice (AccountGate replays it afterwards).
+        if (!com.example.nghenhac.account.AccountGate.allowed(this)) return;
         Intent intent = getIntent();
         String link = null;
         if (Intent.ACTION_SEND.equals(intent.getAction()) && "text/plain".equals(intent.getType())) {

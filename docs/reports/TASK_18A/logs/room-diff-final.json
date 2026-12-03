@@ -1,0 +1,60 @@
+{
+ "integrity": "ok",
+ "user_version": 3,
+ "tables": {
+  "download_tasks": {
+   "before": 7,
+   "after": 7,
+   "missing": [],
+   "extra": []
+  },
+  "favorites": {
+   "before": 0,
+   "after": 0,
+   "missing": [],
+   "extra": []
+  },
+  "listening_events": {
+   "before": 98,
+   "after": 98,
+   "missing": [],
+   "extra": []
+  },
+  "listening_history": {
+   "before": 16,
+   "after": 16,
+   "missing": [],
+   "extra": []
+  },
+  "local_tracks": {
+   "before": 16,
+   "after": 16,
+   "missing": [],
+   "extra": []
+  },
+  "playlist_covers": {
+   "before": 0,
+   "after": 0,
+   "missing": [],
+   "extra": []
+  },
+  "playlist_tracks": {
+   "before": 0,
+   "after": 0,
+   "missing": [],
+   "extra": []
+  },
+  "playlists": {
+   "before": 0,
+   "after": 0,
+   "missing": [],
+   "extra": []
+  },
+  "saved_links": {
+   "before": 1,
+   "after": 1,
+   "missing": [],
+   "extra": []
+  }
+ }
+}

@@ -1,0 +1,19 @@
+com.example.nghenhac:id/online_favorite Thêm vào Yêu thích
+com.example.nghenhac:id/online_favorite Bỏ khỏi Yêu thích
+com.example.nghenhac:id/track_personal Bỏ khỏi Yêu thích
+MediaSession ('state=PlaybackState {state=PLAYING(3), position=0, buffered position=1439, speed=1.0, updated=16418242, actions=7339995, custom actions=[], active item id=0, error=null}', 'metadata: size=15, description=Sentinel (CC-BY), Scott Buckley, SoundCloud')
+com.example.nghenhac:id/favorite Bỏ khỏi Yêu thích
+com.example.nghenhac:id/favorite Thêm vào Yêu thích
+com.example.nghenhac:id/favorite Thêm vào Yêu thích
+com.example.nghenhac:id/favorite Bỏ khỏi Yêu thích
+com.example.nghenhac:id/mini_favorite Bỏ khỏi Yêu thích
+com.example.nghenhac:id/mini_favorite Thêm vào Yêu thích
+com.example.nghenhac:id/mini_favorite Thêm vào Yêu thích
+com.example.nghenhac:id/mini_favorite Bỏ khỏi Yêu thích
+com.example.nghenhac:id/track_personal Bỏ khỏi Yêu thích
+com.example.nghenhac:id/online_favorite Thêm vào Yêu thích
+com.example.nghenhac:id/online_favorite Bỏ khỏi Yêu thích
+MediaSession ('state=PlaybackState {state=PLAYING(3), position=0, buffered position=26148, speed=1.0, updated=16482830, actions=7340027, custom actions=[], active item id=1, error=null}', 'metadata: size=12, description=Hiraeth, Scott Buckley, www.scottbuckley.com.au/library')
+Local-first verified: LOCAL content URI and matching downloadOrigin
+Fixture removed: Sentinel (CC-BY)
+Fixture removed: Hiraeth (CC-BY)

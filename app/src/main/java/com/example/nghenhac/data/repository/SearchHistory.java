@@ -16,8 +16,11 @@ public final class SearchHistory {
     private static final int LIMIT = 20;
     private final SharedPreferences preferences;
 
-    public SearchHistory(Context context) {
-        preferences = context.getSharedPreferences("search_history", Context.MODE_PRIVATE);
+    public SearchHistory(Context context) { this(context, "search_history"); }
+
+    /** TASK 19A: one history file per account scope (Guest keeps "search_history"). */
+    public SearchHistory(Context context, String storage) {
+        preferences = context.getSharedPreferences(storage, Context.MODE_PRIVATE);
     }
 
     public List<String> terms() {

@@ -1,0 +1,40 @@
+> Task :app:assembleDebug UP-TO-DATE
+> Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:compileDebugAndroidTestKotlin NO-SOURCE
+> Task :pythonresolver:extractDebugAnnotations UP-TO-DATE
+> Task :pythonresolver:syncDebugLibJars UP-TO-DATE
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :pythonresolver:bundleDebugLocalLintAar UP-TO-DATE
+> Task :pythonresolver:lintAnalyzeDebug UP-TO-DATE
+> Task :app:compileDebugAndroidTestJavaWithJavac UP-TO-DATE
+> Task :app:dexBuilderDebugAndroidTest UP-TO-DATE
+> Task :app:mergeProjectDexDebugAndroidTest UP-TO-DATE
+> Task :app:processDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:mergeDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:packageDebugAndroidTest UP-TO-DATE
+> Task :app:assembleDebugAndroidTest UP-TO-DATE
+> Task :app:createDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+> Task :pythonresolver:generateDebugAndroidTestLintModel UP-TO-DATE
+> Task :pythonresolver:generateDebugUnitTestLintModel UP-TO-DATE
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:generateDebugLintReportModel
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:compileDebugUnitTestJavaWithJavac
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :pythonresolver:lintAnalyzeDebugAndroidTest UP-TO-DATE
+> Task :pythonresolver:lintAnalyzeDebugUnitTest UP-TO-DATE
+> Task :app:testDebugUnitTest
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:lintAnalyzeDebug
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///D:/Android/NgheNhac/app/build-demo/reports/lint-results-debug.html
+Wrote SARIF report to file:///D:/Android/NgheNhac/app/build-demo/reports/lint-results-debug.sarif
+
+> Task :app:lintDebug
+
+BUILD SUCCESSFUL in 19s
+134 actionable tasks: 12 executed, 122 up-to-date
+Configuration cache entry stored.

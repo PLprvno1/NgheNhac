@@ -20,3 +20,6 @@ local.properties
 /app/build-standard/
 
 /app/build-demo/
+
+# TASK 19A: Firebase client config stays local (not committed to a public repository).
+/app/google-services.json

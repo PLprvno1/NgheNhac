@@ -58,6 +58,14 @@ public final class NativeTrackMenu implements TrackAdapter.Menu {
     public void setFileDetails(java.util.function.Function<MusicTrack, String> detail) { fileDetails = detail; }
 
     @Override public void create(ContextMenu menu, MusicTrack track) {
+        if (track.key.source == com.example.nghenhac.domain.model.MusicSource.SOUNDCLOUD) {
+            menu.setHeaderTitle(Ui.or(host, track.title, R.string.track_missing_title));
+            menu.add(R.string.personal_add_playlist).setOnMenuItemClickListener(item -> {
+                PlaylistDialogs.add(host, track);
+                return true;
+            });
+            return;
+        }
         if (!track.capabilities.nativeQueue) return;
         menu.setHeaderTitle(Ui.or(host, track.title, R.string.track_missing_title));
         menu.add(R.string.queue_play_now).setOnMenuItemClickListener(item -> {

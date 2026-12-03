@@ -1,0 +1,4 @@
+{"t": "23:20:20", "state": "PLAYING", "position_ms": 3535, "buffered_ms": 60000, "track": "Convergence (CC-BY), Scott Buckley, SoundCloud", "screen": "Dozing", "top": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"}
+{"t": "23:20:35", "state": "PLAYING", "position_ms": 19117, "buffered_ms": 70008, "track": "Convergence (CC-BY), Scott Buckley, SoundCloud", "screen": "Asleep", "top": null}
+{"t": "23:20:50", "state": "PLAYING", "position_ms": 36146, "buffered_ms": 90000, "track": "Convergence (CC-BY), Scott Buckley, SoundCloud", "screen": "Asleep", "top": null}
+{"t": "23:21:05", "state": "PLAYING", "position_ms": 49435, "buffered_ms": 100008, "track": "Convergence (CC-BY), Scott Buckley, SoundCloud", "screen": "Asleep", "top": null}

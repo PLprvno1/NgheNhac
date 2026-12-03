@@ -21,7 +21,7 @@ val resolverLocal = Properties().apply {
 }
 chaquopy {
     defaultConfig {
-        version = "3.13"
+        version = "3.12"
         (providers.gradleProperty("resolverBuildPython").orNull ?: resolverLocal.getProperty("resolver.buildPython"))?.let { buildPython(it) }
         pip { install("yt-dlp==2026.11.23") }
     }

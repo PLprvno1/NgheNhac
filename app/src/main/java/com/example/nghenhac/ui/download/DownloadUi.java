@@ -38,6 +38,18 @@ public final class DownloadUi {
                     host.getString(R.string.download_source_page,provider)));
             if(source.attribution().startsWith("https://"))sheet.attribution.setOnClickListener(v->
                 com.example.nghenhac.ui.Ui.openExternal(host,Uri.parse(source.attribution())));
+            var resolver=MusicApplication.from(host).downloads.resolver;
+            String licensePage=resolver.licenseSource(source.key());
+            if(source.key().startsWith("SOUNDCLOUD:") && licensePage.startsWith("https://")){
+                // TASK15A: name the real file origin; a mapped SoundCloud track is never fetched from SoundCloud CDN.
+                String origin=Uri.parse(licensePage).getHost();
+                if(origin!=null && origin.startsWith("www."))origin=origin.substring(4);
+                int label="ARTIST_OFFICIAL".equals(resolver.provider(source.key()))
+                        ?R.string.sc_dl_artist_source:R.string.sc_dl_archive_source;
+                sheet.attribution.setText(host.getString(R.string.sc_dl_attribution_line,source.attribution(),
+                        source.rights(),host.getString(label,origin)));
+                sheet.attribution.setOnClickListener(v->com.example.nghenhac.ui.Ui.openExternal(host,Uri.parse(licensePage)));
+            }
         }
         if (source.local()) {
             boolean original = "MP3".equals(format);

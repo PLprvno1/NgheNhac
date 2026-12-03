@@ -1,0 +1,12 @@
+### Offline, cache con han (22:14:05)
+discovery_caption | Bài hát SoundCloud theo chủ đề: Chill, Tập luyện,  |  | [44,1486][1036,1574]
+discovery_play_all | Phát tất cả |  | [44,1596][529,1728]
+track_title | list nhạc tập luyện voice suy i.mp3 |  | [270,1750][750,1812]
+FATAL: 0
+
+### Offline, cache cu (day-1, savedAt-25h) -> thu tai lai that bai -> hien cache cu kem ghi chu (22:14:25)
+discovery_caption | Bài hát SoundCloud theo chủ đề: Chill, Tập luyện,  |  | [44,1486][1036,1574]
+discovery_play_all | Phát tất cả |  | [44,1596][529,1728]
+discovery_status | Không cập nhật được, đang hiển thị danh sách đã lư |  | [44,1728][1036,1812]
+failedAt ghi nhan: 1
+FATAL: 0

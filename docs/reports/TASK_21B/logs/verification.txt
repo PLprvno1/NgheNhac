@@ -1,0 +1,44 @@
+demo
+{'name': 'com.example.nghenhac.ui.home.DailyDiscoveryTest', 'tests': '5', 'errors': '0', 'failures': '0', 'skipped': '0'}
+  mergeCapsTheListSize
+  manualRefreshAndAutoRetryAreRateLimited
+  mergeInterleavesSkipsSetsInvalidAndDuplicates
+  cacheIsFreshOnlyForTheSameDayWithin24Hours
+  topicsRotateDailyAndStayDistinct
+{'name': 'com.example.nghenhac.ui.home.MusicMoodTest', 'tests': '2', 'errors': '0', 'failures': '0', 'skipped': '0'}
+  cacheLastsExactly24HoursAcrossMidnight
+  fallbackCountsOnlyDistinctPlayableLinks
+0 errors, 11 warnings
+  InconsistentLayout Warning
+  AndroidGradlePluginVersion Warning
+  GradleDependency Warning
+  GradleDependency Warning
+  GradleDependency Warning
+  GradleDependency Warning
+  GradleDependency Warning
+  SetJavaScriptEnabled Warning
+  SetJavaScriptEnabled Warning
+  MergeRootFrame Warning
+  NestedWeights Warning
+standard
+{'name': 'com.example.nghenhac.ui.home.DailyDiscoveryTest', 'tests': '5', 'errors': '0', 'failures': '0', 'skipped': '0'}
+  mergeCapsTheListSize
+  manualRefreshAndAutoRetryAreRateLimited
+  mergeInterleavesSkipsSetsInvalidAndDuplicates
+  cacheIsFreshOnlyForTheSameDayWithin24Hours
+  topicsRotateDailyAndStayDistinct
+{'name': 'com.example.nghenhac.ui.home.MusicMoodTest', 'tests': '2', 'errors': '0', 'failures': '0', 'skipped': '0'}
+  cacheLastsExactly24HoursAcrossMidnight
+  fallbackCountsOnlyDistinctPlayableLinks
+0 errors, 11 warnings
+  InconsistentLayout Warning
+  AndroidGradlePluginVersion Warning
+  GradleDependency Warning
+  GradleDependency Warning
+  GradleDependency Warning
+  GradleDependency Warning
+  GradleDependency Warning
+  SetJavaScriptEnabled Warning
+  SetJavaScriptEnabled Warning
+  MergeRootFrame Warning
+  NestedWeights Warning

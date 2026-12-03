@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TASK16: Library experience -->
+    <string name="library_scope_songs">Bài hát</string>
+    <string name="library_scope_artists">Nghệ sĩ</string>
+    <string name="library_scope_albums">Album</string>
+    <string name="library_scope_folders">Thư mục</string>
+    <string name="library_unknown_artist_group">Không rõ nghệ sĩ</string>
+    <string name="library_unknown_album_group">Không rõ album</string>
+    <string name="library_unknown_folder_group">Tệp đã nhập / không rõ thư mục</string>
+    <string name="library_group_summary">%1$s · %2$s</string>
+    <string name="library_groups_empty">Chưa có nhóm nào trong nhạc thiết bị.</string>
+    <string name="library_sort_by">Sắp xếp theo</string>
+    <string name="library_sort_title">Tên bài</string>
+    <string name="library_sort_artist">Nghệ sĩ</string>
+    <string name="library_sort_album">Album</string>
+    <string name="library_sort_duration">Thời lượng</string>
+    <string name="library_sort_added">Ngày thêm</string>
+    <string name="library_sort_ascending">Tăng dần</string>
+    <string name="library_sort_descending">Giảm dần</string>
+    <string name="library_select_mode">Chọn nhiều bài</string>
+    <string name="library_select_all">Chọn tất cả</string>
+    <string name="library_select_clear">Bỏ chọn</string>
+    <string name="library_select_queue">Hàng đợi</string>
+    <string name="library_select_favorite">Yêu thích</string>
+    <string name="library_select_playlist">Playlist</string>
+    <string name="library_selected_row">Đã chọn · %1$s</string>
+    <string name="library_queue_failed">Không thêm được vào hàng đợi. Hãy phát một bài trước.</string>
+    <string name="library_group_missing">Nhóm này không còn bài hát nào trên thiết bị.</string>
+    <plurals name="library_selected_count">
+        <item quantity="other">Đã chọn %1$d bài</item>
+    </plurals>
+    <plurals name="library_queue_added">
+        <item quantity="other">Đã thêm %1$d bài vào hàng đợi</item>
+    </plurals>
+    <plurals name="library_favorites_added">
+        <item quantity="other">Đã thêm %1$d bài vào Yêu thích</item>
+    </plurals>
+</resources>

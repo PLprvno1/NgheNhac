@@ -17,6 +17,7 @@ import java.util.TimeZone;
 
 public final class ListeningStatsViewModel extends AndroidViewModel {
     private final MusicApplication app;
+    private final com.example.nghenhac.data.database.MusicDatabase database;
     private final Handler main = new Handler(Looper.getMainLooper());
     private final MutableLiveData<ListeningStatistics> data = new MutableLiveData<>();
     private final MutableLiveData<Boolean> error = new MutableLiveData<>(false);
@@ -34,7 +35,8 @@ public final class ListeningStatsViewModel extends AndroidViewModel {
     public ListeningStatsViewModel(@NonNull Application application) {
         super(application);
         app = (MusicApplication) application;
-        app.libraryWorker.execute(() -> app.database.getInvalidationTracker().addObserver(observer));
+        database = app.database; // TASK 19A: same database for add/remove
+        app.libraryWorker.execute(() -> database.getInvalidationTracker().addObserver(observer));
     }
 
     ListeningStatistics.Period period() { return period; }
@@ -71,6 +73,6 @@ public final class ListeningStatsViewModel extends AndroidViewModel {
 
     @Override protected void onCleared() {
         cleared = true;
-        app.libraryWorker.execute(() -> app.database.getInvalidationTracker().removeObserver(observer));
+        app.libraryWorker.execute(() -> database.getInvalidationTracker().removeObserver(observer));
     }
 }

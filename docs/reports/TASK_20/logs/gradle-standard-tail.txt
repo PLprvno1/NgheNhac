@@ -1,0 +1,40 @@
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:compileDebugAndroidTestKotlin NO-SOURCE
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:processDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :app:mergeDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:compileDebugUnitTestJavaWithJavac
+
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+> Task :app:compileDebugAndroidTestJavaWithJavac
+
+> Task :app:mergeDebugJavaResource
+> Task :app:testDebugUnitTest
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:packageDebugAndroidTest
+> Task :app:assembleDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:assembleDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:lintAnalyzeDebug
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///D:/Android/NgheNhac/app/build-standard/reports/lint-results-debug.html
+Wrote SARIF report to file:///D:/Android/NgheNhac/app/build-standard/reports/lint-results-debug.sarif
+
+> Task :app:lintDebug
+
+[Incubating] Problems report is available at: file:///D:/Android/NgheNhac/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 34s
+86 actionable tasks: 44 executed, 42 up-to-date
+Configuration cache entry stored.

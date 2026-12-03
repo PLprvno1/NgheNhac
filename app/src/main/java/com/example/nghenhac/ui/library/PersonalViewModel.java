@@ -5,7 +5,10 @@ import android.os.Handler;
 import android.os.Looper;
 
 import androidx.lifecycle.AndroidViewModel;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.lifecycle.Lifecycle;
 
+import com.example.nghenhac.R;
 import com.example.nghenhac.app.MusicApplication;
 import com.example.nghenhac.domain.model.MusicTrack;
 
@@ -19,6 +22,7 @@ public final class PersonalViewModel extends AndroidViewModel {
     private final MusicApplication app;
     private final Handler main = new Handler(Looper.getMainLooper());
     private volatile boolean cleared;
+    private int queueRequest;
 
     public PersonalViewModel(Application application) {
         super(application);
@@ -55,6 +59,32 @@ public final class PersonalViewModel extends AndroidViewModel {
             }
             app.playback.playCollection(request.items, request.index, shuffle);
             skipped.accept(source.size() - request.items.size());
+        });
+    }
+
+    public void playMixed(AppCompatActivity host, List<MusicTrack> source, int selected, boolean shuffle) {
+        com.example.nghenhac.ui.Ui.cancelTrackOpening(host);
+        int request = ++queueRequest;
+        List<MusicTrack> tracks = List.copyOf(source);
+        run(() -> {
+            var network = app.getSystemService(android.net.ConnectivityManager.class);
+            return MixedQueue.prepare(app, tracks, selected, shuffle, network == null || network.getActiveNetwork() != null);
+        }, result -> {
+            if (request != queueRequest || host.isFinishing()
+                    || !host.getLifecycle().getCurrentState().isAtLeast(Lifecycle.State.RESUMED)) return;
+            if (result == null) {
+                PlaylistDialogs.notice(host, R.string.personal_error);
+            } else if (result.widget() != null) {
+                com.example.nghenhac.playback.soundcloud.SoundCloudDiscoveryActivity.openPublicLink(
+                        host, result.widget().key.id, false);
+            } else if (result.items().isEmpty() || result.start() < 0) {
+                PlaylistDialogs.notice(host, result.offline() ? R.string.soundcloud_stream_network
+                        : result.widgetOnly() ? R.string.personal_widget_only : R.string.personal_unavailable);
+            } else if (app.playback.playNativeItems(result.items(), result.start(), shuffle)) {
+                PlaylistDialogs.skipped(host, tracks.size() - result.items().size());
+            } else {
+                PlaylistDialogs.notice(host, R.string.personal_error);
+            }
         });
     }
 

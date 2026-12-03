@@ -1,0 +1,15 @@
+--------- beginning of main
+12-03 20:35:03.834  9318  9339 I PERF18B : search soundcloud coldMs=3847 cacheMs=0 rows=8
+12-03 20:35:04.880  9318  9339 I PERF18B : scope switches=27 medianMs=4 maxMs=10 pssBeforeKb=94545 pssAfterKb=96784 dbFdsBefore=0 dbFdsAfter=16
+12-03 20:35:05.599  9318  9339 I PERF18B : library sort size=1000 key=TITLE medianMs=49
+12-03 20:35:06.303  9318  9339 I PERF18B : library sort size=1000 key=ARTIST medianMs=41
+12-03 20:35:06.404  9318  9339 I PERF18B : library group size=1000 kind=ARTIST groups=9 medianMs=35
+12-03 20:35:06.600  9318  9339 I PERF18B : library group size=1000 kind=ALBUM groups=815 medianMs=67
+12-03 20:35:06.631  9318  9339 I PERF18B : library group size=1000 kind=FOLDER groups=23 medianMs=8
+12-03 20:35:06.650  9318  9339 I PERF18B : library filter size=1000 hits=178 ms=19
+12-03 20:35:09.358  9318  9339 I PERF18B : library sort size=5000 key=TITLE medianMs=99
+12-03 20:35:13.142  9318  9339 I PERF18B : library sort size=5000 key=ARTIST medianMs=120
+12-03 20:35:13.596  9318  9339 I PERF18B : library group size=5000 kind=ARTIST groups=9 medianMs=151
+12-03 20:35:14.266  9318  9339 I PERF18B : library group size=5000 kind=ALBUM groups=2184 medianMs=207
+12-03 20:35:14.408  9318  9339 I PERF18B : library group size=5000 kind=FOLDER groups=23 medianMs=46
+12-03 20:35:14.527  9318  9339 I PERF18B : library filter size=5000 hits=930 ms=119

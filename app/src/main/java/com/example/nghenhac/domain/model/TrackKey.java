@@ -15,6 +15,20 @@ public final class TrackKey {
         return source.name() + ":" + id;
     }
 
+    /** Inverse of {@link #storageKey()} for the known namespaces; null for anything else (e.g. download-only keys). */
+    public static TrackKey parse(String storageKey) {
+        if (storageKey == null) return null;
+        int colon = storageKey.indexOf(':');
+        if (colon <= 0 || colon == storageKey.length() - 1) return null;
+        String prefix = storageKey.substring(0, colon);
+        for (MusicSource source : MusicSource.values()) {
+            if (source.name().equals(prefix)) return new TrackKey(source, storageKey.substring(colon + 1));
+        }
+        return null;
+    }
+
+    @Override public String toString() { return storageKey(); }
+
     @Override public boolean equals(Object other) {
         if (!(other instanceof TrackKey)) return false;
         TrackKey key = (TrackKey) other;

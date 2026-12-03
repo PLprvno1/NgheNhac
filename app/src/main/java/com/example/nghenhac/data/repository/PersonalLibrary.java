@@ -6,7 +6,6 @@ import androidx.lifecycle.LiveData;
 import com.example.nghenhac.data.database.LibraryDao;
 import com.example.nghenhac.data.database.LibraryRows;
 import com.example.nghenhac.data.database.SavedLinkEntity;
-import com.example.nghenhac.data.local.LocalMusicProvider;
 import com.example.nghenhac.data.youtube.YouTubeSearch;
 import com.example.nghenhac.domain.model.MusicTrack;
 import com.example.nghenhac.playback.soundcloud.SoundCloudLink;
@@ -23,14 +22,15 @@ public final class PersonalLibrary {
     public LiveData<List<LibraryRows.PlaylistSummary>> playlists() { return dao.playlistSummaries(); }
     public LiveData<LibraryRows.PlaylistDetail> playlist(long id) { return dao.playlistDetail(id); }
     public List<MusicTrack> coverTracks(long id) {
-        return dao.playlistCoverTracks(id).stream().map(LocalMusicProvider::restored).collect(Collectors.toList());
+        return dao.playlistCoverTracks(id).stream().map(TrackRows::restored).filter(java.util.Objects::nonNull)
+                .collect(Collectors.toList());
     }
     public byte[] cover(long id) { return dao.playlistCover(id); }
     public boolean setCover(long id, byte[] jpeg) { return dao.setPlaylistCover(id, jpeg, now()); }
 
     public long create(String title, String description, List<MusicTrack> tracks) {
         return dao.createPlaylist(name(title), description(description), tracks.stream()
-                .map(track -> LocalMusicProvider.stored(track, false)).collect(Collectors.toList()), now());
+                .map(TrackRows::stored).collect(Collectors.toList()), now());
     }
 
     public boolean edit(long id, String title, String description) {
@@ -40,7 +40,7 @@ public final class PersonalLibrary {
     public boolean delete(long id) { return dao.deletePlaylist(id) != 0; }
 
     public int add(List<Long> ids, List<MusicTrack> tracks) {
-        return dao.addToPlaylists(ids, tracks.stream().map(track -> LocalMusicProvider.stored(track, false))
+        return dao.addToPlaylists(ids, tracks.stream().map(TrackRows::stored)
                 .collect(Collectors.toList()), now());
     }
 

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/register_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" app:title="@string/account_register_title"
+        app:navigationIcon="@drawable/ic_nav_back" app:navigationContentDescription="@string/back" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:paddingHorizontal="@dimen/space_24" android:paddingBottom="@dimen/space_24">
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/name_field" style="@style/Widget.NgheNhac.Field"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/account_display_name"
+                app:startIconDrawable="@drawable/ic_account_person" app:counterEnabled="true" app:counterMaxLength="40">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/name" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textPersonName|textCapWords" android:autofillHints="name" android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/email_field" style="@style/Widget.NgheNhac.Field"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/account_email"
+                app:startIconDrawable="@drawable/ic_account_mail">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/email" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textEmailAddress" android:autofillHints="emailAddress" android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/password_field" style="@style/Widget.NgheNhac.Field"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/account_password"
+                app:endIconMode="password_toggle" app:startIconDrawable="@drawable/ic_account_lock">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/password" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textPassword" android:autofillHints="newPassword" android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/confirm_field" style="@style/Widget.NgheNhac.Field"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/account_password_confirm"
+                app:endIconMode="password_toggle" app:startIconDrawable="@drawable/ic_account_lock">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/confirm" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textPassword" android:autofillHints="newPassword"
+                    android:imeOptions="actionDone" android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView android:id="@+id/message" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8" android:accessibilityLiveRegion="polite" android:visibility="gone"
+                android:textAppearance="@style/TextAppearance.NgheNhac.Body" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/register" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_16" android:minHeight="52dp" android:text="@string/account_register_action" />
+            <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progress" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_8" android:indeterminate="true" android:visibility="gone" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/have_account" style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal"
+                android:minHeight="@dimen/touch_target" android:text="@string/account_have_account" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

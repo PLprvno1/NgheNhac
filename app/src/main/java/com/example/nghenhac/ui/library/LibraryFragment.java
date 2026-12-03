@@ -27,6 +27,7 @@ import com.example.nghenhac.data.repository.PersonalLibrary;
 import com.example.nghenhac.databinding.FragmentLibraryBinding;
 import com.example.nghenhac.domain.model.MusicTrack;
 import com.example.nghenhac.ui.TrackAdapter;
+import com.example.nghenhac.ui.Ui;
 import com.example.nghenhac.ui.download.DownloadManagerActivity;
 import com.example.nghenhac.ui.download.OfflineMusicActivity;
 import com.example.nghenhac.ui.player.NativeTrackMenu;
@@ -38,7 +39,11 @@ import java.util.Comparator;
 import java.util.List;
 
 public final class LibraryFragment extends Fragment {
-    private static final int ALL = 0, PLAYLIST = 1, LOCAL = 2, SAVED = 3;
+    /** TASK 19A: public so the Account page can open the Playlist scope. */
+    public static final int PLAYLIST = 1;
+    private static final int ALL = 0, LOCAL = 2, SAVED = 3, ARTIST = 4, ALBUM = 5, FOLDER = 6;
+    private TrackSelection selection;
+    private androidx.activity.OnBackPressedCallback exitSelection;
     private FragmentLibraryBinding binding;
     private LibraryViewModel model;
     private TrackAdapter tracks;
@@ -48,7 +53,6 @@ public final class LibraryFragment extends Fragment {
     private List<SavedLinkEntity> links = List.of();
     private String query = "";
     private int scope;
-    private int order;
 
     private final ActivityResultLauncher<String[]> documents = registerForActivityResult(
             new ActivityResultContracts.OpenMultipleDocuments(), uris -> model.importTracks(uris));
@@ -62,8 +66,8 @@ public final class LibraryFragment extends Fragment {
         var host = (MainActivity) requireActivity();
         var app = MusicApplication.from(host);
         model = new ViewModelProvider(host).get(LibraryViewModel.class);
-        order = host.getSharedPreferences("library_filters", Context.MODE_PRIVATE).getInt("order", -1);
-        if (state != null) scope = state.getInt("scope");
+        // TASK16: scope + sort persist across visits; the typed query survives with the activity-scoped model.
+        scope = state != null ? state.getInt("scope") : model.scope();
         var menu = new NativeTrackMenu(this, track -> app.playback.play(tracks.tracks(), track));
         tracks = new TrackAdapter(track -> app.playback.play(tracks.tracks(), track), menu);
         menu.follow(tracks);
@@ -71,27 +75,45 @@ public final class LibraryFragment extends Fragment {
         binding.tracks.setLayoutManager(new LinearLayoutManager(host));
         binding.tracks.setAdapter(new ConcatAdapter(collections, tracks));
         tracks.followPlayback(getViewLifecycleOwner(), app.playback);
+        exitSelection = new androidx.activity.OnBackPressedCallback(false) {
+            @Override public void handleOnBackPressed() { selection.finish(); }
+        };
+        host.getOnBackPressedDispatcher().addCallback(getViewLifecycleOwner(), exitSelection);
+        selection = new TrackSelection(host, binding.getRoot().findViewById(R.id.selection_bar), () -> tracks.tracks(), () -> {
+            if (tracks != null) tracks.selectionChanged();
+            exitSelection.setEnabled(selection.active());
+        });
+        tracks.setSelection(selection);
 
 
         binding.grantAudio.setOnClickListener(v -> permission.launch(audioPermission()));
         binding.create.setOnClickListener(v -> PlaylistDialogs.edit(host, null, List.of(), id -> PlaylistDialogs.open(host, id)));
         binding.order.setOnClickListener(this::orders);
-        int[] labels = {R.string.personal_all, R.string.personal_filter_playlists, R.string.personal_filter_device,
+        int[] labels = {R.string.personal_all, R.string.library_scope_songs, R.string.library_scope_artists,
+                R.string.library_scope_albums, R.string.library_scope_folders, R.string.personal_filter_playlists,
                 R.string.personal_saved};
+        int[] scopes = {ALL, LOCAL, ARTIST, ALBUM, FOLDER, PLAYLIST, SAVED};
         for (int i = 0; i < labels.length; i++) {
-            int choice = i;
+            int choice = scopes[i];
             Chip chip = new Chip(host);
             chip.setId(View.generateViewId());
             chip.setText(labels[i]);
-            chip.setCheckable(true);
-            chip.setCheckedIconVisible(false);
-            chip.setChipBackgroundColor(host.getColorStateList(R.color.source_fill));
-            chip.setTextColor(host.getColorStateList(R.color.source_ink));
+            Ui.styleChoice(chip);
             binding.libraryFilters.addView(chip);
-            if (scope == i) binding.libraryFilters.check(chip.getId());
-            chip.setOnClickListener(v -> { scope = choice; render(); });
+            if (scope == choice) binding.libraryFilters.check(chip.getId());
+            chip.setOnClickListener(v -> { scope = choice; model.scope(choice); selection.finish(); render(); });
         }
-        LibraryText.watch(binding.libraryQuery, text -> { query = text; render(); });
+        if (!model.query.isEmpty()) binding.libraryQuery.setText(model.query);
+        query = LibraryText.normalize(model.query);
+        binding.libraryQuery.addTextChangedListener(new android.text.TextWatcher() {
+            @Override public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
+            @Override public void onTextChanged(CharSequence s, int start, int before, int count) {
+                model.query = s.toString();
+                query = LibraryText.normalize(model.query);
+                render();
+            }
+            @Override public void afterTextChanged(android.text.Editable s) {}
+        });
         model.tracks().observe(getViewLifecycleOwner(), rows -> { local = rows; render(); });
         model.favorites().observe(getViewLifecycleOwner(), rows -> { favorites = rows; render(); });
         app.personal.playlists().observe(getViewLifecycleOwner(), rows -> { playlists = rows; render(); });
@@ -106,21 +128,30 @@ public final class LibraryFragment extends Fragment {
 
     private void orders(View anchor) {
         var menu = new PopupMenu(requireContext(), anchor);
-        var sort = menu.getMenu().addSubMenu(R.string.personal_sort);
-        int[] choices = {R.string.personal_sort_title, R.string.personal_sort_reverse, R.string.personal_sort_artist,
-                R.string.personal_sort_new, R.string.personal_sort_old};
-        int count = scope == PLAYLIST || scope == SAVED ? choices.length : 3;
-        for (int i = 0; i < count; i++) {
-            if ((scope == PLAYLIST || scope == SAVED) && i == 2) continue;
-            int item = i;
-            sort.add(1, i, 0, choices[i]).setCheckable(true).setChecked(order == i).setOnMenuItemClickListener(selected -> {
-                order = item;
-                requireActivity().getSharedPreferences("library_filters", Context.MODE_PRIVATE).edit().putInt("order", order).apply();
+        var sort = menu.getMenu().addSubMenu(R.string.library_sort_by);
+        var keys = LibraryGroups.SortKey.values();
+        int[] names = {R.string.library_sort_title, R.string.library_sort_artist, R.string.library_sort_album,
+                R.string.library_sort_duration, R.string.library_sort_added};
+        boolean collections = scope == PLAYLIST || scope == SAVED;
+        for (int i = 0; i < keys.length; i++) {
+            var key = keys[i];
+            if (collections && key != LibraryGroups.SortKey.TITLE && key != LibraryGroups.SortKey.ADDED) continue;
+            sort.add(1, i, 0, names[i]).setCheckable(true).setChecked(model.sortKey() == key).setOnMenuItemClickListener(item -> {
+                model.sort(key, model.sortDescending());
                 render();
                 return true;
             });
         }
         sort.setGroupCheckable(1, true, true);
+        sort.add(2, 100, 1, R.string.library_sort_ascending).setCheckable(true).setChecked(!model.sortDescending())
+                .setOnMenuItemClickListener(item -> { model.sort(model.sortKey(), false); render(); return true; });
+        sort.add(2, 101, 1, R.string.library_sort_descending).setCheckable(true).setChecked(model.sortDescending())
+                .setOnMenuItemClickListener(item -> { model.sort(model.sortKey(), true); render(); return true; });
+        sort.setGroupCheckable(2, true, true);
+        if (scope == ALL || scope == LOCAL) menu.getMenu().add(R.string.library_select_mode).setOnMenuItemClickListener(item -> {
+            selection.start(null);
+            return true;
+        });
         menu.getMenu().add(R.string.personal_history).setOnMenuItemClickListener(item -> {
             ListeningHistoryActivity.open((AppCompatActivity) requireActivity()); return true;
         });
@@ -147,19 +178,25 @@ public final class LibraryFragment extends Fragment {
         var items = new ArrayList<PersonalRows.Row>();
         if (scope == ALL && query.isEmpty()) {
             String favCount = count(favorites.size());
-            items.add(new PersonalRows.Row("offline", getString(R.string.offline_music), getString(R.string.offline_ready)));
+            items.add(new PersonalRows.Row("offline", getString(R.string.offline_music), getString(R.string.offline_ready))
+                    .icon(R.drawable.ic_file_download, R.color.personal_blue));
 
 
-            items.add(new PersonalRows.Row("favorites", getString(R.string.nav_favorites), favCount));
-            items.add(new PersonalRows.Row("history", getString(R.string.recent_title), getString(R.string.personal_history)));
-            items.add(new PersonalRows.Row("smart", getString(R.string.polish_smart_title), getString(R.string.polish_smart_caption)));
+            items.add(new PersonalRows.Row("favorites", getString(R.string.nav_favorites), favCount)
+                    .icon(R.drawable.ic_nav_heart, R.color.personal_purple));
+            items.add(new PersonalRows.Row("history", getString(R.string.recent_title), getString(R.string.personal_history))
+                    .icon(R.drawable.ic_history, R.color.personal_amber));
+            items.add(new PersonalRows.Row("smart", getString(R.string.polish_smart_title), getString(R.string.polish_smart_caption))
+                    .icon(R.drawable.ic_play, R.color.personal_rose));
         }
         if (scope == ALL || scope == PLAYLIST) {
             var list = new ArrayList<>(playlists);
             Comparator<LibraryRows.PlaylistSummary> titles = Comparator.comparing(row -> LibraryText.normalize(row.playlist.name));
-            if (order == 4) list.sort(Comparator.comparingLong(row -> row.playlist.createdAt));
-            else if (order == 3) list.sort(Comparator.comparingLong((LibraryRows.PlaylistSummary row) -> row.playlist.createdAt).reversed());
-            else list.sort(order == 1 ? titles.reversed() : titles);
+            boolean desc = model.sortDescending();
+            if (model.sortKey() == LibraryGroups.SortKey.ADDED) {
+                Comparator<LibraryRows.PlaylistSummary> created = Comparator.comparingLong(row -> row.playlist.createdAt);
+                list.sort(desc ? created.reversed() : created);
+            } else list.sort(desc ? titles.reversed() : titles);
             int start = items.size();
             for (var row : list) {
                 if (LibraryText.matches(query, row.playlist.name, row.playlist.description)) {
@@ -171,10 +208,13 @@ public final class LibraryFragment extends Fragment {
         }
         if (scope == ALL || scope == SAVED) {
             var saved = new ArrayList<>(links);
-            if (order == 4) saved.sort(Comparator.comparingLong(row -> row.savedAt));
-            else if (order == 0 || order == 1) {
+            boolean desc = model.sortDescending();
+            if (model.sortKey() == LibraryGroups.SortKey.ADDED) {
+                Comparator<SavedLinkEntity> when = Comparator.comparingLong(row -> row.savedAt);
+                saved.sort(desc ? when.reversed() : when);
+            } else {
                 Comparator<SavedLinkEntity> label = Comparator.comparing(row -> LibraryText.normalize(row.label));
-                saved.sort(order == 1 ? label.reversed() : label);
+                saved.sort(desc ? label.reversed() : label);
             }
             int start = items.size();
             for (var link : saved) {
@@ -189,20 +229,45 @@ public final class LibraryFragment extends Fragment {
         var matches = new ArrayList<MusicTrack>();
         if (scope == ALL || scope == LOCAL) {
             for (MusicTrack track : local) if (LibraryText.matches(query, track)) matches.add(track);
-            if (order == 2) matches.sort(Comparator.comparing(track -> LibraryText.normalize(track.artistOrChannel)));
-            else if (order == 1) matches.sort(LibraryText.byTitle().reversed());
-            else if (order >= 0) matches.sort(LibraryText.byTitle());
+            matches.sort(LibraryGroups.comparator(model.sortKey(), model.sortDescending(), model::facts));
             if (!matches.isEmpty()) items.add(heading("music-heading", R.string.device_music));
+        }
+        if (scope == ARTIST || scope == ALBUM || scope == FOLDER) {
+            var kind = scope == ARTIST ? LibraryGroups.Kind.ARTIST : scope == ALBUM ? LibraryGroups.Kind.ALBUM : LibraryGroups.Kind.FOLDER;
+            for (var group : LibraryGroups.groups(kind, local, model::facts)) {
+                String name = groupName(group);
+                boolean hit = LibraryText.matches(query, name)
+                        || group.tracks().stream().anyMatch(track -> LibraryText.matches(query, track));
+                if (!hit) continue;
+                String detail = getString(R.string.library_group_summary, count(group.tracks().size()),
+                        com.example.nghenhac.ui.Ui.time(host, group.durationMs()));
+                if (kind == LibraryGroups.Kind.ALBUM && group.tracks().get(0).artistOrChannel != null)
+                    detail = group.tracks().get(0).artistOrChannel + " · " + detail;
+                items.add(new PersonalRows.Row("g:" + kind.name() + ":" + group.key(), name, detail).track(cover(group)));
+            }
         }
         collections.submit(items, false);
         tracks.submit(matches, false);
+        selection.retainVisible();
 
         boolean granted = ContextCompat.checkSelfPermission(host, audioPermission()) == PackageManager.PERMISSION_GRANTED;
         binding.grantAudio.setVisibility(!granted && (scope == ALL || scope == LOCAL) ? View.VISIBLE : View.GONE);
         boolean empty = items.isEmpty() && matches.isEmpty();
         binding.empty.setVisibility(empty ? View.VISIBLE : View.GONE);
-        binding.empty.setText(!query.isEmpty() ? R.string.personal_no_results : scope == SAVED
+        binding.empty.setText(!query.isEmpty() ? R.string.personal_no_results
+                : scope == ARTIST || scope == ALBUM || scope == FOLDER ? R.string.library_groups_empty : scope == SAVED
                 ? R.string.personal_links_empty : scope == PLAYLIST ? R.string.playlist_empty_state : R.string.library_empty);
+    }
+
+    private String groupName(LibraryGroups.Group group) {
+        if (!group.name().isEmpty()) return group.name();
+        return getString(group.kind() == LibraryGroups.Kind.ARTIST ? R.string.library_unknown_artist_group
+                : group.kind() == LibraryGroups.Kind.ALBUM ? R.string.library_unknown_album_group : R.string.library_unknown_folder_group);
+    }
+
+    private static MusicTrack cover(LibraryGroups.Group group) {
+        for (MusicTrack track : group.tracks()) if (track.artwork != null) return track;
+        return group.tracks().get(0);
     }
 
     private PersonalRows.Row heading(String id, int name) {
@@ -225,6 +290,10 @@ public final class LibraryFragment extends Fragment {
     private void openCollection(PersonalRows.Row row) {
         var host = (MainActivity) requireActivity();
         if (row.playlist != null) PlaylistDialogs.open(host, row.playlist.id);
+        else if (row.id.startsWith("g:")) {
+            String[] parts = row.id.split(":", 3);
+            LibraryGroupActivity.open(host, LibraryGroups.Kind.valueOf(parts[1]), parts[2], row.title);
+        }
         else if ("favorites".equals(row.id)) host.navigateTo(R.id.nav_favorites);
         else if ("history".equals(row.id)) ListeningHistoryActivity.open(host);
         else if ("smart".equals(row.id)) com.example.nghenhac.ui.personal.PersonalizationActivity.choose(host);
@@ -234,10 +303,15 @@ public final class LibraryFragment extends Fragment {
         else if ("downloads".equals(row.id)) DownloadManagerActivity.open(host);
         else for (var link : links) {
             if (!(link.source + ":" + link.locator).equals(row.id)) continue;
-            new com.google.android.material.dialog.MaterialAlertDialogBuilder(host).setTitle(title(link))
+            var dialog = new com.google.android.material.dialog.MaterialAlertDialogBuilder(host).setTitle(title(link))
                     .setNeutralButton(R.string.personal_remove_link, (d, i) -> SavedLinks.remove(host, link))
-                    .setNegativeButton(R.string.cancel_action, null)
-                    .setPositiveButton(R.string.play, (d, i) -> SavedLinks.open(host, link)).show();
+                    .setPositiveButton(R.string.play, (d, i) -> SavedLinks.open(host, link));
+            // TASK15A: a saved SoundCloud track offers download (dismiss by Back/outside instead of Cancel).
+            if ("SOUNDCLOUD".equals(link.source))
+                dialog.setNegativeButton(R.string.sc_dl_action,
+                        (d, i) -> com.example.nghenhac.ui.download.SoundCloudDownloadAction.start(host, link.locator));
+            else dialog.setNegativeButton(R.string.cancel_action, null);
+            dialog.show();
             break;
         }
     }
@@ -264,6 +338,7 @@ public final class LibraryFragment extends Fragment {
     }
 
     @Override public void onDestroyView() {
+        selection.finish();
         binding.tracks.setAdapter(null);
         binding = null;
         tracks = null;

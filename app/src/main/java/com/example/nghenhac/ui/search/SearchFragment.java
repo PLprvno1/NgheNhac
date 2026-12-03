@@ -24,6 +24,7 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import com.example.nghenhac.BuildConfig;
 import com.example.nghenhac.R;
 import com.example.nghenhac.app.MusicApplication;
+import com.example.nghenhac.domain.model.MusicTrack;
 import com.example.nghenhac.data.soundcloud.SoundCloudSearchClient;
 import com.example.nghenhac.data.youtube.YouTubeCollection;
 import com.example.nghenhac.data.youtube.YouTubeOptions;
@@ -62,14 +63,32 @@ public final class SearchFragment extends Fragment {
         model = new ViewModelProvider(activity).get(SearchViewModel.class);
         var nativeMenu = new NativeTrackMenu(this, track -> app.playback.play(tracks.tracks(), track));
         tracks = new TrackAdapter(track -> {
+            Ui.cancelTrackOpening(activity);
             if (track.capabilities.nativeAudio) app.playback.play(tracks.tracks(), track);
             else Ui.openOnlineTrack(activity, track, tracks.tracks());
         }, nativeMenu);
         nativeMenu.follow(tracks);
         tracks.setBookmarks(track -> com.example.nghenhac.ui.library.SavedLinks.choose(activity, "YOUTUBE", track.key.id));
         collections = new OnlineCards<>(false, row -> OnlineCollectionActivity.open(activity, row));
-        soundCloud = new OnlineCards<>(false, row -> SoundCloudDiscoveryActivity.openPublicLink(activity, row.permalink(), false));
-        soundCloud.setBookmarkAction(row -> com.example.nghenhac.ui.library.SavedLinks.choose(activity, "SOUNDCLOUD", row.permalink()));
+        soundCloud = new OnlineCards<>(false, row -> openSoundCloud(activity, row));
+        var library = new ViewModelProvider(activity).get(com.example.nghenhac.ui.library.LibraryViewModel.class);
+        soundCloud.setFavoriteAction(SearchFragment::soundCloudTrack, library::setFavorite);
+        library.favorites().observe(getViewLifecycleOwner(), soundCloud::updateFavorites);
+        soundCloud.setMoreAction((anchor, row) -> {
+            var popup = new androidx.appcompat.widget.PopupMenu(activity, anchor);
+            var track = soundCloudTrack(row);
+            if (track != null) popup.getMenu().add(R.string.personal_add_playlist).setOnMenuItemClickListener(item -> {
+                com.example.nghenhac.ui.library.PlaylistDialogs.add(activity, track);
+                return true;
+            });
+            popup.getMenu().add(R.string.personal_save_link).setOnMenuItemClickListener(item -> {
+                com.example.nghenhac.ui.library.SavedLinks.choose(activity, "SOUNDCLOUD", row.permalink());
+                return true;
+            });
+            popup.show();
+        });
+        soundCloud.setDownloadAction(row -> com.example.nghenhac.ui.download.SoundCloudDownloadAction.start(activity, row.permalink()),
+                row -> !row.playlist());
         binding.tracks.setLayoutManager(new LinearLayoutManager(activity));
         binding.tracks.setAdapter(tracks);
         tracks.followPlayback(getViewLifecycleOwner(), app.playback);
@@ -80,6 +99,7 @@ public final class SearchFragment extends Fragment {
             @Override public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
             @Override public void onTextChanged(CharSequence s, int start, int before, int count) {
                 if (assigningQuery) return;
+                Ui.cancelTrackOpening(activity);
                 model.editQuery(s.toString());
             }
             @Override public void afterTextChanged(Editable text) {}
@@ -106,6 +126,29 @@ public final class SearchFragment extends Fragment {
         model.history().observe(getViewLifecycleOwner(), this::renderHistory);
     }
 
+    /** TASK15: a single-track tap queues the visible single-track results for native background playback. */
+    private static MusicTrack soundCloudTrack(SoundCloudSearchClient.Result row) {
+        return row.playlist() ? null : com.example.nghenhac.playback.soundcloud.SoundCloudIdentity.track(
+                row.permalink(), row.title(), row.uploader(), row.artwork(), null);
+    }
+
+    private void openSoundCloud(AppCompatActivity activity, SoundCloudSearchClient.Result row) {
+        var queue = new java.util.ArrayList<com.example.nghenhac.playback.soundcloud.SoundCloudNativeLauncher.Entry>();
+        int start = -1;
+        if (!row.playlist() && latest != null) {
+            for (var item : latest.soundCloud()) {
+                if (item.playlist()) continue;
+                String link = com.example.nghenhac.playback.soundcloud.SoundCloudLink.canonical(item.permalink());
+                if (link == null) continue;
+                if (item.permalink().equals(row.permalink()) && start < 0) start = queue.size();
+                queue.add(new com.example.nghenhac.playback.soundcloud.SoundCloudNativeLauncher.Entry(
+                        link, item.title(), item.uploader(), item.artwork()));
+            }
+        }
+        if (start < 0) SoundCloudDiscoveryActivity.openPublicLink(activity, row.permalink(), false);
+        else SoundCloudDiscoveryActivity.openPublicLink(activity, row.permalink(), false, queue, start);
+    }
+
     private void createSources(AppCompatActivity activity) {
         binding.sources.setSaveFromParentEnabled(false);
         String[] labels = getResources().getStringArray(R.array.search_sources);
@@ -116,15 +159,11 @@ public final class SearchFragment extends Fragment {
                     com.google.android.material.R.style.Widget_Material3_Chip_Filter));
             chip.setId(View.generateViewId());
             chip.setText(labels[source.ordinal()]);
-            chip.setCheckable(true);
-            chip.setEnsureMinTouchTargetSize(true);
-            chip.setChipBackgroundColor(ContextCompat.getColorStateList(activity, R.color.source_fill));
-            chip.setTextColor(ContextCompat.getColorStateList(activity, R.color.source_ink));
-            chip.setChipStrokeWidth(0);
-            chip.setCheckedIconVisible(false);
+            com.example.nghenhac.ui.Ui.styleChoice(chip);
             binding.sources.addView(chip);
             chip.setChecked(source == model.source());
             chip.setOnClickListener(v -> {
+                if (model.source() != source) Ui.cancelTrackOpening(activity);
                 binding.sources.setSelectionRequired(true);
                 model.source(source);
             });
@@ -265,7 +304,13 @@ public final class SearchFragment extends Fragment {
             case "original" -> R.string.sc_version_original;
             default -> 0;
         };
-        return version == 0 ? subtitle : getString(R.string.sc_catalog_caption, subtitle, getString(version));
+        if (version != 0) subtitle = getString(R.string.sc_catalog_caption, subtitle, getString(version));
+        // TASK15A: show download capability up front when a verified licensed source exists.
+        String link = com.example.nghenhac.playback.soundcloud.SoundCloudLink.canonical(row.permalink());
+        if (!row.playlist() && link != null
+                && com.example.nghenhac.app.MusicApplication.from(requireContext()).downloads.resolver.soundCloudVerified(link) != null)
+            subtitle = getString(R.string.sc_catalog_caption, subtitle, getString(R.string.sc_dl_available_artist));
+        return subtitle;
     }
 
     private String filterSummary() {

@@ -1,0 +1,14 @@
+open app (Guest restore) PASS com.example.nghenhac/.MainActivity
+search SoundCloud PASS results shown
+play SoundCloud PASS ('PLAYING', 'Unraveling (CC-BY), Scott Buckley, SoundCloud')
+next track PASS ('PLAYING', 'Decoherence (CC-BY), Scott Buckley, SoundCloud')
+Home + screen off 60 s PASS ('PLAYING', 'Decoherence (CC-BY), Scott Buckley, SoundCloud')
+library shows local FAIL 0
+SUMMARY [('open app (Guest restore)', 'PASS'), ('search SoundCloud', 'PASS'), ('play SoundCloud', 'PASS'), ('next track', 'PASS'), ('Home + screen off 60 s', 'PASS'), ('library shows local', 'FAIL')]
+library shows local FAIL 0
+Traceback (most recent call last):
+  File "C:\Users\holon\AppData\Local\Temp\claude\975c709966f54f15\93a4f1f0-319c-4701-89dd-7ac425193dd9\scratchpad\b18\e2e2.py", line 10, in <module>
+    b = list(map(int, re.findall(r"\d+", m[0].split("|")[-1])))
+                                         ~^^^
+IndexError: list index out of range
+play local PASS ('PLAYING', 'Hiraeth, Scott Buckley, www.scottbuckley.com.au/library')

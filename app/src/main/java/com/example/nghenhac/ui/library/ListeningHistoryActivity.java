@@ -90,8 +90,11 @@ public final class ListeningHistoryActivity extends AppCompatActivity {
                 list.add(divider);
                 previous = group;
             }
-            var track = LocalMusicProvider.restored(entry.track);
-            String text = Ui.or(this, track.artistOrChannel, R.string.unknown_artist) + " · " + getString(R.string.local_label)
+            var track = com.example.nghenhac.data.repository.TrackRows.restored(entry.track);
+            if (track == null) continue;
+            boolean soundCloud = track.key.source == com.example.nghenhac.domain.model.MusicSource.SOUNDCLOUD;
+            String text = Ui.or(this, track.artistOrChannel, R.string.unknown_artist) + " · "
+                    + getString(soundCloud ? R.string.sc_source : R.string.local_label)
                     + "\n" + java.text.DateFormat.getDateTimeInstance(java.text.DateFormat.SHORT, java.text.DateFormat.SHORT)
                         .format(new Date(entry.whenAt));
             if (entry.listened != null) text += " · " + (entry.listened < 1000
@@ -106,7 +109,7 @@ public final class ListeningHistoryActivity extends AppCompatActivity {
     }
 
     private void play(PersonalRows.Row row) {
-        model.play(List.of(row.track), 0, false, count -> PlaylistDialogs.skipped(this, count));
+        model.playMixed(this, List.of(row.track), 0, false);
     }
 
     private void menu(View anchor, PersonalRows.Row row) {

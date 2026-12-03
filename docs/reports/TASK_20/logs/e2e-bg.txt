@@ -1,0 +1,10 @@
+open com.example.nghenhac/.MainActivity
+play SC ('PLAYING', 'Unraveling (CC-BY), Scott Buckley, SoundCloud')
+notification media True
+bg (60, 'PLAYING', 63186, 'Unraveling (CC-BY), Scott Buckley, SoundCloud')
+bg (120, 'PLAYING', 123547, 'Unraveling (CC-BY), Scott Buckley, SoundCloud')
+bg (180, 'PLAYING', 183345, 'Unraveling (CC-BY), Scott Buckley, SoundCloud')
+bg (240, 'PLAYING', 243359, 'Unraveling (CC-BY), Scott Buckley, SoundCloud')
+next (screen off, media key) ('PLAYING', 'Decoherence (CC-BY), Scott Buckley, SoundCloud')
+bg-start-pos 0
+playlist play_all ('PLAYING', 'Hiraeth, Scott Buckley, www.scottbuckley.com.au/library')

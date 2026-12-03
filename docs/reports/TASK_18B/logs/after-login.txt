@@ -1,0 +1,1 @@
+after-login {"cold": [1579, 1445, 1456], "warm": [108, 116, 105], "activity": "com.example.nghenhac/.ui.account.LoginActivity", "cold_median": 1456, "warm_median": 108}

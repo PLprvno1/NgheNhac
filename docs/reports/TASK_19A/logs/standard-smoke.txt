@@ -1,0 +1,10 @@
+# TASK 19A Standard smoke 2026-12-03T19:16:35+07:00
+    versionName=1.0
+    topResumedActivity=ActivityRecord{253392487 u0 com.example.nghenhac/.MainActivity t573}
+action_account |  | Tài khoản của tôi | [705,71][837,203]
+mini_title | Chopin.Nocturne.Es-Dur.opus.9.2.ogg |  | [209,1837][739,1896]
+      state=PlaybackState {state=PLAYING(3), position=2777, buffered position=87405, speed=1.0, updated=2264311, actions=7340027, custom actions=[], active item id=0, error=null}
+      metadata: size=4, description=Chopin.Nocturne.Es-Dur.opus.9.2.ogg, null, null
+      state=PlaybackState {state=PAUSED(2), position=13000, buffered position=87405, speed=0.0, updated=2274486, actions=7340029, custom actions=[], active item id=0, error=null}
+    topResumedActivity=ActivityRecord{53303227 u0 com.example.nghenhac/.ui.account.AccountActivity t573}
+name | Khách |  | [308,333][992,415]

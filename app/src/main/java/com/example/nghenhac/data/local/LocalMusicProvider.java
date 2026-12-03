@@ -59,6 +59,46 @@ public final class LocalMusicProvider {
         return tracks;
     }
 
+    /**
+     * TASK16: folder and date-added for every visible MediaStore audio file, keyed exactly like
+     * {@link #track}'s sourceUri. One bulk query; imported SAF documents are absent (shown as an unknown folder).
+     */
+    public java.util.Map<String, LibraryFacts> facts() {
+        var audio = MediaStore.Audio.Media.EXTERNAL_CONTENT_URI;
+        boolean modern = Build.VERSION.SDK_INT >= 29;
+        String[] columns = {MediaStore.Audio.Media._ID,
+                modern ? MediaStore.MediaColumns.VOLUME_NAME : MediaStore.Audio.Media._ID,
+                modern ? MediaStore.MediaColumns.RELATIVE_PATH : MediaStore.MediaColumns.DATA,
+                MediaStore.Audio.Media.DATE_ADDED};
+        var out = new java.util.HashMap<String, LibraryFacts>();
+        String visible = modern ? MediaStore.Audio.Media.IS_PENDING + "=0" : null;
+        try (Cursor cursor = context.getContentResolver().query(audio, columns, visible, null, null)) {
+            while (cursor != null && cursor.moveToNext()) {
+                Uri collection = modern && cursor.getString(1) != null
+                        ? MediaStore.Audio.Media.getContentUri(cursor.getString(1)) : audio;
+                Uri uri = ContentUris.withAppendedId(collection, cursor.getLong(0));
+                out.put(uri.normalizeScheme().toString(), new LibraryFacts(folder(cursor.getString(2), modern),
+                        cursor.isNull(3) ? 0 : cursor.getLong(3) * 1000));
+            }
+        } catch (SecurityException ignored) {
+            // Without media permission only imported documents are listed; they have no MediaStore facts.
+        }
+        return out;
+    }
+
+    static String folder(String value, boolean relative) {
+        if (value == null || value.isEmpty()) return "";
+        String path = value.replace('\\', '/');
+        if (!relative) {
+            int slash = path.lastIndexOf('/');
+            path = slash <= 0 ? "" : path.substring(0, slash);
+            // Strip the storage volume root (e.g. /storage/emulated/0/ or /storage/XXXX-XXXX/).
+            path = path.replaceFirst("^/storage/(?:emulated/\\d+|[^/]+)/", "");
+        }
+        while (path.endsWith("/")) path = path.substring(0, path.length() - 1);
+        return path;
+    }
+
     public MusicTrack importDocument(Uri uri) throws IOException {
         context.getContentResolver().takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION);
         return readDocument(uri);

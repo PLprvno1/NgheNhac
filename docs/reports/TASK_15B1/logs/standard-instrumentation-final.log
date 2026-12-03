@@ -1,0 +1,53 @@
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task15B1IdentityTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.playback.nativeaudio.Task15B1IdentityTest:
+INSTRUMENTATION_STATUS: test=downloadedTrackRetainsLocalKeyAndSoundCloudOrigin
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.playback.nativeaudio.Task15B1IdentityTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=downloadedTrackRetainsLocalKeyAndSoundCloudOrigin
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task15ASoundCloudDownloadTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.data.download.Task15ASoundCloudDownloadTest:
+INSTRUMENTATION_STATUS: test=verifiedMappingsOnlyForPairedLicensedTracks
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.data.download.Task15ASoundCloudDownloadTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=verifiedMappingsOnlyForPairedLicensedTracks
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.search.Task14SearchCancellationTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+com.example.nghenhac.ui.search.Task14SearchCancellationTest:
+INSTRUMENTATION_STATUS: test=editingAndSourceSwitchCancelScheduledRequests
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.example.nghenhac.ui.search.Task14SearchCancellationTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=editingAndSourceSwitchCancelScheduledRequests
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 4.084
+
+OK (3 tests)
+
+
+INSTRUMENTATION_CODE: -1

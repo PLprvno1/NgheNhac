@@ -23,6 +23,7 @@
         <com.google.android.material.button.MaterialButton android:id="@+id/library" app:icon="@drawable/ic_folder" style="@style/PolishSetting" android:text="@string/polish_scan_import"/>
         <com.google.android.material.button.MaterialButton android:id="@+id/downloads" style="@style/PolishSetting" android:text="@string/download_manager"/>
         <TextView style="@style/PolishSection" android:text="@string/personal_config"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/account" style="@style/PolishSetting" android:text="@string/account_title"/>
         <com.google.android.material.button.MaterialButton android:id="@+id/personalization" style="@style/PolishSetting" android:text="@string/personal_config"/>
         <com.google.android.material.button.MaterialButton android:id="@+id/wrapped" style="@style/PolishSetting" android:text="@string/personal_wrapped"/>
         <TextView style="@style/PolishSection" android:text="@string/polish_information"/>

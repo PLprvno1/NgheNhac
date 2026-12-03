@@ -1,0 +1,16 @@
+Performing Streamed Install
+Success
+
+Demo SHA-256 5e3c3a6b8dc5252c1f5e4e593cbb9d8f3f73e07e6412da296d48aac8b9aa2d29 installed 5e3c3a6b8dc5252c1f5e4e593cbb9d8f3f73e07e6412da296d48aac8b9aa2d29 match True
+Android user 0
+Users:
+	UserInfo{0:Owner:4c13} running
+	UserInfo{10:Task21B:2510} running
+Users:
+	UserInfo{0:Owner:4c13} running
+	UserInfo{10:Task21B:2550}
+user 0 wifi_on 1 mobile_data 1
+after files 37 digest 7013ceb2bd5bffcb8d0014f4b71a7fd1348962e8bb94cf2295560d8a949e63bc
+Users:
+	UserInfo{0:Owner:4c13} running
+final files 37 digest 7013ceb2bd5bffcb8d0014f4b71a7fd1348962e8bb94cf2295560d8a949e63bc

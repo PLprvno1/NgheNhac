@@ -8,7 +8,7 @@
     <string name="personal_name_required">Nhập tên playlist</string>
     <string name="personal_save">Lưu</string>
     <string name="personal_error">Thao tác chưa hoàn tất. Hãy thử lại.</string>
-    <string name="personal_empty">Chưa có bài trong playlist. Thêm nhạc từ thiết bị để bắt đầu.</string>
+    <string name="personal_empty">Chưa có bài trong playlist. Thêm bài từ thiết bị, Tìm kiếm hoặc Yêu thích.</string>
     <string name="personal_add_tracks">Thêm bài hát</string>
     <string name="personal_add_playlist">Thêm vào playlist</string>
     <string name="personal_already_in">Đã có trong playlist</string>
@@ -27,6 +27,7 @@
     <string name="personal_remove_cover">Dùng ảnh tự động</string>
     <string name="personal_cover_preview">Ảnh bìa playlist</string>
     <string name="personal_unavailable">Tệp nhạc không khả dụng</string>
+    <string name="personal_widget_only">Chọn từng bài SoundCloud để mở trong trình phát web.</string>
     <plurals name="personal_skipped"><item quantity="other">Đã bỏ qua %d bài không khả dụng</item></plurals>
     <string name="personal_duration">%1$s · %2$s</string>
     <string name="personal_library_search">Tìm trong thư viện</string>
@@ -34,7 +35,6 @@
     <string name="personal_no_results">Không tìm thấy nội dung phù hợp</string>
     <string name="personal_all">Tất cả</string>
     <string name="personal_filter_playlists">Playlist</string>
-    <string name="personal_filter_device">Thiết bị</string>
     <string name="personal_saved">Đã lưu</string>
     <string name="personal_save_link">Lưu liên kết vào NgheNhac</string>
     <string name="personal_remove_link">Bỏ lưu liên kết</string>

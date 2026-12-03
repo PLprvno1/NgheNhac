@@ -1,0 +1,5 @@
+19:00:47.627 26978 26994 I Task15Speed: single_get bytes=122880 ms=11379 KiBps=10
+19:01:07.538 26978 26994 I Task15Speed: resolve_ms=3947 states={CONNECTING=104, DOWNLOADING=923, CONVERTING=1231, COMPLETED=19905} bytes=6759787 final=COMPLETED failure=null
+19:01:07.539 26978 26994 I Task15Speed: download_stage_ms=308 KiBps=21432
+19:01:07.572 26978 26994 I Task15Speed: mp3 size=6759787 durationMs=281652 sha256=5c10ae40174181fddba06dc84d85195638cbc1bfa0d6c2be6eae5935d3b3393a
+19:01:07.588 26978 26994 I Task15Speed: cleanup deleted=true

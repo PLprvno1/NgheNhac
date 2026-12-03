@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TASK16: multi-select action bar (reuses Design System panel + text buttons). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/selection_bar"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+    android:background="@drawable/mini_panel" android:paddingHorizontal="@dimen/space_8" android:paddingVertical="@dimen/space_4"
+    android:layout_marginBottom="@dimen/space_8" android:visibility="gone">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/selection_count" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:paddingStart="@dimen/space_8" android:paddingEnd="@dimen/space_8" android:textAppearance="@style/TextAppearance.NgheNhac.Track" android:accessibilityLiveRegion="polite" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/selection_all" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/library_select_all" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/selection_clear" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/library_select_clear" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton android:id="@+id/selection_play" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/play" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/selection_queue" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/library_select_queue" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/selection_favorite" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/library_select_favorite" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/selection_playlist" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/library_select_playlist" />
+    </LinearLayout>
+</LinearLayout>
